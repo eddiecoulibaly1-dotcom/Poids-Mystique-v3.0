@@ -1,11 +1,13 @@
 /**
- * Traductions françaises validées.
- *
- * Les deux PDF fournis ne contiennent pas de traduction française vérifiée.
- * Le lecteur n'affiche donc pas de traduction inventée. Ajouter ici uniquement
- * des traductions françaises vérifiées, indexées par livre puis par page.
+ * Traductions françaises vérifiées uniquement.
+ * Les entrées des quatre ouvrages sont volontairement vides tant que la
+ * transcription arabe n'a pas été contrôlée sur la source originale.
  */
 export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
+  burda: {},
+  ajnass: {},
+  jawshan: {},
+  toukhi: {},
   barhout: {},
   idrisiyya: {}
 };
