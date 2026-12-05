@@ -10,7 +10,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     7: 'Ô Tout-Miséricordieux, ô Très-Miséricordieux, ô Très-Généreux, ô Celui qui fait subsister.',
     8: 'Ô Très-Grand, ô Éternel, ô Omniscient, ô Longanime, ô Sage.',
     9: 'Gloire à Toi ! Il n’est de divinité que Toi. Secours ! Secours ! Délivre-nous du Feu, Seigneur.',
-    10: 'Ô Maître des maîtres, ô Celui qui exauce les invocations.'
+    10: 'Ô Maître des maîtres, ô Celui qui exauce les invocations.',
+    11: 'Ô Celui qui élève les degrés, ô Protecteur des bonnes actions.',
+    12: 'Ô Pardonneur des fautes, ô Celui qui accorde les demandes.'
   },
   toukhi: {},
   barhout: {},
