@@ -98,7 +98,7 @@ function Calculator({ onSaved }: { onSaved: () => void }) {
 }
 
 function Corpus({ onBack }: { onBack: () => void }) {
-  const available = CORPUS.filter(b => b.available);
+  const available = CORPUS;
   const [selected, setSelected] = useState(available[0]?.id ?? 'barhout');
   const book = CORPUS.find(b => b.id === selected)!;
   const [page, setPage] = useState(1);
@@ -111,10 +111,10 @@ function Corpus({ onBack }: { onBack: () => void }) {
     <ScrollView contentContainerStyle={styles.content}>
       <Header title="Corpus" onBack={onBack} />
       <View style={styles.bookTabs}>{available.map(b => <Pressable key={b.id} onPress={() => setSelected(b.id)} style={[styles.bookTab, selected === b.id && styles.bookTabActive]}><Text style={[styles.bookTabText, selected === b.id && styles.bookTabTextActive]}>{b.title}</Text></Pressable>)}</View>
-      <Text style={styles.subtitle}>{book.subtitle}</Text>
+      <Text style={styles.subtitle}>{book.subtitle}</Text>\n      <Card><Text style={styles.muted}>{book.source}</Text>{book.parts?.map(part => <Text key={part.id} style={styles.muted}>{part.title} — {part.expectedVerses} vers annoncés ; transcription candidate non vérifiée ; traduction française non commencée.</Text>)}</Card>
       <Card>
-        {pageImage ? <Image source={pageImage} style={styles.pageImage} resizeMode="contain" /> : <Text style={styles.muted}>Page indisponible.</Text>}
-        <View style={styles.pageNav}>
+        {pageImage ? <Image source={pageImage} style={styles.pageImage} resizeMode="contain" /> : <Text style={styles.muted}>{book.sourceStatus === 'required' ? 'Source originale requise. Aucun texte ni aucune traduction ne sont affichés avant réception et vérification du document.' : 'Source textuelle candidate reçue. Les pages originales et leur transcription contrôlée restent à intégrer.'}</Text>}
+        {book.pages !== null && <View style={styles.pageNav}>
           <Pressable disabled={page <= 1} onPress={() => setPage(p => Math.max(1, p - 1))} style={[styles.navButton, page <= 1 && styles.disabled]}><Text style={styles.navText}>‹</Text></Pressable>
           <Text style={styles.pageNumber}>Page {page} / {book.pages}</Text>
           <Pressable disabled={page >= (book.pages ?? 1)} onPress={() => setPage(p => Math.min(book.pages ?? p, p + 1))} style={[styles.navButton, page >= (book.pages ?? 1) && styles.disabled]}><Text style={styles.navText}>›</Text></Pressable>
