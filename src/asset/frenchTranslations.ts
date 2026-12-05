@@ -12,7 +12,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     9: 'Gloire à Toi ! Il n’est de divinité que Toi. Secours ! Secours ! Délivre-nous du Feu, Seigneur.',
     10: 'Ô Maître des maîtres, ô Celui qui exauce les invocations.',
     11: 'Ô Celui qui élève les degrés, ô Protecteur des bonnes actions.',
-    12: 'Ô Pardonneur des fautes, ô Celui qui accorde les demandes.'
+    12: 'Ô Pardonneur des fautes, ô Celui qui accorde les demandes.',
+    13: 'Ô Celui qui accueille le repentir, ô Celui qui entend les voix.',
+    14: 'Ô Connaisseur des choses cachées, ô Celui qui repousse les calamités.'
   },
   toukhi: {},
   barhout: {},
