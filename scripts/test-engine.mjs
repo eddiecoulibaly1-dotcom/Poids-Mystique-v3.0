@@ -72,3 +72,12 @@ assert.match(arabicSource, /اللَّهُمَّ إِنِّي أَسْأَلُك
 const frenchSource = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
 assert.match(frenchSource, /Ô Allah, je T’implore par Ton nom/);
 console.log('OK — Jawshan : source 566 pages et extrait arabe/français page 6 présents');
+
+const pageRegister = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8'));
+const jawshanPage6 = pageRegister.books.find(book => book.id === 'jawshan').pages.find(page => page.pdfPage === 6);
+assert.equal(jawshanPage6.arabic, 'excerpt_transcribed');
+assert.equal(jawshanPage6.french, 'excerpt_translated');
+assert.equal(jawshanPage6.validation, 'partial_only');
+assert.equal(pageRegister.books.find(book => book.id === 'ajnass').pages.length, 0);
+assert.equal(pageRegister.books.find(book => book.id === 'toukhi').pages.length, 0);
+console.log('OK — registre page/part/langue : aucune validation implicite des pages non traitées');
