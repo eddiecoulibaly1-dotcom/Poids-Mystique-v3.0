@@ -47,3 +47,17 @@ assert.equal(normalizedEndings.total, 15);
 
 console.log('OK — tests exécutés sur src/abjad.ts');
 console.log('محمد = 92 ; shadda activée = 132 ; variantes alif = 4 ; finales normalisées = 15');
+
+const register = JSON.parse(await readFile(new URL('../src/asset/bookIntegrationStatus.json', import.meta.url), 'utf8'));
+assert.equal(register.books.length, 4);
+const burda = register.books.find(book => book.id === 'burda');
+assert.deepEqual(burda.parts.map(part => part.expectedVerses), [161, 41, 16]);
+assert.ok(burda.parts.every(part => part.french === 'not_started' && part.validation === 'not_validated'));
+for (const id of ['ajnass', 'jawshan', 'toukhi']) {
+  const book = register.books.find(item => item.id === id);
+  assert.equal(book.sourceStatus, 'required');
+  assert.equal(book.source, null);
+  assert.equal(book.french, 'blocked');
+  assert.equal(book.validation, 'not_validated');
+}
+console.log('OK — registre des quatre ouvrages : sources, vers annoncés et blocages vérifiés');
