@@ -3,50 +3,30 @@ import { readFile } from 'node:fs/promises';
 import vm from 'node:vm';
 import ts from 'typescript';
 
-// Compile et exécute le véritable src/abjad.ts : aucune copie du moteur ici.
+// Compile et exécute le véritable moteur Abjad.
 const source = await readFile(new URL('../src/abjad.ts', import.meta.url), 'utf8');
-const compiled = ts.transpile(source, {
-  module: ts.ModuleKind.CommonJS,
-  target: ts.ScriptTarget.ES2020,
-  strict: true
-});
+const compiled = ts.transpile(source, { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020, strict: true });
 const exports = {};
 vm.runInNewContext(compiled, { exports, module: { exports } });
 const engine = exports;
-
 const base = engine.calculateAbjad('محمد');
 assert.equal(base.total, 92);
 assert.deepEqual({ ...base.byElement }, { Feu: 80, Terre: 0, Air: 0, Eau: 12 });
 assert.equal(base.letters.length, 4);
-
-const withShadda = engine.calculateAbjad('مُحَمَّد', {
-  ...engine.DEFAULT_NORMALIZATION,
-  countShaddaAsDouble: true
-});
+const withShadda = engine.calculateAbjad('مُحَمَّد', { ...engine.DEFAULT_NORMALIZATION, countShaddaAsDouble: true });
 assert.equal(withShadda.total, 132);
 assert.equal(withShadda.byElement.Feu, 120);
 assert.equal(withShadda.letters.length, 5);
-
-const withoutShadda = engine.calculateAbjad('مُحَمَّد');
-assert.equal(withoutShadda.total, 92);
-
+assert.equal(engine.calculateAbjad('مُحَمَّد').total, 92);
 const alifVariants = engine.calculateAbjad('أإآٱ');
 assert.equal(alifVariants.total, 4);
 assert.equal(alifVariants.normalized, 'اااا');
-
 const distinctEndings = engine.calculateAbjad('ةى');
 assert.equal(distinctEndings.total, 0);
 assert.deepEqual([...distinctEndings.ignored], ['ة', 'ى']);
-
-const normalizedEndings = engine.calculateAbjad('ةى', {
-  ...engine.DEFAULT_NORMALIZATION,
-  taMarbutaToHa: true,
-  alifMaqsuraToYa: true
-});
+const normalizedEndings = engine.calculateAbjad('ةى', { ...engine.DEFAULT_NORMALIZATION, taMarbutaToHa: true, alifMaqsuraToYa: true });
 assert.equal(normalizedEndings.total, 15);
-
-console.log('OK — tests exécutés sur src/abjad.ts');
-console.log('محمد = 92 ; shadda activée = 132 ; variantes alif = 4 ; finales normalisées = 15');
+console.log('OK — moteur Abjad');
 
 const register = JSON.parse(await readFile(new URL('../src/asset/bookIntegrationStatus.json', import.meta.url), 'utf8'));
 assert.equal(register.books.length, 4);
@@ -60,24 +40,34 @@ for (const id of ['ajnass', 'toukhi']) {
   assert.equal(book.french, 'blocked');
   assert.equal(book.validation, 'not_validated');
 }
-console.log('OK — registre des quatre ouvrages : sources, vers annoncés et blocages vérifiés');
+console.log('OK — registre des quatre ouvrages et sources manquantes');
 
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.sourceStatus, 'received_candidate');
 assert.equal(jawshan.pages, 566);
-assert.equal(jawshan.arabic, 'page_6_first_invocation_transcribed');
+assert.equal(jawshan.arabic, 'pages_6_to_10_excerpt_transcribed');
+assert.equal(jawshan.french, 'pages_6_to_10_excerpt_translated');
 assert.equal(jawshan.validation, 'partial_only');
 const arabicSource = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
-assert.match(arabicSource, /اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا اللَّهُ/);
 const frenchSource = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
-assert.match(frenchSource, /Ô Allah, je T’implore par Ton nom/);
-console.log('OK — Jawshan : source 566 pages et extrait arabe/français page 6 présents');
+for (const [page, arabic] of [
+  [6, 'اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا اللَّهُ'],
+  [7, 'يَا رَحْمَٰنُ يَا رَحِيمُ يَا كَرِيمُ يَا مُقِيمُ'],
+  [8, 'يَا عَظِيمُ يَا قَدِيمُ يَا عَلِيمُ يَا حَلِيمُ يَا حَكِيمُ'],
+  [9, 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ'],
+  [10, 'يَا سَيِّدَ السَّادَاتِ يَا مُجِيبَ الدَّعَوَاتِ']
+]) {
+  assert.ok(arabicSource.includes(arabic), `Arabic transcription missing on PDF page ${page}`);
+}
+for (const phrase of ['Ô Allah, je T’implore', 'Ô Tout-Miséricordieux', 'Ô Très-Grand', 'Délivre-nous du Feu', 'Maître des maîtres']) {
+  assert.ok(frenchSource.includes(phrase), `French translation missing: ${phrase}`);
+}
+console.log('OK — Jawshan : transcriptions arabes et traductions françaises pages 6–10');
 
 const pageRegister = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8'));
-const jawshanPage6 = pageRegister.books.find(book => book.id === 'jawshan').pages.find(page => page.pdfPage === 6);
-assert.equal(jawshanPage6.arabic, 'excerpt_transcribed');
-assert.equal(jawshanPage6.french, 'excerpt_translated');
-assert.equal(jawshanPage6.validation, 'partial_only');
+const jawshanPages = pageRegister.books.find(book => book.id === 'jawshan').pages;
+assert.deepEqual(jawshanPages.filter(p => p.pdfPage >= 6 && p.pdfPage <= 10).map(p => p.pdfPage), [6, 7, 8, 9, 10]);
+assert.ok(jawshanPages.filter(p => p.pdfPage >= 6 && p.pdfPage <= 10).every(p => p.arabic === 'transcribed_excerpt' && p.french === 'translated_excerpt' && p.validation === 'partial_only'));
 assert.equal(pageRegister.books.find(book => book.id === 'ajnass').pages.length, 0);
 assert.equal(pageRegister.books.find(book => book.id === 'toukhi').pages.length, 0);
-console.log('OK — registre page/part/langue : aucune validation implicite des pages non traitées');
+console.log('OK — registre page/langue : Jawshan 6–10 partiel, aucune validation fictive');
