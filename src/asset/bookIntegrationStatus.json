@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-05",
+  "policy": "Aucun texte ni aucune traduction ne sont intégrés sans source originale, transcription contrôlée et comparaison documentée.",
+  "books": [
+    {
+      "id": "burda",
+      "title": "Al-Burda et deux qasidas",
+      "sourceStatus": "received_candidate",
+      "source": "Library: Al Bourda.docx",
+      "sourceAssessment": "Le document annonce 73 pages physiques, dont couverture, introduction, poèmes et commentaire. Il annonce 161 vers pour Al-Burda, 41 pour Al-Mudariyya et 16 pour Al-Muhammadiyya. L'extraction visible présente des caractères arabes et signes vocaliques désordonnés ; elle constitue une transcription candidate, pas une preuve visuelle.",
+      "parts": [
+        {
+          "id": "al-burda",
+          "title": "Qasîda Al-Burda",
+          "expectedVerses": 161,
+          "arabic": "candidate_unverified",
+          "french": "not_started",
+          "comparison": "not_compared",
+          "validation": "not_validated",
+          "integration": "catalog_only"
+        },
+        {
+          "id": "al-mudariyya",
+          "title": "Qasîda Al-Mudariyya",
+          "expectedVerses": 41,
+          "arabic": "candidate_unverified",
+          "french": "not_started",
+          "comparison": "not_compared",
+          "validation": "not_validated",
+          "integration": "catalog_only"
+        },
+        {
+          "id": "al-muhammadiyya",
+          "title": "Qasîda Al-Muhammadiyya",
+          "expectedVerses": 16,
+          "arabic": "candidate_unverified",
+          "french": "not_started",
+          "comparison": "not_compared",
+          "validation": "not_validated",
+          "integration": "catalog_only"
+        }
+      ]
+    },
+    {
+      "id": "ajnass",
+      "title": "Kitāb al-Ajnās",
+      "sourceStatus": "required",
+      "source": null,
+      "arabic": "not_received",
+      "french": "blocked",
+      "comparison": "blocked",
+      "validation": "not_validated",
+      "integration": "catalog_only",
+      "blocker": "Aucun original identifiable trouvé dans les fichiers Library/conversation recherchés ni dans le dépôt audité."
+    },
+    {
+      "id": "jawshan",
+      "title": "Jawshan/Jawsan al-Kabīr",
+      "sourceStatus": "required",
+      "source": null,
+      "arabic": "not_received",
+      "french": "blocked",
+      "comparison": "blocked",
+      "validation": "not_validated",
+      "integration": "catalog_only",
+      "blocker": "Aucun original identifiable trouvé dans les fichiers Library/conversation recherchés ni dans le dépôt audité."
+    },
+    {
+      "id": "toukhi",
+      "title": "Toukhi",
+      "sourceStatus": "required",
+      "source": null,
+      "arabic": "not_received",
+      "french": "blocked",
+      "comparison": "blocked",
+      "validation": "not_validated",
+      "integration": "catalog_only",
+      "blocker": "Le nom seul ne permet pas d'identifier une édition ; aucun fichier original n'a été retrouvé."
+    }
+  ]
+}
