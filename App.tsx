@@ -117,12 +117,14 @@ function Corpus({ onBack }: { onBack: () => void }) {
       <Card><Text style={styles.muted}>{book.source}</Text>{book.parts?.map(part => <Text key={part.id} style={styles.muted}>{part.title} — {part.expectedVerses} vers annoncés ; transcription candidate non vérifiée ; traduction française non commencée.</Text>)}</Card>
       <Card>
         {pageImage ? <Image source={pageImage} style={styles.pageImage} resizeMode="contain" /> : <Text style={styles.muted}>{book.sourceStatus === 'required' ? 'Source originale requise. Aucun texte ni aucune traduction ne sont affichés avant réception et vérification du document.' : 'Source textuelle candidate reçue. Les pages originales et leur transcription contrôlée restent à intégrer.'}</Text>}
-        {book.pages !== null && <View style={styles.pageNav}>
+        {book.pages !== null && <>
+        <View style={styles.pageNav}>
           <Pressable disabled={page <= 1} onPress={() => setPage(p => Math.max(1, p - 1))} style={[styles.navButton, page <= 1 && styles.disabled]}><Text style={styles.navText}>‹</Text></Pressable>
           <Text style={styles.pageNumber}>Page {page} / {book.pages}</Text>
           <Pressable disabled={page >= (book.pages ?? 1)} onPress={() => setPage(p => Math.min(book.pages ?? p, p + 1))} style={[styles.navButton, page >= (book.pages ?? 1) && styles.disabled]}><Text style={styles.navText}>›</Text></Pressable>
         </View>
-        <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (book.pages ?? 1)) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} />}
+        <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (book.pages ?? 1)) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} />
+        </>}
       </Card>
       {arabic && <Card><Text style={styles.cardTitle}>Texte arabe — page source {page}</Text><Text style={[styles.translation, { textAlign: 'right', fontSize: 24 }]}>{arabic}</Text><Text style={styles.muted}>Extrait transcrit après inspection de l’image de la page 6 du PDF ; ne représente pas la section entière.</Text></Card>}
       <Card>
