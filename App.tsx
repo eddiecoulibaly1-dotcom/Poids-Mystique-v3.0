@@ -15,6 +15,7 @@ import { ABJAD_MAGHREBI, calculateAbjad, DEFAULT_NORMALIZATION, ELEMENT_ICONS, t
 import { CORPUS } from './src/corpus';
 import { CORPUS_PAGES } from './src/asset/corpusPages';
 import { getFrenchTranslation } from './src/asset/frenchTranslations';
+import { getArabicTranscription } from './src/asset/arabicTranscriptions';
 import { loadHistory, saveHistory, type SavedCalculation } from './src/storage';
 
 const GREEN = '#0D2A22';
@@ -104,8 +105,9 @@ function Corpus({ onBack }: { onBack: () => void }) {
   const [page, setPage] = useState(1);
   const pageImage = CORPUS_PAGES[selected]?.[page];
   const french = getFrenchTranslation(selected, page);
+  const arabic = getArabicTranscription(selected, page);
 
-  useEffect(() => { setPage(1); }, [selected]);
+  useEffect(() => { setPage(selected === 'jawshan' ? 6 : 1); }, [selected]);
 
   return (
     <ScrollView contentContainerStyle={styles.content}>
