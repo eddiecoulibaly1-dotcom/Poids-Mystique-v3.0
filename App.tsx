@@ -99,7 +99,7 @@ function Calculator({ onSaved }: { onSaved: () => void }) {
 
 function Corpus({ onBack }: { onBack: () => void }) {
   const available = CORPUS;
-  const [selected, setSelected] = useState(available[0]?.id ?? 'barhout');
+  const [selected, setSelected] = useState('burda');
   const book = CORPUS.find(b => b.id === selected)!;
   const [page, setPage] = useState(1);
   const pageImage = CORPUS_PAGES[selected]?.[page];
@@ -111,7 +111,8 @@ function Corpus({ onBack }: { onBack: () => void }) {
     <ScrollView contentContainerStyle={styles.content}>
       <Header title="Corpus" onBack={onBack} />
       <View style={styles.bookTabs}>{available.map(b => <Pressable key={b.id} onPress={() => setSelected(b.id)} style={[styles.bookTab, selected === b.id && styles.bookTabActive]}><Text style={[styles.bookTabText, selected === b.id && styles.bookTabTextActive]}>{b.title}</Text></Pressable>)}</View>
-      <Text style={styles.subtitle}>{book.subtitle}</Text>\n      <Card><Text style={styles.muted}>{book.source}</Text>{book.parts?.map(part => <Text key={part.id} style={styles.muted}>{part.title} — {part.expectedVerses} vers annoncés ; transcription candidate non vérifiée ; traduction française non commencée.</Text>)}</Card>
+      <Text style={styles.subtitle}>{book.subtitle}</Text>
+      <Card><Text style={styles.muted}>{book.source}</Text>{book.parts?.map(part => <Text key={part.id} style={styles.muted}>{part.title} — {part.expectedVerses} vers annoncés ; transcription candidate non vérifiée ; traduction française non commencée.</Text>)}</Card>
       <Card>
         {pageImage ? <Image source={pageImage} style={styles.pageImage} resizeMode="contain" /> : <Text style={styles.muted}>{book.sourceStatus === 'required' ? 'Source originale requise. Aucun texte ni aucune traduction ne sont affichés avant réception et vérification du document.' : 'Source textuelle candidate reçue. Les pages originales et leur transcription contrôlée restent à intégrer.'}</Text>}
         {book.pages !== null && <View style={styles.pageNav}>
@@ -119,7 +120,7 @@ function Corpus({ onBack }: { onBack: () => void }) {
           <Text style={styles.pageNumber}>Page {page} / {book.pages}</Text>
           <Pressable disabled={page >= (book.pages ?? 1)} onPress={() => setPage(p => Math.min(book.pages ?? p, p + 1))} style={[styles.navButton, page >= (book.pages ?? 1) && styles.disabled]}><Text style={styles.navText}>›</Text></Pressable>
         </View>
-        <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (book.pages ?? 1)) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} />
+        <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (book.pages ?? 1)) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} />}
       </Card>
       <Card>
         <Text style={styles.cardTitle}>Traduction française</Text>
