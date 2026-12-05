@@ -8,7 +8,7 @@
       "title": "Al-Burda et deux qasidas",
       "sourceStatus": "received_candidate",
       "source": "Library: Al Bourda.docx",
-      "sourceAssessment": "Le document annonce 73 pages physiques, dont couverture, introduction, poèmes et commentaire. Il annonce 161 vers pour Al-Burda, 41 pour Al-Mudariyya et 16 pour Al-Muhammadiyya. L'extraction consultée aux pages physiques 8–9 montre les vers numérotés de la fin de l'Al-Mudariyya (2–41) et les 16 vers de l'Al-Muhammadiyya. L'ordre et le début de chaque composition restent à vérifier sur l'ensemble du DOCX ; extraction arabe fragmentée, non certifiée.",
+      "sourceAssessment": "Audit approfondi du DOCX : l'extraction montre la Qasîda Al-Burda numérotée jusqu'au vers 161, puis 7 vers additionnels explicitement signalés comme présents dans certaines versions ; la Qasîda Al-Mudariyya est numérotée 1–41 ; la Qasîda Al-Muhammadiyya 1–16. Les séquences sont présentes dans le document, mais l'extraction arabe fragmente lettres et signes diacritiques (notamment dans les vers), et le DOCX ne fournit pas ici de scans originaux de chaque page. Les trois textes restent des candidats non certifiés : aucun vers n'est encore transcrit/validé pour l'intégration française.",
       "parts": [
         {
           "id": "al-burda",
@@ -40,7 +40,8 @@
           "validation": "not_validated",
           "integration": "catalog_only"
         }
-      ]
+      ],
+      "blocker": "Le DOCX suffit à établir la présence et la numérotation des trois compositions, mais pas à certifier la graphie arabe ni les variantes. Il faut les scans originaux des pages poétiques correspondant à l'édition du DOCX (ou un PDF image natif de cette édition) avant transcription certifiée et traduction vers par vers."
     },
     {
       "id": "ajnass",
