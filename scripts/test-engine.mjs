@@ -55,18 +55,20 @@ for (const [page, arabic] of [
   [7, 'يَا رَحْمَٰنُ يَا رَحِيمُ يَا كَرِيمُ يَا مُقِيمُ'],
   [8, 'يَا عَظِيمُ يَا قَدِيمُ يَا عَلِيمُ يَا حَلِيمُ يَا حَكِيمُ'],
   [9, 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ'],
-  [10, 'يَا سَيِّدَ السَّادَاتِ يَا مُجِيبَ الدَّعَوَاتِ']
+  [10, 'يَا سَيِّدَ السَّادَاتِ يَا مُجِيبَ الدَّعَوَاتِ'],
+  [11, 'يَا رَافِعَ الدَّرَجَاتِ يَا وَلِيَّ الْحَسَنَاتِ'],
+  [12, 'يَا غَافِرَ الْخَطِيئَاتِ يَا مُعْطِيَ الْمَسْأَلَاتِ']
 ]) {
   assert.ok(arabicSource.includes(arabic), `Arabic transcription missing on PDF page ${page}`);
 }
-for (const phrase of ['Ô Allah, je T’implore', 'Ô Tout-Miséricordieux', 'Ô Très-Grand', 'Délivre-nous du Feu', 'Maître des maîtres']) {
+for (const phrase of ['Ô Allah, je T’implore', 'Ô Tout-Miséricordieux', 'Ô Très-Grand', 'Délivre-nous du Feu', 'Maître des maîtres', 'élève les degrés', 'Pardonneur des fautes']) {
   assert.ok(frenchSource.includes(phrase), `French translation missing: ${phrase}`);
 }
-console.log('OK — Jawshan : transcriptions arabes et traductions françaises pages 6–10');
+console.log('OK — Jawshan : transcriptions arabes et traductions françaises pages 6–12');
 
 const pageRegister = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8'));
 const jawshanPages = pageRegister.books.find(book => book.id === 'jawshan').pages;
-assert.deepEqual(jawshanPages.filter(p => p.pdfPage >= 6 && p.pdfPage <= 10).map(p => p.pdfPage), [6, 7, 8, 9, 10]);
+assert.deepEqual(jawshanPages.filter(p => p.pdfPage >= 6 && p.pdfPage <= 12).map(p => p.pdfPage), [6, 7, 8, 9, 10, 11, 12]);
 assert.ok(jawshanPages.filter(p => p.pdfPage >= 6 && p.pdfPage <= 10).every(p => p.arabic === 'transcribed_excerpt' && p.french === 'translated_excerpt' && p.validation === 'partial_only'));
 assert.equal(pageRegister.books.find(book => book.id === 'ajnass').pages.length, 0);
 assert.equal(pageRegister.books.find(book => book.id === 'toukhi').pages.length, 0);
