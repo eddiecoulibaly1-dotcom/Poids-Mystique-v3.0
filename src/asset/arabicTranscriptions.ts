@@ -1,10 +1,15 @@
 /**
- * Transcriptions arabes confrontées à une image de source.
- * Les entrées sont indexées par numéro physique du PDF source.
+ * Transcriptions arabes confrontées aux rendus visuels du PDF source.
+ * Clés = numéros physiques des pages PDF, sans renumérotation éditoriale.
+ * Les entrées ne préjugent pas de la validation de l'ensemble de la section.
  */
 export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
   jawshan: {
-    6: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا اللَّهُ'
+    6: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا اللَّهُ',
+    7: 'يَا رَحْمَٰنُ يَا رَحِيمُ يَا كَرِيمُ يَا مُقِيمُ',
+    8: 'يَا عَظِيمُ يَا قَدِيمُ يَا عَلِيمُ يَا حَلِيمُ يَا حَكِيمُ',
+    9: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
+    10: 'يَا سَيِّدَ السَّادَاتِ يَا مُجِيبَ الدَّعَوَاتِ'
   }
 };
 
