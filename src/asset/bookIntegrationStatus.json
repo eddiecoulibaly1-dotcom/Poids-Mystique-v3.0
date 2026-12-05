@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-05",
-  "policy": "Aucun texte ni aucune traduction ne sont déclarés complets sans transcription et comparaison documentées ; extraits de Jawshan limités aux pages visuellement inspectées.",
+  "policy": "Aucun texte ni aucune traduction ne sont déclarés complets sans transcription et comparaison documentées ; extraits Jawshan limités aux pages visuellement inspectées.",
   "books": [
     {
       "id": "burda",
       "title": "Al-Burda et deux qasidas",
       "sourceStatus": "received_candidate",
       "source": "Library: Al Bourda.docx",
-      "sourceAssessment": "Audit approfondi du DOCX : l'extraction montre la Qasîda Al-Burda numérotée jusqu'au vers 161, puis 7 vers additionnels explicitement signalés comme présents dans certaines versions ; la Qasîda Al-Mudariyya est numérotée 1–41 ; la Qasîda Al-Muhammadiyya 1–16. Les séquences sont présentes dans le document, mais l'extraction arabe fragmente lettres et signes diacritiques (notamment dans les vers), et le DOCX ne fournit pas ici de scans originaux de chaque page. Les trois textes restent des candidats non certifiés : aucun vers n'est encore transcrit/validé pour l'intégration française.",
+      "sourceAssessment": "Inspection directe du DOCX matérialisé : 248 paragraphes ; paragraphes 17–177 contiennent les vers numérotés 1–161 d'Al-Burda ; paragraphes 187–227 contiennent les vers 1–41 d'Al-Mudariyya ; paragraphes 229–244 contiennent les vers 1–16 d'Al-Muhammadiyya. Les textes arabes sont présents comme paragraphes Word et plusieurs vers sont lisibles dans l'extraction. Sept vers additionnels sont mentionnés dans l'introduction mais leur séquence exacte n'est pas isolée ici. Aucun scan de l'édition imprimée n'est joint au DOCX : transcription candidate exploitable mais comparaison visuelle impossible à ce stade.",
       "parts": [
         {
           "id": "al-burda",
@@ -41,7 +41,7 @@
           "integration": "catalog_only"
         }
       ],
-      "blocker": "Le DOCX suffit à établir la présence et la numérotation des trois compositions, mais pas à certifier la graphie arabe ni les variantes. Il faut les scans originaux des pages poétiques correspondant à l'édition du DOCX (ou un PDF image natif de cette édition) avant transcription certifiée et traduction vers par vers."
+      "blocker": "Le DOCX contient bien les 161, 41 et 16 vers sous forme de paragraphes arabes numérotés. Il manque les scans de l'édition imprimée pour la comparaison lettre/signe et les variantes. Les sept vers additionnels cités dans l'introduction doivent être localisés séparément."
     },
     {
       "id": "ajnass",
@@ -60,14 +60,14 @@
       "title": "Jawshan/Jawsan al-Kabīr",
       "sourceStatus": "received_candidate",
       "source": "Library: Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1).pdf",
-      "arabic": "pages_6_to_12_excerpt_transcribed",
-      "french": "pages_6_to_12_excerpt_translated",
-      "comparison": "pages_6_to_12_visual_compared",
+      "arabic": "pages_6_to_14_excerpt_transcribed",
+      "french": "pages_6_to_14_excerpt_translated",
+      "comparison": "pages_6_to_14_visual_compared",
       "validation": "partial_only",
-      "integration": "catalog_and_pages_6_to_12",
-      "blocker": "Le PDF contient 566 pages. Les pages 6 à 12 sont documentées comme extraits de la première et de la deuxième section ; les pages 13 à 566 et le contexte intégral des sections restent à transcrire, traduire et comparer page par page.",
+      "integration": "catalog_and_pages_6_to_14",
+      "blocker": "PDF de 566 pages. Pages 6–14 documentées par extraits ; pages 15–566 et contexte complet des sections restent à traiter.",
       "pages": 566,
-      "sourceAssessment": "PDF inspecté visuellement pages 6 à 12. Les pages 11 et 12 ont été lues sur les rendus originaux : « يا رافع الدرجات يا ولي الحسنات » et « يا غافر الخطيئات يا معطي المسألات ». Traductions françaises ajoutées à partir de l'arabe visible. Statut partiel, aucune validation de section entière."
+      "sourceAssessment": "Pages 13 et 14 rendues depuis le PDF original à 120 dpi et inspectées visuellement. P13 : يا قابل التوبات يا سامع الأصوات. P14 : يا عالم الخفيات يا دافع البليات. Traductions françaises ajoutées. Contrôle limité aux deux lignes affichées sur chaque page."
     },
     {
       "id": "toukhi",
@@ -79,7 +79,7 @@
       "comparison": "blocked",
       "validation": "not_validated",
       "integration": "catalog_only",
-      "blocker": "Le nom seul ne permet pas d'identifier une édition ; aucun fichier original n'a été retrouvé."
+      "blocker": "Le nom seul ne permet pas d'identifier une édition ; aucun fichier original retrouvé."
     }
   ]
 }
