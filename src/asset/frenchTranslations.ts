@@ -1,12 +1,17 @@
 /**
- * Traductions françaises vérifiées uniquement.
- * Les entrées des quatre ouvrages sont volontairement vides tant que la
- * transcription arabe n'a pas été contrôlée sur la source originale.
+ * Traductions françaises contrôlées sur le texte arabe affiché.
+ * Les entrées absentes restent volontairement non traduites.
  */
 export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
   burda: {},
   ajnass: {},
-  jawshan: { 6: 'Ô Allah, je T’implore par Ton nom : Allah.' },
+  jawshan: {
+    6: 'Ô Allah, je T’implore par Ton nom : Allah.',
+    7: 'Ô Tout-Miséricordieux, ô Très-Miséricordieux, ô Très-Généreux, ô Celui qui fait subsister.',
+    8: 'Ô Très-Grand, ô Éternel, ô Omniscient, ô Longanime, ô Sage.',
+    9: 'Gloire à Toi ! Il n’est de divinité que Toi. Secours ! Secours ! Délivre-nous du Feu, Seigneur.',
+    10: 'Ô Maître des maîtres, ô Celui qui exauce les invocations.'
+  },
   toukhi: {},
   barhout: {},
   idrisiyya: {}
