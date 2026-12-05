@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "policy": "Page validée seulement après comparaison complète de l'original arabe et de la transcription ; les pages inconnues ne sont pas numérotées par supposition.",
+  "books": [
+    {
+      "id": "burda",
+      "sourceFile": "Al Bourda.docx",
+      "physicalDocumentPages": 73,
+      "pageMapping": "not_established",
+      "parts": [
+        {
+          "id": "al-burda",
+          "pages": [],
+          "status": "candidate_unverified",
+          "note": "Vers annoncés : 161 + vers additionnels selon certaines versions ; pagination physique des vers à établir."
+        },
+        {
+          "id": "al-mudariyya",
+          "pages": [],
+          "status": "candidate_unverified",
+          "note": "41 vers annoncés ; pagination physique à établir."
+        },
+        {
+          "id": "al-muhammadiyya",
+          "pages": [],
+          "status": "candidate_unverified",
+          "note": "16 vers annoncés ; pagination physique à établir."
+        }
+      ]
+    },
+    {
+      "id": "ajnass",
+      "sourceStatus": "required",
+      "pages": []
+    },
+    {
+      "id": "jawshan",
+      "sourceFile": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1).pdf",
+      "physicalPages": 566,
+      "pages": [
+        {
+          "pdfPage": 1,
+          "kind": "cover",
+          "arabic": "not_transcribed",
+          "french": "not_translated",
+          "comparison": "visual_inspected"
+        },
+        {
+          "pdfPage": 2,
+          "kind": "introductory_prose",
+          "arabic": "not_transcribed",
+          "french": "not_translated",
+          "comparison": "visual_inspected"
+        },
+        {
+          "pdfPage": 3,
+          "kind": "introductory_prose",
+          "arabic": "not_transcribed",
+          "french": "not_translated",
+          "comparison": "visual_inspected"
+        },
+        {
+          "pdfPage": 4,
+          "kind": "opening_formula",
+          "arabic": "not_transcribed",
+          "french": "not_translated",
+          "comparison": "visual_inspected"
+        },
+        {
+          "pdfPage": 5,
+          "kind": "opening_formula",
+          "arabic": "not_transcribed",
+          "french": "not_translated",
+          "comparison": "visual_inspected"
+        },
+        {
+          "pdfPage": 6,
+          "kind": "prayer_section_1",
+          "arabic": "excerpt_transcribed",
+          "french": "excerpt_translated",
+          "comparison": "excerpt_compared",
+          "validation": "partial_only",
+          "excerpt": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا اللَّهُ"
+        }
+      ]
+    },
+    {
+      "id": "toukhi",
+      "sourceStatus": "required",
+      "pages": []
+    }
+  ]
+}
