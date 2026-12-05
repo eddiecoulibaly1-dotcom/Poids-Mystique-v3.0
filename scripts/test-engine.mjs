@@ -53,7 +53,7 @@ assert.equal(register.books.length, 4);
 const burda = register.books.find(book => book.id === 'burda');
 assert.deepEqual(burda.parts.map(part => part.expectedVerses), [161, 41, 16]);
 assert.ok(burda.parts.every(part => part.french === 'not_started' && part.validation === 'not_validated'));
-for (const id of ['ajnass', 'jawshan', 'toukhi']) {
+for (const id of ['ajnass', 'toukhi']) {
   const book = register.books.find(item => item.id === id);
   assert.equal(book.sourceStatus, 'required');
   assert.equal(book.source, null);
@@ -61,3 +61,14 @@ for (const id of ['ajnass', 'jawshan', 'toukhi']) {
   assert.equal(book.validation, 'not_validated');
 }
 console.log('OK — registre des quatre ouvrages : sources, vers annoncés et blocages vérifiés');
+
+const jawshan = register.books.find(book => book.id === 'jawshan');
+assert.equal(jawshan.sourceStatus, 'received_candidate');
+assert.equal(jawshan.pages, 566);
+assert.equal(jawshan.arabic, 'page_6_first_invocation_transcribed');
+assert.equal(jawshan.validation, 'partial_only');
+const arabicSource = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
+assert.match(arabicSource, /اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا اللَّهُ/);
+const frenchSource = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
+assert.match(frenchSource, /Ô Allah, je T’implore par Ton nom/);
+console.log('OK — Jawshan : source 566 pages et extrait arabe/français page 6 présents');
