@@ -127,7 +127,8 @@
           "comparison": "visual_compared",
           "validation": "partial_only",
           "integration": "reader_arabic_and_french",
-          "sourceImage": "turn8file0"
+          "sourceFile": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1).pdf",
+          "sourcePage": 11
         },
         {
           "pdfPage": 12,
@@ -137,7 +138,8 @@
           "comparison": "visual_compared",
           "validation": "partial_only",
           "integration": "reader_arabic_and_french",
-          "sourceImage": "turn8file0"
+          "sourceFile": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1).pdf",
+          "sourcePage": 12
         }
       ],
       "note": "Les pages 6 à 12 contiennent des extraits de la première et de la deuxième section. Les pages complètes, les sections et les 566 pages ne sont pas déclarées validées."
