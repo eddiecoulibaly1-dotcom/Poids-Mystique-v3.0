@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "policy": "Page validée seulement après comparaison complète de l'original arabe et de la transcription ; pages 6 à 10 de Jawshan documentées comme extraits contrôlés, sans valider la section entière.",
+  "policy": "Page déclarée validée seulement après comparaison complète de l'original arabe et de la transcription ; les extraits contrôlés ne valident pas la section entière.",
   "books": [
     {
       "id": "burda",
@@ -12,21 +12,22 @@
           "id": "al-burda",
           "pages": [],
           "status": "candidate_unverified",
-          "note": "161 vers annoncés, plus vers additionnels selon certaines versions ; le DOCX est une source candidate. Aucun vers n'est intégré avant comparaison visuelle."
+          "note": "DOCX matérialisé : 161 paragraphes de vers numérotés (1–161) retrouvés ; pas de scans de l'édition pour comparaison visuelle."
         },
         {
           "id": "al-mudariyya",
           "pages": [],
           "status": "candidate_unverified",
-          "note": "41 vers annoncés ; pages 8–9 du rendu documentaire contiennent une séquence numérotée 2–41. Début et correspondance physique à établir."
+          "note": "41 paragraphes de vers numérotés retrouvés dans le DOCX ; pas de scans originaux."
         },
         {
           "id": "al-muhammadiyya",
           "pages": [],
           "status": "candidate_unverified",
-          "note": "16 vers annoncés ; pages 9 du rendu documentaire présentent les vers 1–16. Texte extrait non certifié visuellement."
+          "note": "16 paragraphes de vers numérotés retrouvés dans le DOCX ; pas de scans originaux."
         }
-      ]
+      ],
+      "note": "Sept vers additionnels sont annoncés dans l'introduction mais non isolés dans le registre."
     },
     {
       "id": "ajnass",
@@ -48,28 +49,28 @@
         },
         {
           "pdfPage": 2,
-          "kind": "introductory_prose",
+          "kind": "front_matter",
           "arabic": "not_transcribed",
           "french": "not_translated",
           "comparison": "visual_inspected"
         },
         {
           "pdfPage": 3,
-          "kind": "introductory_prose",
+          "kind": "front_matter",
           "arabic": "not_transcribed",
           "french": "not_translated",
           "comparison": "visual_inspected"
         },
         {
           "pdfPage": 4,
-          "kind": "opening_formula",
+          "kind": "front_matter",
           "arabic": "not_transcribed",
           "french": "not_translated",
           "comparison": "visual_inspected"
         },
         {
           "pdfPage": 5,
-          "kind": "opening_formula",
+          "kind": "front_matter",
           "arabic": "not_transcribed",
           "french": "not_translated",
           "comparison": "visual_inspected"
@@ -81,7 +82,8 @@
           "french": "translated_excerpt",
           "comparison": "visual_compared",
           "validation": "partial_only",
-          "integration": "reader_arabic_and_french"
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 6
         },
         {
           "pdfPage": 7,
@@ -90,7 +92,8 @@
           "french": "translated_excerpt",
           "comparison": "visual_compared",
           "validation": "partial_only",
-          "integration": "reader_arabic_and_french"
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 7
         },
         {
           "pdfPage": 8,
@@ -99,25 +102,28 @@
           "french": "translated_excerpt",
           "comparison": "visual_compared",
           "validation": "partial_only",
-          "integration": "reader_arabic_and_french"
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 8
         },
         {
           "pdfPage": 9,
+          "kind": "prayer_section_1",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "partial_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 9
+        },
+        {
+          "pdfPage": 10,
           "kind": "prayer_section_1_closing",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
           "comparison": "visual_compared",
           "validation": "partial_only",
-          "integration": "reader_arabic_and_french"
-        },
-        {
-          "pdfPage": 10,
-          "kind": "prayer_section_2",
-          "arabic": "transcribed_excerpt",
-          "french": "translated_excerpt",
-          "comparison": "visual_compared",
-          "validation": "partial_only",
-          "integration": "reader_arabic_and_french"
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 10
         },
         {
           "pdfPage": 11,
@@ -127,7 +133,6 @@
           "comparison": "visual_compared",
           "validation": "partial_only",
           "integration": "reader_arabic_and_french",
-          "sourceFile": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1).pdf",
           "sourcePage": 11
         },
         {
@@ -138,17 +143,36 @@
           "comparison": "visual_compared",
           "validation": "partial_only",
           "integration": "reader_arabic_and_french",
-          "sourceFile": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1).pdf",
           "sourcePage": 12
+        },
+        {
+          "pdfPage": 13,
+          "kind": "prayer_section_2",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "partial_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 13
+        },
+        {
+          "pdfPage": 14,
+          "kind": "prayer_section_2",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "partial_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 14
         }
       ],
-      "note": "Les pages 6 à 12 contiennent des extraits de la première et de la deuxième section. Les pages complètes, les sections et les 566 pages ne sont pas déclarées validées."
+      "note": "Pages 6–14 : extraits seulement. P13 et P14 inspectées à partir de rendus PNG du PDF original."
     },
     {
       "id": "toukhi",
       "sourceStatus": "required",
       "pages": [],
-      "blocker": "Le nom seul ne permet pas d'identifier sûrement l'ouvrage ou son édition."
+      "blocker": "Titre/édition à identifier et original à fournir."
     }
   ]
 }
