@@ -8,30 +8,145 @@
       "physicalDocumentPages": 73,
       "pageMapping": "not_established",
       "parts": [
-        {"id":"al-burda","pages":[],"status":"candidate_unverified","note":"161 vers annoncés, plus vers additionnels selon certaines versions ; le DOCX est une source candidate. Aucun vers n'est intégré avant comparaison visuelle."},
-        {"id":"al-mudariyya","pages":[],"status":"candidate_unverified","note":"41 vers annoncés ; pages 8–9 du rendu documentaire contiennent une séquence numérotée 2–41. Début et correspondance physique à établir."},
-        {"id":"al-muhammadiyya","pages":[],"status":"candidate_unverified","note":"16 vers annoncés ; pages 9 du rendu documentaire présentent les vers 1–16. Texte extrait non certifié visuellement."}
+        {
+          "id": "al-burda",
+          "pages": [],
+          "status": "candidate_unverified",
+          "note": "161 vers annoncés, plus vers additionnels selon certaines versions ; le DOCX est une source candidate. Aucun vers n'est intégré avant comparaison visuelle."
+        },
+        {
+          "id": "al-mudariyya",
+          "pages": [],
+          "status": "candidate_unverified",
+          "note": "41 vers annoncés ; pages 8–9 du rendu documentaire contiennent une séquence numérotée 2–41. Début et correspondance physique à établir."
+        },
+        {
+          "id": "al-muhammadiyya",
+          "pages": [],
+          "status": "candidate_unverified",
+          "note": "16 vers annoncés ; pages 9 du rendu documentaire présentent les vers 1–16. Texte extrait non certifié visuellement."
+        }
       ]
     },
-    {"id":"ajnass","sourceStatus":"required","pages":[],"blocker":"Aucun original identifiable dans les sources disponibles."},
     {
-      "id":"jawshan",
-      "sourceFile":"Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1).pdf",
-      "physicalPages":566,
-      "pages":[
-        {"pdfPage":1,"kind":"cover","arabic":"not_transcribed","french":"not_translated","comparison":"visual_inspected"},
-        {"pdfPage":2,"kind":"introductory_prose","arabic":"not_transcribed","french":"not_translated","comparison":"visual_inspected"},
-        {"pdfPage":3,"kind":"introductory_prose","arabic":"not_transcribed","french":"not_translated","comparison":"visual_inspected"},
-        {"pdfPage":4,"kind":"opening_formula","arabic":"not_transcribed","french":"not_translated","comparison":"visual_inspected"},
-        {"pdfPage":5,"kind":"opening_formula","arabic":"not_transcribed","french":"not_translated","comparison":"visual_inspected"},
-        {"pdfPage":6,"kind":"prayer_section_1","arabic":"transcribed_excerpt","french":"translated_excerpt","comparison":"visual_compared","validation":"partial_only","integration":"reader_arabic_and_french"},
-        {"pdfPage":7,"kind":"prayer_section_1","arabic":"transcribed_excerpt","french":"translated_excerpt","comparison":"visual_compared","validation":"partial_only","integration":"reader_arabic_and_french"},
-        {"pdfPage":8,"kind":"prayer_section_1","arabic":"transcribed_excerpt","french":"translated_excerpt","comparison":"visual_compared","validation":"partial_only","integration":"reader_arabic_and_french"},
-        {"pdfPage":9,"kind":"prayer_section_1_closing","arabic":"transcribed_excerpt","french":"translated_excerpt","comparison":"visual_compared","validation":"partial_only","integration":"reader_arabic_and_french"},
-        {"pdfPage":10,"kind":"prayer_section_2","arabic":"transcribed_excerpt","french":"translated_excerpt","comparison":"visual_compared","validation":"partial_only","integration":"reader_arabic_and_french"}
-      ],
-      "note":"Les transcriptions sont limitées au texte arabe visible sur chaque page ; les pages complètes, les sections et les 566 pages ne sont pas déclarées validées."
+      "id": "ajnass",
+      "sourceStatus": "required",
+      "pages": [],
+      "blocker": "Aucun original identifiable dans les sources disponibles."
     },
-    {"id":"toukhi","sourceStatus":"required","pages":[],"blocker":"Le nom seul ne permet pas d'identifier sûrement l'ouvrage ou son édition."}
+    {
+      "id": "jawshan",
+      "sourceFile": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1).pdf",
+      "physicalPages": 566,
+      "pages": [
+        {
+          "pdfPage": 1,
+          "kind": "cover",
+          "arabic": "not_transcribed",
+          "french": "not_translated",
+          "comparison": "visual_inspected"
+        },
+        {
+          "pdfPage": 2,
+          "kind": "introductory_prose",
+          "arabic": "not_transcribed",
+          "french": "not_translated",
+          "comparison": "visual_inspected"
+        },
+        {
+          "pdfPage": 3,
+          "kind": "introductory_prose",
+          "arabic": "not_transcribed",
+          "french": "not_translated",
+          "comparison": "visual_inspected"
+        },
+        {
+          "pdfPage": 4,
+          "kind": "opening_formula",
+          "arabic": "not_transcribed",
+          "french": "not_translated",
+          "comparison": "visual_inspected"
+        },
+        {
+          "pdfPage": 5,
+          "kind": "opening_formula",
+          "arabic": "not_transcribed",
+          "french": "not_translated",
+          "comparison": "visual_inspected"
+        },
+        {
+          "pdfPage": 6,
+          "kind": "prayer_section_1",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "partial_only",
+          "integration": "reader_arabic_and_french"
+        },
+        {
+          "pdfPage": 7,
+          "kind": "prayer_section_1",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "partial_only",
+          "integration": "reader_arabic_and_french"
+        },
+        {
+          "pdfPage": 8,
+          "kind": "prayer_section_1",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "partial_only",
+          "integration": "reader_arabic_and_french"
+        },
+        {
+          "pdfPage": 9,
+          "kind": "prayer_section_1_closing",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "partial_only",
+          "integration": "reader_arabic_and_french"
+        },
+        {
+          "pdfPage": 10,
+          "kind": "prayer_section_2",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "partial_only",
+          "integration": "reader_arabic_and_french"
+        },
+        {
+          "pdfPage": 11,
+          "kind": "prayer_section_2",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "partial_only",
+          "integration": "reader_arabic_and_french",
+          "sourceImage": "turn8file0"
+        },
+        {
+          "pdfPage": 12,
+          "kind": "prayer_section_2",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "partial_only",
+          "integration": "reader_arabic_and_french",
+          "sourceImage": "turn8file0"
+        }
+      ],
+      "note": "Les pages 6 à 12 contiennent des extraits de la première et de la deuxième section. Les pages complètes, les sections et les 566 pages ne sont pas déclarées validées."
+    },
+    {
+      "id": "toukhi",
+      "sourceStatus": "required",
+      "pages": [],
+      "blocker": "Le nom seul ne permet pas d'identifier sûrement l'ouvrage ou son édition."
+    }
   ]
 }
