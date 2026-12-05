@@ -1,17 +1,45 @@
+export type CorpusPart = {
+  id: string;
+  title: string;
+  originalLanguage: 'ar';
+  frenchLanguage: 'fr';
+  expectedVerses: number | null;
+  sourceStatus: 'received_candidate' | 'required';
+  transcriptionStatus: 'candidate_unverified' | 'not_started';
+  translationStatus: 'not_started';
+  comparisonStatus: 'not_compared';
+  validationStatus: 'not_validated';
+  integrationStatus: 'catalog_only' | 'reader_existing';
+};
+
 export type CorpusBook = {
-  id: 'quran' | 'dalail' | 'burda' | 'barhout' | 'idrisiyya';
+  id: 'quran' | 'dalail' | 'burda' | 'ajnass' | 'jawshan' | 'toukhi' | 'barhout' | 'idrisiyya';
   title: string;
   subtitle: string;
   pages: number | null;
   source: string;
   file?: string;
   available: boolean;
+  sourceStatus?: 'received_candidate' | 'required';
+  parts?: CorpusPart[];
 };
 
 export const CORPUS: CorpusBook[] = [
   { id: 'quran', title: 'Coran', subtitle: 'القرآن الكريم', pages: null, source: 'Corpus à intégrer depuis une édition autorisée.', available: false },
   { id: 'dalail', title: 'Dalā’il al-Khayrāt', subtitle: 'دلائل الخيرات', pages: null, source: 'Corpus à intégrer depuis une édition autorisée.', available: false },
-  { id: 'burda', title: 'Al-Burda', subtitle: 'قصيدة البردة', pages: null, source: 'Corpus à intégrer depuis une édition autorisée.', available: false },
-  { id: 'barhout', title: 'Livre Barhout', subtitle: 'Celcelûtiye Kasidesi', pages: 34, source: 'Pages issues du PDF fourni par l’utilisateur.', file: 'Livre Barhout.pdf', available: true },
-  { id: 'idrisiyya', title: 'Les Noms Idrīsiyya', subtitle: 'الروضة السندسية في الأسماء الإدريسية السهرورية', pages: 66, source: 'Pages issues du PDF fourni par l’utilisateur.', file: 'Les Noms Idrīsiyya.pdf', available: true }
+  {
+    id: 'burda', title: 'Al-Burda et deux qasidas', subtitle: 'الكواكب الدرية في مدح خير البرية', pages: null,
+    source: 'Al Bourda.docx reçu dans la Library : transcription arabe candidate, extraction avec caractères et signes désordonnés ; contrôle visuel des pages originales requis.',
+    file: 'Al Bourda.docx', available: false, sourceStatus: 'received_candidate',
+    parts: [
+      { id: 'al-burda', title: 'Qasîda Al-Burda', originalLanguage: 'ar', frenchLanguage: 'fr', expectedVerses: 161, sourceStatus: 'received_candidate', transcriptionStatus: 'candidate_unverified', translationStatus: 'not_started', comparisonStatus: 'not_compared', validationStatus: 'not_validated', integrationStatus: 'catalog_only' },
+      { id: 'al-mudariyya', title: 'Qasîda Al-Mudariyya', originalLanguage: 'ar', frenchLanguage: 'fr', expectedVerses: 41, sourceStatus: 'received_candidate', transcriptionStatus: 'candidate_unverified', translationStatus: 'not_started', comparisonStatus: 'not_compared', validationStatus: 'not_validated', integrationStatus: 'catalog_only' },
+      { id: 'al-muhammadiyya', title: 'Qasîda Al-Muhammadiyya', originalLanguage: 'ar', frenchLanguage: 'fr', expectedVerses: 16, sourceStatus: 'received_candidate', transcriptionStatus: 'candidate_unverified', translationStatus: 'not_started', comparisonStatus: 'not_compared', validationStatus: 'not_validated', integrationStatus: 'catalog_only' }
+    ]
+  },
+  { id: 'ajnass', title: 'Kitāb al-Ajnās', subtitle: 'كتاب الأجناس', pages: null, source: 'Source originale requise : aucun manuscrit, scan ou PDF/DOCX authentifié accessible dans le dépôt ou les fichiers retrouvés pendant ce cycle.', available: false, sourceStatus: 'required' },
+  { id: 'jawshan', title: 'Jawshan al-Kabīr', subtitle: 'الجوشن الكبير', pages: null, source: 'Source originale requise : aucun manuscrit, scan ou PDF/DOCX authentifié accessible dans le dépôt ou les fichiers retrouvés pendant ce cycle.', available: false, sourceStatus: 'required' },
+  { id: 'toukhi', title: 'Toukhi', subtitle: 'Titre à confirmer sur la source originale', pages: null, source: 'Source originale requise : le titre seul ne permet pas d’identifier avec certitude l’édition ou le texte.', available: false, sourceStatus: 'required' },
+  { id: 'barhout', title: 'Livre Barhout', subtitle: 'Celcelûtiye Kasidesi', pages: 34, source: 'Pages issues du PDF fourni par l’utilisateur.', file: 'Livre Barhout.pdf', available: true, sourceStatus: 'received_candidate' },
+  { id: 'idrisiyya', title: 'Les Noms Idrīsiyya', subtitle: 'الروضة السندسية في الأسماء الإدريسية السهرورية', pages: 66, source: 'Pages issues du PDF fourni par l’utilisateur.', file: 'Les Noms Idrīsiyya.pdf', available: true, sourceStatus: 'received_candidate' }
 ];
