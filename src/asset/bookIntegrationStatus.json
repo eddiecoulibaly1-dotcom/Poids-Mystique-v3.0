@@ -57,14 +57,16 @@
     {
       "id": "jawshan",
       "title": "Jawshan/Jawsan al-Kabīr",
-      "sourceStatus": "required",
-      "source": null,
-      "arabic": "not_received",
-      "french": "blocked",
-      "comparison": "blocked",
-      "validation": "not_validated",
-      "integration": "catalog_only",
-      "blocker": "Aucun original identifiable trouvé dans les fichiers Library/conversation recherchés ni dans le dépôt audité."
+      "sourceStatus": "received_candidate",
+      "source": "Library: Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1).pdf",
+      "arabic": "page_6_first_invocation_transcribed",
+      "french": "page_6_first_invocation_translated",
+      "comparison": "page_6_first_invocation_compared",
+      "validation": "partial_only",
+      "integration": "catalog_and_single_excerpt",
+      "blocker": "Le reste du texte (sections suivantes) doit être transcrit et comparé page par page ; aucune traduction française intégrale n'est disponible.",
+      "pages": 566,
+      "sourceAssessment": "PDF de 566 pages inspecté visuellement aux pages 1 à 6. Pages 1–3 : couverture et présentation/merits ; pages 4–5 : formules liminaires ; page 6 : début de la section 1. Le document contient arabe, traduction anglaise et translittération anglaise. Aucune traduction française vérifiée n'est fournie."
     },
     {
       "id": "toukhi",
