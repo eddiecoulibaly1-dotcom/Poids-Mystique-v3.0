@@ -124,6 +124,7 @@ function Corpus({ onBack }: { onBack: () => void }) {
         </View>
         <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (book.pages ?? 1)) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} />}
       </Card>
+      {arabic && <Card><Text style={styles.cardTitle}>Texte arabe — page source {page}</Text><Text style={[styles.translation, { textAlign: 'right', fontSize: 24 }]}>{arabic}</Text><Text style={styles.muted}>Extrait transcrit après inspection de l’image de la page 6 du PDF ; ne représente pas la section entière.</Text></Card>}
       <Card>
         <Text style={styles.cardTitle}>Traduction française</Text>
         <Text style={styles.translation}>{french ?? 'Aucune traduction française vérifiée n’est embarquée pour cette page. Le texte source est conservé sans transcription ni traduction inventée.'}</Text>
