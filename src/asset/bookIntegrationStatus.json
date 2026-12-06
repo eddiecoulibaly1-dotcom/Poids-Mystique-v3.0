@@ -117,14 +117,14 @@
       "title": "Jawshan/Jawsan al-Kabīr",
       "sourceStatus": "received_candidate",
       "source": "Library: Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1).pdf",
-      "arabic": "pages_6_to_40_candidate_with_pages_15_to_40_visually_checked",
-      "french": "pages_6_to_40_provisional_with_pages_15_to_40_checked",
-      "comparison": "pages_15_to_40_visual_compared; pages_6_to_14_visual_review_required",
-      "validation": "pages_15_to_40_excerpt_only; remainder_not_validated",
-      "integration": "catalog_and_transcription_translation_data_pages_6_to_40",
-      "blocker": "PDF de 566 pages : extraits des pages 15–40 contrôlés visuellement ; pages 6–14 à revoir ; pages 41–566 non traitées. Les données arabes/françaises existent, mais les images Jawshan ne sont pas embarquées dans corpusPages.ts : l'accès au lecteur est textuel, sans fac-similé intégré.",
+      "arabic": "pages_6_to_42_candidate_with_pages_15_to_42_visually_checked",
+      "french": "pages_6_to_42_provisional_with_pages_15_to_42_checked",
+      "comparison": "pages_15_to_42_visual_compared; pages_6_to_14_visual_review_required",
+      "validation": "pages_15_to_42_excerpt_only; remainder_not_validated",
+      "integration": "catalog_and_transcription_translation_data_pages_6_to_42",
+      "blocker": "PDF de 566 pages : extraits des pages 15–42 contrôlés visuellement ; pages 6–14 à revoir ; pages 43–566 non traitées. Les images Jawshan ne sont pas embarquées dans corpusPages.ts : lecteur textuel sans fac-similé intégré.",
       "pages": 566,
-      "sourceAssessment": "PDF original de 566 pages retrouvé dans Library ; pages 39–40 examinées directement. Arabe, anglais et translittération présents. Comparaison des pages 15–40 limitée aux extraits lisibles."
+      "sourceAssessment": "PDF original de 566 pages retrouvé dans Library ; pages 41–42 examinées directement et intégrées. Arabe, anglais et translittération présents. Comparaison limitée aux extraits lisibles."
     },
     {
       "id": "toukhi",
