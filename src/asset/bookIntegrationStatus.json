@@ -60,14 +60,14 @@
       "title": "Jawshan/Jawsan al-Kabīr",
       "sourceStatus": "received_candidate",
       "source": "Library: Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1).pdf",
-      "arabic": "pages_6_to_14_excerpt_transcribed",
-      "french": "pages_6_to_14_excerpt_translated",
-      "comparison": "pages_6_to_14_visual_compared",
+      "arabic": "pages_6_to_14_transcription_candidate_visual_review_required",
+      "french": "pages_6_to_14_translation_provisional",
+      "comparison": "source_text_checked_visual_review_required",
       "validation": "partial_only",
       "integration": "catalog_and_pages_6_to_14",
       "blocker": "PDF de 566 pages. Pages 6–14 documentées par extraits ; pages 15–566 et contexte complet des sections restent à traiter.",
       "pages": 566,
-      "sourceAssessment": "Pages 13 et 14 rendues depuis le PDF original à 120 dpi et inspectées visuellement. P13 : يا قابل التوبات يا سامع الأصوات. P14 : يا عالم الخفيات يا دافع البليات. Traductions françaises ajoutées. Contrôle limité aux deux lignes affichées sur chaque page."
+      "sourceAssessment": "Pages 6–14 : les sections et translittérations anglaises sont repérées dans le PDF. L’extraction arabe est dégradée par l’encodage/la police ; les transcriptions arabes et traductions françaises intégrées restent provisoires jusqu’à confrontation visuelle haute résolution mot à mot. Aucune page n’est certifiée."
     },
     {
       "id": "toukhi",
