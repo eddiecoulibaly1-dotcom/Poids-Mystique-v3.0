@@ -693,9 +693,9 @@
       "sourceFile": "Livre solution 18572.pdf",
       "physicalPages": 150,
       "sourceStatus": "received_scan_only",
-      "titleCandidate": "مجربات ... الكبير (lecture non établie)",
-      "titleStatus": "unresolved_calligraphic_cover",
-      "authorStatus": "unresolved",
+      "titleCandidate": "مجربات الديربي الكبير",
+      "titleStatus": "provisional_visual_reading_requires_confirmation",
+      "authorStatus": "provisional_visual_reading_requires_confirmation",
       "pages": [
         {
           "pdfPage": 1,
@@ -706,7 +706,9 @@
           "integration": "catalog_only"
         }
       ],
-      "note": "150 pages scannées. Le titre calligraphié et les mentions d'auteur restent à identifier ; aucune normalisation ni attribution n'est faite."
+      "note": "Couverture PDF page 1 inspectée en haute résolution : lecture candidate du titre, sous-titre et auteur ci-dessus. OCR arabe dégradé ; examen des pages liminaires et confirmation éditoriale nécessaires. Aucun texte intérieur transcrit/traduit.",
+      "subtitleCandidate": "المسمى بفتح الملك المجيد المؤلف لنفع العبيد",
+      "authorCandidate": "العلامة الشيخ أحمد الديربي"
     }
   ]
 }
