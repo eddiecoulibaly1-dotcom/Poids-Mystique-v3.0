@@ -205,3 +205,5 @@ vm.runInNewContext(arabicCompiled, { exports: arabicExports, module: { exports: 
 assert.equal(arabicExports.getArabicTranscription('burda', 5)?.length > 0, true);
 assert.equal(arabicExports.getArabicTranscription('jawshan', 46)?.length > 0, true);
 assert.equal(arabicExports.getArabicTranscription('ajnass', 1), undefined);
+assert.ok(arabicExports.getArabicTranscription('ajnass', 5)?.includes('⟦عاردا؟⟧'));
+assert.ok(arabicExports.getArabicTranscription('ajnass', 6)?.includes('⟦ميططرون؟⟧'));
