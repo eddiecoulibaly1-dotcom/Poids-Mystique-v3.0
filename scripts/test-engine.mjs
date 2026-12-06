@@ -51,7 +51,7 @@ assert.equal(burda.additionalVerses.validation, 'not_validated');
 for (const id of ['ajnass', 'toukhi', 'solution18572']) {
  const book = register.books.find(item => item.id === id);
  assert.equal(book.sourceStatus, 'received_candidate'); assert.ok(book.source);
- if (id === 'ajnass') { assert.equal(book.pages, 200); assert.equal(book.french, 'pdf_page_5_working_translation_uncertain_word'); assert.equal(book.validation, 'pending_second_review'); } else { assert.equal(book.french, 'not_started'); assert.equal(book.validation, 'not_validated'); }
+ if (id === 'ajnass') { assert.equal(book.pages, 200); assert.equal(book.french, 'pdf_pages_5_to_6_working_translations_with_uncertainties'); assert.equal(book.validation, 'pending_second_review'); } else { assert.equal(book.french, 'not_started'); assert.equal(book.validation, 'not_validated'); }
 }
 const catalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
 for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi', 'Majarrabāt al-Dayrabī al-Kabīr']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
