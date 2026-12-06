@@ -71,6 +71,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     51: 'Ô Allah, je T’implore par Ton Nom : ô Celui qui empêche, ô Celui qui repousse.',
     // PDF p.52: continuation of section 9, translated directly from Arabic.
     52: 'Ô Celui qui élève, ô Celui qui façonne, ô Celui qui procure le bien, ô Celui qui entend.',
+    // PDF p.53: section 9 continuation, translated directly from the Arabic scan.
+    53: 'Ô Celui qui rassemble, ô Intercesseur, ô Immense, ô Celui qui donne l’ampleur.',
+    // PDF p.54: refrain, translated directly from the Arabic scan.
+    54: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
   },
   toukhi: {},
   barhout: {},
