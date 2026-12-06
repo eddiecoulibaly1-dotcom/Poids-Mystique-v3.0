@@ -80,7 +80,7 @@
           "kind": "prayer_section_1",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "visual_compared",
+          "comparison": "source_text_checked_visual_review_required",
           "validation": "partial_only",
           "integration": "reader_arabic_and_french",
           "sourcePage": 6
@@ -90,7 +90,7 @@
           "kind": "prayer_section_1",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "visual_compared",
+          "comparison": "source_text_checked_visual_review_required",
           "validation": "partial_only",
           "integration": "reader_arabic_and_french",
           "sourcePage": 7
@@ -100,7 +100,7 @@
           "kind": "prayer_section_1",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "visual_compared",
+          "comparison": "source_text_checked_visual_review_required",
           "validation": "partial_only",
           "integration": "reader_arabic_and_french",
           "sourcePage": 8
@@ -110,7 +110,7 @@
           "kind": "prayer_section_1",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "visual_compared",
+          "comparison": "source_text_checked_visual_review_required",
           "validation": "partial_only",
           "integration": "reader_arabic_and_french",
           "sourcePage": 9
@@ -120,7 +120,7 @@
           "kind": "prayer_section_1_closing",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "visual_compared",
+          "comparison": "source_text_checked_visual_review_required",
           "validation": "partial_only",
           "integration": "reader_arabic_and_french",
           "sourcePage": 10
@@ -130,7 +130,7 @@
           "kind": "prayer_section_2",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "visual_compared",
+          "comparison": "source_text_checked_visual_review_required",
           "validation": "partial_only",
           "integration": "reader_arabic_and_french",
           "sourcePage": 11
@@ -140,7 +140,7 @@
           "kind": "prayer_section_2",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "visual_compared",
+          "comparison": "source_text_checked_visual_review_required",
           "validation": "partial_only",
           "integration": "reader_arabic_and_french",
           "sourcePage": 12
@@ -150,7 +150,7 @@
           "kind": "prayer_section_2",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "visual_compared",
+          "comparison": "source_text_checked_visual_review_required",
           "validation": "partial_only",
           "integration": "reader_arabic_and_french",
           "sourcePage": 13
@@ -160,7 +160,7 @@
           "kind": "prayer_section_2",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "visual_compared",
+          "comparison": "source_text_checked_visual_review_required",
           "validation": "partial_only",
           "integration": "reader_arabic_and_french",
           "sourcePage": 14
