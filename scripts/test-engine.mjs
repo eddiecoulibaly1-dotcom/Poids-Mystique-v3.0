@@ -42,7 +42,9 @@ assert.ok(burda.parts.filter(part => part.id !== 'al-burda').every(part => part.
 assert.ok(burda.parts.every(part => part.validation === 'not_validated'));
 assert.equal(burda.additionalVerses.count, 7);
 assert.deepEqual(burda.parts.map(part => part.sourceParagraphRange), [[17,177],[187,227],[229,244]]);
-assert.ok(burda.parts.every(part => part.arabicSourceStatus === 'candidate_unverified' && part.frenchTranslationStatus === 'not_started' && part.visualComparisonStatus === 'not_compared' && part.pageValidationStatus === 'not_validated'));
+assert.ok(burda.parts.every(part => part.arabicSourceStatus === 'candidate_unverified' && part.visualComparisonStatus === 'not_compared' && part.pageValidationStatus === 'not_validated'));
+assert.equal(burda.parts.find(part => part.id === 'al-burda').frenchTranslationStatus, 'verses_1_to_5_working_translation');
+assert.ok(burda.parts.filter(part => part.id !== 'al-burda').every(part => part.frenchTranslationStatus === 'not_started'));
 assert.deepEqual(burda.additionalVerses.sourceParagraphs, [179,180,181,182,183,184,185]);
 assert.equal(burda.additionalVerses.integration, 'not_integrated');
 assert.equal(burda.additionalVerses.validation, 'not_validated');
@@ -50,17 +52,18 @@ for (const id of ['ajnass', 'toukhi', 'solution18572']) {
  const book = register.books.find(item => item.id === id);
  assert.equal(book.sourceStatus, 'received_candidate'); assert.ok(book.source);
  assert.equal(book.french, 'not_started'); assert.equal(book.validation, 'not_validated');
+ if (id === 'ajnass') assert.equal(book.pages, 150);
 }
 const catalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
-for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
+for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi', 'Majarrabāt al-Dayrabī al-Kabīr']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
 assert.ok(catalogue.includes('pages PDF 6–46'), 'Jawshan catalogue progress must match checked pages');
 const appSource = await readFile(new URL('../App.tsx', import.meta.url), 'utf8');
 assert.ok(appSource.includes('page >= 15 && page <= 46'), 'Reader must show page-specific visual review status');
 console.log('OK — catalogue et sources manquantes');
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.pages, 566);
-assert.equal(jawshan.arabic, 'pages_6_to_46_candidate; pages_15_to_46_visually_compared_excerpt_only');
-assert.equal(jawshan.validation, 'pages_15_to_46_excerpt_only; remainder_not_validated');
+assert.equal(jawshan.arabic, 'pages_6_to_46_candidate; pages_6_to_10_and_15_to_46_visually_compared_excerpt_only');
+assert.equal(jawshan.validation, 'pages_6_to_10_and_15_to_46_excerpt_only; remainder_not_validated');
 const arabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const french = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
 const expected = [
@@ -108,7 +111,8 @@ console.log('OK — Jawshan pages 6–40 : arabe et français');
 const pages = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8')).books.find(b=>b.id==='jawshan').pages;
 assert.deepEqual(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=40).map(p=>p.pdfPage),[6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40]);
 assert.ok(pages.filter(p=>p.pdfPage>=15&&p.pdfPage<=22).every(p=>p.validation==='validated_excerpt_only'&&p.comparison==='visual_compared'&&p.integration==='reader_arabic_and_french'));
-assert.ok(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=14).every(p=>p.validation==='partial_only'&&p.comparison==='source_text_checked_visual_review_required'));
+assert.ok(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=10).every(p=>p.validation==='validated_excerpt_only'&&p.comparison==='visual_compared'));
+assert.ok(pages.filter(p=>p.pdfPage>=11&&p.pdfPage<=14).every(p=>p.validation==='partial_only'&&p.comparison==='source_text_checked_visual_review_required'));
 console.log('OK — registre page par page, statuts partiels explicites');
 
 const corpus = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
