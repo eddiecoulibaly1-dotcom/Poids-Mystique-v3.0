@@ -59,3 +59,12 @@ La CI du commit `fb2802dd` a confirmé TypeScript, mais échoué dans `scripts/t
 - Page 6 : transcription arabe candidate non vocalisée et traduction française de travail intégrées. Les lectures `ميططرون` et `رقيائيل` sont signalées comme incertaines ; l'enchaînement `فبهت حتى قتله` est conservé sans correction et son ambiguïté est indiquée dans la traduction.
 - Les deux pages ont été rendues depuis le PDF matérialisé à 300 dpi. Statut des deux pages : transcription/traduction candidates, seconde relecture requise ; aucune validation définitive.
 - CI run 229 (commit de contenu antérieur) : installation des dépendances en cours au dernier contrôle ; typecheck/tests/build non encore confirmés.
+
+
+## État final du cycle — 6 décembre 2026, 14:06 UTC
+
+- Kitāb al-Ajnās : pages imprimées 5 et 6 ont maintenant chacune une transcription arabe candidate non vocalisée et une traduction française de travail dans les fichiers du lecteur. Les incertitudes restent explicites : `عاردا` (p. 5), `ميططرون` et `رقيائيل` (p. 6), ainsi que l'enchaînement `فبهت حتى قتله`. Statut : seconde relecture requise ; aucune validation définitive.
+- Pagination : le PDF Library matérialisé comporte 200 pages physiques, confirmé par `pdfinfo` et le rendu de la page finale portant le folio 200. La plage de 150 pages affichée par Files est incomplète. Le catalogue et les deux registres indiquent désormais 200.
+- Tests : le script de régression a été adapté pour distinguer la traduction de travail d'Al-Burda vers 1–5 de l'état non traduit des deux autres qasidas, et pour tester Ajnās pages 5–6 et leurs marqueurs d'incertitude. Le dernier run observé (nº 229) utilisait un commit antérieur et échouait sur l'ancienne assertion de statut français Ajnās ; il ne valide pas le dernier correctif de test (`2965c07d`). Aucun run associé à ce dernier commit n'a été retourné. Le typecheck a réussi sur le commit du run 229 ; les tests Abjad/corpus ont échoué sur cette assertion.
+- Preview : aucune Preview Vercel associée à la branche ; la recherche des déploiements de cette branche retourne zéro résultat et aucun projet Vercel n'est relié à ce dépôt via la connexion disponible. Pas de Preview confirmée.
+- Production et Release APK : non touchées.
