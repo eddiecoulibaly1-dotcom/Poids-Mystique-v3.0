@@ -22,7 +22,11 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     19: 'Ô le meilleur de ceux qui Te louent, ô le meilleur de ceux qui T’évoquent.',
     20: 'Ô le meilleur de ceux qui font descendre et accordent le séjour, ô le meilleur des bienfaiteurs.',
     21: 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.',
-    22: 'Ô Celui à qui appartiennent la puissance et la beauté, ô Celui à qui appartiennent le pouvoir et la perfection.'
+    22: 'Ô Celui à qui appartiennent la puissance et la beauté, ô Celui à qui appartiennent le pouvoir et la perfection.',
+    23: 'Ô Celui à qui appartiennent la souveraineté et la majesté, ô Celui qui est le Très-Grand, le Très-Haut.',
+    24: 'Ô Créateur des nuages chargés, ô Celui dont la puissance est redoutable.',
+    25: 'Ô Celui qui est prompt dans le compte, ô Celui qui est terrible dans le châtiment.',
+    26: 'Ô Celui auprès de qui se trouve la belle récompense, ô Celui auprès de qui se trouve la Mère du Livre.'
   },
   toukhi: {},
   barhout: {},
