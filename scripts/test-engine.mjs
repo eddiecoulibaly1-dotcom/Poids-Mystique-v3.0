@@ -53,7 +53,7 @@ for (const id of ['ajnass', 'toukhi', 'solution18572']) {
 }
 const catalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
 for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
-assert.ok(catalogue.includes('Pages PDF 15–46'), 'Jawshan catalogue progress must match checked pages');
+assert.ok(catalogue.includes('pages PDF 6–46'), 'Jawshan catalogue progress must match checked pages');
 const appSource = await readFile(new URL('../App.tsx', import.meta.url), 'utf8');
 assert.ok(appSource.includes('page >= 15 && page <= 46'), 'Reader must show page-specific visual review status');
 console.log('OK — catalogue et sources manquantes');
