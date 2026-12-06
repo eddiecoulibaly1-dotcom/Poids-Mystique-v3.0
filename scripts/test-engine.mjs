@@ -100,3 +100,29 @@ assert.deepEqual(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=40).map(p=>p.pdfPage),
 assert.ok(pages.filter(p=>p.pdfPage>=15&&p.pdfPage<=22).every(p=>p.validation==='validated_excerpt_only'&&p.comparison==='visual_compared'&&p.integration==='reader_arabic_and_french'));
 assert.ok(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=14).every(p=>p.validation==='partial_only'&&p.comparison==='source_text_checked_visual_review_required'));
 console.log('OK — registre page par page, statuts partiels explicites');
+
+const corpus = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
+assert.match(corpus, /id: 'burda'.*?pages: 161/s);
+const burdaArabic = [
+ 'أَمِنْ تَذَكُّرِ جِيرَانٍ بِذِي سَلَمِ مَزَجْتَ دَمْعاً جَرَى مِنْ مُقْلَةٍ بِدَمِ',
+ 'أَمْ هَبَّتِ الرِّيحُ مِنْ تِلْقَاءِ كَاظِمَةٍ وَأَوْمَضَ البَرْقُ فِي الظَّلْمَاءِ مِنْ إِضَمِ',
+ 'فَمَا لِعَيْنَيْكَ إِنْ قُلْتَ اكْفُفَا هَمَتَا وَمَا لِقَلْبِكَ إِنْ قُلْتَ اسْتَفِقْ يَهِمِ',
+ 'أَيَحْسَبُ الصَّبُّ أَنَّ الحُبَّ مُنْكَتِمُ مَا بَيْنَ مُنْسَجِمٍ مِنْهُ وَمُضْطَرِمِ',
+ 'لَوْلَا الهَوَى لَمْ تُرِقْ دَمْعاً عَلَى طَلَلٍ وَلَا أَرِقْتَ لِذِكْرِ البَانِ وَالعَلَمِ'
+];
+const burdaFrench = [
+ 'voisins de Dhū Salam',
+ 'vent a-t-il soufflé du côté de Kāẓima',
+ 'Qu’ont donc tes deux yeux',
+ 'L’amoureux pense-t-il',
+ 'Sans l’amour'
+];
+for (let i=0;i<5;i++) {
+ assert.ok(arabic.includes(burdaArabic[i]), 'Al-Burda Arabic verse '+(i+1)+' missing');
+ assert.ok(french.includes(burdaFrench[i]), 'Al-Burda French verse '+(i+1)+' missing');
+}
+const status = JSON.parse(await readFile(new URL('../src/asset/bookIntegrationStatus.json', import.meta.url), 'utf8'));
+const burdaPart = status.books.find(b=>b.id==='burda').parts.find(p=>p.id==='al-burda');
+assert.equal(burdaPart.arabic, 'vers_1_to_5_transcribed_candidate');
+assert.equal(burdaPart.french, 'vers_1_to_5_working_translation');
+console.log('OK — Al-Burda vers 1–5 présents en arabe/français, statut candidat explicite');
