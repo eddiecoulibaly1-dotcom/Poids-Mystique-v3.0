@@ -438,6 +438,28 @@
           "integration": "reader_arabic_and_french",
           "sourcePage": 34,
           "evidence": "Image PDF originale 34 inspectée ; traduction confrontée au texte anglais imprimé « before Whose fearsomeness everything yields ». Arabic: يا من انقاد كل شيء من خشيته Validation limitée aux lignes visibles."
+        },
+        {
+          "pdfPage": 35,
+          "kind": "prayer_section_6",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 35,
+          "evidence": "Image PDF originale page 35 consultée directement : يا من تشققت الجبال من مخافته. Les caractères arabes et la translittération sont lisibles dans l'image. Validation limitée à l'invocation visible."
+        },
+        {
+          "pdfPage": 36,
+          "kind": "prayer_section_6",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 36,
+          "evidence": "Image PDF originale page 36 consultée directement : يا من قامت السماوات بأمره يا من استقرت الأرضون بإذنه. Les deux invocations sont lisibles dans l'image. Validation limitée aux deux lignes visibles."
         }
       ],
       "note": "Pages 15–34 : extraits visibles contrôlés et intégrés ; pages 6–14 restent à revoir ; le corpus complet de 566 pages et l'ensemble des sections ne sont pas validés."
