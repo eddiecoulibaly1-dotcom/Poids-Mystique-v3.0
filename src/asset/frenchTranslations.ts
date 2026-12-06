@@ -57,6 +57,8 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     44: 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.',
     45: 'Ô Détenteur de la louange et des éloges, ô Détenteur de la fierté et de la splendeur.',
     46: 'Ô Détenteur de la majesté et de l’éclat, ô Détenteur de l’engagement et de la fidélité.',
+    47: 'Ô Détenteur du pardon et de l’agrément, ô Détenteur de la faveur et du don.',
+    48: 'Ô Détenteur de la décision et du jugement, ô Détenteur de la puissance et de la permanence.',
   },
   toukhi: {},
   barhout: {},
