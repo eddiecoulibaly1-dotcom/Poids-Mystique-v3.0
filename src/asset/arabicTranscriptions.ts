@@ -3,6 +3,14 @@
  * Clés = numéros physiques des pages PDF, sans renumérotation éditoriale.
  */
 export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
+  // Al-Burda : transcription candidate du DOCX ; vocalisation et variantes à comparer au scan imprimé.
+  burda: {
+    1: 'أمن تذكر جيران بذي سلم مزجت دمعا جرى من مقلة بدم',
+    2: 'أم هبت الريح من تلقاء كاظمة وأومض البرق في الظلماء من إضم',
+    3: 'فما لعينيك إن قلت اكففا همتا وما لقلبك إن قلت استفق يهم',
+    4: 'أيحسب الصب أن الحب منكتم ما بين منسجم منه ومضطرم',
+    5: 'لولا الهوى لم ترق دمعا على طلل ولا أرقت لذكر البان والعلم'
+  },
   jawshan: {
     6: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا اللَّهُ',
     7: 'يَا رَحْمَٰنُ يَا رَحِيمُ يَا كَرِيمُ يَا مُقِيمُ',
