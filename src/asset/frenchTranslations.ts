@@ -75,6 +75,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     53: 'Ô Celui qui rassemble, ô Intercesseur, ô Immense, ô Celui qui donne l’ampleur.',
     // PDF p.54: refrain, translated directly from the Arabic scan.
     54: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
+    // PDF p.55: traduction établie depuis l'arabe du fac-similé.
+    55: 'Ô Artisan de toute chose façonnée, ô Créateur de toute créature.',
+    // PDF p.56: traduction établie depuis l'arabe du fac-similé.
+    56: 'Ô Pourvoyeur de tout être pourvu, ô Maître de tout ce qui est possédé.',
   },
   toukhi: {},
   barhout: {},
