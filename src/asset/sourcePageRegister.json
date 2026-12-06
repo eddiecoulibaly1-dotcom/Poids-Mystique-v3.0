@@ -174,10 +174,19 @@
           "comparison": "high_resolution_visual_transcription",
           "validation": "pending_second_review",
           "integration": "reader_partial",
-          "evidence": "PDF original matérialisé et rendu à 300 dpi. Page imprimée 5 transcrite en arabe sans ajouter de voyelles absentes du scan. Le mot après « في محبة الأصفيا » est lu provisoirement « عاردا » et marqué ⟦عاردا؟⟧. La dernière phrase est coupée en fin de page après « ذكر » ; la traduction indique explicitement la continuation."
+          "evidence": "PDF rendu à 300 dpi. Page imprimée 5 transcrite en arabe non vocalisé. Le mot après « في محبة الأصفيا » est lu provisoirement « عاردا » et marqué ⟦عاردا؟⟧. La phrase finale est interrompue après « ذكر » ; la traduction signale la continuation."
+        },
+        {
+          "pdfPage": 6,
+          "arabic": "transcribed_candidate_unvocalized_with_uncertain_proper_names",
+          "french": "working_translation_with_ambiguity_notes",
+          "comparison": "high_resolution_visual_transcription",
+          "validation": "pending_second_review",
+          "integration": "reader_partial",
+          "evidence": "PDF rendu à 300 dpi. Page imprimée 6 transcrite en arabe non vocalisé. Les noms « ميططرون » et « رقيائيل » sont marqués comme lectures à confirmer ; l'enchaînement « فبهت حتى قتله » est conservé sans correction et signalé comme ambigu dans la traduction."
         }
       ],
-      "blocker": "Le fichier Library consulté comporte 200 pages physiques (pdfinfo et image de la page physique 200, dont le folio imprimé est 200), contrairement aux 150 pages annoncées. La pagination 150 observée par le lecteur Files est incomplète. Page imprimée 5 transcrite et traduite comme candidat ; mot « عاردا » incertain et fin de phrase interrompue. Relecture indépendante requise.",
+      "blocker": "Fichier physique de 200 pages confirmé par pdfinfo et image de la dernière page portant le folio 200 ; le lecteur Files avait affiché une plage de 150 pages incomplète. Pages imprimées 5–6 transcrites et traduites comme candidates ; mots/noms incertains et seconde relecture requise.",
       "sourceFile": "کتاب_الاجناس__arbic.pdf",
       "physicalPages": 200,
       "titlePage": {
@@ -188,7 +197,7 @@
         "subtitle": "يشتمل على استخدامات وعزائم وخواتم وغيرها",
         "visualInspection": "image inspected"
       },
-      "note": "PDF scanné reçu : 200 pages physiques confirmées par pdfinfo et l'image de la dernière page portant le folio 200. Page 2 : titre كتاب الأجناس ; nom lu provisoirement لاصف بن برخيا ; sous-titre يشتمل على استخدامات وعزائم وخواتم وغيرها. Page imprimée 5 : transcription arabe candidate et traduction française de travail intégrées ; mot « عاردا » incertain, phrase finale interrompue."
+      "note": "PDF scanné reçu : 200 pages physiques. Pages imprimées 5–6 disposent de transcriptions arabes candidates non vocalisées et de traductions françaises de travail. Page 5 : mot « عاردا » incertain et phrase interrompue. Page 6 : noms « ميططرون » et « رقيائيل » à confirmer ; proposition « فبهت حتى قتله » ambiguë."
     },
     {
       "id": "jawshan",
