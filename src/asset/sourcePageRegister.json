@@ -143,7 +143,7 @@
           "integration": "catalog_only"
         }
       ],
-      "blocker": "Aucun original identifiable dans les sources disponibles.",
+      "blocker": "Source originale reçue (PDF scanné de 150 pages). Blocage actuel : seules les données de couverture page PDF 2 sont documentées dans le registre ; le corps doit être examiné page par page sur les images, puis transcrit et traduit. Ne pas traiter comme source manquante.",
       "sourceFile": "کتاب_الاجناس__arbic(1).pdf",
       "physicalPages": 150,
       "titlePage": {
@@ -154,7 +154,7 @@
         "subtitle": "يشتمل على استخدامات وعزائم وخواتم وغيرها",
         "visualInspection": "cover inspected"
       },
-      "note": "150 pages reçues ; seule la couverture page 2 inspectée. Aucun contenu intérieur transcrit ou traduit."
+      "note": "Source reçue : fichier enregistré dans le dépôt sous le nom کتاب_الاجناس__arbic(1).pdf (150 pages). Couverture PDF page 2 : titre كتاب الأجناس ; lecture du nom لاصف بن برخيا à confirmer sur image haute résolution ; sous-titre يشتمل على استخدامات وعزائم وخواتم وغيرها. Corps non transcrit/traduit."
     },
     {
       "id": "jawshan",
