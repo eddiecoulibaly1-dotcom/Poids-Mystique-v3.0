@@ -195,7 +195,7 @@
           "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
           "sourcePage": 15,
-          "evidence": "Rendered original PDF page inspected; Arabic calligraphy compared directly with transcription; English transliteration cross-checked. This validates only the visible excerpt, not the whole section."
+          "evidence": "Image PDF originale 15 inspectée directement : سبحانك يا لا إله إلا أنت الغوث الغوث خلصنا من النار يا رب. La calligraphie arabe, la translittération et le sens anglais imprimé ont été confrontés. Validation limitée à l'extrait visible."
         },
         {
           "pdfPage": 16,
@@ -206,7 +206,7 @@
           "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
           "sourcePage": 16,
-          "evidence": "Rendered original PDF page inspected; Arabic calligraphy compared directly with transcription; English transliteration cross-checked. This validates only the visible excerpt, not the whole section."
+          "evidence": "Image PDF originale 16 inspectée directement : يا خير الغافرين يا خير الفاتحين. L'anglais imprimé indique « O Best of forgivers, O Best of deciders ». Traduction française corrigée en conséquence : « Ô le meilleur des pardonneurs, ô le meilleur de ceux qui décident et jugent. » Validation limitée à l'extrait visible."
         },
         {
           "pdfPage": 17,
@@ -217,7 +217,7 @@
           "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
           "sourcePage": 17,
-          "evidence": "Image originale de la page PDF 17 inspectée : يا خير الناصرين يا خير الحاكمين. Traduction vérifiée sur le sens anglais imprimé « O Best of helpers, O Best of rulers ». Validation limitée à la ligne visible."
+          "evidence": "Image PDF originale 17 inspectée directement : يا خير الناصرين يا خير الحاكمين. L'anglais imprimé indique « O Best of helpers, O Best of rulers ». Validation limitée à l'extrait visible."
         },
         {
           "pdfPage": 18,
@@ -228,7 +228,7 @@
           "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
           "sourcePage": 18,
-          "evidence": "Image originale de la page PDF 18 inspectée : يا خير الرازقين يا خير الوارثين. Traduction vérifiée sur le sens anglais imprimé « O Best of providers, O Best of inheritors ». Validation limitée à la ligne visible."
+          "evidence": "Image PDF originale 18 inspectée directement : يا خير الرازقين يا خير الوارثين. L'anglais imprimé indique « O Best of providers, O Best of inheritors ». Validation limitée à l'extrait visible."
         }
       ],
       "note": "Pages 15–18 : extraits visuellement comparés et intégrés. Pages 6–14 : revue visuelle requise. Aucun statut de complétude de section ou de livre."
