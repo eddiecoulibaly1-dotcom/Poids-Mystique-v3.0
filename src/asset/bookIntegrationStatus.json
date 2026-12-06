@@ -8,7 +8,7 @@
       "title": "Al-Burda et deux qasidas",
       "sourceStatus": "received_candidate",
       "source": "Library: Al Bourda.docx",
-      "sourceAssessment": "Inspection directe du DOCX matérialisé : 248 paragraphes ; paragraphes 17–177 contiennent les vers numérotés 1–161 d'Al-Burda ; paragraphes 187–227 contiennent les vers 1–41 d'Al-Mudariyya ; paragraphes 229–244 contiennent les vers 1–16 d'Al-Muhammadiyya. Les textes arabes sont présents comme paragraphes Word et plusieurs vers sont lisibles dans l'extraction. Sept vers additionnels sont mentionnés dans l'introduction mais leur séquence exacte n'est pas isolée ici. Aucun scan de l'édition imprimée n'est joint au DOCX : transcription candidate exploitable mais comparaison visuelle impossible à ce stade.",
+      "sourceAssessment": "Inspection directe du DOCX : 161 vers numérotés d'Al-Burda, sept vers additionnels distincts, 41 vers d'Al-Mudariyya et 16 vers d'Al-Muhammadiyya sont présents. Les séquences arabes sont extraites comme candidats, mais l'extraction textuelle présente des glyphes/diacritiques déplacés et aucune image de l'édition imprimée n'est jointe pour comparer les poèmes. Les sept vers additionnels sont localisés aux paragraphes Word 179–185, après l'en-tête du paragraphe 178.",
       "parts": [
         {
           "id": "al-burda",
@@ -41,7 +41,7 @@
           "integration": "catalog_only"
         }
       ],
-      "blocker": "Le DOCX contient les 161 vers d'Al-Burda, 7 vers additionnels séparés, 41 vers d'Al-Mudariyya et 16 vers d'Al-Muhammadiyya. Les scans imprimés manquent pour la comparaison des lettres, signes et variantes. Les sept vers additionnels sont maintenant localisés aux paragraphes Word 179–185.",
+      "blocker": "Source DOCX présente, mais la fidélité mot à mot et les signes ne peuvent pas être certifiés à partir de l'extraction RTL dégradée. Les scans de l'édition imprimée sont nécessaires pour la comparaison visuelle.",
       "additionalVerses": {
         "count": 7,
         "sourceParagraphs": [
