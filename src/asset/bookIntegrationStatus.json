@@ -129,6 +129,15 @@
       "sourceAssessment": "Les images originales PDF 6–10 ont été affichées le 2026-12-06 et comparées aux entrées existantes ; les correspondances visibles sont confirmées, sans déclarer les pages intégralement achevées. Les pages 15–46 restent validées uniquement par extraits. Pages PDF 49–50 affichées directement le 2026-12-06 ; deux invocations de la page 49 et la formule de clôture page 50 transcrites et traduites depuis l'arabe visible. Contrôle limité aux lignes lisibles.",
       "pageUpdates": [
         {
+          "pdfPage": 5,
+          "arabic": "transcribed",
+          "french": "translated",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "page_text_checked",
+          "integration": "reader_arabic_and_french",
+          "note": "Basmala vérifiée sur l'image PDF page 5 ; distincte des sections numérotées."
+        },
+        {
           "pdfPage": 47,
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
@@ -143,15 +152,6 @@
           "comparison": "visual_compared",
           "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french"
-        },
-        {
-          "pdfPage": 5,
-          "arabic": "transcribed",
-          "french": "translated",
-          "comparison": "visual_compared_to_original_scan",
-          "validation": "page_text_checked",
-          "integration": "reader_arabic_and_french",
-          "note": "Basmala vérifiée sur l'image PDF page 5 ; distincte des sections numérotées."
         },
         {
           "pdfPage": 49,
@@ -170,6 +170,24 @@
           "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
           "evidence": "Image PDF 50 affichée directement : سبحانك يا لا إله إلا أنت الغوث الغوث خلصنا من النار يا رب. Transcription et traduction française établies depuis le scan ; contrôle limité à la formule de clôture."
+        },
+        {
+          "pdfPage": 51,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Page PDF 51 de la section 9 inspectée visuellement ; transcription arabe et traduction française limitées aux invocations lisibles."
+        },
+        {
+          "pdfPage": 52,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Page PDF 52 de la section 9 inspectée visuellement ; transcription arabe et traduction française limitées aux invocations lisibles."
         }
       ]
     },
