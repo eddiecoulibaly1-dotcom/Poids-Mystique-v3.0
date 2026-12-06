@@ -79,6 +79,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     55: 'Ô Artisan de toute chose façonnée, ô Créateur de toute créature.',
     // PDF p.56: traduction établie depuis l'arabe du fac-similé.
     56: 'Ô Pourvoyeur de tout être pourvu, ô Maître de tout ce qui est possédé.',
+    // PDF p.57: traduction établie depuis l'arabe du fac-similé.
+    57: 'Ô Celui qui dissipe toute détresse, ô Celui qui soulage tout affligé.',
+    // PDF p.58: traduction établie depuis l'arabe du fac-similé.
+    58: 'Ô Miséricordieux envers tout être qui reçoit Ta miséricorde, ô Secoureur de tout être abandonné.',
   },
   toukhi: {},
   barhout: {},
