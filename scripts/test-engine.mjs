@@ -55,9 +55,9 @@ for (const id of ['ajnass', 'toukhi', 'solution18572']) {
 }
 const catalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
 for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi', 'Majarrabāt al-Dayrabī al-Kabīr']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
-assert.ok(catalogue.includes('pages PDF 6–46'), 'Jawshan catalogue progress must match checked pages');
+assert.ok(catalogue.includes('pages PDF 6–48'), 'Jawshan catalogue progress must match checked pages');
 const appSource = await readFile(new URL('../App.tsx', import.meta.url), 'utf8');
-assert.ok(appSource.includes('page >= 15 && page <= 46'), 'Reader must show page-specific visual review status');
+assert.ok(appSource.includes('page >= 15 && page <= 48'), 'Reader must show page-specific visual review status');
 
 const ajnassArabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const ajnassFrench = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
@@ -73,8 +73,8 @@ assert.equal(ajnassPage6.validation, 'pending_second_review');
 console.log('OK — catalogue et sources manquantes');
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.pages, 566);
-assert.equal(jawshan.arabic, 'pages_6_to_46_candidate; pages_6_to_10_and_15_to_46_visually_compared_excerpt_only');
-assert.equal(jawshan.validation, 'pages_6_to_10_and_15_to_46_excerpt_only; remainder_not_validated');
+assert.equal(jawshan.arabic, 'pages_6_to_48_transcribed_excerpt_candidates');
+assert.equal(jawshan.validation, 'excerpt_only_not_full_page_validation');
 const arabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const french = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
 const expected = [
