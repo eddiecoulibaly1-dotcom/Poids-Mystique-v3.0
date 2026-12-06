@@ -701,7 +701,35 @@
     {
       "id": "toukhi",
       "sourceStatus": "received_scan_only",
-      "pages": 36,
+      "pages": [
+        {
+          "pdfPage": 2,
+          "arabic": "section-headings-visible-not-transcribed",
+          "french": "not_started",
+          "comparison": "visual_inspected",
+          "validation": "not_validated",
+          "integration": "catalog_only",
+          "evidence": "Image PDF page 2/36 inspectée : rubriques كشف الرجال et حرف الألف visibles ; texte explicatif de petite taille non transcrit."
+        },
+        {
+          "pdfPage": 3,
+          "arabic": "letter_sections-visible-not-transcribed",
+          "french": "not_started",
+          "comparison": "visual_inspected",
+          "validation": "not_validated",
+          "integration": "catalog_only",
+          "evidence": "Image PDF page 3/36 inspectée : rubriques حرف الباء et حرف الجيم visibles ; lignes explicatives non transcrites."
+        },
+        {
+          "pdfPage": 4,
+          "arabic": "letter_sections-visible-not-transcribed",
+          "french": "not_started",
+          "comparison": "visual_inspected",
+          "validation": "not_validated",
+          "integration": "catalog_only",
+          "evidence": "Image PDF page 4/36 inspectée : rubriques حرف الدال, حرف الفاء et حرف الواو visibles ; lignes explicatives non transcrites."
+        }
+      ],
       "blocker": "Titre arabe corrigé après lecture directe du scan ; auteur à identifier et transcription/traduction du corps à commencer.",
       "sourceFile": "Toukhi utilisation des lettres et guerisons .(1).pdf",
       "physicalPages": 36,
@@ -721,7 +749,7 @@
         "status": "visual_reading_candidate",
         "author": "unconfirmed"
       },
-      "sourceAssessment": "PDF scanné de 36 pages. Inspection directe des images PDF 1–4 : la page 1 porte le titre السر المكشوف في طب الحروف (et non السر المكتوف). La page 2 contient les rubriques كشف الرجال / حرف الألف ; les pages 3–4 poursuivent les rubriques de lettres. Auteur non identifié ; aucun corps transcrit/traduit."
+      "sourceAssessment": "PDF scanné de 36 pages. Pages 1–4 affichées directement le 2026-12-06. Page 1 : titre candidat السر المكشوف في طب الحروف. Page 2 : كشف الرجال / حرف الألف. Page 3 : حرف الباء / حرف الجيم. Page 4 : حرف الدال / حرف الفاء / حرف الواو. Le texte explicatif reste à transcrire ; auteur non confirmé."
     },
     {
       "id": "solution18572",
@@ -731,13 +759,41 @@
       "titleCandidate": "مجربات الديربي الكبير",
       "titleStatus": "provisional_visual_reading_requires_confirmation",
       "authorStatus": "provisional_visual_reading_requires_confirmation",
-      "pages": 150,
+      "pages": [
+        {
+          "pdfPage": 1,
+          "arabic": "title_page_inspected_candidate",
+          "french": "not_started",
+          "comparison": "visual_inspected",
+          "validation": "not_validated",
+          "integration": "catalog_only"
+        },
+        {
+          "pdfPage": 2,
+          "arabic": "blank_scan_page",
+          "french": "not_applicable",
+          "comparison": "visual_inspected",
+          "validation": "not_applicable",
+          "integration": "catalog_only",
+          "evidence": "Image PDF page 2/150 affichée : page blanche, aucun texte source visible."
+        },
+        {
+          "pdfPage": 3,
+          "arabic": "introduction_visible_not_transcribed",
+          "french": "not_started",
+          "comparison": "visual_inspected",
+          "validation": "not_validated",
+          "integration": "catalog_only",
+          "evidence": "Image PDF page 3/150 affichée : texte introductif arabe et annotations marginales visibles ; aucune transcription ligne par ligne effectuée."
+        }
+      ],
       "note": "Couverture PDF page 1 inspectée en haute résolution : lecture candidate du titre, sous-titre et auteur ci-dessus. OCR arabe dégradé ; examen des pages liminaires et confirmation éditoriale nécessaires. Aucun texte intérieur transcrit/traduit.",
       "subtitleCandidate": "المسمى بفتح الملك المجيد المؤلف لنفع العبيد",
       "authorCandidate": "العلامة الشيخ أحمد الديربي",
       "blocker": "PDF scanné reçu, 150 pages. Page de titre PDF 1 inspectée visuellement ; titre lu مجربات الديربي الكبير et attribution تأليف العلامة الشيخ أحمد الديربي. Confirmer par les pages liminaires ; aucun corps transcrit/traduit.",
       "titleArabicCandidate": "مجربات الديربي الكبير",
-      "comparison": "title_page_visual_inspected"
+      "comparison": "title_page_visual_inspected",
+      "sourceAssessment": "PDF scanné de 150 pages. Pages PDF 1–3 affichées directement le 2026-12-06 : page 1 titre et attribution candidats ; page 2 blanche ; page 3 introduction arabe et annotations marginales visibles, non transcrites. Confirmer le titre et l'auteur sur les pages liminaires."
     }
   ]
 }
