@@ -114,7 +114,7 @@ function Corpus({ onBack }: { onBack: () => void }) {
       <Header title="Corpus" onBack={onBack} />
       <View style={styles.bookTabs}>{available.map(b => <Pressable key={b.id} onPress={() => setSelected(b.id)} style={[styles.bookTab, selected === b.id && styles.bookTabActive]}><Text style={[styles.bookTabText, selected === b.id && styles.bookTabTextActive]}>{b.title}</Text></Pressable>)}</View>
       <Text style={styles.subtitle}>{book.subtitle}</Text>
-      <Card><Text style={styles.muted}>{book.source}</Text>{book.parts?.map(part => <Text key={part.id} style={styles.muted}>{part.title} — {part.expectedVerses} vers annoncés ; transcription candidate non vérifiée ; traduction française non commencée.</Text>)}</Card>
+      <Card><Text style={styles.muted}>{book.source}</Text>{book.parts?.map(part => <Text key={part.id} style={styles.muted}>{part.title} — {part.expectedVerses} vers annoncés ; {part.id === 'al-burda' ? 'vers 1–5 intégrés comme candidats et traductions de travail ; comparaison/validation restantes.' : 'transcription candidate non vérifiée ; traduction française non commencée.'}</Text>)}</Card>
       <Card>
         {pageImage ? <Image source={pageImage} style={styles.pageImage} resizeMode="contain" /> : <Text style={styles.muted}>{book.sourceStatus === 'required' ? 'Source originale requise. Aucun texte ni aucune traduction ne sont affichés avant réception et vérification du document.' : 'Source textuelle candidate reçue. Les pages originales et leur transcription contrôlée restent à intégrer.'}</Text>}
         {book.pages !== null && <>
