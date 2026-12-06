@@ -9,14 +9,17 @@ Aucune valeur d'Abjad mashriqi/oriental n'est utilisée.
 
 ## Corpus actuellement embarqué
 
-- Livre Barhout — 34 pages
-- Les Noms Idrīsiyya — 66 pages
+- Livre Barhout — 34 pages (fac-similés embarqués)
+- Les Noms Idrīsiyya — 66 pages (fac-similés embarqués)
+- Jawshan al-Kabīr — PDF source de 566 pages ; extraits arabes/français des pages PDF 6–40 dans le lecteur textuel, pages 15–40 comparées visuellement (validation limitée aux lignes visibles), pages 6–14 à revoir et pages 41–566 non traitées
+- Al-Burda, Al-Mudariyya et Al-Muhammadiyya — entrées de catalogue et inventaire DOCX ; transcription candidate non certifiée, traduction française non commencée
+- Kitāb al-Ajnās et Toukhi — entrées de catalogue en attente de leurs sources originales
 
 Les pages sont embarquées sous `src/asset/corpus/` et référencées exclusivement depuis `src/asset/corpusPages.ts`.
 
 ## Traductions françaises
 
-Les PDF fournis ne contiennent pas de traduction française vérifiée. Le projet ne fabrique donc pas de traduction religieuse. `src/asset/frenchTranslations.ts` est prêt à recevoir des traductions françaises vérifiées page par page.
+Les traductions françaises du Jawshan sont des traductions de travail associées aux extraits indiqués ; elles ne certifient ni les sections ni le livre entier. Les autres textes sans source contrôlable ne sont pas traduits. Les statuts détaillés figurent dans `src/asset/bookIntegrationStatus.json` et `src/asset/sourcePageRegister.json`.
 
 ## Vérification
 
@@ -34,4 +37,4 @@ Les tests importent et exécutent directement `src/abjad.ts` après transpilatio
 eas build --platform android --profile preview
 ```
 
-Les corrections préparatoires sont développées sur `improvement/v0.3-audit`. La branche `main` reste inchangée jusqu'à validation.
+Les corrections de corpus sont développées sur `content/four-books-integration-cycle11`. La branche `main` et Production restent inchangées jusqu'à validation explicite.
