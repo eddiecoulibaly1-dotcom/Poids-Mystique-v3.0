@@ -12,7 +12,7 @@
           "id": "al-burda",
           "pages": [],
           "status": "candidate_unverified",
-          "note": "Audit direct du DOCX matérialisé : les paragraphes Word 17–21 contiennent les vers 1–5 avec texte arabe lisible dans les paragraphes du document. Ils sont intégrés au lecteur avec traduction de travail. La numérotation désigne les vers et ne constitue pas une pagination physique ; aucun scan imprimé n'a été fourni pour comparaison.",
+          "note": "DOCX Al Bourda.docx reçu et lu directement. Vers 1–5 : transcription arabe candidate ajoutée dans arabicTranscriptions.ts et traduction française de travail déjà alignée dans frenchTranslations.ts. Les paragraphes Word présentent des glyphes/diacritiques RTL déplacés ; la vocalisation, les variantes et la comparaison avec le scan imprimé restent non validées. Numéros = vers, pas pages imprimées.",
           "sourceParagraphRange": [
             17,
             177
@@ -20,10 +20,10 @@
           "sourceDocumentPages": [],
           "sourcePageMapping": "not_established",
           "arabicStatus": "candidate_unverified",
-          "frenchStatus": "not_started",
+          "frenchStatus": "verses_1_to_5_working_translation",
           "comparison": "not_compared",
           "validation": "not_validated",
-          "integration": "catalog_only",
+          "integration": "reader_partial",
           "verseEntries": [
             {
               "verse": 1,
