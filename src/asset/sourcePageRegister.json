@@ -655,10 +655,32 @@
           "integration": "reader_arabic_and_french",
           "sourcePage": 48,
           "evidence": "Image PDF originale page 48 affichée et lue directement : يا ذا الفصل والقضاء يا ذا العز والبقاء. Transcription et traduction établies depuis l'arabe ; validation limitée aux deux invocations visibles."
+        },
+        {
+          "pdfPage": 49,
+          "kind": "prayer_section_8",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 49,
+          "evidence": "Image originale PDF 49 : يا ذا الجود والسخاء يا ذا الآلاء والنعماء. Deux invocations transcrites et traduites depuis l'arabe visible."
+        },
+        {
+          "pdfPage": 50,
+          "kind": "prayer_section_8_closing",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 50,
+          "evidence": "Image originale PDF 50 : سبحانك يا لا إله إلا أنت الغوث الغوث خلصنا من النار يا رب. Formule de clôture transcrite et traduite depuis l'arabe visible."
         }
       ],
-      "note": "PDF original 566 pages. Pages 6–10 ajoutées au registre comme extraits visuellement comparés le 2026-12-06 ; validation limitée aux invocations visibles. Pages 15–46 déjà comparées par extraits ; pages 11–14 à revoir visuellement ; page 47 extraction arabe dégradée ; pages 49–566 non traitées ; pages 47–48 transcrites et traduites depuis les scans. Aucun fac-similé embarqué dans corpusPages.ts.",
-      "sourceAssessment": "Images originales PDF pages 6–10 affichées et comparées aux entrées arabes/françaises existantes dans le dépôt le 2026-12-06. Le contrôle confirme la correspondance des invocations visibles uniquement ; il ne valide pas le texte complet de chaque page ni la continuité de la section. Images PDF originales 47–48 inspectées le 2026-12-06 ; deux invocations par page transcrites et traduites depuis l'arabe.",
+      "note": "PDF original 566 pages. Pages 6–10 ajoutées au registre comme extraits visuellement comparés le 2026-12-06 ; validation limitée aux invocations visibles. Pages 15–46 déjà comparées par extraits ; pages 11–14 à revoir visuellement ; page 47 extraction arabe dégradée ; pages 49–50 traitées par extraits ; pages 51–566 non traitées ; pages 47–48 transcrites et traduites depuis les scans. Aucun fac-similé embarqué dans corpusPages.ts.",
+      "sourceAssessment": "Images originales PDF pages 6–10 affichées et comparées aux entrées arabes/françaises existantes dans le dépôt le 2026-12-06. Le contrôle confirme la correspondance des invocations visibles uniquement ; il ne valide pas le texte complet de chaque page ni la continuité de la section. Images PDF originales 47–48 inspectées le 2026-12-06 ; deux invocations par page transcrites et traduites depuis l'arabe. Pages PDF 49–50 consultées visuellement le 2026-12-06 ; deux lignes d'invocation en page 49 et formule de clôture page 50 ajoutées au lecteur. Validation par extrait uniquement.",
       "arabic": "pages_6_to_48_candidate_with_pages_15_to_48_visual_excerpt_check",
       "french": "pages_6_to_48_provisional_with_pages_15_to_48_excerpt_translation",
       "comparison": "pages_15_to_48_visual_compared; pages_6_to_14_visual_review_required",
