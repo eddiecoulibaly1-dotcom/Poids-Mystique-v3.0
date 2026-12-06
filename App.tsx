@@ -120,13 +120,13 @@ function Corpus({ onBack }: { onBack: () => void }) {
         {book.pages !== null && <>
         <View style={styles.pageNav}>
           <Pressable disabled={page <= 1} onPress={() => setPage(p => Math.max(1, p - 1))} style={[styles.navButton, page <= 1 && styles.disabled]}><Text style={styles.navText}>‹</Text></Pressable>
-          <Text style={styles.pageNumber}>Page {page} / {book.pages}</Text>
+          <Text style={styles.pageNumber}>{selected === 'burda' ? 'Vers' : 'Page'} {page} / {book.pages}</Text>
           <Pressable disabled={page >= (book.pages ?? 1)} onPress={() => setPage(p => Math.min(book.pages ?? p, p + 1))} style={[styles.navButton, page >= (book.pages ?? 1) && styles.disabled]}><Text style={styles.navText}>›</Text></Pressable>
         </View>
         <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (book.pages ?? 1)) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} />
         </>}
       </Card>
-      {arabic && <Card><Text style={styles.cardTitle}>Texte arabe — page source {page}</Text><Text style={[styles.translation, { textAlign: 'right', fontSize: 24 }]}>{arabic}</Text><Text style={styles.muted}>{selected === 'jawshan' && page >= 15 && page <= 40 ? 'Extrait confronté directement à l’image originale et au texte anglais imprimé. Contrôle limité aux lignes visibles ; la page ou la section entière n’est pas déclarée complète.' : 'Transcription candidate issue du PDF ; l’extraction arabe est partiellement dégradée par la police/encodage. Vérification visuelle mot à mot encore requise ; ne constitue pas une page validée.'}</Text></Card>}
+      {arabic && <Card><Text style={styles.cardTitle}>{selected === 'burda' ? 'Texte arabe — vers' : 'Texte arabe — page source'} {page}</Text><Text style={[styles.translation, { textAlign: 'right', fontSize: 24 }]}>{arabic}</Text><Text style={styles.muted}>{selected === 'jawshan' && page >= 15 && page <= 40 ? 'Extrait confronté directement à l’image originale et au texte anglais imprimé. Contrôle limité aux lignes visibles ; la page ou la section entière n’est pas déclarée complète.' : selected === 'burda' ? 'Transcription candidate issue du DOCX, vers numéroté dans la source. Traduction de travail alignée sur ce vers ; comparaison avec un scan imprimé et validation éditoriale encore requis.' : 'Transcription candidate issue du PDF ; vérification visuelle mot à mot encore requise ; ne constitue pas une page validée.'}</Text></Card>}
       <Card>
         <Text style={styles.cardTitle}>Traduction française</Text>
         <Text style={styles.translation}>{french ?? 'Aucune traduction française vérifiée n’est embarquée pour cette page. Le texte source est conservé sans transcription ni traduction inventée.'}</Text>
