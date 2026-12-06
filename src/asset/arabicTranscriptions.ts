@@ -1,5 +1,5 @@
 /**
- * Transcriptions arabes confrontées aux rendus visuels du PDF source.
+ * Transcriptions arabes candidates issues du PDF source ; contrôle visuel mot à mot encore requis.
  * Clés = numéros physiques des pages PDF, sans renumérotation éditoriale.
  */
 export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
