@@ -55,7 +55,9 @@ const expected = [
  [11,'يَا رَافِعَ الدَّرَجَاتِ يَا وَلِيَّ الْحَسَنَاتِ','élève les degrés'],
  [12,'يَا غَافِرَ الْخَطِيئَاتِ يَا مُعْطِيَ الْمَسْأَلَاتِ','Pardonneur des fautes'],
  [13,'يَا قَابِلَ التَّوْبَاتِ يَا سَامِعَ الْأَصْوَاتِ','accueille le repentir'],
- [14,'يَا عَالِمَ الْخَفِيَّاتِ يَا دَافِعَ الْبَلِيَّاتِ','repousse les calamités']
+ [14,'يَا عَالِمَ الْخَفِيَّاتِ يَا دَافِعَ الْبَلِيَّاتِ','repousse les calamités'],
+ [15,'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ','Préserve-nous du Feu'],
+ [16,'يَا خَيْرَ الْغَافِرِينَ يَا خَيْرَ الْفَاتِحِينَ','Meilleur de ceux qui pardonnent']
 ];
 for (const [page, ar, fr] of expected) {
  assert.ok(arabic.includes(ar), 'Arabic transcription missing on PDF page '+page);
@@ -63,6 +65,7 @@ for (const [page, ar, fr] of expected) {
 }
 console.log('OK — Jawshan pages 6–14 : arabe et français');
 const pages = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8')).books.find(b=>b.id==='jawshan').pages;
-assert.deepEqual(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=14).map(p=>p.pdfPage),[6,7,8,9,10,11,12,13,14]);
+assert.deepEqual(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=14).map(p=>p.pdfPage),[6,7,8,9,10,11,12,13,14,15,16]);
+assert.ok(pages.filter(p=>p.pdfPage===15||p.pdfPage===16).every(p=>p.validation==='validated_excerpt_only'&&p.comparison==='visual_compared'&&p.integration==='reader_arabic_and_french'));
 assert.ok(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=14).every(p=>p.validation==='partial_only'&&p.comparison==='source_text_checked_visual_review_required'));
 console.log('OK — registre page par page, statuts partiels explicites');
