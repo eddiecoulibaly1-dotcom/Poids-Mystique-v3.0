@@ -134,9 +134,9 @@
       "id": "ajnass",
       "sourceStatus": "received_scan_only",
       "pages": 150,
-      "blocker": "Fichier physique de 200 pages confirmé par pdfinfo et image de la dernière page portant le folio 200 ; le lecteur Files avait affiché une plage de 150 pages incomplète. Pages imprimées 5–6 transcrites et traduites comme candidates ; mots/noms incertains et seconde relecture requise.",
-      "sourceFile": "کتاب_الاجناس__arbic.pdf",
-      "physicalPages": 200,
+      "blocker": "Conserver séparément la copie alternative de 200 pages ; comparer la page de titre et les pages 5–6 de la copie 150 pages avant de valider le texte déjà intégré.",
+      "sourceFile": "کتاب_الاجناس__arbic(1).pdf",
+      "physicalPages": 150,
       "titlePage": {
         "pdfPage": 2,
         "arabicTitle": "كتاب الأجناس",
@@ -145,7 +145,7 @@
         "subtitle": "يشتمل على استخدامات وعزائم وخواتم وغيرها",
         "visualInspection": "image inspected"
       },
-      "note": "PDF scanné reçu : 200 pages physiques. Pages imprimées 5–6 disposent de transcriptions arabes candidates non vocalisées et de traductions françaises de travail. Page 5 : mot « عاردا » incertain et phrase interrompue. Page 6 : noms « ميططرون » et « رقيائيل » à confirmer ; proposition « فبهت حتى قتله » ambiguë. Correction de pagination lors du cycle 11 : la fiche catalogue et le PDF source de référence indiquent 150 pages ; l'ancienne valeur 200 provenait d'une lecture erronée d'une copie/version non concordante. Revalider la copie exacte avant toute extension de pagination."
+      "note": "Copie de référence 150 pages confirmée visuellement aux pages 149–150. Une autre copie کتاب_الاجناس__arbic.pdf compte 200 pages physiques ; elle reste distincte et ne doit pas être fusionnée. Page 2 de la copie de référence à comparer pour confirmer l'identification bibliographique. Pages 5–6 candidates."
     },
     {
       "id": "jawshan",
