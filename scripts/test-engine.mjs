@@ -49,8 +49,8 @@ assert.ok(appSource.includes('page >= 15 && page <= 40'), 'Reader must show page
 console.log('OK — catalogue et sources manquantes');
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.pages, 566);
-assert.equal(jawshan.arabic, 'pages_6_to_38_candidate_with_pages_15_to_38_visually_checked');
-assert.equal(jawshan.validation, 'pages_15_to_38_excerpt_only; remainder_not_validated');
+assert.equal(jawshan.arabic, 'pages_6_to_40_candidate_with_pages_15_to_40_visually_checked');
+assert.equal(jawshan.validation, 'pages_15_to_40_excerpt_only; remainder_not_validated');
 const arabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const french = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
 const expected = [
