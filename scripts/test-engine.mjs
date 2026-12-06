@@ -139,19 +139,19 @@ for (const [page, ar, fr] of [
 const sourceRegister = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8'));
 for (const page of [41,42]) {
  const entry = sourceRegister.books.find(b=>b.id==='jawshan').pages.find(p=>p.pdfPage===page);
- assert.equal(entry.comparison, 'evidence_pending_reaudit');
- assert.equal(entry.validation, 'not_validated');
- assert.equal(entry.integration, 'not_integrated');
+ assert.equal(entry.comparison, 'visual_compared');
+ assert.equal(entry.validation, 'validated_excerpt_only');
+ assert.equal(entry.integration, 'reader_arabic_and_french');
 }
 console.log('OK — Jawshan pages 41–42, extraits visuellement comparés et intégrés');
 
 
 
-// Source register: pages 43–46 are excerpt-validated only, never whole-page claims.
+// Pages 43–46 are downgraded until matching Arabic transcription is committed.
 for (const page of [43,44,45,46]) {
- const entry = register.books.find(b=>b.id==='jawshan').pages.find(p=>p.pdfPage===page);
- assert.equal(entry.comparison, 'visual_compared');
- assert.equal(entry.validation, 'validated_excerpt_only');
- assert.equal(entry.integration, 'reader_arabic_and_french');
+ const entry = sourceRegister.books.find(b=>b.id==='jawshan').pages.find(p=>p.pdfPage===page);
+ assert.equal(entry.comparison, 'evidence_pending_reaudit');
+ assert.equal(entry.validation, 'not_validated');
+ assert.equal(entry.integration, 'not_integrated');
 }
-console.log('OK — Jawshan pages 43–46 register evidence and excerpt-only validation');
+console.log('OK — Jawshan pages 43–46 correctly blocked pending Arabic transcription');
