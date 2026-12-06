@@ -79,14 +79,14 @@
       "title": "Jawshan/Jawsan al-Kabīr",
       "sourceStatus": "received_candidate",
       "source": "Library: Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1).pdf",
-      "arabic": "pages_6_to_14_transcription_candidate_visual_review_required",
-      "french": "pages_6_to_14_translation_provisional",
-      "comparison": "source_text_checked_visual_review_required",
-      "validation": "partial_only",
-      "integration": "catalog_and_pages_6_to_14",
-      "blocker": "PDF de 566 pages. Pages 6–14 documentées par extraits ; pages 15–566 et contexte complet des sections restent à traiter.",
+      "arabic": "pages_6_to_16_transcription_candidate_with_pages_15_16_visually_checked",
+      "french": "pages_6_to_16_translation_provisional_with_pages_15_16_checked",
+      "comparison": "pages_15_16_visual_compared; pages_6_14_visual_review_required",
+      "validation": "pages_15_16_excerpt_only; remainder_not_validated",
+      "integration": "catalog_and_pages_6_to_16",
+      "blocker": "PDF de 566 pages. Pages 6–16 documentées par extraits ; pages 6–14 nécessitent encore une revue visuelle systématique, pages 17–566 et contexte complet des sections restent à traiter.",
       "pages": 566,
-      "sourceAssessment": "Pages 6–14 : les sections et translittérations anglaises sont repérées dans le PDF. L’extraction arabe est dégradée par l’encodage/la police ; les transcriptions arabes et traductions françaises intégrées restent provisoires jusqu’à confrontation visuelle haute résolution mot à mot. Aucune page n’est certifiée."
+      "sourceAssessment": "Pages 15–16 rendues depuis le PDF original et inspectées visuellement. Page 15 : سبحانك يا لا إله إلا أنت الغوث الغوث خلصنا من النار يا رب. Page 16 : يا خير الغافرين يا خير الفاتحين. Les deux extraits arabes et leurs traductions françaises ont été ajoutés ; validation limitée aux extraits affichés."
     },
     {
       "id": "toukhi",
