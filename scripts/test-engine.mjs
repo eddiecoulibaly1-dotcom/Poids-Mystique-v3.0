@@ -151,3 +151,11 @@ assert.match(arabicTranscriptions, /44: 'سُبْحَانَكَ يَا لَا إ
 assert.match(frenchTranslations, /43: 'Ô Celui qui ressuscite les créatures, ô Celui qui libère les captifs\.'/);
 assert.match(frenchTranslations, /44: 'Gloire à Toi ! Il n’est de divinité que Toi\./);
 console.log('OK — Jawshan pages 43–44 Arabic/French excerpts');
+
+
+// Jawshan al-Kabir PDF pages 45–46: visual-source excerpt regression.
+assert.match(arabicTranscriptions, /45: 'يَا ذَا الْحَمْدِ وَالثَّنَاءِ يَا ذَا الْفَخْرِ وَالْبَهَاءِ'/);
+assert.match(arabicTranscriptions, /46: 'يَا ذَا الْمَجْدِ وَالسَّنَاءِ يَا ذَا الْعَهْدِ وَالْوَفَاءِ'/);
+assert.match(frenchTranslations, /45: 'Ô Détenteur de la louange et des éloges/);
+assert.match(frenchTranslations, /46: 'Ô Détenteur de la majesté et de l’éclat/);
+console.log('OK — Jawshan pages 45–46 Arabic/French excerpts');
