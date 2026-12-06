@@ -50,3 +50,13 @@ Les images originales des pages PDF 27–30 ont été inspectées :
 - p. 30 : « يا غفران يا سبحان يا مستعان يا ذا المن والبيان ».
 
 Les extraits des pages 28–30 ont été transcrits et traduits ; la page 27 a été enregistrée comme répétition source. Le registre et les tests couvrent désormais les pages PDF 6–30. Les pages 15–30 ont été contrôlées visuellement, uniquement pour les lignes visibles ; les pages 6–14 restent à revoir et les pages 31–566 ne sont pas traitées.
+
+## Extension du contrôle — pages 31 à 34
+
+Les images originales des pages PDF 31–34 ont été inspectées :
+- p. 31 : répétition de la formule de clôture ;
+- p. 32 : يا من تواضع كل شيء لعظمته يا من استسلم كل شيء لقدرته ;
+- p. 33 : يا من ذل كل شيء لعزته يا من خضع كل شيء لهيبته ;
+- p. 34 : يا من انقاد كل شيء من خشيته.
+
+Les extraits arabes et leurs traductions françaises ont été intégrés, le registre et les tests étendus. Le statut de contrôle visuel couvre maintenant les pages 15–34, uniquement pour les lignes visibles. Les pages 6–14 restent à revoir ; les pages 35–566 ne sont pas traitées.
