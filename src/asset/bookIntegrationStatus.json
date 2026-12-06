@@ -110,9 +110,9 @@
       "comparison": "cover_inspected; body_not_reviewed",
       "validation": "not_validated",
       "integration": "catalog_only",
-      "blocker": "Source reçue ; transcription et traduction du corps non commencées.",
-      "pages": 200,
-      "sourceAssessment": "PDF scanné de 200 pages physiques (et non 150 selon le fichier Library consulté). Page 2 : titre et nom candidats ; page 4 : introduction arabe visible, pas encore transcrite/traduite."
+      "blocker": "Source reçue, 150 pages confirmées. Pages 1–5 partiellement inspectées ; page 5 introductive visible mais pas encore transcrite ni traduite. L'estimation précédente de 200 pages était erronée et a été corrigée.",
+      "pages": 150,
+      "sourceAssessment": "PDF scanné reçu : le lecteur de pages Files confirme 150 pages physiques (pages 4/150 et 5/150 affichées le 2026-12-06). La page 5 contient l'ouverture Bismillah et un paragraphe introductif arabe visible ; transcription et traduction du corps non commencées."
     },
     {
       "id": "jawshan",
