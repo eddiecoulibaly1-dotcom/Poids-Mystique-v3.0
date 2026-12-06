@@ -14,11 +14,11 @@
           "id": "al-burda",
           "title": "Qasîda Al-Burda",
           "expectedVerses": 161,
-          "arabic": "candidate_unverified",
-          "french": "not_started",
+          "arabic": "vers_1_to_5_transcribed_candidate",
+          "french": "vers_1_to_5_working_translation",
           "comparison": "not_compared",
           "validation": "not_validated",
-          "integration": "catalog_only",
+          "integration": "reader_verses_1_to_5",
           "sourceParagraphRange": [
             17,
             177
@@ -26,10 +26,11 @@
           "sourceDocumentPages": [],
           "sourcePageMapping": "not_established",
           "arabicSourceStatus": "candidate_unverified",
-          "frenchTranslationStatus": "not_started",
+          "frenchTranslationStatus": "verses_1_to_5_working_translation",
           "visualComparisonStatus": "not_compared",
           "pageValidationStatus": "not_validated",
-          "integrationStatus": "catalog_only"
+          "integrationStatus": "reader_verses_1_to_5",
+          "sourceAssessment": "DOCX matérialisé et lu directement (248 paragraphes). Vers 1–5 extraits des paragraphes Word 17–21 et ajoutés au lecteur ; traduction française de travail alignée vers par vers. Aucun scan imprimé : comparaison visuelle et validation éditoriale non acquises."
         },
         {
           "id": "al-mudariyya",
