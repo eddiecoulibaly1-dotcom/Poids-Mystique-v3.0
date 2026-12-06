@@ -168,7 +168,7 @@
           "evidence": "Page 4/200 : introduction arabe lisible sur le scan ; transcription ligne par ligne non encore effectuée."
         }
       ],
-      "blocker": "Source originale reçue et examinée sur les images des pages PDF 1–3. La couverture (page 2) porte كتاب الأجناس ; le nom est lisible comme لاصف بن برخيا sur le scan consulté, mais sa lecture savante reste à confirmer. Le corps n'est pas encore transcrit ni traduit ; poursuivre page par page sur les scans.",
+      "blocker": "Source reçue (200 pages physiques dans le PDF consulté). Pages 1–4 inspectées ; page 4 contient une introduction arabe lisible, mais aucune transcription ligne par ligne ni traduction française n'a encore été intégrée. Le compte de 150 pages fourni dans la demande doit être rapproché du fichier effectivement archivé.",
       "sourceFile": "کتاب_الاجناس__arbic.pdf",
       "physicalPages": 200,
       "titlePage": {
