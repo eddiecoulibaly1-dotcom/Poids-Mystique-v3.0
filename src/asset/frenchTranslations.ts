@@ -49,7 +49,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     39: 'Ô Celui qui pardonne les péchés, ô Celui qui dissipe les calamités.',
     40: 'Ô terme ultime des espérances, ô Celui qui prodigue les dons.',
     41: 'Ô Donateur des présents, ô Pourvoyeur des créatures.',
-    42: 'Ô Celui qui décide des destinées, ô Celui qui entend les plaintes.'
+    42: 'Ô Celui qui décide des destinées, ô Celui qui entend les plaintes.',
+    43: 'Ô Celui qui ressuscite les créatures, ô Celui qui libère les captifs.',
+    44: 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.'
   },
   toukhi: {},
   barhout: {},
