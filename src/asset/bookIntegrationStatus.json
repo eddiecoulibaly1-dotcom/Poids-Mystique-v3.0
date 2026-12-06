@@ -119,14 +119,14 @@
       "title": "Jawshan/Jawsan al-Kabīr",
       "sourceStatus": "received_candidate",
       "source": "Library: Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1)(1).pdf",
-      "arabic": "pages_6_to_48_transcribed_excerpt_candidates",
-      "french": "pages_6_to_48_working_translations",
-      "comparison": "pages_15_to_48_visual_compared",
+      "arabic": "pages_6_to_50_candidate",
+      "french": "pages_6_to_50_working_translations",
+      "comparison": "pages_15_to_50_visual_compared_by_excerpt",
       "validation": "excerpt_only_not_full_page_validation",
-      "integration": "reader_data_pages_6_to_48",
-      "blocker": "Pages 6–48 contiennent des extraits ; pages 6–14 à recontrôler ; pages 49–566 non traitées.",
+      "integration": "reader_data_pages_6_to_50",
+      "blocker": "Pages 6–50 comportent des extraits ; pages 6–14 à recontrôler ; pages 51–566 non traitées.",
       "pages": 566,
-      "sourceAssessment": "Les images originales PDF 6–10 ont été affichées le 2026-12-06 et comparées aux entrées existantes ; les correspondances visibles sont confirmées, sans déclarer les pages intégralement achevées. Les pages 15–46 restent validées uniquement par extraits.",
+      "sourceAssessment": "Les images originales PDF 6–10 ont été affichées le 2026-12-06 et comparées aux entrées existantes ; les correspondances visibles sont confirmées, sans déclarer les pages intégralement achevées. Les pages 15–46 restent validées uniquement par extraits. Pages PDF 49–50 affichées directement le 2026-12-06 ; deux invocations de la page 49 et la formule de clôture page 50 transcrites et traduites depuis l'arabe visible. Contrôle limité aux lignes lisibles.",
       "pageUpdates": [
         {
           "pdfPage": 47,
@@ -152,6 +152,24 @@
           "validation": "page_text_checked",
           "integration": "reader_arabic_and_french",
           "note": "Basmala vérifiée sur l'image PDF page 5 ; distincte des sections numérotées."
+        },
+        {
+          "pdfPage": 49,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Image PDF 49 affichée directement : يا ذا الجود والسخاء يا ذا الآلاء والنعماء. Transcription arabe et traduction française établies depuis l'arabe visible ; contrôle limité aux deux invocations."
+        },
+        {
+          "pdfPage": 50,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Image PDF 50 affichée directement : سبحانك يا لا إله إلا أنت الغوث الغوث خلصنا من النار يا رب. Transcription et traduction française établies depuis le scan ; contrôle limité à la formule de clôture."
         }
       ]
     },
