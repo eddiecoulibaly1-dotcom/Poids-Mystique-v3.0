@@ -51,7 +51,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     41: 'Ô Donateur des présents, ô Pourvoyeur des créatures.',
     42: 'Ô Celui qui décide des destinées, ô Celui qui entend les plaintes.',
     43: 'Ô Celui qui ressuscite les créatures, ô Celui qui libère les captifs.',
-    44: 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.'
+    44: 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.',
+    45: 'Ô Détenteur de la louange et des éloges, ô Détenteur de la gloire et de la splendeur.',
+    46: 'Ô Détenteur de la majesté et de l’éclat, ô Détenteur de l’engagement et de la fidélité.'
   },
   toukhi: {},
   barhout: {},
