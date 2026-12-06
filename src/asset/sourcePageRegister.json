@@ -688,24 +688,35 @@
         },
         {
           "pdfPage": 47,
-          "kind": "prayer_section_47_for_cure_from_epilepsy",
-          "arabic": "source_received_extraction_garbled_not_transcribed",
-          "french": "not_started",
-          "comparison": "blocked_ocr_arabic_unreadable",
-          "validation": "not_validated",
-          "integration": "catalog_only",
+          "kind": "prayer_section_8",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
           "sourcePage": 47,
-          "evidence": "Recherche Library : page 47 identifiée sous le titre anglais « For Cure from Epilepsy ». Les lignes arabes extraites sont corrompues/illisibles ; les lignes anglaises visibles ne suffisent pas à reconstruire l'original arabe. Transcription et traduction française bloquées jusqu'à inspection d'une image nette."
+          "evidence": "Image PDF originale page 47 affichée et lue directement : يا ذا العفو والرضاء يا ذا المن والعطاء. Transcription et traduction établies depuis l'arabe ; validation limitée aux deux invocations visibles."
+        },
+        {
+          "pdfPage": 48,
+          "kind": "prayer_section_8",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 48,
+          "evidence": "Image PDF originale page 48 affichée et lue directement : يا ذا الفصل والقضاء يا ذا العز والبقاء. Transcription et traduction établies depuis l'arabe ; validation limitée aux deux invocations visibles."
         }
       ],
-      "note": "PDF original 566 pages. Pages 6–10 ajoutées au registre comme extraits visuellement comparés le 2026-12-06 ; validation limitée aux invocations visibles. Pages 15–46 déjà comparées par extraits ; pages 11–14 à revoir visuellement ; page 47 extraction arabe dégradée ; pages 48–566 non traitées. Aucun fac-similé embarqué dans corpusPages.ts.",
-      "sourceAssessment": "Images originales PDF pages 6–10 affichées et comparées aux entrées arabes/françaises existantes dans le dépôt le 2026-12-06. Le contrôle confirme la correspondance des invocations visibles uniquement ; il ne valide pas le texte complet de chaque page ni la continuité de la section.",
-      "arabic": "pages_6_to_46_candidate_with_pages_15_to_46_visual_excerpt_check",
-      "french": "pages_6_to_46_provisional_with_pages_15_to_46_excerpt_translation",
-      "comparison": "pages_15_to_46_visual_compared; pages_6_to_14_visual_review_required",
-      "validation": "pages_15_to_46_excerpt_only; remainder_not_validated",
-      "integration": "catalog_and_transcription_translation_data_pages_6_to_46",
-      "blocker": "PDF de 566 pages : pages 15–46 visuellement comparées par extraits ; pages 6–14 restent à revoir ; page 47 extraction arabe illisible ; pages 48–566 non traitées. Le texte est intégré dans les données, mais aucun fac-similé Jawshan n'est embarqué dans corpusPages.ts."
+      "note": "PDF original 566 pages. Pages 6–10 ajoutées au registre comme extraits visuellement comparés le 2026-12-06 ; validation limitée aux invocations visibles. Pages 15–46 déjà comparées par extraits ; pages 11–14 à revoir visuellement ; page 47 extraction arabe dégradée ; pages 49–566 non traitées ; pages 47–48 transcrites et traduites depuis les scans. Aucun fac-similé embarqué dans corpusPages.ts.",
+      "sourceAssessment": "Images originales PDF pages 6–10 affichées et comparées aux entrées arabes/françaises existantes dans le dépôt le 2026-12-06. Le contrôle confirme la correspondance des invocations visibles uniquement ; il ne valide pas le texte complet de chaque page ni la continuité de la section. Images PDF originales 47–48 inspectées le 2026-12-06 ; deux invocations par page transcrites et traduites depuis l'arabe.",
+      "arabic": "pages_6_to_48_candidate_with_pages_15_to_48_visual_excerpt_check",
+      "french": "pages_6_to_48_provisional_with_pages_15_to_48_excerpt_translation",
+      "comparison": "pages_15_to_48_visual_compared; pages_6_to_14_visual_review_required",
+      "validation": "pages_15_to_48_excerpt_only; remainder_not_validated",
+      "integration": "catalog_and_transcription_translation_data_pages_6_to_48",
+      "blocker": "Pages 6–48 comparées par extraits ; pages 6–14 à revoir ; pages 49–566 non traitées."
     },
     {
       "id": "toukhi",
