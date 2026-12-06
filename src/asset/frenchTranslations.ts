@@ -63,6 +63,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     46: 'Ô Détenteur de la majesté et de l’éclat, ô Détenteur de l’engagement et de la fidélité.',
     47: 'Ô Détenteur du pardon et de l’agrément, ô Détenteur de la faveur et du don.',
     48: 'Ô Détenteur de la décision et du jugement, ô Détenteur de la puissance et de la permanence.',
+    // PDF p.49: translation made from Arabic, not the English column.
+    49: 'Ô Détenteur de la générosité et de la libéralité, ô Détenteur des bienfaits et des faveurs.',
+    // PDF p.50: refrain translated from the Arabic scan.
+    50: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
   },
   toukhi: {},
   barhout: {},
