@@ -63,8 +63,8 @@ for (const [page, ar, fr] of [
  [52, 'يَا رَافِعُ يَا صَانِعُ يَا نَافِعُ يَا سَامِعُ', 'Ô Celui qui élève, ô Celui qui façonne, ô Celui qui procure le bien, ô Celui qui entend.']
 ]) { assert.ok(arabicJawshan.includes(ar), `Missing Jawshan Arabic PDF page ${page}`); assert.ok(frenchJawshan.includes(fr), `Missing Jawshan French PDF page ${page}`); }
 const appSource = await readFile(new URL('../App.tsx', import.meta.url), 'utf8');
-assert.ok(appSource.includes('page >= 15 && page <= 56'), 'Reader comparison marker must cover the visually checked excerpt range');
-assert.ok(appSource.includes('page >= 15 && page <= 56'), 'Reader must show page-specific visual review status');
+assert.ok(appSource.includes('page >= 15 && page <= 58'), 'Reader comparison marker must cover the visually checked excerpt range');
+assert.ok(appSource.includes('page >= 15 && page <= 58'), 'Reader must show page-specific visual review status');
 
 const ajnassArabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const ajnassFrench = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
@@ -244,3 +244,17 @@ for (const [page, ar, fr] of [
  assert.equal(entry.integration, 'reader_arabic_and_french');
 }
 console.log('OK — Jawshan pages 55–56: Arabic, French and visual register aligned');
+
+// Jawshan PDF pages 57–58: Arabic and French checked against original page images.
+for (const [page, ar, fr] of [
+ [57, 'يَا كَاشِفَ كُلِّ مَكْرُوبٍ يَا فَارِجَ كُلِّ مَهْمُومٍ', 'Ô Celui qui dissipe toute détresse, ô Celui qui soulage tout affligé.'],
+ [58, 'يَا رَاحِمَ كُلِّ مَرْحُومٍ يَا نَاصِرَ كُلِّ مَخْذُولٍ', 'Ô Miséricordieux envers tout être qui reçoit Ta miséricorde, ô Secoureur de tout être abandonné.']
+]) {
+ assert.ok(arabic.includes(ar), 'Missing Jawshan Arabic PDF page '+page);
+ assert.ok(french.includes(fr), 'Missing Jawshan French PDF page '+page);
+ const entry = sourceRegister.books.find(b=>b.id==='jawshan').pages.find(p=>p.pdfPage===page);
+ assert.equal(entry.comparison, 'visual_compared');
+ assert.equal(entry.validation, 'validated_excerpt_only');
+ assert.equal(entry.integration, 'reader_arabic_and_french');
+}
+console.log('OK — Jawshan pages 57–58: Arabic, French and visual register aligned');
