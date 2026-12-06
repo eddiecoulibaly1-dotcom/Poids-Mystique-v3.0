@@ -40,3 +40,13 @@ Les images originales des pages PDF 23–26 ont également été inspectées :
 - p. 26 : يا من عنده حسن الثواب يا من عنده أم الكتاب
 
 Les quatre extraits ont été ajoutés au corpus arabe et à la traduction française, au registre et aux tests de régression. La traduction de شديد المحال est volontairement prudente. Validation limitée aux lignes visibles ; les pages 6–14 restent à revoir et les pages 27–566 ne sont pas traitées.
+
+## Extension du contrôle — pages 27 à 30
+
+Les images originales des pages PDF 27–30 ont été inspectées :
+- p. 27 : répétition de la formule de clôture « سبحانك يا لا إله إلا أنت الغوث الغوث خلصنا من النار يا رب » ;
+- p. 28 : « اللهم إني أسألك باسمك يا حنان يا منان » ;
+- p. 29 : « يا ديان يا برهان يا سلطان يا رضوان » ;
+- p. 30 : « يا غفران يا سبحان يا مستعان يا ذا المن والبيان ».
+
+Les extraits des pages 28–30 ont été transcrits et traduits ; la page 27 a été enregistrée comme répétition source. Le registre et les tests couvrent désormais les pages PDF 6–30. Les pages 15–30 ont été contrôlées visuellement, uniquement pour les lignes visibles ; les pages 6–14 restent à revoir et les pages 31–566 ne sont pas traitées.
