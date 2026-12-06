@@ -71,7 +71,11 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     // PDF p.51: section 9 opening, checked against the rendered Arabic scan.
     51: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا مَانِعُ يَا دَافِعُ',
     // PDF p.52: continuation of section 9, checked against the rendered Arabic scan.
-    52: 'يَا رَافِعُ يَا صَانِعُ يَا نَافِعُ يَا سَامِعُ'
+    52: 'يَا رَافِعُ يَا صَانِعُ يَا نَافِعُ يَا سَامِعُ',
+    // PDF p.53: section 9 continuation, read from the page image.
+    53: 'يَا جَامِعُ يَا شَافِعُ يَا وَاسِعُ يَا مُوسِعُ',
+    // PDF p.54: refrain, read from the page image.
+    54: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ'
   }
 };
 
