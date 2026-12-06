@@ -593,9 +593,29 @@
           "validation": "excerpt_only",
           "integration": "reader_arabic_and_french",
           "sourcePage": 44
+        },
+        {
+          "pdfPage": 45,
+          "kind": "prayer_section_8",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_image_and_printed_english",
+          "validation": "excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 45
+        },
+        {
+          "pdfPage": 46,
+          "kind": "prayer_section_8",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_image_and_printed_english",
+          "validation": "excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 46
         }
       ],
-      "note": "PDF original 566 pages. Pages 15–44 examinées par extraits ; pages 6–14 à revoir ; pages 45–566 non traitées. Les pages 43–44 ont été comparées aux images originales. Aucun fac-similé Jawshan n'est embarqué dans corpusPages.ts.",
+      "note": "PDF original 566 pages. Pages 15–46 examinées par extraits ; pages 6–14 à revoir ; pages 47–566 non traitées. Pages 43–46 comparées aux images originales. Aucun fac-similé Jawshan embarqué dans corpusPages.ts.",
       "sourceAssessment": "Images originales PDF 15–40 inspectées pour les extraits consignés ; validation limitée aux lignes visibles. Pages 21, 27, 31 et 38 répètent la formule de clôture. Pages 39–40 ouvrent la section 7. Aucun statut de complétude de section ou de livre.",
       "arabic": "pages_6_to_40_candidate_with_pages_15_to_40_visually_checked",
       "french": "pages_6_to_40_provisional_with_pages_15_to_40_checked",
