@@ -62,10 +62,14 @@ assert.ok(appSource.includes('page >= 15 && page <= 46'), 'Reader must show page
 const ajnassArabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const ajnassFrench = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
 assert.ok(ajnassArabic.includes('⟦عاردا؟⟧'), 'Ajnass page 5 uncertain word must remain explicitly marked');
+assert.ok(ajnassArabic.includes('⟦ميططرون؟⟧') && ajnassArabic.includes('⟦رقيائيل؟⟧'), 'Ajnass page 6 uncertain names must remain explicitly marked');
 assert.ok(ajnassFrench.includes('mot arabe lu « عاردا », lecture incertaine'), 'Ajnass page 5 uncertainty must be preserved in French');
+assert.ok(ajnassFrench.includes('lecture incertaine : « ميططرون »') && ajnassFrench.includes('lecture incertaine : « رقيائيل »'), 'Ajnass page 6 uncertain names must be preserved in French');
 const ajnassPage5 = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8')).books.find(b=>b.id==='ajnass').pages.find(p=>p.pdfPage===5);
 assert.equal(ajnassPage5.arabic, 'transcribed_candidate_unvocalized_with_one_uncertain_word');
 assert.equal(ajnassPage5.validation, 'pending_second_review');
+const ajnassPage6 = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8')).books.find(b=>b.id==='ajnass').pages.find(p=>p.pdfPage===6);
+assert.equal(ajnassPage6.validation, 'pending_second_review');
 console.log('OK — catalogue et sources manquantes');
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.pages, 566);
