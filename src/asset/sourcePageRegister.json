@@ -185,9 +185,31 @@
           "validation": "partial_only",
           "integration": "reader_arabic_and_french",
           "sourcePage": 14
+        },
+        {
+          "pdfPage": 15,
+          "kind": "prayer_section_2_closing",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 15,
+          "evidence": "Rendered original PDF page inspected; Arabic calligraphy compared directly with transcription; English transliteration cross-checked. This validates only the visible excerpt, not the whole section."
+        },
+        {
+          "pdfPage": 16,
+          "kind": "prayer_section_3",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 16,
+          "evidence": "Rendered original PDF page inspected; Arabic calligraphy compared directly with transcription; English transliteration cross-checked. This validates only the visible excerpt, not the whole section."
         }
       ],
-      "note": "Pages 6–14 : extraits seulement. P13 et P14 inspectées à partir de rendus PNG du PDF original."
+      "note": "Pages 6–16 : extraits. Pages 13–16 inspected from rendered PNGs of the original PDF; pages 15–16 transcription and French translation directly checked against rendered page images. Validation applies only to the excerpt on each page."
     },
     {
       "id": "toukhi",
