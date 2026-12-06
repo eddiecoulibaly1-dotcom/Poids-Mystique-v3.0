@@ -147,11 +147,23 @@ console.log('OK — Jawshan pages 41–42, extraits visuellement comparés et in
 
 
 
-// Pages 43–46 are downgraded until matching Arabic transcription is committed.
-for (const page of [43,44,45,46]) {
- const entry = sourceRegister.books.find(b=>b.id==='jawshan').pages.find(p=>p.pdfPage===page);
- assert.equal(entry.comparison, 'evidence_pending_reaudit');
- assert.equal(entry.validation, 'not_validated');
- assert.equal(entry.integration, 'not_integrated');
+// Pages 43–46: Arabic transcription, French translation and image comparison are aligned.
+const arabicCorpus = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
+const frenchCorpus = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
+const expectedJawshan = {
+  43: ['يَا بَاعِثَ الْبَرَايَا يَا مُطْلِقَ الْأُسَارَى', 'Ô Celui qui ressuscite les créatures, ô Celui qui libère les captifs.'],
+  44: ['سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ', 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.'],
+  45: ['يَا ذَا الْحَمْدِ وَالثَّنَاءِ يَا ذَا الْفَخْرِ وَالْبَهَاءِ', 'Ô Détenteur de la louange et des éloges, ô Détenteur de la fierté et de la splendeur.'],
+  46: ['يَا ذَا الْمَجْدِ وَالسَّنَاءِ يَا ذَا الْعَهْدِ وَالْوَفَاءِ', 'Ô Détenteur de la majesté et de l’éclat, ô Détenteur de l’engagement et de la fidélité.']
+};
+for (const [page, [arabic, french]] of Object.entries(expectedJawshan)) {
+ const entry = sourceRegister.books.find(b=>b.id==='jawshan').pages.find(p=>p.pdfPage===Number(page));
+ assert.equal(entry.arabic, 'transcribed_excerpt');
+ assert.equal(entry.french, 'translated_excerpt');
+ assert.equal(entry.comparison, 'visual_compared');
+ assert.equal(entry.validation, 'validated_excerpt_only');
+ assert.equal(entry.integration, 'reader_arabic_and_french');
+ assert.ok(arabicCorpus.includes(arabic), `Missing Arabic transcription for Jawshan page ${page}`);
+ assert.ok(frenchCorpus.includes(french), `Missing French translation for Jawshan page ${page}`);
 }
-console.log('OK — Jawshan pages 43–46 correctly blocked pending Arabic transcription');
+console.log('OK — Jawshan pages 43–46: source-image comparison, Arabic, French and register aligned');
