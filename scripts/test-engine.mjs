@@ -55,7 +55,7 @@ for (const id of ['ajnass', 'toukhi', 'solution18572']) {
 }
 const catalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
 for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi', 'Majarrabāt al-Dayrabī al-Kabīr']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
-assert.ok(catalogue.includes('pages PDF 6–56'), 'Jawshan catalogue progress must match checked pages');
+assert.ok(catalogue.includes('pages PDF 6–58'), 'Jawshan catalogue progress must match checked pages');
 const arabicJawshan = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const frenchJawshan = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
 for (const [page, ar, fr] of [
@@ -80,7 +80,7 @@ assert.equal(ajnassPage6.validation, 'pending_second_review');
 console.log('OK — catalogue et sources manquantes');
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.pages, 566);
-assert.equal(jawshan.arabic, 'pages_6_to_56_excerpt_candidates');
+assert.equal(jawshan.arabic, 'pages_6_to_58_excerpt_candidates');
 assert.equal(jawshan.validation, 'excerpt_only_not_full_page_validation');
 const arabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const french = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
