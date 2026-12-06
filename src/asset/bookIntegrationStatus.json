@@ -103,14 +103,16 @@
     {
       "id": "ajnass",
       "title": "Kitāb al-Ajnās",
-      "sourceStatus": "required",
-      "source": null,
-      "arabic": "not_received",
-      "french": "blocked",
-      "comparison": "blocked",
+      "sourceStatus": "received_candidate",
+      "source": "Library: کتاب_الاجناس__arbic(1).pdf",
+      "arabic": "source_received_scan_only",
+      "french": "not_started",
+      "comparison": "cover_inspected; body_not_reviewed",
       "validation": "not_validated",
       "integration": "catalog_only",
-      "blocker": "Aucun original identifiable trouvé dans les fichiers Library/conversation recherchés ni dans le dépôt audité."
+      "blocker": "Transcription page par page à commencer ; identité/lecture du nom à confirmer.",
+      "pages": 150,
+      "sourceAssessment": "PDF de 150 pages retrouvé dans la Library. Page 2 inspectée visuellement : titre كتاب الأجناس ; ligne de nom lue لاصف بن برخيا (lecture du nom à confirmer sur scan haute résolution) ; sous-titre visible يشتمل على استخدامات وعزائم وخواتم وغيرها. Corps des 150 pages non transcrit ni traduit."
     },
     {
       "id": "jawshan",
@@ -129,14 +131,30 @@
     {
       "id": "toukhi",
       "title": "Toukhi",
-      "sourceStatus": "required",
-      "source": null,
-      "arabic": "not_received",
-      "french": "blocked",
-      "comparison": "blocked",
+      "sourceStatus": "received_candidate",
+      "source": "Library: Toukhi utilisation des lettres et guerisons .(1).pdf",
+      "arabic": "source_received_scan_only",
+      "french": "not_started",
+      "comparison": "cover_and_opening_pages_inspected",
       "validation": "not_validated",
       "integration": "catalog_only",
-      "blocker": "Le nom seul ne permet pas d'identifier une édition ; aucun fichier original retrouvé."
+      "blocker": "Confirmer le titre exact et identifier l'auteur à partir des pages liminaires.",
+      "pages": 36,
+      "sourceAssessment": "PDF scanné de 36 pages retrouvé. Page 1 inspectée : titre lisible السر المكتوف في طب الحروف (lecture provisoire) ; aucun auteur clairement confirmé sur la couverture. Pages intérieures non transcrites/traduites."
+    },
+    {
+      "id": "solution18572",
+      "title": "Livre Solution 18572 — titre à identifier",
+      "sourceStatus": "received_candidate",
+      "source": "Library: Livre solution 18572.pdf",
+      "pages": 150,
+      "arabic": "source_received_scan_only",
+      "french": "not_started",
+      "comparison": "cover_inspected_title_author_unresolved",
+      "validation": "not_validated",
+      "integration": "catalog_only",
+      "sourceAssessment": "PDF scanné de 150 pages. Page 1 inspectée en haute résolution ; titre calligraphié et mentions d'auteur/éditeur partiellement difficiles à lire. OCR arabe insuffisant ; ne pas figer le titre ni l'auteur avant examen/croisement des pages liminaires.",
+      "blocker": "Identifier précisément titre et auteur à partir de la couverture et des pages liminaires."
     }
   ]
 }
