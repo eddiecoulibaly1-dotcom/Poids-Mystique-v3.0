@@ -1,0 +1,32 @@
+# Audit documentaire — 6 décembre 2026
+
+## Jawshan al-Kabīr — pages PDF 15 à 22
+
+Les images des pages 15 à 22 du PDF source de 566 pages ont été ouvertes et comparées directement à la transcription arabe et au texte anglais/translittération imprimés.
+
+- p. 15 : سبحانك يا لا إله إلا أنت الغوث الغوث خلصنا من النار يا رب
+- p. 16 : يا خير الغافرين يا خير الفاتحين
+- p. 17 : يا خير الناصرين يا خير الحاكمين
+- p. 18 : يا خير الرازقين يا خير الوارثين
+- p. 19 : يا خير الحامدين يا خير الذاكرين
+- p. 20 : يا خير المنزلين يا خير المحسنين
+- p. 21 : répétition de la formule de clôture de la page 15
+- p. 22 : يا من له العزة والجمال يا من له القدرة والكمال
+
+La traduction de la page 16 a été corrigée : l'anglais imprimé donne « Best of deciders » ; la formulation française retenue est « Ô le meilleur de ceux qui décident et jugent ». Pour la page 20, la traduction de المنزلين reste volontairement prudente en raison de sa nuance lexicale.
+
+Les pages 19, 20, 21 et 22 ont été ajoutées aux fichiers arabes et français, au registre page par page et aux assertions de régression. Les pages 15–22 sont validées uniquement pour les extraits visibles. Les pages 6–14 nécessitent encore une revue visuelle ; le reste du PDF n'est pas traité.
+
+## Al-Burda, Al-Mudariyya et Al-Muhammadiyya
+
+Le DOCX « Al Bourda.docx » contient les séquences numérotées suivantes : Al-Burda 1–161, sept vers additionnels distincts, Al-Mudariyya 1–41 et Al-Muhammadiyya 1–16. Les sept vers additionnels sont aux paragraphes Word 179–185, après l'en-tête du paragraphe 178. Les caractères et signes de l'extraction arabe présentent des déplacements ; aucun scan de l'édition imprimée n'est joint pour une comparaison fiable. Aucune de ces séquences n'est déclarée validée ni traduite intégralement.
+
+## Sources manquantes
+
+Les recherches dans la Library/conversation n'ont pas retrouvé d'original authentifiable de Kitāb al-Ajnās ni de Toukhi. Les entrées restent au catalogue avec le statut « source originale requise ».
+
+## Livraison
+
+Branche : `content/four-books-integration-cycle11`
+Aucune fusion vers main, aucun changement Production, aucune Release APK signée.
+Les tests ont été étendus mais aucune exécution GitHub Actions n'a été retournée pour les commits de ce cycle ; leur réussite n'est donc pas revendiquée.
