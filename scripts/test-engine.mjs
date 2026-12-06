@@ -159,3 +159,12 @@ assert.match(arabicTranscriptions, /46: 'يَا ذَا الْمَجْدِ وَا
 assert.match(frenchTranslations, /45: 'Ô Détenteur de la louange et des éloges/);
 assert.match(frenchTranslations, /46: 'Ô Détenteur de la majesté et de l’éclat/);
 console.log('OK — Jawshan pages 45–46 Arabic/French excerpts');
+
+// Source register: pages 43–46 are excerpt-validated only, never whole-page claims.
+for (const page of [43,44,45,46]) {
+ const entry = register.books.find(b=>b.id==='jawshan').pages.find(p=>p.pdfPage===page);
+ assert.equal(entry.comparison, 'visual_compared');
+ assert.equal(entry.validation, 'validated_excerpt_only');
+ assert.equal(entry.integration, 'reader_arabic_and_french');
+}
+console.log('OK — Jawshan pages 43–46 register evidence and excerpt-only validation');
