@@ -67,6 +67,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     49: 'Ô Détenteur de la générosité et de la libéralité, ô Détenteur des bienfaits et des faveurs.',
     // PDF p.50: refrain translated from the Arabic scan.
     50: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
+    // PDF p.51: French translation made directly from the Arabic scan.
+    51: 'Ô Allah, je T’implore par Ton Nom : ô Celui qui empêche, ô Celui qui repousse.',
+    // PDF p.52: continuation of section 9, translated directly from Arabic.
+    52: 'Ô Celui qui élève, ô Celui qui façonne, ô Celui qui procure le bien, ô Celui qui entend.',
   },
   toukhi: {},
   barhout: {},
