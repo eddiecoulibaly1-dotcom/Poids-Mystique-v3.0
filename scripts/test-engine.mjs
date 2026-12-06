@@ -175,3 +175,10 @@ for (const [page, [arabic, french]] of Object.entries(expectedJawshan)) {
  assert.ok(frenchCorpus.includes(french), `Missing French translation for Jawshan page ${page}`);
 }
 console.log('OK — Jawshan pages 43–46: source-image comparison, Arabic, French and register aligned');
+
+const pageRegisterAudit = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8'));
+const burdaPartAudit = pageRegisterAudit.books.find(b=>b.id==='burda').parts.find(p=>p.id==='al-burda');
+assert.equal(burdaPartAudit.frenchStatus, 'verses_1_to_5_working_translation');
+assert.equal(burdaPartAudit.integration, 'reader_partial');
+assert.equal(burdaPartAudit.verseEntries.length, 5);
+console.log('OK — Al-Burda verses 1–5 source and integration statuses are traceable');
