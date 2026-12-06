@@ -51,3 +51,11 @@ La lecture Files affichait une plage de 150 pages, mais la matérialisation du f
 La page imprimée 5 a été rendue à 300 dpi. Son texte arabe a été transcrit sans ajouter de vocalisation absente du scan ; un mot après `في محبة الأصفيا` est marqué `⟦عاردا؟⟧` comme lecture incertaine. La dernière proposition est interrompue en bas de page après `ذكر`. Une traduction française de travail a été ajoutée dans le lecteur, en conservant explicitement ces deux limites. Statut : candidat transcrit/traduit, seconde relecture requise ; aucune validation définitive.
 
 La CI du commit `fb2802dd` a confirmé TypeScript, mais échoué dans `scripts/test-engine.mjs` sur une assertion obsolète qui exigeait que toutes les parties d'Al-Burda aient une traduction française `not_started`, alors que les vers 1–5 ont une traduction de travail enregistrée. L'assertion a été corrigée pour distinguer Al-Burda de la Mudariyya et de la Muhammadiyya ; des assertions Ajnās page 5 ont été ajoutées. Le commit de correction est `83fd014d58d1afda0553a3387ffc85e6db24b6bb`. La nouvelle CI reste à confirmer.
+
+
+## Lot Ajnās — pages imprimées 5–6
+
+- Page 5 : transcription arabe candidate non vocalisée et traduction française de travail intégrées au lecteur. Le mot `عاردا` après `في محبة الأصفيا` est explicitement marqué incertain ; la dernière phrase est interrompue après `ذكر`.
+- Page 6 : transcription arabe candidate non vocalisée et traduction française de travail intégrées. Les lectures `ميططرون` et `رقيائيل` sont signalées comme incertaines ; l'enchaînement `فبهت حتى قتله` est conservé sans correction et son ambiguïté est indiquée dans la traduction.
+- Les deux pages ont été rendues depuis le PDF matérialisé à 300 dpi. Statut des deux pages : transcription/traduction candidates, seconde relecture requise ; aucune validation définitive.
+- CI run 229 (commit de contenu antérieur) : installation des dépendances en cours au dernier contrôle ; typecheck/tests/build non encore confirmés.
