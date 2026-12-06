@@ -116,14 +116,14 @@
       "title": "Jawshan/Jawsan al-Kabīr",
       "sourceStatus": "received_candidate",
       "source": "Library: Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1).pdf",
-      "arabic": "pages_6_to_38_candidate_with_pages_15_to_38_visually_checked",
-      "french": "pages_6_to_38_provisional_with_pages_15_to_38_checked",
-      "comparison": "pages_15_to_38_visual_compared; pages_6_to_14_visual_review_required",
-      "validation": "pages_15_to_38_excerpt_only; remainder_not_validated",
-      "integration": "catalog_and_pages_6_to_38",
-      "blocker": "PDF de 566 pages : pages 15–38 ont des extraits visuellement comparés ; pages 6–14 restent à revoir ; pages 39–566 et le contexte complet des sections restent à traiter.",
+      "arabic": "pages_6_to_40_candidate_with_pages_15_to_40_visually_checked",
+      "french": "pages_6_to_40_provisional_with_pages_15_to_40_checked",
+      "comparison": "pages_15_to_40_visual_compared; pages_6_to_14_visual_review_required",
+      "validation": "pages_15_to_40_excerpt_only; remainder_not_validated",
+      "integration": "catalog_and_transcription_translation_data_pages_6_to_40",
+      "blocker": "PDF de 566 pages : extraits des pages 15–40 contrôlés visuellement ; pages 6–14 à revoir ; pages 41–566 non traitées. Les données arabes/françaises existent, mais les images Jawshan ne sont pas embarquées dans corpusPages.ts : l'accès au lecteur est textuel, sans fac-similé intégré.",
       "pages": 566,
-      "sourceAssessment": "Images originales des pages PDF 15–36 inspectées ; extraits transcrits et traduits, validation limitée aux lignes visibles. Pages 21, 27 et 31 répètent la formule de clôture. Pages 32–36 relèvent de la section 6. Aucun statut de complétude de section ou de livre. Images originales des pages 37–38 inspectées directement : page 37 (deux invocations), page 38 (formule de clôture). Validation limitée aux lignes visibles."
+      "sourceAssessment": "PDF original de 566 pages retrouvé dans Library ; pages 39–40 examinées directement. Arabe, anglais et translittération présents. Comparaison des pages 15–40 limitée aux extraits lisibles."
     },
     {
       "id": "toukhi",
