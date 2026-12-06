@@ -13,7 +13,7 @@ export type CorpusPart = {
 };
 
 export type CorpusBook = {
-  id: 'quran' | 'dalail' | 'burda' | 'ajnass' | 'jawshan' | 'toukhi' | 'barhout' | 'idrisiyya';
+  id: 'quran' | 'dalail' | 'burda' | 'ajnass' | 'jawshan' | 'toukhi' | 'barhout' | 'idrisiyya' | 'solution18572';
   title: string;
   subtitle: string;
   pages: number | null;
@@ -37,9 +37,10 @@ export const CORPUS: CorpusBook[] = [
       { id: 'al-muhammadiyya', title: 'Qasîda Al-Muhammadiyya', originalLanguage: 'ar', frenchLanguage: 'fr', expectedVerses: 16, sourceStatus: 'received_candidate', transcriptionStatus: 'candidate_unverified', translationStatus: 'not_started', comparisonStatus: 'not_compared', validationStatus: 'not_validated', integrationStatus: 'catalog_only' }
     ]
   },
-  { id: 'ajnass', title: 'Kitāb al-Ajnās', subtitle: 'كتاب الأجناس', pages: null, source: 'Source originale requise : aucun manuscrit, scan ou PDF/DOCX authentifié accessible dans le dépôt ou les fichiers retrouvés pendant ce cycle.', available: false, sourceStatus: 'required' },
+  { id: 'ajnass', title: 'Kitāb al-Ajnās', subtitle: 'كتاب الأجناس', pages: 150, source: 'PDF scanné reçu : کتاب_الاجناس__arbic(1).pdf. Couverture PDF page 2 inspectée : titre كتاب الأجناس ; nom lu provisoirement لاصف بن برخيا (à confirmer) ; sous-titre يشتمل على استخدامات وعزائم وخواتم وغيرها. Corps non transcrit/traduit.', file: 'کتاب_الاجناس__arbic(1).pdf', available: false, sourceStatus: 'received_candidate' },
   { id: 'jawshan', title: 'Jawshan al-Kabīr', subtitle: 'دعاء الجوشن الكبير', pages: 566, source: 'PDF reçu dans la Library : Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1)(1).pdf. 566 pages ; arabe, traduction anglaise et translittération. Les transcriptions arabes et traductions françaises du dépôt couvrent actuellement les pages PDF 6–42 ; pages 6–14 à revoir visuellement. Pages 43–46 : entrées françaises seules retirées, transcription arabe et intégration non confirmées. Page 47 repérée dans la Library, mais extraction arabe illisible ; pages 48–566 non traitées. Les images Jawshan ne sont pas embarquées dans corpusPages.ts.', file: 'Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1)(1).pdf', available: false, sourceStatus: 'received_candidate' },
-  { id: 'toukhi', title: 'Toukhi', subtitle: 'Titre à confirmer sur la source originale', pages: null, source: 'Source originale requise : le titre seul ne permet pas d’identifier avec certitude l’édition ou le texte.', available: false, sourceStatus: 'required' },
+  { id: 'toukhi', title: 'Toukhi — السر المكتوف في طب الحروف (titre provisoire)', subtitle: 'Utilisation des lettres et guérisons', pages: 36, source: 'PDF scanné reçu : Toukhi utilisation des lettres et guerisons .(1).pdf. Couverture/page 1 inspectée ; auteur non identifié avec certitude ; corps non transcrit/traduit.', file: 'Toukhi utilisation des lettres et guerisons .(1).pdf', available: false, sourceStatus: 'received_candidate' },
+  { id: 'solution18572', title: 'Livre Solution 18572 — titre à identifier', subtitle: 'PDF arabe scanné', pages: 150, source: 'PDF reçu : Livre solution 18572.pdf. Couverture inspectée en haute résolution ; titre calligraphié et auteur non encore identifiés avec certitude. Aucun texte transcrit/traduit.', file: 'Livre solution 18572.pdf', available: false, sourceStatus: 'received_candidate' },
   { id: 'barhout', title: 'Livre Barhout', subtitle: 'Celcelûtiye Kasidesi', pages: 34, source: 'Pages issues du PDF fourni par l’utilisateur.', file: 'Livre Barhout.pdf', available: true, sourceStatus: 'received_candidate' },
   { id: 'idrisiyya', title: 'Les Noms Idrīsiyya', subtitle: 'الروضة السندسية في الأسماء الإدريسية السهرورية', pages: 66, source: 'Pages issues du PDF fourni par l’utilisateur.', file: 'Les Noms Idrīsiyya.pdf', available: true, sourceStatus: 'received_candidate' }
 ];
