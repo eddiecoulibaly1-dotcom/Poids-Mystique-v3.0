@@ -579,40 +579,44 @@
           "kind": "prayer_section_7",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "visual_compared_to_original_image_and_printed_english",
-          "validation": "excerpt_only",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
-          "sourcePage": 43
+          "sourcePage": 43,
+          "evidence": "Image PDF originale 43 affichée et lue directement ; arabe confronté à l'image et au texte anglais imprimé. Validation limitée aux lignes de l'extrait, sans validation de la page entière."
         },
         {
           "pdfPage": 44,
           "kind": "prayer_section_7_closing",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "visual_compared_to_original_image_and_printed_english",
-          "validation": "excerpt_only",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
-          "sourcePage": 44
+          "sourcePage": 44,
+          "evidence": "Image PDF originale 44 affichée et lue directement ; arabe confronté à l'image et au texte anglais imprimé. Validation limitée aux lignes de l'extrait, sans validation de la page entière."
         },
         {
           "pdfPage": 45,
           "kind": "prayer_section_8",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "visual_compared_to_original_image_and_printed_english",
-          "validation": "excerpt_only",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
-          "sourcePage": 45
+          "sourcePage": 45,
+          "evidence": "Image PDF originale 45 affichée et lue directement ; arabe confronté à l'image et au texte anglais imprimé. Validation limitée aux lignes de l'extrait, sans validation de la page entière."
         },
         {
           "pdfPage": 46,
           "kind": "prayer_section_8",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "visual_compared_to_original_image_and_printed_english",
-          "validation": "excerpt_only",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
-          "sourcePage": 46
+          "sourcePage": 46,
+          "evidence": "Image PDF originale 46 affichée et lue directement ; arabe confronté à l'image et au texte anglais imprimé. Validation limitée aux lignes de l'extrait, sans validation de la page entière."
         }
       ],
       "note": "PDF original 566 pages. Pages 15–46 examinées par extraits ; pages 6–14 à revoir ; pages 47–566 non traitées. Pages 43–46 comparées aux images originales. Aucun fac-similé Jawshan embarqué dans corpusPages.ts.",
