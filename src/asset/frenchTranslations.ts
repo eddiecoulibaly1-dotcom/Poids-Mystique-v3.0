@@ -18,6 +18,8 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
   jawshan: {
     // PDF p.4: salawat d’ouverture, traduction depuis l’arabe visible sur le fac-similé.
     4: 'Ô Allah, répands Tes bénédictions sur Muhammad et sur la famille de Muhammad.',
+    // PDF p.5: basmala, traduite depuis l’arabe du fac-similé.
+    5: 'Au nom de Dieu, le Tout-Miséricordieux, le Très-Miséricordieux.',
     6: 'Ô Allah, je T’implore par Ton nom : Allah.',
     7: 'Ô Tout-Miséricordieux, ô Très-Miséricordieux, ô Très-Généreux, ô Celui qui fait subsister.',
     8: 'Ô Très-Grand, ô Éternel, ô Omniscient, ô Longanime, ô Sage.',
