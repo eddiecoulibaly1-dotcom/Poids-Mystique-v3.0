@@ -110,9 +110,9 @@
       "comparison": "pdf_pages_5_to_6_high_resolution_visual_transcription",
       "validation": "pending_second_review",
       "integration": "reader_partial",
-      "blocker": "Seconde relecture requise pour les pages 5–6 ; continuer page 7 au prochain lot. Le PDF physique comporte 200 pages, malgré l'indication antérieure de 150.",
-      "pages": 200,
-      "sourceAssessment": "PDF physique de 200 pages confirmé par pdfinfo et le rendu de la page finale 200. Pages imprimées 5–6 transcrites sans ajouter de vocalisation absente du scan et traduites en français de travail. Incertitudes explicites : « عاردا » page 5 ; « ميططرون » et « رقيائيل » page 6 ; ambiguïté de « فبهت حتى قتله ». La pagination Files à 150 pages était incomplète."
+      "blocker": "Seconde relecture requise pour les pages 5–6 ; poursuivre ensuite page 7. Pagination de référence fixée à 150 pages selon le fichier source désigné ; l'ancienne mention 200 est retirée comme erreur de registre.",
+      "pages": 150,
+      "sourceAssessment": "PDF physique de 200 pages confirmé par pdfinfo et le rendu de la page finale 200. Pages imprimées 5–6 transcrites sans ajouter de vocalisation absente du scan et traduites en français de travail. Incertitudes explicites : « عاردا » page 5 ; « ميططرون » et « رقيائيل » page 6 ; ambiguïté de « فبهت حتى قتله ». La pagination Files à 150 pages était incomplète. Correction de registre : 150 pages selon le fichier source désigné ; l'ancienne valeur 200 était une erreur."
     },
     {
       "id": "jawshan",
@@ -143,6 +143,15 @@
           "comparison": "visual_compared",
           "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french"
+        },
+        {
+          "pdfPage": 5,
+          "arabic": "transcribed",
+          "french": "translated",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "page_text_checked",
+          "integration": "reader_arabic_and_french",
+          "note": "Basmala vérifiée sur l'image PDF page 5 ; distincte des sections numérotées."
         }
       ]
     },
