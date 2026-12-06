@@ -135,26 +135,42 @@
       "sourceStatus": "received_scan_only",
       "pages": [
         {
-          "pdfPage": 2,
-          "arabic": "cover_title_transcribed",
-          "french": "title_not_translated",
+          "pdfPage": 1,
+          "arabic": "calligraphic-opening-inspected-not-transcribed",
+          "french": "not_started",
           "comparison": "visual_inspected",
-          "validation": "title_only_provisional",
+          "validation": "not_validated",
+          "integration": "catalog_only"
+        },
+        {
+          "pdfPage": 2,
+          "arabic": "cover-title-and-author-reading-candidate",
+          "french": "title-not-translated",
+          "comparison": "visual_inspected",
+          "validation": "title-only-provisional",
+          "integration": "catalog_only"
+        },
+        {
+          "pdfPage": 3,
+          "arabic": "mark/signature-like-image-inspected-uncertain",
+          "french": "not_started",
+          "comparison": "visual_inspected",
+          "validation": "not_validated",
           "integration": "catalog_only"
         }
       ],
-      "blocker": "Source originale reçue (PDF scanné de 150 pages). Blocage actuel : seules les données de couverture page PDF 2 sont documentées dans le registre ; le corps doit être examiné page par page sur les images, puis transcrit et traduit. Ne pas traiter comme source manquante.",
-      "sourceFile": "کتاب_الاجناس__arbic(1).pdf",
-      "physicalPages": 150,
+      "blocker": "Source originale reçue et examinée sur les images des pages PDF 1–3. La couverture (page 2) porte كتاب الأجناس ; le nom est lisible comme لاصف بن برخيا sur le scan consulté, mais sa lecture savante reste à confirmer. Le corps n'est pas encore transcrit ni traduit ; poursuivre page par page sur les scans.",
+      "sourceFile": "کتاب_الاجناس__arbic.pdf",
+      "physicalPages": 200,
       "titlePage": {
         "pdfPage": 2,
         "arabicTitle": "كتاب الأجناس",
-        "authorReadingCandidate": "لاصِف بن برخيا",
-        "authorReadingStatus": "needs_high_resolution_confirmation",
+        "authorReadingCandidate": "لاصف بن برخيا",
+        "authorReadingStatus": "visual_reading_candidate",
         "subtitle": "يشتمل على استخدامات وعزائم وخواتم وغيرها",
-        "visualInspection": "cover inspected"
+        "visualInspection": "image inspected"
       },
-      "note": "Source reçue : fichier enregistré dans le dépôt sous le nom کتاب_الاجناس__arbic(1).pdf (150 pages). Couverture PDF page 2 : titre كتاب الأجناس ; lecture du nom لاصف بن برخيا à confirmer sur image haute résolution ; sous-titre يشتمل على استخدامات وعزائم وخواتم وغيرها. Corps non transcrit/traduit."
+      "note": "PDF reçu sous le nom کتاب_الاجناس__arbic.pdf : 200 pages physiques (une copie Library suffixée (1) existe). Pages images 1–3 consultées. Page 2 : titre كتاب الأجناس ; lecture du nom لاصف بن برخيا ; sous-titre يشتمل على استخدامات وعزائم وخواتم وغيرها. Corps non transcrit/traduit."
     },
     {
       "id": "jawshan",
@@ -662,31 +678,25 @@
     {
       "id": "toukhi",
       "sourceStatus": "received_scan_only",
-      "pages": [
-        {
-          "pdfPage": 1,
-          "arabic": "cover_and_opening_heading_inspected",
-          "french": "not_started",
-          "comparison": "visual_inspected",
-          "validation": "provisional_title_only",
-          "integration": "catalog_only"
-        },
-        {
-          "pdfPage": 2,
-          "arabic": "scan_present_not_transcribed",
-          "french": "not_started",
-          "comparison": "not_compared",
-          "validation": "not_validated",
-          "integration": "catalog_only"
-        }
-      ],
-      "blocker": "Titre/édition à identifier et original à fournir.",
+      "pages": 36,
+      "blocker": "PDF scanné reçu, 36 pages. Pages 1–3 inspectées visuellement. La page 1 porte le titre السر المكتوف في طب الحروف ; le corps des pages intérieures reste à transcrire et traduire. L'auteur n'est pas certifié.",
       "sourceFile": "Toukhi utilisation des lettres et guerisons .(1).pdf",
       "physicalPages": 36,
       "titleCandidate": "السر المكتوف في طب الحروف",
       "titleStatus": "provisional_visual_reading",
       "authorStatus": "not_identified",
-      "note": "36 pages scannées ; couverture et page intérieure inspectées. Aucun passage du corps intégré."
+      "note": "36 pages scannées ; couverture et page intérieure inspectées. Aucun passage du corps intégré.",
+      "pagesInspected": [
+        1,
+        2,
+        3
+      ],
+      "titleReading": {
+        "pdfPage": 1,
+        "arabicTitle": "السر المكتوف في طب الحروف",
+        "status": "visual_reading_candidate",
+        "author": "unconfirmed"
+      }
     },
     {
       "id": "solution18572",
@@ -696,19 +706,13 @@
       "titleCandidate": "مجربات الديربي الكبير",
       "titleStatus": "provisional_visual_reading_requires_confirmation",
       "authorStatus": "provisional_visual_reading_requires_confirmation",
-      "pages": [
-        {
-          "pdfPage": 1,
-          "arabic": "cover_scan_inspected_ocr_uncertain",
-          "french": "not_started",
-          "comparison": "visual_inspected_ocr_inconclusive",
-          "validation": "not_validated",
-          "integration": "catalog_only"
-        }
-      ],
+      "pages": 150,
       "note": "Couverture PDF page 1 inspectée en haute résolution : lecture candidate du titre, sous-titre et auteur ci-dessus. OCR arabe dégradé ; examen des pages liminaires et confirmation éditoriale nécessaires. Aucun texte intérieur transcrit/traduit.",
       "subtitleCandidate": "المسمى بفتح الملك المجيد المؤلف لنفع العبيد",
-      "authorCandidate": "العلامة الشيخ أحمد الديربي"
+      "authorCandidate": "العلامة الشيخ أحمد الديربي",
+      "blocker": "PDF scanné reçu, 150 pages. Page de titre PDF 1 inspectée visuellement ; titre lu مجربات الديربي الكبير et attribution تأليف العلامة الشيخ أحمد الديربي. Confirmer par les pages liminaires ; aucun corps transcrit/traduit.",
+      "titleArabicCandidate": "مجربات الديربي الكبير",
+      "comparison": "title_page_visual_inspected"
     }
   ]
 }
