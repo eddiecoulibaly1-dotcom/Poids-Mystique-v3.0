@@ -30,6 +30,14 @@ assert.equal(register.books.length, 4);
 const burda = register.books.find(book => book.id === 'burda');
 assert.deepEqual(burda.parts.map(part => part.expectedVerses), [161, 41, 16]);
 assert.equal(burda.parts.find(part => part.id === 'al-burda').french, 'vers_1_to_5_working_translation');
+const arabicCorpusForBurda = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
+for (const [verse, arabic] of Object.entries({
+  1: 'أمن تذكر جيران بذي سلم مزجت دمعا جرى من مقلة بدم',
+  2: 'أم هبت الريح من تلقاء كاظمة وأومض البرق في الظلماء من إضم',
+  3: 'فما لعينيك إن قلت اكففا همتا وما لقلبك إن قلت استفق يهم',
+  4: 'أيحسب الصب أن الحب منكتم ما بين منسجم منه ومضطرم',
+  5: 'لولا الهوى لم ترق دمعا على طلل ولا أرقت لذكر البان والعلم'
+})) assert.ok(arabicCorpusForBurda.includes(arabic), `Missing Al-Burda Arabic candidate verse ${verse}`);
 assert.ok(burda.parts.filter(part => part.id !== 'al-burda').every(part => part.french === 'not_started'));
 assert.ok(burda.parts.every(part => part.validation === 'not_validated'));
 assert.equal(burda.additionalVerses.count, 7);
