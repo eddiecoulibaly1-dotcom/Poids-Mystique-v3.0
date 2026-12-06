@@ -132,9 +132,29 @@
     },
     {
       "id": "ajnass",
-      "sourceStatus": "required",
-      "pages": [],
-      "blocker": "Aucun original identifiable dans les sources disponibles."
+      "sourceStatus": "received_scan_only",
+      "pages": [
+        {
+          "pdfPage": 2,
+          "arabic": "cover_title_transcribed",
+          "french": "title_not_translated",
+          "comparison": "visual_inspected",
+          "validation": "title_only_provisional",
+          "integration": "catalog_only"
+        }
+      ],
+      "blocker": "Aucun original identifiable dans les sources disponibles.",
+      "sourceFile": "کتاب_الاجناس__arbic(1).pdf",
+      "physicalPages": 150,
+      "titlePage": {
+        "pdfPage": 2,
+        "arabicTitle": "كتاب الأجناس",
+        "authorReadingCandidate": "لاصِف بن برخيا",
+        "authorReadingStatus": "needs_high_resolution_confirmation",
+        "subtitle": "يشتمل على استخدامات وعزائم وخواتم وغيرها",
+        "visualInspection": "cover inspected"
+      },
+      "note": "150 pages reçues ; seule la couverture page 2 inspectée. Aucun contenu intérieur transcrit ou traduit."
     },
     {
       "id": "jawshan",
@@ -641,9 +661,52 @@
     },
     {
       "id": "toukhi",
-      "sourceStatus": "required",
-      "pages": [],
-      "blocker": "Titre/édition à identifier et original à fournir."
+      "sourceStatus": "received_scan_only",
+      "pages": [
+        {
+          "pdfPage": 1,
+          "arabic": "cover_and_opening_heading_inspected",
+          "french": "not_started",
+          "comparison": "visual_inspected",
+          "validation": "provisional_title_only",
+          "integration": "catalog_only"
+        },
+        {
+          "pdfPage": 2,
+          "arabic": "scan_present_not_transcribed",
+          "french": "not_started",
+          "comparison": "not_compared",
+          "validation": "not_validated",
+          "integration": "catalog_only"
+        }
+      ],
+      "blocker": "Titre/édition à identifier et original à fournir.",
+      "sourceFile": "Toukhi utilisation des lettres et guerisons .(1).pdf",
+      "physicalPages": 36,
+      "titleCandidate": "السر المكتوف في طب الحروف",
+      "titleStatus": "provisional_visual_reading",
+      "authorStatus": "not_identified",
+      "note": "36 pages scannées ; couverture et page intérieure inspectées. Aucun passage du corps intégré."
+    },
+    {
+      "id": "solution18572",
+      "sourceFile": "Livre solution 18572.pdf",
+      "physicalPages": 150,
+      "sourceStatus": "received_scan_only",
+      "titleCandidate": "مجربات ... الكبير (lecture non établie)",
+      "titleStatus": "unresolved_calligraphic_cover",
+      "authorStatus": "unresolved",
+      "pages": [
+        {
+          "pdfPage": 1,
+          "arabic": "cover_scan_inspected_ocr_uncertain",
+          "french": "not_started",
+          "comparison": "visual_inspected_ocr_inconclusive",
+          "validation": "not_validated",
+          "integration": "catalog_only"
+        }
+      ],
+      "note": "150 pages scannées. Le titre calligraphié et les mentions d'auteur restent à identifier ; aucune normalisation ni attribution n'est faite."
     }
   ]
 }
