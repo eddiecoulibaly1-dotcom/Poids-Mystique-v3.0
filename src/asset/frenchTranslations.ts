@@ -83,6 +83,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     57: 'Ô Celui qui dissipe toute détresse, ô Celui qui soulage tout affligé.',
     // PDF p.58: traduction établie depuis l'arabe du fac-similé.
     58: 'Ô Miséricordieux envers tout être qui reçoit Ta miséricorde, ô Secoureur de tout être abandonné.',
+    59: 'Ô Celui qui couvre les défauts de tout être imparfait, ô Refuge de tout être banni.',
+    60: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
+    61: 'Ô Mon soutien dans l’adversité, ô Mon espoir dans le malheur.',
+    62: 'Ô Celui qui me tient compagnie dans ma solitude, ô Compagnon de mon voyage loin de chez moi.',
   },
   toukhi: {},
   barhout: {},
