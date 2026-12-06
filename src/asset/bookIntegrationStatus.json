@@ -105,14 +105,14 @@
       "title": "Kitāb al-Ajnās",
       "sourceStatus": "received_candidate",
       "source": "Library: کتاب_الاجناس__arbic.pdf",
-      "arabic": "pdf_page_5_intro_transcribed_candidate_unvocalized",
-      "french": "pdf_page_5_working_translation_uncertain_word",
-      "comparison": "pdf_page_5_high_resolution_visual_transcription",
+      "arabic": "pdf_pages_5_to_6_transcribed_candidates_unvocalized",
+      "french": "pdf_pages_5_to_6_working_translations_with_uncertainties",
+      "comparison": "pdf_pages_5_to_6_high_resolution_visual_transcription",
       "validation": "pending_second_review",
       "integration": "reader_partial",
-      "blocker": "Relecture indépendante de la transcription et du mot incertain « عاردا » ; continuer la phrase sur la page 6 sans la compléter à partir de mémoire.",
+      "blocker": "Seconde relecture requise pour les pages 5–6 ; continuer page 7 au prochain lot. Le PDF physique comporte 200 pages, malgré l'indication antérieure de 150.",
       "pages": 200,
-      "sourceAssessment": "PDF physique de 200 pages confirmé par pdfinfo et par le rendu de la page finale 200. Le lecteur Files avait affiché une plage de 150 pages, ce qui s'est révélé incomplet. Page imprimée 5 transcrite en arabe non vocalisé et traduite en français de travail. Un mot après « في محبة الأصفيا » reste incertain (lu « عاردا ») ; la dernière phrase est interrompue à la fin de la page."
+      "sourceAssessment": "PDF physique de 200 pages confirmé par pdfinfo et le rendu de la page finale 200. Pages imprimées 5–6 transcrites sans ajouter de vocalisation absente du scan et traduites en français de travail. Incertitudes explicites : « عاردا » page 5 ; « ميططرون » et « رقيائيل » page 6 ; ambiguïté de « فبهت حتى قتله ». La pagination Files à 150 pages était incomplète."
     },
     {
       "id": "jawshan",
