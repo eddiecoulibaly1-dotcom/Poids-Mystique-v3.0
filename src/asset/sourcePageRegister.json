@@ -157,6 +157,15 @@
           "comparison": "visual_inspected",
           "validation": "not_validated",
           "integration": "catalog_only"
+        },
+        {
+          "pdfPage": 4,
+          "arabic": "source_image_inspected_not_transcribed",
+          "french": "not_started",
+          "comparison": "visual_inspected",
+          "validation": "not_validated",
+          "integration": "catalog_only",
+          "evidence": "Page 4/200 : introduction arabe lisible sur le scan ; transcription ligne par ligne non encore effectuée."
         }
       ],
       "blocker": "Source originale reçue et examinée sur les images des pages PDF 1–3. La couverture (page 2) porte كتاب الأجناس ; le nom est lisible comme لاصف بن برخيا sur le scan consulté, mais sa lecture savante reste à confirmer. Le corps n'est pas encore transcrit ni traduit ; poursuivre page par page sur les scans.",
@@ -170,7 +179,7 @@
         "subtitle": "يشتمل على استخدامات وعزائم وخواتم وغيرها",
         "visualInspection": "image inspected"
       },
-      "note": "PDF reçu sous le nom کتاب_الاجناس__arbic.pdf : 200 pages physiques (une copie Library suffixée (1) existe). Pages images 1–3 consultées. Page 2 : titre كتاب الأجناس ; lecture du nom لاصف بن برخيا ; sous-titre يشتمل على استخدامات وعزائم وخواتم وغيرها. Corps non transcrit/traduit."
+      "note": "PDF reçu : 200 pages physiques confirmées par l'image PDF page 2/200. Page 2 : titre كتاب الأجناس ; nom lu لاصف بن برخيا (lecture savante à confirmer) ; sous-titre يشتمل على استخدامات وعزائم وخواتم وغيرها. Page 4 inspectée : introduction arabe lisible, non transcrite. Le nombre de 150 pages annoncé antérieurement est contredit par le fichier actuellement consulté (200 pages)."
     },
     {
       "id": "jawshan",
@@ -679,24 +688,26 @@
       "id": "toukhi",
       "sourceStatus": "received_scan_only",
       "pages": 36,
-      "blocker": "PDF scanné reçu, 36 pages. Pages 1–3 inspectées visuellement. La page 1 porte le titre السر المكتوف في طب الحروف ; le corps des pages intérieures reste à transcrire et traduire. L'auteur n'est pas certifié.",
+      "blocker": "Titre arabe corrigé après lecture directe du scan ; auteur à identifier et transcription/traduction du corps à commencer.",
       "sourceFile": "Toukhi utilisation des lettres et guerisons .(1).pdf",
       "physicalPages": 36,
-      "titleCandidate": "السر المكتوف في طب الحروف",
-      "titleStatus": "provisional_visual_reading",
+      "titleCandidate": "السر المكشوف في طب الحروف",
+      "titleStatus": "visually_readable_provisional",
       "authorStatus": "not_identified",
       "note": "36 pages scannées ; couverture et page intérieure inspectées. Aucun passage du corps intégré.",
       "pagesInspected": [
         1,
         2,
-        3
+        3,
+        4
       ],
       "titleReading": {
         "pdfPage": 1,
-        "arabicTitle": "السر المكتوف في طب الحروف",
+        "arabicTitle": "السر المكشوف في طب الحروف",
         "status": "visual_reading_candidate",
         "author": "unconfirmed"
-      }
+      },
+      "sourceAssessment": "PDF scanné de 36 pages. Inspection directe des images PDF 1–4 : la page 1 porte le titre السر المكشوف في طب الحروف (et non السر المكتوف). La page 2 contient les rubriques كشف الرجال / حرف الألف ; les pages 3–4 poursuivent les rubriques de lettres. Auteur non identifié ; aucun corps transcrit/traduit."
     },
     {
       "id": "solution18572",
