@@ -30,3 +30,15 @@ Aucune page intérieure de Kitāb al-Ajnās, Toukhi ou Solution 18572 n'est déc
 - Kitāb al-Ajnās : image page 4/200 inspectée ; introduction arabe visible mais non transcrite. Le fichier consulté comporte 200 pages physiques, ce qui contredit les 150 annoncées dans la demande ; conserver cette divergence au registre.
 - CI run 47647240368 : `npm run typecheck` réussi ; `npm run test:engine` échoue sur `register.books.length`, valeur réelle 5 contre attente obsolète 4. Le script contient aussi des attentes périmées (`ajnass`/`toukhi` en source `required`, Jawshan limité à 42 pages) ; elles sont réalignées sur les registres actuels.
 - Jawshan : le catalogue et l'indicateur lecteur sont étendus à la plage de contrôle 15–46, sans déclarer les pages complètes (validation toujours limitée aux extraits visibles).
+
+
+## Cycle de contrôle documentaire — 6 décembre 2026, 13:55 UTC
+
+- **Jawshan** : les images originales PDF pages 6 à 10 ont été affichées directement depuis la Library. Les invocations visibles correspondent aux entrées arabes et françaises déjà présentes dans `arabicTranscriptions.ts` et `frenchTranslations.ts`. Le registre marque désormais ces pages `visual_compared`, avec validation limitée aux extraits visibles ; aucune page entière ni section complète n'est déclarée achevée.
+- **Kitāb al-Ajnās** : correction d'une erreur d'audit antérieure. Le lecteur de pages Files affiche explicitement les pages 4/150 et 5/150 ; le PDF consulté compte donc **150 pages**, conformément à l'indication de l'utilisateur, et non 200. La page 5 montre l'ouverture `بسم الله الرحمن الرحيم` et un paragraphe introductif arabe visible. Celui-ci n'a pas encore été transcrit ni traduit. Le registre, le catalogue et le statut d'intégration ont été corrigés de 200 à 150.
+- **Toukhi** : images PDF pages 2 à 4 réexaminées. La page 2 montre les rubriques `كشف الرجال` et `حرف الألف`; les pages suivantes montrent notamment les rubriques `حرف الباء`, `حرف الجيم`, `حرف الدال`, `حرف الفاء` et `حرف الواو`. Le petit corps manuscrit n'a pas été transcrit ; ne pas le reconstruire depuis les images basse résolution.
+- **Livre Solution 18572** : la page de titre PDF 1 et les pages 2–3 ont été affichées. La page 1 porte une composition de titre calligraphiée ; la lecture antérieure `مجربات الديربي الكبير` et l'attribution au Shaykh Ahmad al-Dayrabi demeurent candidates, à confirmer sur une image haute résolution et les pages liminaires. La page 3 contient une introduction arabe, non transcrite.
+- **Al-Burda** : le DOCX de 73 pages est toujours la source disponible ; le registre confirme 161 vers, 7 vers additionnels distincts, 41 vers de la Mudariyya et 16 vers de la Muhammadiyya. Seuls les vers 1–5 sont intégrés comme candidats avec traduction de travail.
+- **CI** : le commit `c75dcda81636f1098966225e35dafad94fa603ad` a une exécution Quality checks terminée en échec (run 204). Aucun statut de checks n'est disponible pour les commits de correction de ce cycle au moment de l'audit. Preview non confirmée.
+
+Aucune nouvelle page n'a été intégralement transcrite et traduite pendant ce contrôle. Production et APK Release restent inchangées.
