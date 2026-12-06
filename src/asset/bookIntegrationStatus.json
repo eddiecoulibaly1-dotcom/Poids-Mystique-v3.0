@@ -116,7 +116,7 @@
       "id": "jawshan",
       "title": "Jawshan/Jawsan al-Kabīr",
       "sourceStatus": "received_candidate",
-      "source": "Library: Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1).pdf",
+      "source": "Library: Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1)(1).pdf",
       "arabic": "pages_6_to_46_candidate_with_pages_15_to_46_visually_checked",
       "french": "pages_6_to_46_provisional_with_pages_15_to_46_checked",
       "comparison": "pages_15_to_46_visual_compared; pages_6_to_14_visual_review_required",
@@ -124,7 +124,7 @@
       "integration": "catalog_and_transcription_translation_data_pages_6_to_46",
       "blocker": "PDF de 566 pages : extraits des pages 15–46 contrôlés visuellement ; pages 6–14 à revoir ; pages 47–566 non traitées. Les images Jawshan ne sont pas embarquées dans corpusPages.ts.",
       "pages": 566,
-      "sourceAssessment": "PDF original de 566 pages retrouvé dans Library ; pages 43–46 examinées directement. Pages 43–44 : invocations de la septième section ; pages 45–46 : début de la huitième section. Comparaison limitée aux lignes visibles."
+      "sourceAssessment": "PDF original de 566 pages retrouvé dans la Library sous le nom exact Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1)(1).pdf. Pages 43–46 examinées directement : page 43 invocation de la septième section, page 44 formule de clôture, pages 45–46 début de la huitième section. Les extraits sont comparés aux images et à l'anglais imprimé ; validation limitée aux lignes visibles."
     },
     {
       "id": "toukhi",
