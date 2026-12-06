@@ -14,7 +14,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     11: 'Ô Celui qui élève les degrés, ô Protecteur des bonnes actions.',
     12: 'Ô Pardonneur des fautes, ô Celui qui accorde les demandes.',
     13: 'Ô Celui qui accueille le repentir, ô Celui qui entend les voix.',
-    14: 'Ô Connaisseur des choses cachées, ô Celui qui repousse les calamités.'
+    14: 'Ô Connaisseur des choses cachées, ô Celui qui repousse les calamités.',
+    15: 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
+    16: 'Ô Meilleur de ceux qui pardonnent, ô Meilleur de ceux qui accordent la victoire.'
   },
   toukhi: {},
   barhout: {},
