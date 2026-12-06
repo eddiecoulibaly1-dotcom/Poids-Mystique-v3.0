@@ -551,9 +551,31 @@
           "integration": "reader_arabic_and_french",
           "sourcePage": 40,
           "evidence": "Image PDF originale 40 affichée et lue directement. Texte visible : يا منتهى الرجايا يا مجزل العطايا. Anglais imprimé : O Aim of hopes, O Giver of abundant gifts. Validation limitée à cette invocation."
+        },
+        {
+          "pdfPage": 41,
+          "kind": "prayer_section_7",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 41,
+          "evidence": "Image PDF originale page 41 inspectée directement : يا واهب الهدايا يا رازق البرايا. Arabe confronté à l'image, à la translittération ya wahibal-hadaya ya raziqal-baraya et au sens anglais imprimé. Validation limitée à ces deux invocations."
+        },
+        {
+          "pdfPage": 42,
+          "kind": "prayer_section_7",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 42,
+          "evidence": "Image PDF originale page 42 inspectée directement : يا قاضي المنايا يا سامع الشكايا. Arabe confronté à l'image, à la translittération ya qadiyal-manaya ya samia'ash-shakaya et au sens anglais imprimé. Validation limitée à ces deux invocations."
         }
       ],
-      "note": "Pages 15–34 : extraits visibles contrôlés et intégrés ; pages 6–14 restent à revoir ; le corpus complet de 566 pages et l'ensemble des sections ne sont pas validés.",
+      "note": "Pages 15–34 : extraits visibles contrôlés et intégrés ; pages 6–14 restent à revoir ; le corpus complet de 566 pages et l'ensemble des sections ne sont pas validés. Pages PDF 41–42 ajoutées après inspection directe des images ; comparaison et validation limitées aux deux invocations visibles par page.",
       "sourceAssessment": "Images originales PDF 15–40 inspectées pour les extraits consignés ; validation limitée aux lignes visibles. Pages 21, 27, 31 et 38 répètent la formule de clôture. Pages 39–40 ouvrent la section 7. Aucun statut de complétude de section ou de livre.",
       "arabic": "pages_6_to_40_candidate_with_pages_15_to_40_visually_checked",
       "french": "pages_6_to_40_provisional_with_pages_15_to_40_checked",
