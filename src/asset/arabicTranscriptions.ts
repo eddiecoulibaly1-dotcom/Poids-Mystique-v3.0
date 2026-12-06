@@ -67,7 +67,11 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     // PDF p.49: transcribed from the scanned Arabic page.
     49: 'يَا ذَا الْجُودِ وَالسَّخَاءِ يَا ذَا الْآلَاءِ وَالنَّعْمَاءِ',
     // PDF p.50: refrain transcribed from the scanned Arabic page.
-    50: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ'
+    50: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
+    // PDF p.51: section 9 opening, checked against the rendered Arabic scan.
+    51: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا مَانِعُ يَا دَافِعُ',
+    // PDF p.52: continuation of section 9, checked against the rendered Arabic scan.
+    52: 'يَا رَافِعُ يَا صَانِعُ يَا نَافِعُ يَا سَامِعُ'
   }
 };
 
