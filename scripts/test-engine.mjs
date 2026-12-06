@@ -126,3 +126,19 @@ const burdaPart = status.books.find(b=>b.id==='burda').parts.find(p=>p.id==='al-
 assert.equal(burdaPart.arabic, 'vers_1_to_5_transcribed_candidate');
 assert.equal(burdaPart.french, 'vers_1_to_5_working_translation');
 console.log('OK — Al-Burda vers 1–5 présents en arabe/français, statut candidat explicite');
+
+for (const [page, ar, fr] of [
+ [41,'يَا وَاهِبَ الْهَدَايَا يَا رَازِقَ الْبَرَايَا','Donateur des présents'],
+ [42,'يَا قَاضِيَ الْمَنَايَا يَا سَامِعَ الشَّكَايَا','entend les plaintes']
+]) {
+ assert.ok(arabic.includes(ar), 'Jawshan Arabic page '+page+' missing');
+ assert.ok(french.includes(fr), 'Jawshan French page '+page+' missing');
+}
+const register = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8'));
+for (const page of [41,42]) {
+ const entry = register.books.find(b=>b.id==='jawshan').pages.find(p=>p.pdfPage===page);
+ assert.equal(entry.comparison, 'visual_compared');
+ assert.equal(entry.validation, 'validated_excerpt_only');
+ assert.equal(entry.integration, 'reader_arabic_and_french');
+}
+console.log('OK — Jawshan pages 41–42, extraits visuellement comparés et intégrés');
