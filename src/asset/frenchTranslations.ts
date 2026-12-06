@@ -16,7 +16,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     13: 'Ô Celui qui accueille le repentir, ô Celui qui entend les voix.',
     14: 'Ô Connaisseur des choses cachées, ô Celui qui repousse les calamités.',
     15: 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.',
-    16: 'Ô le meilleur des pardonneurs, ô le meilleur de ceux qui décident et jugent.',
+    16: 'Ô le meilleur de ceux qui pardonnent, ô le meilleur de ceux qui ouvrent les voies.',
     17: 'Ô le meilleur des secoureurs, ô le meilleur des gouvernants.',
     18: 'Ô le meilleur des dispensateurs de subsistance, ô le meilleur des héritiers.',
     19: 'Ô le meilleur de ceux qui Te louent, ô le meilleur de ceux qui T’évoquent.',
@@ -38,7 +38,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     35: 'Ô Celui dont la crainte fait se fendre les montagnes.',
     36: 'Ô Celui par l’ordre duquel les cieux se sont dressés, ô Celui par la permission duquel les terres se sont établies.',
     37: 'Ô Celui que le tonnerre glorifie par sa louange, ô Celui qui ne commet aucune injustice envers les habitants de Son royaume.',
-    38: 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.'
+    38: 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.',
+    39: 'Ô Celui qui pardonne les péchés, ô Celui qui dissipe les calamités.',
+    40: 'Ô terme ultime des espérances, ô Celui qui prodigue les dons.'
   },
   toukhi: {},
   barhout: {},
