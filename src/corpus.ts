@@ -5,11 +5,11 @@ export type CorpusPart = {
   frenchLanguage: 'fr';
   expectedVerses: number | null;
   sourceStatus: 'received_candidate' | 'required';
-  transcriptionStatus: 'candidate_unverified' | 'not_started';
-  translationStatus: 'not_started';
+  transcriptionStatus: 'candidate_unverified' | 'not_started' | 'partial_candidate_integrated';
+  translationStatus: 'not_started' | 'partial_working_translation';
   comparisonStatus: 'not_compared';
   validationStatus: 'not_validated';
-  integrationStatus: 'catalog_only' | 'reader_existing';
+  integrationStatus: 'catalog_only' | 'reader_existing' | 'reader_partial';
 };
 
 export type CorpusBook = {
@@ -32,7 +32,7 @@ export const CORPUS: CorpusBook[] = [
     source: 'Al Bourda.docx reçu : 161 vers d’Al-Burda, 7 vers additionnels distincts, 41 vers d’Al-Mudariyya et 16 vers d’Al-Muhammadiyya. Les vers 1–5 d’Al-Burda sont intégrés au lecteur comme transcription candidate et traduction française de travail ; numérotation par vers, sans pagination imprimée établie.',
     file: 'Al Bourda.docx', available: false, sourceStatus: 'received_candidate',
     parts: [
-      { id: 'al-burda', title: 'Qasîda Al-Burda', originalLanguage: 'ar', frenchLanguage: 'fr', expectedVerses: 161, sourceStatus: 'received_candidate', transcriptionStatus: 'candidate_unverified', translationStatus: 'not_started', comparisonStatus: 'not_compared', validationStatus: 'not_validated', integrationStatus: 'catalog_only' },
+      { id: 'al-burda', title: 'Qasîda Al-Burda', originalLanguage: 'ar', frenchLanguage: 'fr', expectedVerses: 161, sourceStatus: 'received_candidate', transcriptionStatus: 'partial_candidate_integrated', translationStatus: 'partial_working_translation', comparisonStatus: 'not_compared', validationStatus: 'not_validated', integrationStatus: 'reader_partial' },
       { id: 'al-mudariyya', title: 'Qasîda Al-Mudariyya', originalLanguage: 'ar', frenchLanguage: 'fr', expectedVerses: 41, sourceStatus: 'received_candidate', transcriptionStatus: 'candidate_unverified', translationStatus: 'not_started', comparisonStatus: 'not_compared', validationStatus: 'not_validated', integrationStatus: 'catalog_only' },
       { id: 'al-muhammadiyya', title: 'Qasîda Al-Muhammadiyya', originalLanguage: 'ar', frenchLanguage: 'fr', expectedVerses: 16, sourceStatus: 'received_candidate', transcriptionStatus: 'candidate_unverified', translationStatus: 'not_started', comparisonStatus: 'not_compared', validationStatus: 'not_validated', integrationStatus: 'catalog_only' }
     ]
