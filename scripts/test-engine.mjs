@@ -142,3 +142,12 @@ for (const page of [41,42]) {
  assert.equal(entry.integration, 'reader_arabic_and_french');
 }
 console.log('OK — Jawshan pages 41–42, extraits visuellement comparés et intégrés');
+
+// Jawshan al-Kabir PDF pages 43–44: Arabic/French excerpt presence and exact source sequence.
+const arabicTranscriptions = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
+const frenchTranslations = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
+assert.match(arabicTranscriptions, /43: 'يَا بَاعِثَ الْبَرَايَا يَا مُطْلِقَ الْأُسَارَى'/);
+assert.match(arabicTranscriptions, /44: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ'/);
+assert.match(frenchTranslations, /43: 'Ô Celui qui ressuscite les créatures, ô Celui qui libère les captifs\.'/);
+assert.match(frenchTranslations, /44: 'Gloire à Toi ! Il n’est de divinité que Toi\./);
+console.log('OK — Jawshan pages 43–44 Arabic/French excerpts');
