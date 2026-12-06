@@ -55,7 +55,14 @@ for (const id of ['ajnass', 'toukhi', 'solution18572']) {
 }
 const catalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
 for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi', 'Majarrabāt al-Dayrabī al-Kabīr']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
-assert.ok(catalogue.includes('pages PDF 6–50'), 'Jawshan catalogue progress must match checked pages');
+assert.ok(catalogue.includes('pages PDF 6–52'), 'Jawshan catalogue progress must match checked pages');
+const arabicJawshan = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
+const frenchJawshan = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
+for (const [page, ar, fr] of [
+ [51, 'اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا مَانِعُ يَا دَافِعُ', 'Ô Allah, je T’implore par Ton Nom : ô Celui qui empêche, ô Celui qui repousse.'],
+ [52, 'يَا رَافِعُ يَا صَانِعُ يَا نَافِعُ يَا سَامِعُ', 'Ô Celui qui élève, ô Celui qui façonne, ô Celui qui procure le bien, ô Celui qui entend.']
+]) { assert.ok(arabicJawshan.includes(ar), `Missing Jawshan Arabic PDF page ${page}`); assert.ok(frenchJawshan.includes(fr), `Missing Jawshan French PDF page ${page}`); }
+assert.ok(appSource.includes('page >= 15 && page <= 50'), 'Reader comparison marker range must be reviewed separately');
 const appSource = await readFile(new URL('../App.tsx', import.meta.url), 'utf8');
 assert.ok(appSource.includes('page >= 15 && page <= 50'), 'Reader must show page-specific visual review status');
 
