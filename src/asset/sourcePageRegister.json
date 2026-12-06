@@ -27,7 +27,28 @@
           "note": "16 paragraphes de vers numérotés retrouvés dans le DOCX ; pas de scans originaux."
         }
       ],
-      "note": "Sept vers additionnels sont annoncés dans l'introduction mais non isolés dans le registre."
+      "note": "Audit DOCX affiné : 248 paragraphes. Al-Burda vers 1–161 aux paragraphes Word 17–177 ; sept vers additionnels explicitement présents aux paragraphes 179–185 (en-tête au paragraphe 178) ; Al-Mudariyya vers 1–41 aux paragraphes 187–227 ; Al-Muhammadiyya vers 1–16 aux paragraphes 229–244. Les vers additionnels sont une séquence distincte, pas un supplément implicite au décompte canonique. Aucun scan de l'édition imprimée n'est joint : aucune comparaison visuelle de ces poèmes n'est attestée.",
+      "addenda": [
+        {
+          "id": "al-burda-additional-verses",
+          "sourceParagraphs": [
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185
+          ],
+          "count": 7,
+          "arabic": "candidate_unverified",
+          "french": "not_started",
+          "comparison": "not_compared",
+          "validation": "not_validated",
+          "integration": "not_integrated",
+          "note": "Sept paragraphes arabes distincts retrouvés après le vers 161 dans Al Bourda.docx ; l'en-tête est au paragraphe Word 178. Ne pas les fusionner au décompte principal de 161 vers ni leur attribuer une page imprimée sans correspondance source."
+        }
+      ]
     },
     {
       "id": "ajnass",
