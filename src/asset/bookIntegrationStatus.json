@@ -104,15 +104,15 @@
       "id": "ajnass",
       "title": "Kitāb al-Ajnās",
       "sourceStatus": "received_candidate",
-      "source": "Library: کتاب_الاجناس__arbic.pdf",
+      "source": "Library: کتاب_الاجناس__arbic(1).pdf — copie de référence 150 pages",
       "arabic": "pdf_pages_5_to_6_transcribed_candidates_unvocalized",
       "french": "pdf_pages_5_to_6_working_translations_with_uncertainties",
       "comparison": "pdf_pages_5_to_6_high_resolution_visual_transcription",
       "validation": "pending_second_review",
       "integration": "reader_partial",
-      "blocker": "Seconde relecture requise pour les pages 5–6 ; poursuivre ensuite page 7. Pagination de référence fixée à 150 pages selon le fichier source désigné ; l'ancienne mention 200 est retirée comme erreur de registre.",
+      "blocker": "Deux fichiers homonymes proches avec paginations différentes (150 et 200 pages) ; la copie (1) est la référence de 150 pages. Comparer pages 5–6 puis poursuivre à partir de la pagination de cette copie.",
       "pages": 150,
-      "sourceAssessment": "PDF physique de 200 pages confirmé par pdfinfo et le rendu de la page finale 200. Pages imprimées 5–6 transcrites sans ajouter de vocalisation absente du scan et traduites en français de travail. Incertitudes explicites : « عاردا » page 5 ; « ميططرون » et « رقيائيل » page 6 ; ambiguïté de « فبهت حتى قتله ». La pagination Files à 150 pages était incomplète. Correction de registre : 150 pages selon le fichier source désigné ; l'ancienne valeur 200 était une erreur."
+      "sourceAssessment": "Deux copies distinctes sont présentes dans la Library : کتاب_الاجناس__arbic(1).pdf, 150 pages physiques (pages 149–150 lues et image de la page 150 affichée), retenue comme copie de référence conformément à la source demandée ; کتاب_الاجناس__arbic.pdf, 200 pages physiques, conservée comme copie alternative non fusionnée. Ne pas mélanger leurs numérotations. Pages 5–6 de la copie de référence restent candidates et exigent une seconde relecture."
     },
     {
       "id": "jawshan",
