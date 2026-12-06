@@ -63,9 +63,9 @@ for (const [page, ar, fr] of expected) {
  assert.ok(arabic.includes(ar), 'Arabic transcription missing on PDF page '+page);
  assert.ok(french.includes(fr), 'French translation missing on PDF page '+page);
 }
-console.log('OK — Jawshan pages 6–14 : arabe et français');
+console.log('OK — Jawshan pages 6–16 : arabe et français');
 const pages = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8')).books.find(b=>b.id==='jawshan').pages;
-assert.deepEqual(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=14).map(p=>p.pdfPage),[6,7,8,9,10,11,12,13,14,15,16]);
+assert.deepEqual(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=16).map(p=>p.pdfPage),[6,7,8,9,10,11,12,13,14,15,16]);
 assert.ok(pages.filter(p=>p.pdfPage===15||p.pdfPage===16).every(p=>p.validation==='validated_excerpt_only'&&p.comparison==='visual_compared'&&p.integration==='reader_arabic_and_french'));
 assert.ok(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=14).every(p=>p.validation==='partial_only'&&p.comparison==='source_text_checked_visual_review_required'));
 console.log('OK — registre page par page, statuts partiels explicites');
