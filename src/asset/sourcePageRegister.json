@@ -317,9 +317,53 @@
           "integration": "reader_arabic_and_french",
           "sourcePage": 26,
           "evidence": "Image PDF originale 26 inspectée directement : يا من عنده حسن الثواب يا من عنده أم الكتاب. Traduction confrontée au texte anglais imprimé « excellent reward / Original Book ». Validation limitée aux lignes visibles."
+        },
+        {
+          "pdfPage": 27,
+          "kind": "prayer_section_4_closing",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 27,
+          "evidence": "Image PDF originale 27 inspectée : formule de clôture répétée سبحانك يا لا إله إلا أنت الغوث الغوث خلصنا من النار يا رب. Répétition enregistrée sans fusion des pages. Arabic: formula de clôture identique aux pages 15 et 21"
+        },
+        {
+          "pdfPage": 28,
+          "kind": "prayer_section_5",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 28,
+          "evidence": "Image PDF originale 28 inspectée ; traduction confrontée au texte anglais imprimé « O Charitable One, O Benefactor ». Validation limitée à l'invocation visible. Arabic: اللهم إني أسألك باسمك يا حنان يا منان"
+        },
+        {
+          "pdfPage": 29,
+          "kind": "prayer_section_5",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 29,
+          "evidence": "Image PDF originale 29 inspectée ; traduction confrontée au texte anglais imprimé « O Judge, O Proof, O Sovereign, O Approver ». Validation limitée à la ligne visible. Arabic: يا ديان يا برهان يا سلطان يا رضوان"
+        },
+        {
+          "pdfPage": 30,
+          "kind": "prayer_section_5",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 30,
+          "evidence": "Image PDF originale 30 inspectée ; traduction confrontée au texte anglais imprimé « O Forgiver, O Elevated One, O Helper, O Holder of blessings and manifestation ». Validation limitée à la ligne visible. Arabic: يا غفران يا سبحان يا مستعان يا ذا المن والبيان"
         }
       ],
-      "note": "Pages 15–26 : extraits visibles contrôlés et intégrés ; pages 6–14 restent à revoir ; le corpus complet de 566 pages et l'ensemble des sections ne sont pas validés."
+      "note": "Pages 15–30 : extraits visibles contrôlés et intégrés ; pages 6–14 restent à revoir ; le corpus complet de 566 pages et l'ensemble des sections ne sont pas validés."
     },
     {
       "id": "toukhi",
