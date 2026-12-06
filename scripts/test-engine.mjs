@@ -182,3 +182,11 @@ assert.equal(burdaPartAudit.frenchStatus, 'verses_1_to_5_working_translation');
 assert.equal(burdaPartAudit.integration, 'reader_partial');
 assert.equal(burdaPartAudit.verseEntries.length, 5);
 console.log('OK — Al-Burda verses 1–5 source and integration statuses are traceable');
+
+const arabicAsset = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
+const arabicCompiled = ts.transpile(arabicAsset, { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020, strict: true });
+const arabicExports = {};
+vm.runInNewContext(arabicCompiled, { exports: arabicExports, module: { exports: arabicExports } });
+assert.equal(arabicExports.getArabicTranscription('burda', 5)?.length > 0, true);
+assert.equal(arabicExports.getArabicTranscription('jawshan', 46)?.length > 0, true);
+assert.equal(arabicExports.getArabicTranscription('ajnass', 1), undefined);
