@@ -47,7 +47,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     37: 'Ô Celui que le tonnerre glorifie par sa louange, ô Celui qui ne commet aucune injustice envers les habitants de Son royaume.',
     38: 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.',
     39: 'Ô Celui qui pardonne les péchés, ô Celui qui dissipe les calamités.',
-    40: 'Ô terme ultime des espérances, ô Celui qui prodigue les dons.'
+    40: 'Ô terme ultime des espérances, ô Celui qui prodigue les dons.',
+    41: 'Ô Donateur des présents, ô Pourvoyeur des créatures.',
+    42: 'Ô Celui qui décide des destinées, ô Celui qui entend les plaintes.'
   },
   toukhi: {},
   barhout: {},
