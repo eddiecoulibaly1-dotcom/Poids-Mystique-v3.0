@@ -79,14 +79,14 @@
       "title": "Jawshan/Jawsan al-Kabīr",
       "sourceStatus": "received_candidate",
       "source": "Library: Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1).pdf",
-      "arabic": "pages_6_to_30_candidate_with_pages_15_to_30_visually_checked",
-      "french": "pages_6_to_30_provisional_with_pages_15_to_30_checked",
-      "comparison": "pages_15_to_30_visual_compared; pages_6_to_14_visual_review_required",
-      "validation": "pages_15_to_30_excerpt_only; remainder_not_validated",
-      "integration": "catalog_and_pages_6_to_30",
-      "blocker": "PDF de 566 pages : pages 15–30 ont des extraits visuellement comparés ; pages 6–14 restent à revoir ; pages 31–566 et le contexte complet des sections restent à traiter.",
+      "arabic": "pages_6_to_34_candidate_with_pages_15_to_34_visually_checked",
+      "french": "pages_6_to_34_provisional_with_pages_15_to_34_checked",
+      "comparison": "pages_15_to_34_visual_compared; pages_6_to_14_visual_review_required",
+      "validation": "pages_15_to_34_excerpt_only; remainder_not_validated",
+      "integration": "catalog_and_pages_6_to_34",
+      "blocker": "PDF de 566 pages : pages 15–34 ont des extraits visuellement comparés ; pages 6–14 restent à revoir ; pages 35–566 et le contexte complet des sections restent à traiter.",
       "pages": 566,
-      "sourceAssessment": "Images originales des pages PDF 15–30 inspectées. Les inscriptions arabes visibles ont été transcrites, confrontées aux images et au texte anglais imprimé ; validation limitée aux extraits. Pages 27 et 21 répètent la formule de clôture ; page 28 ouvre la section 5. Page 20 conserve une nuance lexicale signalée. Aucun statut de complétude de section ou de livre."
+      "sourceAssessment": "Images originales des pages PDF 15–34 inspectées. Les inscriptions arabes visibles ont été transcrites, confrontées aux images et au texte anglais imprimé ; validation limitée aux extraits. Pages 21, 27 et 31 répètent la formule de clôture. Pages 32–34 commencent la section 6. Aucun statut de complétude de section ou de livre."
     },
     {
       "id": "toukhi",
