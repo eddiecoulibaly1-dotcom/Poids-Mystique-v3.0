@@ -460,9 +460,32 @@
           "integration": "reader_arabic_and_french",
           "sourcePage": 36,
           "evidence": "Image PDF originale page 36 consultée directement : يا من قامت السماوات بأمره يا من استقرت الأرضون بإذنه. Les deux invocations sont lisibles dans l'image. Validation limitée aux deux lignes visibles."
+        },
+        {
+          "pdfPage": 37,
+          "kind": "prayer_section_6",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 37,
+          "evidence": "Image PDF originale page 37 affichée et lue directement. Texte visible : يا من يسبح الرعد بحمده يا من لا يعتدي على أهل مملكته. Translittération et anglais imprimés confrontés (« O He Whose glory the thunder proclaims, O He Who is never cruel to his subjects »). Validation limitée à ces deux invocations."
+        },
+        {
+          "pdfPage": 38,
+          "kind": "prayer_section_6_closing",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 38,
+          "evidence": "Image PDF originale page 38 affichée et lue directement. Formule visible : سبحانك يا لا إله إلا أنت الغوث الغوث خلصنا من النار يا رب. Comparée à la translittération et à l’anglais imprimés. Validation limitée à la formule de clôture."
         }
       ],
-      "note": "Pages 15–34 : extraits visibles contrôlés et intégrés ; pages 6–14 restent à revoir ; le corpus complet de 566 pages et l'ensemble des sections ne sont pas validés."
+      "note": "Pages 15–34 : extraits visibles contrôlés et intégrés ; pages 6–14 restent à revoir ; le corpus complet de 566 pages et l'ensemble des sections ne sont pas validés.",
+      "sourceAssessment": "undefined Pages 37–38 nouvellement examinées directement en images ; page 37 ajoute deux invocations et page 38 répète la formule de clôture. Validation limitée aux lignes visibles."
     },
     {
       "id": "toukhi",
