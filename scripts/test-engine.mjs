@@ -26,7 +26,7 @@ const normalizedEndings = engine.calculateAbjad('ةى', { ...engine.DEFAULT_NORM
 assert.equal(normalizedEndings.total, 15);
 console.log('OK — moteur Abjad');
 const register = JSON.parse(await readFile(new URL('../src/asset/bookIntegrationStatus.json', import.meta.url), 'utf8'));
-assert.equal(register.books.length, 4);
+assert.equal(register.books.length, 5);
 const burda = register.books.find(book => book.id === 'burda');
 assert.deepEqual(burda.parts.map(part => part.expectedVerses), [161, 41, 16]);
 assert.equal(burda.parts.find(part => part.id === 'al-burda').french, 'vers_1_to_5_working_translation');
@@ -46,21 +46,21 @@ assert.ok(burda.parts.every(part => part.arabicSourceStatus === 'candidate_unver
 assert.deepEqual(burda.additionalVerses.sourceParagraphs, [179,180,181,182,183,184,185]);
 assert.equal(burda.additionalVerses.integration, 'not_integrated');
 assert.equal(burda.additionalVerses.validation, 'not_validated');
-for (const id of ['ajnass', 'toukhi']) {
+for (const id of ['ajnass', 'toukhi', 'solution18572']) {
  const book = register.books.find(item => item.id === id);
- assert.equal(book.sourceStatus, 'required'); assert.equal(book.source, null);
- assert.equal(book.french, 'blocked'); assert.equal(book.validation, 'not_validated');
+ assert.equal(book.sourceStatus, 'received_candidate'); assert.ok(book.source);
+ assert.equal(book.french, 'not_started'); assert.equal(book.validation, 'not_validated');
 }
 const catalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
 for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
-assert.ok(catalogue.includes('Pages PDF 15–42'), 'Jawshan catalogue progress must match checked pages');
+assert.ok(catalogue.includes('Pages PDF 15–46'), 'Jawshan catalogue progress must match checked pages');
 const appSource = await readFile(new URL('../App.tsx', import.meta.url), 'utf8');
-assert.ok(appSource.includes('page >= 15 && page <= 42'), 'Reader must show page-specific visual review status');
+assert.ok(appSource.includes('page >= 15 && page <= 46'), 'Reader must show page-specific visual review status');
 console.log('OK — catalogue et sources manquantes');
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.pages, 566);
-assert.equal(jawshan.arabic, 'pages_6_to_42_candidate; pages_43_to_566_not_integrated');
-assert.equal(jawshan.validation, 'pages_15_to_42_excerpt_only_claims_pending_audit; remainder_not_validated');
+assert.equal(jawshan.arabic, 'pages_6_to_46_candidate; pages_15_to_46_excerpt_translated');
+assert.equal(jawshan.validation, 'pages_15_to_46_excerpt_only; remainder_not_validated');
 const arabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const french = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
 const expected = [
