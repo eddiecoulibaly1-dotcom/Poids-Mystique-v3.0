@@ -166,11 +166,20 @@
           "validation": "not_validated",
           "integration": "catalog_only",
           "evidence": "Page 4/200 : introduction arabe lisible sur le scan ; transcription ligne par ligne non encore effectuée."
+        },
+        {
+          "pdfPage": 5,
+          "arabic": "introductory-prose-visible-not-transcribed",
+          "french": "not_started",
+          "comparison": "visual_inspected",
+          "validation": "not_validated",
+          "integration": "catalog_only",
+          "evidence": "Image PDF page 5/150 inspectée directement le 2026-12-06 : ouverture Bismillah suivie d'un paragraphe introductif arabe lisible ; aucune transcription ligne par ligne ni traduction intégrée."
         }
       ],
-      "blocker": "Source reçue (200 pages physiques dans le PDF consulté). Pages 1–4 inspectées ; page 4 contient une introduction arabe lisible, mais aucune transcription ligne par ligne ni traduction française n'a encore été intégrée. Le compte de 150 pages fourni dans la demande doit être rapproché du fichier effectivement archivé.",
+      "blocker": "Source reçue : le lecteur Files confirme 150 pages physiques (page 4/150 et page 5/150 affichées), corrigeant l'estimation erronée de 200 pages inscrite lors d'un audit antérieur. Pages 1–5 inspectées partiellement ; page 5 contient un paragraphe introductif visible, non transcrit/traduit.",
       "sourceFile": "کتاب_الاجناس__arbic.pdf",
-      "physicalPages": 200,
+      "physicalPages": 150,
       "titlePage": {
         "pdfPage": 2,
         "arabicTitle": "كتاب الأجناس",
@@ -179,7 +188,7 @@
         "subtitle": "يشتمل على استخدامات وعزائم وخواتم وغيرها",
         "visualInspection": "image inspected"
       },
-      "note": "PDF reçu : 200 pages physiques confirmées par l'image PDF page 2/200. Page 2 : titre كتاب الأجناس ; nom lu لاصف بن برخيا (lecture savante à confirmer) ; sous-titre يشتمل على استخدامات وعزائم وخواتم وغيرها. Page 4 inspectée : introduction arabe lisible, non transcrite. Le nombre de 150 pages annoncé antérieurement est contredit par le fichier actuellement consulté (200 pages)."
+      "note": "PDF scanné reçu : 150 pages physiques confirmées par le lecteur de pages. Page 2 : titre كتاب الأجناس ; nom lu provisoirement لاصف بن برخيا ; sous-titre يشتمل على استخدامات وعزائم وخواتم وغيرها. Pages 4–5 examinées ; le paragraphe introductif de la page 5 reste à transcrire et traduire."
     },
     {
       "id": "jawshan",
