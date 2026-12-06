@@ -30,6 +30,10 @@ assert.equal(register.books.length, 4);
 const burda = register.books.find(book => book.id === 'burda');
 assert.deepEqual(burda.parts.map(part => part.expectedVerses), [161, 41, 16]);
 assert.ok(burda.parts.every(part => part.french === 'not_started' && part.validation === 'not_validated'));
+assert.equal(burda.additionalVerses.count, 7);
+assert.deepEqual(burda.additionalVerses.sourceParagraphs, [179,180,181,182,183,184,185]);
+assert.equal(burda.additionalVerses.integration, 'not_integrated');
+assert.equal(burda.additionalVerses.validation, 'not_validated');
 for (const id of ['ajnass', 'toukhi']) {
  const book = register.books.find(item => item.id === id);
  assert.equal(book.sourceStatus, 'required'); assert.equal(book.source, null);
@@ -38,7 +42,7 @@ for (const id of ['ajnass', 'toukhi']) {
 console.log('OK — catalogue et sources manquantes');
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.pages, 566);
-assert.equal(jawshan.arabic, 'pages_6_to_14_excerpt_transcribed');
+assert.equal(jawshan.arabic, 'pages_6_to_14_transcription_candidate_visual_review_required');
 assert.equal(jawshan.validation, 'partial_only');
 const arabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const french = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
@@ -60,5 +64,5 @@ for (const [page, ar, fr] of expected) {
 console.log('OK — Jawshan pages 6–14 : arabe et français');
 const pages = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8')).books.find(b=>b.id==='jawshan').pages;
 assert.deepEqual(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=14).map(p=>p.pdfPage),[6,7,8,9,10,11,12,13,14]);
-assert.ok(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=14).every(p=>p.validation==='partial_only'&&p.comparison==='visual_compared'));
+assert.ok(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=14).every(p=>p.validation==='partial_only'&&p.comparison==='source_text_checked_visual_review_required'));
 console.log('OK — registre page par page, statuts partiels explicites');
