@@ -1,5 +1,5 @@
 /**
- * Traductions françaises contrôlées sur le texte arabe affiché.
+ * Traductions françaises de travail ; à réviser après vérification visuelle du texte arabe.
  * Les entrées absentes restent volontairement non traduites.
  */
 export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
