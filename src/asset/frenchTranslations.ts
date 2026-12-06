@@ -26,7 +26,11 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     23: 'Ô Celui à qui appartiennent la souveraineté et la majesté, ô Celui qui est le Très-Grand, le Très-Haut.',
     24: 'Ô Créateur des nuages chargés, ô Celui dont la puissance est redoutable.',
     25: 'Ô Celui qui est prompt dans le compte, ô Celui qui est terrible dans le châtiment.',
-    26: 'Ô Celui auprès de qui se trouve la belle récompense, ô Celui auprès de qui se trouve la Mère du Livre.'
+    26: 'Ô Celui auprès de qui se trouve la belle récompense, ô Celui auprès de qui se trouve la Mère du Livre.',
+    27: 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.',
+    28: 'Ô Allah, je T’implore par Ton nom : ô Plein de tendresse, ô Donateur généreux.',
+    29: 'Ô Juge, ô Preuve éclatante, ô Souverain, ô Celui qui accorde Son agrément.',
+    30: 'Ô Celui qui pardonne, ô Très-Saint, ô Celui dont on implore le secours, ô Détenteur des bienfaits et de la claire expression.'
   },
   toukhi: {},
   barhout: {},
