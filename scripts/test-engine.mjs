@@ -62,9 +62,9 @@ for (const [page, ar, fr] of [
  [51, 'اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا مَانِعُ يَا دَافِعُ', 'Ô Allah, je T’implore par Ton Nom : ô Celui qui empêche, ô Celui qui repousse.'],
  [52, 'يَا رَافِعُ يَا صَانِعُ يَا نَافِعُ يَا سَامِعُ', 'Ô Celui qui élève, ô Celui qui façonne, ô Celui qui procure le bien, ô Celui qui entend.']
 ]) { assert.ok(arabicJawshan.includes(ar), `Missing Jawshan Arabic PDF page ${page}`); assert.ok(frenchJawshan.includes(fr), `Missing Jawshan French PDF page ${page}`); }
-assert.ok(appSource.includes('page >= 15 && page <= 50'), 'Reader comparison marker range must be reviewed separately');
+assert.ok(appSource.includes('page >= 15 && page <= 52'), 'Reader comparison marker must cover the visually checked excerpt range');
 const appSource = await readFile(new URL('../App.tsx', import.meta.url), 'utf8');
-assert.ok(appSource.includes('page >= 15 && page <= 50'), 'Reader must show page-specific visual review status');
+assert.ok(appSource.includes('page >= 15 && page <= 52'), 'Reader must show page-specific visual review status');
 
 const ajnassArabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const ajnassFrench = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
