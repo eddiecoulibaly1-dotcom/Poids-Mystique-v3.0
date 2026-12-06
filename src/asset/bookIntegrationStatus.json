@@ -121,12 +121,12 @@
       "source": "Library: Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1)(1).pdf",
       "arabic": "pages_6_to_46_candidate; pages_15_to_46_visually_compared_excerpt_only",
       "french": "pages_6_to_46_provisional; pages_15_to_46_excerpt_translated",
-      "comparison": "pages_15_to_46_visual_compared; pages_6_to_14_visual_review_required",
-      "validation": "pages_15_to_46_excerpt_only; remainder_not_validated",
+      "comparison": "pages_6_to_10_and_15_to_46_visual_compared_excerpt_only",
+      "validation": "pages_6_to_10_and_15_to_46_excerpt_only; remainder_not_validated",
       "integration": "catalog_and_transcription_translation_data_pages_6_to_46",
-      "blocker": "PDF de 566 pages. Les pages 43–46 ont maintenant leurs transcriptions arabes et traductions françaises ajoutées après inspection directe des images originales. Validation limitée aux invocations visibles ; aucune page/section entière n'est déclarée complète. Pages 6–14 à revoir visuellement ; pages 47–566 non traitées. Page 47 : extraction arabe corrompue, transcription bloquée.",
+      "blocker": "Pages 6–10 désormais confrontées visuellement aux images originales ; validation limitée aux invocations visibles. Pages 11–14 à revoir ; page 47 extraction arabe dégradée ; pages 48–566 non traitées. Aucun fac-similé embarqué dans corpusPages.ts.",
       "pages": 566,
-      "sourceAssessment": "Audit du dépôt au 2026-12-06 : arabicTranscriptions.ts contient Jawshan pages 6–42 seulement. frenchTranslations.ts contenait des entrées 43–46 sans équivalents arabes ; elles ont été retirées. La Library indexe la page PDF 47 sous la section 47 « For Cure from Epilepsy », mais le texte arabe extrait est corrompu/illisible ; ne pas le transcrire depuis l'extraction."
+      "sourceAssessment": "Les images originales PDF 6–10 ont été affichées le 2026-12-06 et comparées aux entrées existantes ; les correspondances visibles sont confirmées, sans déclarer les pages intégralement achevées. Les pages 15–46 restent validées uniquement par extraits."
     },
     {
       "id": "toukhi",
