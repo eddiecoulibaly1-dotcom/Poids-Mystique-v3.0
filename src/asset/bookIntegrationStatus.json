@@ -144,7 +144,7 @@
     },
     {
       "id": "solution18572",
-      "title": "Livre Solution 18572 — titre à identifier",
+      "title": "Majarrabāt al-Dayrabī al-Kabīr — identification candidate",
       "sourceStatus": "received_candidate",
       "source": "Library: Livre solution 18572.pdf",
       "pages": 150,
@@ -153,8 +153,11 @@
       "comparison": "cover_inspected_title_author_unresolved",
       "validation": "not_validated",
       "integration": "catalog_only",
-      "sourceAssessment": "PDF scanné de 150 pages. Page 1 inspectée en haute résolution ; titre calligraphié et mentions d'auteur/éditeur partiellement difficiles à lire. OCR arabe insuffisant ; ne pas figer le titre ni l'auteur avant examen/croisement des pages liminaires.",
-      "blocker": "Identifier précisément titre et auteur à partir de la couverture et des pages liminaires."
+      "sourceAssessment": "PDF scanné de 150 pages. Couverture page 1 inspectée en haute résolution : lecture candidate du titre مجربات الديربي الكبير, sous-titre المسمى بفتح الملك المجيد المؤلف لنفع العبيد, attribution candidate à العلامة الشيخ أحمد الديربي. Lecture à confirmer par examen des pages liminaires et comparaison typographique ; OCR automatique seul non retenu comme preuve.",
+      "blocker": "Confirmer la lecture du titre et de l'auteur sur la couverture et les pages liminaires ; aucune transcription/traduction du corps.",
+      "titleArabicCandidate": "مجربات الديربي الكبير",
+      "subtitleCandidate": "المسمى بفتح الملك المجيد المؤلف لنفع العبيد",
+      "authorCandidate": "العلامة الشيخ أحمد الديربي"
     }
   ]
 }
