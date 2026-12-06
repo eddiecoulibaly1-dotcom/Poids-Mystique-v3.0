@@ -361,9 +361,53 @@
           "integration": "reader_arabic_and_french",
           "sourcePage": 30,
           "evidence": "Image PDF originale 30 inspectée ; traduction confrontée au texte anglais imprimé « O Forgiver, O Elevated One, O Helper, O Holder of blessings and manifestation ». Validation limitée à la ligne visible. Arabic: يا غفران يا سبحان يا مستعان يا ذا المن والبيان"
+        },
+        {
+          "pdfPage": 31,
+          "kind": "prayer_section_5_closing",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 31,
+          "evidence": "Image PDF originale 31 inspectée : formule de clôture répétée ; enregistrée sans fusion. Arabic: formule de clôture identique aux pages 15, 21 et 27 Validation limitée aux lignes visibles."
+        },
+        {
+          "pdfPage": 32,
+          "kind": "prayer_section_6",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 32,
+          "evidence": "Image PDF originale 32 inspectée ; traduction confrontée au texte anglais imprimé « before Whose greatness everything bows / before Whose power everything submits ». Arabic: يا من تواضع كل شيء لعظمته يا من استسلم كل شيء لقدرته Validation limitée aux lignes visibles."
+        },
+        {
+          "pdfPage": 33,
+          "kind": "prayer_section_6",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 33,
+          "evidence": "Image PDF originale 33 inspectée ; traduction confrontée au texte anglais imprimé « before Whose might everything bows / before Whose awesomeness everything is humbled ». Arabic: يا من ذل كل شيء لعزته يا من خضع كل شيء لهيبته Validation limitée aux lignes visibles."
+        },
+        {
+          "pdfPage": 34,
+          "kind": "prayer_section_6",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 34,
+          "evidence": "Image PDF originale 34 inspectée ; traduction confrontée au texte anglais imprimé « before Whose fearsomeness everything yields ». Arabic: يا من انقاد كل شيء من خشيته Validation limitée aux lignes visibles."
         }
       ],
-      "note": "Pages 15–30 : extraits visibles contrôlés et intégrés ; pages 6–14 restent à revoir ; le corpus complet de 566 pages et l'ensemble des sections ne sont pas validés."
+      "note": "Pages 15–34 : extraits visibles contrôlés et intégrés ; pages 6–14 restent à revoir ; le corpus complet de 566 pages et l'ensemble des sections ne sont pas validés."
     },
     {
       "id": "toukhi",
