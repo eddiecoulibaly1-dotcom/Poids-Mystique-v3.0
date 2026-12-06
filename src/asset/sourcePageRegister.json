@@ -273,9 +273,53 @@
           "integration": "reader_arabic_and_french",
           "sourcePage": 22,
           "evidence": "Image PDF originale 22 inspectée : يا من له العزة والجمال يا من له القدرة والكمال. Traduction confrontée au texte anglais imprimé « O He, to Whom is all glory and virtue, O He, to Whom is all might and perfection ». Validation limitée à la ligne visible."
+        },
+        {
+          "pdfPage": 23,
+          "kind": "prayer_section_4",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 23,
+          "evidence": "Image PDF originale 23 inspectée directement : يا من له الملك والجلال يا من هو الكبير المتعال. Traduction confrontée au texte anglais imprimé « all dominion and sublimity ». Validation limitée aux lignes visibles."
+        },
+        {
+          "pdfPage": 24,
+          "kind": "prayer_section_4",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 24,
+          "evidence": "Image PDF originale 24 inspectée directement : يا منشئ السحاب الثقال يا من هو شديد المحال. Traduction prudente de شديد المحال ; le sens anglais imprimé est « most powerful ». Validation limitée aux lignes visibles."
+        },
+        {
+          "pdfPage": 25,
+          "kind": "prayer_section_4",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 25,
+          "evidence": "Image PDF originale 25 inspectée directement : يا من هو سريع الحساب يا من هو شديد العقاب. Traduction confrontée au texte anglais imprimé « quick to reckon / severest punishment ». Validation limitée aux lignes visibles."
+        },
+        {
+          "pdfPage": 26,
+          "kind": "prayer_section_4",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 26,
+          "evidence": "Image PDF originale 26 inspectée directement : يا من عنده حسن الثواب يا من عنده أم الكتاب. Traduction confrontée au texte anglais imprimé « excellent reward / Original Book ». Validation limitée aux lignes visibles."
         }
       ],
-      "note": "Pages 15–22 : extraits visibles contrôlés et intégrés ; pages 6–14 restent à revoir ; le corpus complet de 566 pages et l'ensemble des sections ne sont pas validés."
+      "note": "Pages 15–26 : extraits visibles contrôlés et intégrés ; pages 6–14 restent à revoir ; le corpus complet de 566 pages et l'ensemble des sections ne sont pas validés."
     },
     {
       "id": "toukhi",
