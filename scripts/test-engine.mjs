@@ -39,6 +39,11 @@ for (const id of ['ajnass', 'toukhi']) {
  assert.equal(book.sourceStatus, 'required'); assert.equal(book.source, null);
  assert.equal(book.french, 'blocked'); assert.equal(book.validation, 'not_validated');
 }
+const catalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
+for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
+assert.ok(catalogue.includes('pages PDF 15–26'), 'Jawshan catalogue progress must match checked pages');
+const appSource = await readFile(new URL('../App.tsx', import.meta.url), 'utf8');
+assert.ok(appSource.includes('page >= 15 && page <= 26'), 'Reader must show page-specific visual review status');
 console.log('OK — catalogue et sources manquantes');
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.pages, 566);
