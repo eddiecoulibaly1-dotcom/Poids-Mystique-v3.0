@@ -577,46 +577,57 @@
         {
           "pdfPage": 43,
           "kind": "prayer_section_7",
-          "arabic": "transcribed_excerpt",
-          "french": "translated_excerpt",
-          "comparison": "visual_compared",
-          "validation": "validated_excerpt_only",
-          "integration": "reader_arabic_and_french",
+          "arabic": "not_transcribed_in_current_repository",
+          "french": "not_integrated",
+          "comparison": "evidence_pending_reaudit",
+          "validation": "not_validated",
+          "integration": "not_integrated",
           "sourcePage": 43,
-          "evidence": "Image PDF originale 43 affichée et lue directement ; arabe confronté à l'image et au texte anglais imprimé. Validation limitée aux lignes de l'extrait, sans validation de la page entière."
+          "evidence": "Correction du registre le 2026-12-06 : aucune chaîne arabe correspondante n'existe dans src/asset/arabicTranscriptions.ts, alors que les traductions françaises seules existaient. L'intégration est retirée jusqu'à transcription arabe traçable et comparaison documentée."
         },
         {
           "pdfPage": 44,
           "kind": "prayer_section_7_closing",
-          "arabic": "transcribed_excerpt",
-          "french": "translated_excerpt",
-          "comparison": "visual_compared",
-          "validation": "validated_excerpt_only",
-          "integration": "reader_arabic_and_french",
+          "arabic": "not_transcribed_in_current_repository",
+          "french": "not_integrated",
+          "comparison": "evidence_pending_reaudit",
+          "validation": "not_validated",
+          "integration": "not_integrated",
           "sourcePage": 44,
-          "evidence": "Image PDF originale 44 affichée et lue directement ; arabe confronté à l'image et au texte anglais imprimé. Validation limitée aux lignes de l'extrait, sans validation de la page entière."
+          "evidence": "Correction du registre le 2026-12-06 : aucune chaîne arabe correspondante n'existe dans src/asset/arabicTranscriptions.ts, alors que les traductions françaises seules existaient. L'intégration est retirée jusqu'à transcription arabe traçable et comparaison documentée."
         },
         {
           "pdfPage": 45,
           "kind": "prayer_section_8",
-          "arabic": "transcribed_excerpt",
-          "french": "translated_excerpt",
-          "comparison": "visual_compared",
-          "validation": "validated_excerpt_only",
-          "integration": "reader_arabic_and_french",
+          "arabic": "not_transcribed_in_current_repository",
+          "french": "not_integrated",
+          "comparison": "evidence_pending_reaudit",
+          "validation": "not_validated",
+          "integration": "not_integrated",
           "sourcePage": 45,
-          "evidence": "Image PDF originale 45 affichée et lue directement ; arabe confronté à l'image et au texte anglais imprimé. Validation limitée aux lignes de l'extrait, sans validation de la page entière."
+          "evidence": "Correction du registre le 2026-12-06 : aucune chaîne arabe correspondante n'existe dans src/asset/arabicTranscriptions.ts, alors que les traductions françaises seules existaient. L'intégration est retirée jusqu'à transcription arabe traçable et comparaison documentée."
         },
         {
           "pdfPage": 46,
           "kind": "prayer_section_8",
-          "arabic": "transcribed_excerpt",
-          "french": "translated_excerpt",
-          "comparison": "visual_compared",
-          "validation": "validated_excerpt_only",
-          "integration": "reader_arabic_and_french",
+          "arabic": "not_transcribed_in_current_repository",
+          "french": "not_integrated",
+          "comparison": "evidence_pending_reaudit",
+          "validation": "not_validated",
+          "integration": "not_integrated",
           "sourcePage": 46,
-          "evidence": "Image PDF originale 46 affichée et lue directement ; arabe confronté à l'image et au texte anglais imprimé. Validation limitée aux lignes de l'extrait, sans validation de la page entière."
+          "evidence": "Correction du registre le 2026-12-06 : aucune chaîne arabe correspondante n'existe dans src/asset/arabicTranscriptions.ts, alors que les traductions françaises seules existaient. L'intégration est retirée jusqu'à transcription arabe traçable et comparaison documentée."
+        },
+        {
+          "pdfPage": 47,
+          "kind": "prayer_section_47_for_cure_from_epilepsy",
+          "arabic": "source_received_extraction_garbled_not_transcribed",
+          "french": "not_started",
+          "comparison": "blocked_ocr_arabic_unreadable",
+          "validation": "not_validated",
+          "integration": "catalog_only",
+          "sourcePage": 47,
+          "evidence": "Recherche Library : page 47 identifiée sous le titre anglais « For Cure from Epilepsy ». Les lignes arabes extraites sont corrompues/illisibles ; les lignes anglaises visibles ne suffisent pas à reconstruire l'original arabe. Transcription et traduction française bloquées jusqu'à inspection d'une image nette."
         }
       ],
       "note": "PDF original 566 pages. Pages 15–46 examinées par extraits ; pages 6–14 à revoir ; pages 47–566 non traitées. Pages 43–46 comparées aux images originales. Aucun fac-similé Jawshan embarqué dans corpusPages.ts.",
