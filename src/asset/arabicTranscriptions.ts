@@ -19,6 +19,8 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
   jawshan: {
     // PDF p.4: salawat d’ouverture, transcrite depuis le fac-similé ; ce n’est pas la section numérotée 1.
     4: 'اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَآلِ مُحَمَّدٍ',
+    // PDF p.5: basmala, vérifiée sur l’image originale ; distincte de la première section numérotée.
+    5: 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ',
     6: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا اللَّهُ',
     7: 'يَا رَحْمَٰنُ يَا رَحِيمُ يَا كَرِيمُ يَا مُقِيمُ',
     8: 'يَا عَظِيمُ يَا قَدِيمُ يَا عَلِيمُ يَا حَلِيمُ يَا حَكِيمُ',
