@@ -18,7 +18,18 @@
           "french": "not_started",
           "comparison": "not_compared",
           "validation": "not_validated",
-          "integration": "catalog_only"
+          "integration": "catalog_only",
+          "sourceParagraphRange": [
+            17,
+            177
+          ],
+          "sourceDocumentPages": [],
+          "sourcePageMapping": "not_established",
+          "arabicSourceStatus": "candidate_unverified",
+          "frenchTranslationStatus": "not_started",
+          "visualComparisonStatus": "not_compared",
+          "pageValidationStatus": "not_validated",
+          "integrationStatus": "catalog_only"
         },
         {
           "id": "al-mudariyya",
@@ -28,7 +39,18 @@
           "french": "not_started",
           "comparison": "not_compared",
           "validation": "not_validated",
-          "integration": "catalog_only"
+          "integration": "catalog_only",
+          "sourceParagraphRange": [
+            187,
+            227
+          ],
+          "sourceDocumentPages": [],
+          "sourcePageMapping": "not_established",
+          "arabicSourceStatus": "candidate_unverified",
+          "frenchTranslationStatus": "not_started",
+          "visualComparisonStatus": "not_compared",
+          "pageValidationStatus": "not_validated",
+          "integrationStatus": "catalog_only"
         },
         {
           "id": "al-muhammadiyya",
@@ -38,7 +60,18 @@
           "french": "not_started",
           "comparison": "not_compared",
           "validation": "not_validated",
-          "integration": "catalog_only"
+          "integration": "catalog_only",
+          "sourceParagraphRange": [
+            229,
+            244
+          ],
+          "sourceDocumentPages": [],
+          "sourcePageMapping": "not_established",
+          "arabicSourceStatus": "candidate_unverified",
+          "frenchTranslationStatus": "not_started",
+          "visualComparisonStatus": "not_compared",
+          "pageValidationStatus": "not_validated",
+          "integrationStatus": "catalog_only"
         }
       ],
       "blocker": "Source DOCX présente, mais la fidélité mot à mot et les signes ne peuvent pas être certifiés à partir de l'extraction RTL dégradée. Les scans de l'édition imprimée sont nécessaires pour la comparaison visuelle.",
@@ -59,7 +92,11 @@
         "comparison": "not_compared",
         "validation": "not_validated",
         "integration": "not_integrated",
-        "note": "Sept vers explicitement présents dans le DOCX après les 161 vers principaux. À conserver dans un bloc distinct ; page mapping non établi."
+        "note": "Sept vers explicitement présents dans le DOCX après les 161 vers principaux. À conserver dans un bloc distinct ; page mapping non établi.",
+        "sourceParagraphRange": [
+          179,
+          185
+        ]
       }
     },
     {
