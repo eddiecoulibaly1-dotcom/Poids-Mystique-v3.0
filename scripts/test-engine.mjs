@@ -55,16 +55,16 @@ for (const id of ['ajnass', 'toukhi', 'solution18572']) {
 }
 const catalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
 for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi', 'Majarrabāt al-Dayrabī al-Kabīr']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
-assert.ok(catalogue.includes('pages PDF 6–52'), 'Jawshan catalogue progress must match checked pages');
+assert.ok(catalogue.includes('pages PDF 6–56'), 'Jawshan catalogue progress must match checked pages');
 const arabicJawshan = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const frenchJawshan = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
 for (const [page, ar, fr] of [
  [51, 'اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا مَانِعُ يَا دَافِعُ', 'Ô Allah, je T’implore par Ton Nom : ô Celui qui empêche, ô Celui qui repousse.'],
  [52, 'يَا رَافِعُ يَا صَانِعُ يَا نَافِعُ يَا سَامِعُ', 'Ô Celui qui élève, ô Celui qui façonne, ô Celui qui procure le bien, ô Celui qui entend.']
 ]) { assert.ok(arabicJawshan.includes(ar), `Missing Jawshan Arabic PDF page ${page}`); assert.ok(frenchJawshan.includes(fr), `Missing Jawshan French PDF page ${page}`); }
-assert.ok(appSource.includes('page >= 15 && page <= 52'), 'Reader comparison marker must cover the visually checked excerpt range');
 const appSource = await readFile(new URL('../App.tsx', import.meta.url), 'utf8');
-assert.ok(appSource.includes('page >= 15 && page <= 52'), 'Reader must show page-specific visual review status');
+assert.ok(appSource.includes('page >= 15 && page <= 56'), 'Reader comparison marker must cover the visually checked excerpt range');
+assert.ok(appSource.includes('page >= 15 && page <= 56'), 'Reader must show page-specific visual review status');
 
 const ajnassArabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const ajnassFrench = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
@@ -80,7 +80,7 @@ assert.equal(ajnassPage6.validation, 'pending_second_review');
 console.log('OK — catalogue et sources manquantes');
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.pages, 566);
-assert.equal(jawshan.arabic, 'pages_6_to_48_transcribed_excerpt_candidates');
+assert.equal(jawshan.arabic, 'pages_6_to_56_excerpt_candidates');
 assert.equal(jawshan.validation, 'excerpt_only_not_full_page_validation');
 const arabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const french = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
@@ -230,3 +230,17 @@ for (const [page, arabic, french] of [
 assert.ok(arabicExports.getArabicTranscription('jawshan', 49)?.length > 0);
 assert.ok(arabicExports.getArabicTranscription('jawshan', 50)?.length > 0);
 console.log('OK — Jawshan pages 49–50, Arabic/French/register alignment');
+
+// Jawshan PDF pages 55–56: Arabic transcription and French translation from the original scans.
+for (const [page, ar, fr] of [
+ [55, 'يَا صَانِعَ كُلِّ مَصْنُوعٍ يَا خَالِقَ كُلِّ مَخْلُوقٍ', 'Ô Artisan de toute chose façonnée, ô Créateur de toute créature.'],
+ [56, 'يَا رَازِقَ كُلِّ مَرْزُوقٍ يَا مَالِكَ كُلِّ مَمْلُوكٍ', 'Ô Pourvoyeur de tout être pourvu, ô Maître de tout ce qui est possédé.']
+]) {
+ assert.ok(arabic.includes(ar), 'Missing Jawshan Arabic PDF page '+page);
+ assert.ok(french.includes(fr), 'Missing Jawshan French PDF page '+page);
+ const entry = sourceRegister.books.find(b=>b.id==='jawshan').pages.find(p=>p.pdfPage===page);
+ assert.equal(entry.comparison, 'visual_compared');
+ assert.equal(entry.validation, 'validated_excerpt_only');
+ assert.equal(entry.integration, 'reader_arabic_and_french');
+}
+console.log('OK — Jawshan pages 55–56: Arabic, French and visual register aligned');
