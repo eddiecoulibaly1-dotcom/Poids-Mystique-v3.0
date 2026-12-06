@@ -45,7 +45,7 @@ const catalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), '
 for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
 assert.ok(catalogue.includes('Pages PDF 15–40'), 'Jawshan catalogue progress must match checked pages');
 const appSource = await readFile(new URL('../App.tsx', import.meta.url), 'utf8');
-assert.ok(appSource.includes('page >= 15 && page <= 38'), 'Reader must show page-specific visual review status');
+assert.ok(appSource.includes('page >= 15 && page <= 40'), 'Reader must show page-specific visual review status');
 console.log('OK — catalogue et sources manquantes');
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.pages, 566);
@@ -94,7 +94,7 @@ for (const [page, ar, fr] of expected) {
  assert.ok(arabic.includes(ar), 'Arabic transcription missing on PDF page '+page);
  assert.ok(french.includes(fr), 'French translation missing on PDF page '+page);
 }
-console.log('OK — Jawshan pages 6–36 : arabe et français');
+console.log('OK — Jawshan pages 6–40 : arabe et français');
 const pages = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8')).books.find(b=>b.id==='jawshan').pages;
 assert.deepEqual(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=40).map(p=>p.pdfPage),[6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40]);
 assert.ok(pages.filter(p=>p.pdfPage>=15&&p.pdfPage<=22).every(p=>p.validation==='validated_excerpt_only'&&p.comparison==='visual_compared'&&p.integration==='reader_arabic_and_french'));
