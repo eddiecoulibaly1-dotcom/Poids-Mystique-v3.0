@@ -226,50 +226,55 @@
           "kind": "prayer_section_1",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "source_text_checked_visual_review_required",
-          "validation": "partial_only",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
-          "sourcePage": 6
+          "sourcePage": 6,
+          "evidence": "Image originale PDF 6 affichée et lue directement le 2026-12-06. L'arabe de l'invocation visible a été confronté à la transcription arabe existante et à sa traduction française du dépôt. Validation limitée à la ligne ou formule visible, sans certification de la page entière."
         },
         {
           "pdfPage": 7,
           "kind": "prayer_section_1",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "source_text_checked_visual_review_required",
-          "validation": "partial_only",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
-          "sourcePage": 7
+          "sourcePage": 7,
+          "evidence": "Image originale PDF 7 affichée et lue directement le 2026-12-06. L'arabe de l'invocation visible a été confronté à la transcription arabe existante et à sa traduction française du dépôt. Validation limitée à la ligne ou formule visible, sans certification de la page entière."
         },
         {
           "pdfPage": 8,
           "kind": "prayer_section_1",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "source_text_checked_visual_review_required",
-          "validation": "partial_only",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
-          "sourcePage": 8
+          "sourcePage": 8,
+          "evidence": "Image originale PDF 8 affichée et lue directement le 2026-12-06. L'arabe de l'invocation visible a été confronté à la transcription arabe existante et à sa traduction française du dépôt. Validation limitée à la ligne ou formule visible, sans certification de la page entière."
         },
         {
           "pdfPage": 9,
           "kind": "prayer_section_1",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "source_text_checked_visual_review_required",
-          "validation": "partial_only",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
-          "sourcePage": 9
+          "sourcePage": 9,
+          "evidence": "Image originale PDF 9 affichée et lue directement le 2026-12-06. L'arabe de l'invocation visible a été confronté à la transcription arabe existante et à sa traduction française du dépôt. Validation limitée à la ligne ou formule visible, sans certification de la page entière."
         },
         {
           "pdfPage": 10,
           "kind": "prayer_section_1_closing",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
-          "comparison": "source_text_checked_visual_review_required",
-          "validation": "partial_only",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
-          "sourcePage": 10
+          "sourcePage": 10,
+          "evidence": "Image originale PDF 10 affichée et lue directement le 2026-12-06. L'arabe de l'invocation visible a été confronté à la transcription arabe existante et à sa traduction française du dépôt. Validation limitée à la ligne ou formule visible, sans certification de la page entière."
         },
         {
           "pdfPage": 11,
@@ -675,8 +680,8 @@
           "evidence": "Recherche Library : page 47 identifiée sous le titre anglais « For Cure from Epilepsy ». Les lignes arabes extraites sont corrompues/illisibles ; les lignes anglaises visibles ne suffisent pas à reconstruire l'original arabe. Transcription et traduction française bloquées jusqu'à inspection d'une image nette."
         }
       ],
-      "note": "PDF original 566 pages. Pages 15–46 : extraits visuellement comparés et intégrés, validation limitée aux lignes/invocations visibles ; pages 6–14 à revoir visuellement ; page 47 extraction arabe illisible ; pages 48–566 non traitées. Aucun fac-similé Jawshan embarqué dans corpusPages.ts.",
-      "sourceAssessment": "Images originales PDF pages 43–46 inspectées directement dans la Library le 2026-12-06 ; transcriptions arabes et traductions françaises alignées intégrées. Aucune complétude de section ou de livre.",
+      "note": "PDF original 566 pages. Pages 6–10 ajoutées au registre comme extraits visuellement comparés le 2026-12-06 ; validation limitée aux invocations visibles. Pages 15–46 déjà comparées par extraits ; pages 11–14 à revoir visuellement ; page 47 extraction arabe dégradée ; pages 48–566 non traitées. Aucun fac-similé embarqué dans corpusPages.ts.",
+      "sourceAssessment": "Images originales PDF pages 6–10 affichées et comparées aux entrées arabes/françaises existantes dans le dépôt le 2026-12-06. Le contrôle confirme la correspondance des invocations visibles uniquement ; il ne valide pas le texte complet de chaque page ni la continuité de la section.",
       "arabic": "pages_6_to_46_candidate_with_pages_15_to_46_visual_excerpt_check",
       "french": "pages_6_to_46_provisional_with_pages_15_to_46_excerpt_translation",
       "comparison": "pages_15_to_46_visual_compared; pages_6_to_14_visual_review_required",
