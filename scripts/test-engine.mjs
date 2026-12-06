@@ -42,8 +42,8 @@ for (const id of ['ajnass', 'toukhi']) {
 console.log('OK — catalogue et sources manquantes');
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.pages, 566);
-assert.equal(jawshan.arabic, 'pages_6_to_18_transcription_candidate_with_pages_15_to_18_visually_checked');
-assert.equal(jawshan.validation, 'partial_only');
+assert.equal(jawshan.arabic, 'pages_6_to_22_candidate_with_pages_15_to_22_visually_checked');
+assert.equal(jawshan.validation, 'pages_15_to_22_excerpt_only; remainder_not_validated');
 const arabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const french = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
 const expected = [
@@ -57,17 +57,21 @@ const expected = [
  [13,'يَا قَابِلَ التَّوْبَاتِ يَا سَامِعَ الْأَصْوَاتِ','accueille le repentir'],
  [14,'يَا عَالِمَ الْخَفِيَّاتِ يَا دَافِعَ الْبَلِيَّاتِ','repousse les calamités'],
  [15,'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ','Délivre-nous du Feu'],
- [16,'يَا خَيْرَ الْغَافِرِينَ يَا خَيْرَ الْفَاتِحِينَ','le meilleur des pardonneurs'],
+ [16,'يَا خَيْرَ الْغَافِرِينَ يَا خَيْرَ الْفَاتِحِينَ','meilleur de ceux qui décident'],
  [17,'يَا خَيْرَ النَّاصِرِينَ يَا خَيْرَ الْحَاكِمِينَ','meilleur des secoureurs'],
- [18,'يَا خَيْرَ الرَّازِقِينَ يَا خَيْرَ الْوَارِثِينَ','meilleur des dispensateurs']
+ [18,'يَا خَيْرَ الرَّازِقِينَ يَا خَيْرَ الْوَارِثِينَ','meilleur des dispensateurs'],
+ [19,'يَا خَيْرَ الْحَامِدِينَ يَا خَيْرَ الذَّاكِرِينَ','meilleur de ceux qui Te louent'],
+ [20,'يَا خَيْرَ الْمُنْزِلِينَ يَا خَيْرَ الْمُحْسِنِينَ','meilleur des bienfaiteurs'],
+ [21,'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ','Délivre-nous du Feu'],
+ [22,'يَا مَنْ لَهُ الْعِزَّةُ وَالْجَمَالُ يَا مَنْ لَهُ الْقُدْرَةُ وَالْكَمَالُ','la puissance et la beauté']
 ];
 for (const [page, ar, fr] of expected) {
  assert.ok(arabic.includes(ar), 'Arabic transcription missing on PDF page '+page);
  assert.ok(french.includes(fr), 'French translation missing on PDF page '+page);
 }
-console.log('OK — Jawshan pages 6–16 : arabe et français');
+console.log('OK — Jawshan pages 6–22 : arabe et français');
 const pages = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8')).books.find(b=>b.id==='jawshan').pages;
-assert.deepEqual(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=18).map(p=>p.pdfPage),[6,7,8,9,10,11,12,13,14,15,16,17,18]);
-assert.ok(pages.filter(p=>p.pdfPage>=15&&p.pdfPage<=18).every(p=>p.validation==='validated_excerpt_only'&&p.comparison==='visual_compared'&&p.integration==='reader_arabic_and_french'));
+assert.deepEqual(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=22).map(p=>p.pdfPage),[6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22]);
+assert.ok(pages.filter(p=>p.pdfPage>=15&&p.pdfPage<=22).every(p=>p.validation==='validated_excerpt_only'&&p.comparison==='visual_compared'&&p.integration==='reader_arabic_and_french'));
 assert.ok(pages.filter(p=>p.pdfPage>=6&&p.pdfPage<=14).every(p=>p.validation==='partial_only'&&p.comparison==='source_text_checked_visual_review_required'));
 console.log('OK — registre page par page, statuts partiels explicites');
