@@ -75,7 +75,7 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     // PDF p.53: section 9 continuation, read from the page image.
     53: 'يَا جَامِعُ يَا شَافِعُ يَا وَاسِعُ يَا مُوسِعُ',
     // PDF p.54: refrain, read from the page image.
-    54: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ'
+    54: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
     // PDF p.55: invocations transcrites depuis le fac-similé original.
     55: 'يَا صَانِعَ كُلِّ مَصْنُوعٍ يَا خَالِقَ كُلِّ مَخْلُوقٍ',
     // PDF p.56: invocations transcrites depuis le fac-similé original.
