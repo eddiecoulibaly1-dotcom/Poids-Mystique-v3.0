@@ -105,14 +105,14 @@
       "title": "Kitāb al-Ajnās",
       "sourceStatus": "received_candidate",
       "source": "Library: کتاب_الاجناس__arbic.pdf",
-      "arabic": "source_received_scan_only",
-      "french": "not_started",
-      "comparison": "cover_inspected; body_not_reviewed",
-      "validation": "not_validated",
-      "integration": "catalog_only",
-      "blocker": "Source reçue, 150 pages confirmées. Pages 1–5 partiellement inspectées ; page 5 introductive visible mais pas encore transcrite ni traduite. L'estimation précédente de 200 pages était erronée et a été corrigée.",
-      "pages": 150,
-      "sourceAssessment": "PDF scanné reçu : le lecteur de pages Files confirme 150 pages physiques (pages 4/150 et 5/150 affichées le 2026-12-06). La page 5 contient l'ouverture Bismillah et un paragraphe introductif arabe visible ; transcription et traduction du corps non commencées."
+      "arabic": "pdf_page_5_intro_transcribed_candidate_unvocalized",
+      "french": "pdf_page_5_working_translation_uncertain_word",
+      "comparison": "pdf_page_5_high_resolution_visual_transcription",
+      "validation": "pending_second_review",
+      "integration": "reader_partial",
+      "blocker": "Relecture indépendante de la transcription et du mot incertain « عاردا » ; continuer la phrase sur la page 6 sans la compléter à partir de mémoire.",
+      "pages": 200,
+      "sourceAssessment": "PDF physique de 200 pages confirmé par pdfinfo et par le rendu de la page finale 200. Le lecteur Files avait affiché une plage de 150 pages, ce qui s'est révélé incomplet. Page imprimée 5 transcrite en arabe non vocalisé et traduite en français de travail. Un mot après « في محبة الأصفيا » reste incertain (lu « عاردا ») ; la dernière phrase est interrompue à la fin de la page."
     },
     {
       "id": "jawshan",
