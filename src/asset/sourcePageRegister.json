@@ -677,6 +677,24 @@
           "integration": "reader_arabic_and_french",
           "sourcePage": 50,
           "evidence": "Image originale PDF 50 : سبحانك يا لا إله إلا أنت الغوث الغوث خلصنا من النار يا رب. Formule de clôture transcrite et traduite depuis l'arabe visible."
+        },
+        {
+          "pdfPage": 51,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Page PDF 51 affichée : اللهم إني أسألك باسمك يا مانع يا دافع. Transcription et traduction établies depuis le scan ; contrôle limité à la ligne visible."
+        },
+        {
+          "pdfPage": 52,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Page PDF 52 affichée : يا رافع يا صانع يا نافع يا سامع. Transcription et traduction établies depuis le scan ; contrôle limité aux quatre invocations visibles."
         }
       ],
       "note": "PDF original 566 pages. Pages 6–10 ajoutées au registre comme extraits visuellement comparés le 2026-12-06 ; validation limitée aux invocations visibles. Pages 15–46 déjà comparées par extraits ; pages 11–14 à revoir visuellement ; page 47 extraction arabe dégradée ; pages 49–50 traitées par extraits ; pages 51–566 non traitées ; pages 47–48 transcrites et traduites depuis les scans. Aucun fac-similé embarqué dans corpusPages.ts.",
