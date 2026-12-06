@@ -36,7 +36,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     33: 'Ô Celui devant la puissance de qui toute chose s’abaisse, ô Celui devant la majesté redoutable de qui toute chose s’incline.',
     34: 'Ô Celui devant la crainte de qui toute chose se soumet.',
     35: 'Ô Celui dont la crainte fait se fendre les montagnes.',
-    36: 'Ô Celui par l’ordre duquel les cieux se sont dressés, ô Celui par la permission duquel les terres se sont établies.'
+    36: 'Ô Celui par l’ordre duquel les cieux se sont dressés, ô Celui par la permission duquel les terres se sont établies.',
+    37: 'Ô Celui que le tonnerre glorifie par sa louange, ô Celui qui ne commet aucune injustice envers les habitants de Son royaume.',
+    38: 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.'
   },
   toukhi: {},
   barhout: {},
