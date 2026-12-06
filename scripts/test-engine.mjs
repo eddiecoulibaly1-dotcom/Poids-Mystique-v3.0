@@ -51,14 +51,21 @@ assert.equal(burda.additionalVerses.validation, 'not_validated');
 for (const id of ['ajnass', 'toukhi', 'solution18572']) {
  const book = register.books.find(item => item.id === id);
  assert.equal(book.sourceStatus, 'received_candidate'); assert.ok(book.source);
- assert.equal(book.french, 'not_started'); assert.equal(book.validation, 'not_validated');
- if (id === 'ajnass') assert.equal(book.pages, 150);
+ if (id === 'ajnass') { assert.equal(book.pages, 200); assert.equal(book.french, 'pdf_page_5_working_translation_uncertain_word'); assert.equal(book.validation, 'pending_second_review'); } else { assert.equal(book.french, 'not_started'); assert.equal(book.validation, 'not_validated'); }
 }
 const catalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
 for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi', 'Majarrabāt al-Dayrabī al-Kabīr']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
 assert.ok(catalogue.includes('pages PDF 6–46'), 'Jawshan catalogue progress must match checked pages');
 const appSource = await readFile(new URL('../App.tsx', import.meta.url), 'utf8');
 assert.ok(appSource.includes('page >= 15 && page <= 46'), 'Reader must show page-specific visual review status');
+
+const ajnassArabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
+const ajnassFrench = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
+assert.ok(ajnassArabic.includes('⟦عاردا؟⟧'), 'Ajnass page 5 uncertain word must remain explicitly marked');
+assert.ok(ajnassFrench.includes('mot arabe lu « عاردا », lecture incertaine'), 'Ajnass page 5 uncertainty must be preserved in French');
+const ajnassPage5 = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8')).books.find(b=>b.id==='ajnass').pages.find(p=>p.pdfPage===5);
+assert.equal(ajnassPage5.arabic, 'transcribed_candidate_unvocalized_with_one_uncertain_word');
+assert.equal(ajnassPage5.validation, 'pending_second_review');
 console.log('OK — catalogue et sources manquantes');
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.pages, 566);
