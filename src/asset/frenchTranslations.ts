@@ -3,7 +3,14 @@
  * Les entrées absentes restent volontairement non traduites.
  */
 export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
-  burda: {},
+  burda: {
+    // Traduction de travail vers par vers, alignée sur les vers 1–5 du DOCX.
+    1: 'Est-ce le souvenir des voisins de Dhū Salam qui a mêlé au sang les larmes coulant de tes yeux ?',
+    2: 'Ou bien le vent a-t-il soufflé du côté de Kāẓima, et l’éclair a-t-il brillé dans l’obscurité depuis Iḍam ?',
+    3: 'Qu’ont donc tes deux yeux : lorsque tu leur dis « retenez-vous », ils débordent ? Et qu’a donc ton cœur : lorsque tu lui dis « reprends-toi », il s’égare ?',
+    4: 'L’amoureux pense-t-il que son amour peut rester caché, alors que ses larmes ruissellent et que son cœur brûle ?',
+    5: 'Sans l’amour, tu n’aurais pas versé de larmes sur des vestiges, ni perdu le sommeil au souvenir des arbres ban et des montagnes.'
+  },
   ajnass: {},
   jawshan: {
     6: 'Ô Allah, je T’implore par Ton nom : Allah.',
