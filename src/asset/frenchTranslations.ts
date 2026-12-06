@@ -18,7 +18,11 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     15: 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.',
     16: 'Ô le meilleur des pardonneurs, ô le meilleur de ceux qui décident et jugent.',
     17: 'Ô le meilleur des secoureurs, ô le meilleur des gouvernants.',
-    18: 'Ô le meilleur des dispensateurs de subsistance, ô le meilleur des héritiers.'
+    18: 'Ô le meilleur des dispensateurs de subsistance, ô le meilleur des héritiers.',
+    19: 'Ô le meilleur de ceux qui Te louent, ô le meilleur de ceux qui T’évoquent.',
+    20: 'Ô le meilleur de ceux qui font descendre et accordent le séjour, ô le meilleur des bienfaiteurs.',
+    21: 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.',
+    22: 'Ô Celui à qui appartiennent la puissance et la beauté, ô Celui à qui appartiennent le pouvoir et la perfection.'
   },
   toukhi: {},
   barhout: {},
