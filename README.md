@@ -11,9 +11,11 @@ Aucune valeur d'Abjad mashriqi/oriental n'est utilisée.
 
 - Livre Barhout — 34 pages (fac-similés embarqués)
 - Les Noms Idrīsiyya — 66 pages (fac-similés embarqués)
-- Jawshan al-Kabīr — PDF source de 566 pages ; extraits arabes/français des pages PDF 6–46 dans le lecteur textuel, pages 15–46 comparées visuellement (validation limitée aux lignes visibles), pages 6–14 à revoir et pages 47–566 non traitées
-- Al-Burda, Al-Mudariyya et Al-Muhammadiyya — entrées de catalogue et inventaire DOCX ; transcription candidate non certifiée, traduction française non commencée
-- Kitāb al-Ajnās et Toukhi — entrées de catalogue en attente de leurs sources originales
+- Jawshan al-Kabīr — PDF source de 566 pages ; page PDF 4 (salawat d’ouverture) transcrite et traduite depuis le fac-similé ; extraits arabes/français des pages PDF 6–48 présents avec statuts de vérification partielle ; pages 49–566 non traitées
+- Al-Burda, Al-Mudariyya et Al-Muhammadiyya — source DOCX reçue (73 pages au total, commentaire inclus) ; 161 vers d’Al-Burda, 7 vers additionnels, 41 vers d’Al-Mudariyya et 16 vers d’Al-Muhammadiyya recensés ; seuls les vers 1–5 d’Al-Burda sont candidats dans le lecteur
+- Kitāb al-Ajnās — PDF reçu, 150 pages physiques confirmées ; titre de couverture et attribution candidate examinés, corps non transcrit/traduit
+- Toukhi — PDF reçu, 36 pages ; titre de la page 1 lu السر المكشوف في طب الحروف ; corps non transcrit/traduit
+- Livre Solution 18572 — PDF reçu, 150 pages ; titre candidat مجربات الديربي الكبير, attribution à confirmer ; corps non transcrit/traduit
 
 Les pages sont embarquées sous `src/asset/corpus/` et référencées exclusivement depuis `src/asset/corpusPages.ts`.
 
