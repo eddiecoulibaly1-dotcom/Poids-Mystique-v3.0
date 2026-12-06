@@ -229,9 +229,53 @@
           "integration": "reader_arabic_and_french",
           "sourcePage": 18,
           "evidence": "Image PDF originale 18 inspectée directement : يا خير الرازقين يا خير الوارثين. L'anglais imprimé indique « O Best of providers, O Best of inheritors ». Validation limitée à l'extrait visible."
+        },
+        {
+          "pdfPage": 19,
+          "kind": "prayer_section_3",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 19,
+          "evidence": "Image PDF originale 19 inspectée : يا خير الحامدين يا خير الذاكرين. Traduction confrontée au texte anglais imprimé « O Best of praisers, O Best of rememberers ». Validation limitée à la ligne visible."
+        },
+        {
+          "pdfPage": 20,
+          "kind": "prayer_section_3",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 20,
+          "evidence": "Image PDF originale 20 inspectée : يا خير المنزلين يا خير المحسنين. Traduction française prudente, en conservant l'ambiguïté lexicale de المنزلين ; sens anglais imprimé « O Best of Dischargers, O Best of benefactors ». Validation limitée à la ligne visible."
+        },
+        {
+          "pdfPage": 21,
+          "kind": "prayer_section_3_closing",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 21,
+          "evidence": "Image PDF originale 21 inspectée : formule de clôture سبحانك يا لا إله إلا أنت الغوث الغوث خلصنا من النار يا رب, identique à la formule déjà relevée page 15. Enregistrée comme répétition source, sans fusion des numéros de pages."
+        },
+        {
+          "pdfPage": 22,
+          "kind": "prayer_section_4",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 22,
+          "evidence": "Image PDF originale 22 inspectée : يا من له العزة والجمال يا من له القدرة والكمال. Traduction confrontée au texte anglais imprimé « O He, to Whom is all glory and virtue, O He, to Whom is all might and perfection ». Validation limitée à la ligne visible."
         }
       ],
-      "note": "Pages 15–18 : extraits visuellement comparés et intégrés. Pages 6–14 : revue visuelle requise. Aucun statut de complétude de section ou de livre."
+      "note": "Pages 15–22 : extraits visibles contrôlés et intégrés ; pages 6–14 restent à revoir ; le corpus complet de 566 pages et l'ensemble des sections ne sont pas validés."
     },
     {
       "id": "toukhi",
