@@ -12,7 +12,7 @@
           "id": "al-burda",
           "pages": [],
           "status": "candidate_unverified",
-          "note": "DOCX matérialisé : 161 paragraphes de vers numérotés (1–161) retrouvés ; pas de scans de l'édition pour comparaison visuelle.",
+          "note": "Audit direct du DOCX matérialisé : les paragraphes Word 17–21 contiennent les vers 1–5 avec texte arabe lisible dans les paragraphes du document. Ils sont intégrés au lecteur avec traduction de travail. La numérotation désigne les vers et ne constitue pas une pagination physique ; aucun scan imprimé n'a été fourni pour comparaison.",
           "sourceParagraphRange": [
             17,
             177
@@ -23,7 +23,54 @@
           "frenchStatus": "not_started",
           "comparison": "not_compared",
           "validation": "not_validated",
-          "integration": "catalog_only"
+          "integration": "catalog_only",
+          "verseEntries": [
+            {
+              "verse": 1,
+              "sourceParagraph": 17,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 2,
+              "sourceParagraph": 18,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 3,
+              "sourceParagraph": 19,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 4,
+              "sourceParagraph": 20,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 5,
+              "sourceParagraph": 21,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            }
+          ]
         },
         {
           "id": "al-mudariyya",
