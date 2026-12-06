@@ -29,7 +29,7 @@ export const CORPUS: CorpusBook[] = [
   { id: 'dalail', title: 'Dalā’il al-Khayrāt', subtitle: 'دلائل الخيرات', pages: null, source: 'Corpus à intégrer depuis une édition autorisée.', available: false },
   {
     id: 'burda', title: 'Al-Burda et deux qasidas', subtitle: 'الكواكب الدرية في مدح خير البرية', pages: null,
-    source: 'Al Bourda.docx reçu dans la Library : transcription arabe candidate, extraction avec caractères et signes désordonnés ; contrôle visuel des pages originales requis.',
+    source: 'Al Bourda.docx reçu : 161 vers d’Al-Burda, 7 vers additionnels distincts, 41 vers d’Al-Mudariyya et 16 vers d’Al-Muhammadiyya. Les plages de paragraphes Word sont consignées ; extraction arabe RTL/diacritiques à contrôler sur les scans imprimés.',
     file: 'Al Bourda.docx', available: false, sourceStatus: 'received_candidate',
     parts: [
       { id: 'al-burda', title: 'Qasîda Al-Burda', originalLanguage: 'ar', frenchLanguage: 'fr', expectedVerses: 161, sourceStatus: 'received_candidate', transcriptionStatus: 'candidate_unverified', translationStatus: 'not_started', comparisonStatus: 'not_compared', validationStatus: 'not_validated', integrationStatus: 'catalog_only' },
