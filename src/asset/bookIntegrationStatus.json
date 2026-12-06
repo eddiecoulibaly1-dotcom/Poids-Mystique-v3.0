@@ -112,7 +112,7 @@
       "integration": "catalog_only",
       "blocker": "Source reçue ; transcription et traduction du corps non commencées.",
       "pages": 200,
-      "sourceAssessment": "PDF scanné de 200 pages physiques, vérifié par lecture des pages images 1–3. Page 2 : titre كتاب الأجناس ; lecture du nom لاصف بن برخيا ; sous-titre يشتمل على استخدامات وعزائم وخواتم وغيرها. Le corps des pages reste à transcrire et traduire. Une copie du même PDF suffixée (1) existe dans la Library."
+      "sourceAssessment": "PDF scanné de 200 pages physiques (et non 150 selon le fichier Library consulté). Page 2 : titre et nom candidats ; page 4 : introduction arabe visible, pas encore transcrite/traduite."
     },
     {
       "id": "jawshan",
@@ -130,7 +130,7 @@
     },
     {
       "id": "toukhi",
-      "title": "Toukhi",
+      "title": "Toukhi — السر المكشوف في طب الحروف (lecture provisoire)",
       "sourceStatus": "received_candidate",
       "source": "Library: Toukhi utilisation des lettres et guerisons .(1).pdf",
       "arabic": "source_received_scan_only",
@@ -138,9 +138,9 @@
       "comparison": "cover_and_opening_pages_inspected",
       "validation": "not_validated",
       "integration": "catalog_only",
-      "blocker": "Confirmer le titre exact et identifier l'auteur à partir des pages liminaires.",
+      "blocker": "Identifier l'auteur et commencer la transcription/traduction du corps ; titre provisoire corrigé après inspection du scan.",
       "pages": 36,
-      "sourceAssessment": "PDF scanné de 36 pages. Page 1 inspectée sur image : titre السر المكتوف في طب الحروف. Pages 2–3 montrent du texte arabe intérieur. Auteur non confirmé ; transcription et traduction du corps à réaliser."
+      "sourceAssessment": "PDF scanné de 36 pages. Page 1 relue visuellement : le titre est السر المكشوف في طب الحروف (et non المكتوف). Pages 2–4 consultées ; auteur non confirmé ; corps non transcrit/traduit."
     },
     {
       "id": "solution18572",
