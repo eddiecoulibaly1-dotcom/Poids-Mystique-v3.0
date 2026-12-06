@@ -30,7 +30,11 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     27: 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.',
     28: 'Ô Allah, je T’implore par Ton nom : ô Plein de tendresse, ô Donateur généreux.',
     29: 'Ô Juge, ô Preuve éclatante, ô Souverain, ô Celui qui accorde Son agrément.',
-    30: 'Ô Celui qui pardonne, ô Très-Saint, ô Celui dont on implore le secours, ô Détenteur des bienfaits et de la claire expression.'
+    30: 'Ô Celui qui pardonne, ô Très-Saint, ô Celui dont on implore le secours, ô Détenteur des bienfaits et de la claire expression.',
+    31: 'Gloire à Toi ! Il n’est de divinité que Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.',
+    32: 'Ô Celui devant la grandeur de qui toute chose s’humilie, ô Celui à la puissance de qui toute chose se soumet.',
+    33: 'Ô Celui devant la puissance de qui toute chose s’abaisse, ô Celui devant la majesté redoutable de qui toute chose s’incline.',
+    34: 'Ô Celui devant la crainte de qui toute chose se soumet.'
   },
   toukhi: {},
   barhout: {},
