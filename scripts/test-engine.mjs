@@ -31,6 +31,8 @@ const burda = register.books.find(book => book.id === 'burda');
 assert.deepEqual(burda.parts.map(part => part.expectedVerses), [161, 41, 16]);
 assert.ok(burda.parts.every(part => part.french === 'not_started' && part.validation === 'not_validated'));
 assert.equal(burda.additionalVerses.count, 7);
+assert.deepEqual(burda.parts.map(part => part.sourceParagraphRange), [[17,177],[187,227],[229,244]]);
+assert.ok(burda.parts.every(part => part.arabicSourceStatus === 'candidate_unverified' && part.frenchTranslationStatus === 'not_started' && part.visualComparisonStatus === 'not_compared' && part.pageValidationStatus === 'not_validated'));
 assert.deepEqual(burda.additionalVerses.sourceParagraphs, [179,180,181,182,183,184,185]);
 assert.equal(burda.additionalVerses.integration, 'not_integrated');
 assert.equal(burda.additionalVerses.validation, 'not_validated');
