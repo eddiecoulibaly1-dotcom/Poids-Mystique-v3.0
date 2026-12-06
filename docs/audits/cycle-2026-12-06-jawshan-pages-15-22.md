@@ -30,3 +30,13 @@ Les recherches dans la Library/conversation n'ont pas retrouvé d'original authe
 Branche : `content/four-books-integration-cycle11`
 Aucune fusion vers main, aucun changement Production, aucune Release APK signée.
 Les tests ont été étendus mais aucune exécution GitHub Actions n'a été retournée pour les commits de ce cycle ; leur réussite n'est donc pas revendiquée.
+
+## Extension du contrôle — pages 23 à 26
+
+Les images originales des pages PDF 23–26 ont également été inspectées :
+- p. 23 : يا من له الملك والجلال يا من هو الكبير المتعال
+- p. 24 : يا منشئ السحاب الثقال يا من هو شديد المحال
+- p. 25 : يا من هو سريع الحساب يا من هو شديد العقاب
+- p. 26 : يا من عنده حسن الثواب يا من عنده أم الكتاب
+
+Les quatre extraits ont été ajoutés au corpus arabe et à la traduction française, au registre et aux tests de régression. La traduction de شديد المحال est volontairement prudente. Validation limitée aux lignes visibles ; les pages 6–14 restent à revoir et les pages 27–566 ne sont pas traitées.
