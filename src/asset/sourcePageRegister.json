@@ -12,19 +12,52 @@
           "id": "al-burda",
           "pages": [],
           "status": "candidate_unverified",
-          "note": "DOCX matérialisé : 161 paragraphes de vers numérotés (1–161) retrouvés ; pas de scans de l'édition pour comparaison visuelle."
+          "note": "DOCX matérialisé : 161 paragraphes de vers numérotés (1–161) retrouvés ; pas de scans de l'édition pour comparaison visuelle.",
+          "sourceParagraphRange": [
+            17,
+            177
+          ],
+          "sourceDocumentPages": [],
+          "sourcePageMapping": "not_established",
+          "arabicStatus": "candidate_unverified",
+          "frenchStatus": "not_started",
+          "comparison": "not_compared",
+          "validation": "not_validated",
+          "integration": "catalog_only"
         },
         {
           "id": "al-mudariyya",
           "pages": [],
           "status": "candidate_unverified",
-          "note": "41 paragraphes de vers numérotés retrouvés dans le DOCX ; pas de scans originaux."
+          "note": "41 paragraphes de vers numérotés retrouvés dans le DOCX ; pas de scans originaux.",
+          "sourceParagraphRange": [
+            187,
+            227
+          ],
+          "sourceDocumentPages": [],
+          "sourcePageMapping": "not_established",
+          "arabicStatus": "candidate_unverified",
+          "frenchStatus": "not_started",
+          "comparison": "not_compared",
+          "validation": "not_validated",
+          "integration": "catalog_only"
         },
         {
           "id": "al-muhammadiyya",
           "pages": [],
           "status": "candidate_unverified",
-          "note": "16 paragraphes de vers numérotés retrouvés dans le DOCX ; pas de scans originaux."
+          "note": "16 paragraphes de vers numérotés retrouvés dans le DOCX ; pas de scans originaux.",
+          "sourceParagraphRange": [
+            229,
+            244
+          ],
+          "sourceDocumentPages": [],
+          "sourcePageMapping": "not_established",
+          "arabicStatus": "candidate_unverified",
+          "frenchStatus": "not_started",
+          "comparison": "not_compared",
+          "validation": "not_validated",
+          "integration": "catalog_only"
         }
       ],
       "note": "Audit DOCX affiné : 248 paragraphes. Al-Burda vers 1–161 aux paragraphes Word 17–177 ; sept vers additionnels explicitement présents aux paragraphes 179–185 (en-tête au paragraphe 178) ; Al-Mudariyya vers 1–41 aux paragraphes 187–227 ; Al-Muhammadiyya vers 1–16 aux paragraphes 229–244. Les vers additionnels sont une séquence distincte, pas un supplément implicite au décompte canonique. Aucun scan de l'édition imprimée n'est joint : aucune comparaison visuelle de ces poèmes n'est attestée.",
