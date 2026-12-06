@@ -119,12 +119,12 @@
       "title": "Jawshan/Jawsan al-Kabīr",
       "sourceStatus": "received_candidate",
       "source": "Library: Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1)(1).pdf",
-      "arabic": "pages_6_to_50_candidate",
-      "french": "pages_6_to_50_working_translations",
+      "arabic": "pages_6_to_56_excerpt_candidates",
+      "french": "pages_6_to_56_working_translations",
       "comparison": "pages_15_to_50_visual_compared_by_excerpt",
       "validation": "excerpt_only_not_full_page_validation",
-      "integration": "reader_data_pages_6_to_50",
-      "blocker": "Pages 6–50 comportent des extraits ; pages 6–14 à recontrôler ; pages 51–566 non traitées.",
+      "integration": "reader_data_pages_6_to_56",
+      "blocker": "Pages 6–56 restent des extraits ; pages 55–56 transcrites et traduites depuis les scans, validation limitée aux deux invocations visibles.",
       "pages": 566,
       "sourceAssessment": "Les images originales PDF 6–10 ont été affichées le 2026-12-06 et comparées aux entrées existantes ; les correspondances visibles sont confirmées, sans déclarer les pages intégralement achevées. Les pages 15–46 restent validées uniquement par extraits. Pages PDF 49–50 affichées directement le 2026-12-06 ; deux invocations de la page 49 et la formule de clôture page 50 transcrites et traduites depuis l'arabe visible. Contrôle limité aux lignes lisibles.",
       "pageUpdates": [
@@ -188,6 +188,24 @@
           "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
           "evidence": "Page PDF 52 de la section 9 inspectée visuellement ; transcription arabe et traduction française limitées aux invocations lisibles."
+        },
+        {
+          "pdfPage": 55,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Image PDF 55 affichée directement ; contrôle limité aux deux invocations lisibles : يا صانع كل مصنوع يا خالق كل مخلوق."
+        },
+        {
+          "pdfPage": 56,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Image PDF 56 affichée directement ; contrôle limité aux deux invocations lisibles : يا رازق كل مرزوق يا مالك كل مملوك."
         }
       ]
     },
