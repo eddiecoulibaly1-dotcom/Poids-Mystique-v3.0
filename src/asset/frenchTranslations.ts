@@ -87,6 +87,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     60: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
     61: 'Ô Mon soutien dans l’adversité, ô Mon espoir dans le malheur.',
     62: 'Ô Celui qui me tient compagnie dans ma solitude, ô Compagnon de mon voyage loin de chez moi.',
+    // PDF p.63: traduction depuis l’arabe du fac-similé.
+    63: 'Ô mon Protecteur lorsque je jouis de Tes bienfaits, ô mon Secours lorsque je suis dans l’épreuve.',
+    // PDF p.64: traduction depuis l’arabe du fac-similé.
+    64: 'Ô mon Guide dans ma perplexité, ô ma Richesse lorsque je suis dans le dénuement.',
   },
   toukhi: {},
   barhout: {},
