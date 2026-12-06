@@ -79,14 +79,14 @@
       "title": "Jawshan/Jawsan al-Kabīr",
       "sourceStatus": "received_candidate",
       "source": "Library: Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1).pdf",
-      "arabic": "pages_6_to_22_candidate_with_pages_15_to_22_visually_checked",
-      "french": "pages_6_to_22_provisional_with_pages_15_to_22_checked",
-      "comparison": "pages_15_to_22_visual_compared; pages_6_to_14_visual_review_required",
-      "validation": "pages_15_to_22_excerpt_only; remainder_not_validated",
-      "integration": "catalog_and_pages_6_to_22",
-      "blocker": "PDF de 566 pages : pages 15–22 ont des extraits visuellement comparés ; pages 6–14 restent à revoir ; pages 23–566 et le contexte complet des sections restent à traiter.",
+      "arabic": "pages_6_to_26_candidate_with_pages_15_to_26_visually_checked",
+      "french": "pages_6_to_26_provisional_with_pages_15_to_26_checked",
+      "comparison": "pages_15_to_26_visual_compared; pages_6_to_14_visual_review_required",
+      "validation": "pages_15_to_26_excerpt_only; remainder_not_validated",
+      "integration": "catalog_and_pages_6_to_26",
+      "blocker": "PDF de 566 pages : pages 15–26 ont des extraits visuellement comparés ; pages 6–14 restent à revoir ; pages 27–566 et le contexte complet des sections restent à traiter.",
       "pages": 566,
-      "sourceAssessment": "Images originales des pages PDF 15–22 inspectées. Pages 15–18 : formules et invocations visibles contrôlées ; page 16 est يا خير الغافرين يا خير الفاتحين et la traduction a été corrigée selon l'anglais imprimé « Best of deciders ». Pages 19–20 : يا خير الحامدين يا خير الذاكرين ; يا خير المنزلين يا خير المحسنين. Page 21 : formule de clôture répétée. Page 22 : يا من له العزة والجمال يا من له القدرة والكمال. Validation limitée aux lignes effectivement visibles."
+      "sourceAssessment": "Images originales des pages PDF 15–26 inspectées. Les inscriptions arabes visibles ont été transcrites, confrontées aux images et au texte anglais imprimé ; pages 15–26 validées uniquement comme extraits. Page 16 : traduction française corrigée selon « Best of deciders ». Page 20 : nuance de المنزلين signalée. Pages 23–26 couvrent le début de la section 4. Aucun statut de complétude de section ou de livre."
     },
     {
       "id": "toukhi",
