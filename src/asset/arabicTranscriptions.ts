@@ -79,7 +79,11 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     // PDF p.55: invocations transcrites depuis le fac-similé original.
     55: 'يَا صَانِعَ كُلِّ مَصْنُوعٍ يَا خَالِقَ كُلِّ مَخْلُوقٍ',
     // PDF p.56: invocations transcrites depuis le fac-similé original.
-    56: 'يَا رَازِقَ كُلِّ مَرْزُوقٍ يَا مَالِكَ كُلِّ مَمْلُوكٍ'
+    56: 'يَا رَازِقَ كُلِّ مَرْزُوقٍ يَا مَالِكَ كُلِّ مَمْلُوكٍ',
+    // PDF p.57: invocations transcrites depuis le fac-similé original.
+    57: 'يَا كَاشِفَ كُلِّ مَكْرُوبٍ يَا فَارِجَ كُلِّ مَهْمُومٍ',
+    // PDF p.58: invocations transcrites depuis le fac-similé original.
+    58: 'يَا رَاحِمَ كُلِّ مَرْحُومٍ يَا نَاصِرَ كُلِّ مَخْذُولٍ'
   }
 };
 
