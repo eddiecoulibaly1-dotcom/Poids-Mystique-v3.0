@@ -482,10 +482,38 @@
           "integration": "reader_arabic_and_french",
           "sourcePage": 38,
           "evidence": "Image PDF originale page 38 affichée et lue directement. Formule visible : سبحانك يا لا إله إلا أنت الغوث الغوث خلصنا من النار يا رب. Comparée à la translittération et à l’anglais imprimés. Validation limitée à la formule de clôture."
+        },
+        {
+          "pdfPage": 39,
+          "kind": "prayer_section_7",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 39,
+          "evidence": "Image PDF originale 39 affichée et lue directement. Texte visible : يا غافر الخطايا يا كاشف البلايا. Anglais imprimé : O Forgiver of sins, O Dispeller of tribulations. Validation limitée à cette invocation."
+        },
+        {
+          "pdfPage": 40,
+          "kind": "prayer_section_7",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "sourcePage": 40,
+          "evidence": "Image PDF originale 40 affichée et lue directement. Texte visible : يا منتهى الرجايا يا مجزل العطايا. Anglais imprimé : O Aim of hopes, O Giver of abundant gifts. Validation limitée à cette invocation."
         }
       ],
       "note": "Pages 15–34 : extraits visibles contrôlés et intégrés ; pages 6–14 restent à revoir ; le corpus complet de 566 pages et l'ensemble des sections ne sont pas validés.",
-      "sourceAssessment": "undefined Pages 37–38 nouvellement examinées directement en images ; page 37 ajoute deux invocations et page 38 répète la formule de clôture. Validation limitée aux lignes visibles."
+      "sourceAssessment": "Images originales PDF 15–40 inspectées pour les extraits consignés ; validation limitée aux lignes visibles. Pages 21, 27, 31 et 38 répètent la formule de clôture. Pages 39–40 ouvrent la section 7. Aucun statut de complétude de section ou de livre.",
+      "arabic": "pages_6_to_40_candidate_with_pages_15_to_40_visually_checked",
+      "french": "pages_6_to_40_provisional_with_pages_15_to_40_checked",
+      "comparison": "pages_15_to_40_visual_compared; pages_6_to_14_visual_review_required",
+      "validation": "pages_15_to_40_excerpt_only; remainder_not_validated",
+      "integration": "catalog_and_transcription_translation_data_pages_6_to_40",
+      "blocker": "PDF de 566 pages : pages 15–40 ont des extraits visuellement comparés ; pages 6–14 restent à revoir ; pages 41–566 non traitées. L'intégration des textes dans les fichiers de données est effectuée, mais aucun lecteur d'images Jawshan n'est embarqué dans corpusPages.ts."
     },
     {
       "id": "toukhi",
