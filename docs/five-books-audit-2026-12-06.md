@@ -42,3 +42,12 @@ Aucune page intérieure de Kitāb al-Ajnās, Toukhi ou Solution 18572 n'est déc
 - **CI** : le commit `c75dcda81636f1098966225e35dafad94fa603ad` a une exécution Quality checks terminée en échec (run 204). Aucun statut de checks n'est disponible pour les commits de correction de ce cycle au moment de l'audit. Preview non confirmée.
 
 Aucune nouvelle page n'a été intégralement transcrite et traduite pendant ce contrôle. Production et APK Release restent inchangées.
+
+
+## Rectification après matérialisation du PDF Ajnās — 6 décembre 2026
+
+La lecture Files affichait une plage de 150 pages, mais la matérialisation du fichier Library `کتاب_الاجناس__arbic(1).pdf` et l'inspection locale du PDF donnent `Pages: 200` via `pdfinfo`. Les images physiques 150 et 200 ont été rendues ; la page 150 porte le folio 150 et la page 200 porte le folio 200 avec la table des matières. La pagination de référence du fichier actuellement archivé est donc **200 pages physiques**. La valeur 150 inscrite temporairement dans le catalogue lors du contrôle précédent était erronée et a été rétablie à 200 dans `src/corpus.ts`, `sourcePageRegister.json` et `bookIntegrationStatus.json`.
+
+La page imprimée 5 a été rendue à 300 dpi. Son texte arabe a été transcrit sans ajouter de vocalisation absente du scan ; un mot après `في محبة الأصفيا` est marqué `⟦عاردا؟⟧` comme lecture incertaine. La dernière proposition est interrompue en bas de page après `ذكر`. Une traduction française de travail a été ajoutée dans le lecteur, en conservant explicitement ces deux limites. Statut : candidat transcrit/traduit, seconde relecture requise ; aucune validation définitive.
+
+La CI du commit `fb2802dd` a confirmé TypeScript, mais échoué dans `scripts/test-engine.mjs` sur une assertion obsolète qui exigeait que toutes les parties d'Al-Burda aient une traduction française `not_started`, alors que les vers 1–5 ont une traduction de travail enregistrée. L'assertion a été corrigée pour distinguer Al-Burda de la Mudariyya et de la Muhammadiyya ; des assertions Ajnās page 5 ont été ajoutées. Le commit de correction est `83fd014d58d1afda0553a3387ffc85e6db24b6bb`. La nouvelle CI reste à confirmer.
