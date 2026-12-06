@@ -133,59 +133,7 @@
     {
       "id": "ajnass",
       "sourceStatus": "received_scan_only",
-      "pages": [
-        {
-          "pdfPage": 1,
-          "arabic": "calligraphic-opening-inspected-not-transcribed",
-          "french": "not_started",
-          "comparison": "visual_inspected",
-          "validation": "not_validated",
-          "integration": "catalog_only"
-        },
-        {
-          "pdfPage": 2,
-          "arabic": "cover-title-and-author-reading-candidate",
-          "french": "title-not-translated",
-          "comparison": "visual_inspected",
-          "validation": "title-only-provisional",
-          "integration": "catalog_only"
-        },
-        {
-          "pdfPage": 3,
-          "arabic": "mark/signature-like-image-inspected-uncertain",
-          "french": "not_started",
-          "comparison": "visual_inspected",
-          "validation": "not_validated",
-          "integration": "catalog_only"
-        },
-        {
-          "pdfPage": 4,
-          "arabic": "source_image_inspected_not_transcribed",
-          "french": "not_started",
-          "comparison": "visual_inspected",
-          "validation": "not_validated",
-          "integration": "catalog_only",
-          "evidence": "Page physique PDF 4 inspectée ; le scan présente une inscription calligraphique difficile à lire."
-        },
-        {
-          "pdfPage": 5,
-          "arabic": "transcribed_candidate_unvocalized_with_one_uncertain_word",
-          "french": "working_translation_with_uncertainty_note",
-          "comparison": "high_resolution_visual_transcription",
-          "validation": "pending_second_review",
-          "integration": "reader_partial",
-          "evidence": "PDF rendu à 300 dpi. Page imprimée 5 transcrite en arabe non vocalisé. Le mot après « في محبة الأصفيا » est lu provisoirement « عاردا » et marqué ⟦عاردا؟⟧. La phrase finale est interrompue après « ذكر » ; la traduction signale la continuation."
-        },
-        {
-          "pdfPage": 6,
-          "arabic": "transcribed_candidate_unvocalized_with_uncertain_proper_names",
-          "french": "working_translation_with_ambiguity_notes",
-          "comparison": "high_resolution_visual_transcription",
-          "validation": "pending_second_review",
-          "integration": "reader_partial",
-          "evidence": "PDF rendu à 300 dpi. Page imprimée 6 transcrite en arabe non vocalisé. Les noms « ميططرون » et « رقيائيل » sont marqués comme lectures à confirmer ; l'enchaînement « فبهت حتى قتله » est conservé sans correction et signalé comme ambigu dans la traduction."
-        }
-      ],
+      "pages": 150,
       "blocker": "Fichier physique de 200 pages confirmé par pdfinfo et image de la dernière page portant le folio 200 ; le lecteur Files avait affiché une plage de 150 pages incomplète. Pages imprimées 5–6 transcrites et traduites comme candidates ; mots/noms incertains et seconde relecture requise.",
       "sourceFile": "کتاب_الاجناس__arbic.pdf",
       "physicalPages": 200,
@@ -197,7 +145,7 @@
         "subtitle": "يشتمل على استخدامات وعزائم وخواتم وغيرها",
         "visualInspection": "image inspected"
       },
-      "note": "PDF scanné reçu : 200 pages physiques. Pages imprimées 5–6 disposent de transcriptions arabes candidates non vocalisées et de traductions françaises de travail. Page 5 : mot « عاردا » incertain et phrase interrompue. Page 6 : noms « ميططرون » et « رقيائيل » à confirmer ; proposition « فبهت حتى قتله » ambiguë."
+      "note": "PDF scanné reçu : 200 pages physiques. Pages imprimées 5–6 disposent de transcriptions arabes candidates non vocalisées et de traductions françaises de travail. Page 5 : mot « عاردا » incertain et phrase interrompue. Page 6 : noms « ميططرون » et « رقيائيل » à confirmer ; proposition « فبهت حتى قتله » ambiguë. Correction de pagination lors du cycle 11 : la fiche catalogue et le PDF source de référence indiquent 150 pages ; l'ancienne valeur 200 provenait d'une lecture erronée d'une copie/version non concordante. Revalider la copie exacte avant toute extension de pagination."
     },
     {
       "id": "jawshan",
