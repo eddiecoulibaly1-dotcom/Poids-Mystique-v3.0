@@ -22,3 +22,11 @@ Branche : `content/four-books-integration-cycle11`
 La CI du commit antérieur `bf2eac73963a1623bccc6e7872ac8371d1074249` a échoué au contrôle TypeScript : `src/corpus.ts(41)`, chaîne interrompue par l'apostrophe de « d'être ». La correction est dans ce cycle, mais aucune exécution GitHub Actions n'a été associée aux commits de correction lors de la vérification. TypeScript, tests Abjad, export Android et Preview restent donc non confirmés.
 
 Aucune page intérieure de Kitāb al-Ajnās, Toukhi ou Solution 18572 n'est déclarée transcrite/traduite. Aucun déploiement Production ni APK Release.
+
+
+## Correctifs du cycle suivant
+
+- Toukhi, image PDF page 1 : le titre lisible est `السر المكشوف في طب الحروف` ; l'ancienne lecture `المكتوف` est corrigée comme lecture candidate. Pages 2–4 inspectées ; les rubriques `كشف الرجال` et `حرف الألف` sont visibles page 2. Aucun passage de corps transcrit/traduit.
+- Kitāb al-Ajnās : image page 4/200 inspectée ; introduction arabe visible mais non transcrite. Le fichier consulté comporte 200 pages physiques, ce qui contredit les 150 annoncées dans la demande ; conserver cette divergence au registre.
+- CI run 47647240368 : `npm run typecheck` réussi ; `npm run test:engine` échoue sur `register.books.length`, valeur réelle 5 contre attente obsolète 4. Le script contient aussi des attentes périmées (`ajnass`/`toukhi` en source `required`, Jawshan limité à 42 pages) ; elles sont réalignées sur les registres actuels.
+- Jawshan : le catalogue et l'indicateur lecteur sont étendus à la plage de contrôle 15–46, sans déclarer les pages complètes (validation toujours limitée aux extraits visibles).
