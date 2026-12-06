@@ -41,7 +41,26 @@
           "integration": "catalog_only"
         }
       ],
-      "blocker": "Le DOCX contient bien les 161, 41 et 16 vers sous forme de paragraphes arabes numérotés. Il manque les scans de l'édition imprimée pour la comparaison lettre/signe et les variantes. Les sept vers additionnels cités dans l'introduction doivent être localisés séparément."
+      "blocker": "Le DOCX contient les 161 vers d'Al-Burda, 7 vers additionnels séparés, 41 vers d'Al-Mudariyya et 16 vers d'Al-Muhammadiyya. Les scans imprimés manquent pour la comparaison des lettres, signes et variantes. Les sept vers additionnels sont maintenant localisés aux paragraphes Word 179–185.",
+      "additionalVerses": {
+        "count": 7,
+        "sourceParagraphs": [
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185
+        ],
+        "sourceHeadingParagraph": 178,
+        "arabic": "candidate_unverified",
+        "french": "not_started",
+        "comparison": "not_compared",
+        "validation": "not_validated",
+        "integration": "not_integrated",
+        "note": "Sept vers explicitement présents dans le DOCX après les 161 vers principaux. À conserver dans un bloc distinct ; page mapping non établi."
+      }
     },
     {
       "id": "ajnass",
