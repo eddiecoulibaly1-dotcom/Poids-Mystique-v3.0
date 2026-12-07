@@ -91,6 +91,12 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     63: 'Ô mon Protecteur lorsque je jouis de Tes bienfaits, ô mon Secours lorsque je suis dans l’épreuve.',
     // PDF p.64: traduction depuis l’arabe du fac-similé.
     64: 'Ô mon Guide dans ma perplexité, ô ma Richesse lorsque je suis dans le dénuement.',
+    // PDF p.65: traduction directe de l’arabe visible sur le fac-similé.
+    65: 'Ô mon Refuge lorsque je suis dans la nécessité, ô mon Secours lorsque je suis saisi d’effroi.',
+    // PDF p.66: refrain traduit depuis l’arabe du fac-similé.
+    66: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
+    // PDF p.67: traduction directe de l’arabe visible sur le fac-similé.
+    67: 'Ô Connaisseur de l’invisible, ô Grand Pardonneur des péchés.',
   },
   toukhi: {},
   barhout: {},
