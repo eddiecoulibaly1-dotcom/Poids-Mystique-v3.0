@@ -1,0 +1,15 @@
+/**
+ * Transcriptions arabes issues des images originales et comparées aux
+ * translittérations imprimées. Les entrées ne sont publiées que pour les
+ * pages effectivement examinées.
+ */
+export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
+  jawshan: {
+    21: "سُبْحَانَكَ يَا لَا إِلَهَ إِلَّا أَنْتَ الْغَوْثُ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ",
+    22: "يَا مَنْ لَهُ الْعِزَّةُ وَالْجَمَالُ يَا مَنْ لَهُ الْقُدْرَةُ وَالْكَمَالُ"
+  }
+};
+
+export function getArabicTranscription(bookId: string, page: number): string | undefined {
+  return ARABIC_TRANSCRIPTIONS[bookId]?.[page];
+}
