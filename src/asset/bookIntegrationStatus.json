@@ -126,7 +126,7 @@
       "integration": "reader_data_pages_6_to_76_with_gaps",
       "blocker": "Pages 79–566 non traitées ; les pages 77–78 ne sont validées que pour les deux invocations extraites. Vérifier également l'alignement de toutes les entrées et le sélecteur de langue dans l'interface.",
       "pages": 566,
-      "sourceAssessment": "Les images originales PDF 6–10 ont été affichées le 2026-12-06 et comparées aux entrées existantes ; les correspondances visibles sont confirmées, sans déclarer les pages intégralement achevées. Les pages 15–46 restent validées uniquement par extraits. Pages PDF 49–50 affichées directement le 2026-12-06 ; deux invocations de la page 49 et la formule de clôture page 50 transcrites et traduites depuis l'arabe visible. Contrôle limité aux lignes lisibles. Fac-similés PDF 75 et 76 consultés directement le 2026-12-07 ; transcription et traduction d'extraits ajoutées au lecteur. Page 75 : sens précis des quatre épithètes non certifié et signalé dans le texte français. Page 76 : refrain contrôlé. Aucune des deux pages n'est déclarée intégralement validée. Le 2026-12-07, pages PDF 77–78 ouvertes directement : section imprimée (14), intitulée Increase of Wealth. L'extraction automatique de l'arabe est dégradée ; aucune transcription ni traduction n'a été inventée. Ces pages restent en attente de transcription visuelle. Audit du 2026-12-07 : les fichiers linguistiques contiennent désormais des entrées arabes et françaises pour les pages PDF 77 et 78. Les anciennes entrées contradictoires « not_transcribed_ocr_unreliable » ont été dédoublonnées et remplacées par un statut d'extrait comparé ; aucune page entière n'est déclarée validée.",
+      "sourceAssessment": "Les images originales PDF 6–10 ont été affichées le 2026-12-06 et comparées aux entrées existantes ; les correspondances visibles sont confirmées, sans déclarer les pages intégralement achevées. Les pages 15–46 restent validées uniquement par extraits. Pages PDF 49–50 affichées directement le 2026-12-06 ; deux invocations de la page 49 et la formule de clôture page 50 transcrites et traduites depuis l'arabe visible. Contrôle limité aux lignes lisibles. Fac-similés PDF 75 et 76 consultés directement le 2026-12-07 ; transcription et traduction d'extraits ajoutées au lecteur. Page 75 : sens précis des quatre épithètes non certifié et signalé dans le texte français. Page 76 : refrain contrôlé. Aucune des deux pages n'est déclarée intégralement validée. Le 2026-12-07, pages PDF 77–78 ouvertes directement : section imprimée (14), intitulée Increase of Wealth. L'extraction automatique de l'arabe est dégradée ; aucune transcription ni traduction n'a été inventée. Ces pages restent en attente de transcription visuelle. Audit du 2026-12-07 : les fichiers linguistiques contiennent désormais des entrées arabes et françaises pour les pages PDF 77 et 78. Les anciennes entrées contradictoires « not_transcribed_ocr_unreliable » ont été dédoublonnées et remplacées par un statut d'extrait comparé ; aucune page entière n'est déclarée validée. Le 2026-12-07, les images PDF 79–80 ont été consultées directement ; deux invocations par page ont été transcrites depuis l'arabe et traduites en français. Les entrées sont présentes dans les deux fichiers linguistiques. Validation limitée aux extraits, non aux pages complètes.",
       "pageUpdates": [
         {
           "pdfPage": 5,
@@ -260,6 +260,24 @@
           "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
           "evidence": "Arabe et traduction française présents dans arabicTranscriptions.ts et frenchTranslations.ts ; validation limitée aux deux invocations visibles, pas à la page entière."
+        },
+        {
+          "pdfPage": 79,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visually_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Image PDF 79 consultée : يا أمان الخائفين يا عون المؤمنين. Deux invocations transcrites et traduites ; contrôle limité à cet extrait."
+        },
+        {
+          "pdfPage": 80,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visually_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Image PDF 80 consultée : يا راحم المساكين يا ملجأ العاصين. Deux invocations transcrites et traduites ; contrôle limité à cet extrait."
         }
       ]
     },
