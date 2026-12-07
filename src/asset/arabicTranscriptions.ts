@@ -124,7 +124,11 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     // PDF p.77: transcription read directly from the rendered Arabic scan.
     77: 'يَا دَلِيلَ الْمُتَحَيِّرِينَ يَا غِيَاثَ الْمُسْتَغِيثِينَ',
     // PDF p.78: transcription read directly from the rendered Arabic scan.
-    78: 'يَا صَرِيخَ الْمُسْتَصْرِخِينَ يَا جَارَ الْمُسْتَجِيرِينَ'
+    78: 'يَا صَرِيخَ الْمُسْتَصْرِخِينَ يَا جَارَ الْمُسْتَجِيرِينَ',
+    // PDF p.79, section 14: transcrit directement depuis le fac-similé.
+    79: 'يَا أَمَانَ الْخَائِفِينَ يَا عَوْنَ الْمُؤْمِنِينَ',
+    // PDF p.80, section 14: transcrit directement depuis le fac-similé.
+    80: 'يَا رَاحِمَ الْمَسَاكِينِ يَا مَلْجَأَ الْعَاصِينَ'
   }
 };
 
