@@ -112,7 +112,7 @@
       "integration": "reader_partial",
       "blocker": "Deux fichiers homonymes proches avec paginations différentes (150 et 200 pages) ; la copie (1) est la référence de 150 pages. Comparer pages 5–6 puis poursuivre à partir de la pagination de cette copie.",
       "pages": 150,
-      "sourceAssessment": "Deux copies distinctes sont présentes dans la Library : کتاب_الاجناس__arbic(1).pdf, 150 pages physiques (pages 149–150 lues et image de la page 150 affichée), retenue comme copie de référence conformément à la source demandée ; کتاب_الاجناس__arbic.pdf, 200 pages physiques, conservée comme copie alternative non fusionnée. Ne pas mélanger leurs numérotations. Pages 5–6 de la copie de référence restent candidates et exigent une seconde relecture."
+      "sourceAssessment": "Deux copies distinctes sont présentes dans la Library : کتاب_الاجناس__arbic(1).pdf, 150 pages physiques (pages 149–150 lues et image de la page 150 affichée), retenue comme copie de référence conformément à la source demandée ; کتاب_الاجناس__arbic.pdf, 200 pages physiques, conservée comme copie alternative non fusionnée. Ne pas mélanger leurs numérotations. Pages 5–6 de la copie de référence restent candidates et exigent une seconde relecture. Contrôle visuel des fichiers Library le 2026-12-07 : le fichier exact demandé sans suffixe, کتاب_الاجناس__arbic.pdf, compte 200 pages physiques (pages 199–200 rendues) ; la copie suffixée (1) compte 150 pages (pages 149–150 rendues). Ces fichiers ont des paginations différentes malgré une taille de fichier affichée identique ; ne pas présenter le fichier sans suffixe comme un PDF de 150 pages. La copie de 150 pages est conservée comme référence provisoire, mais la demande exacte doit rester signalée comme divergence à résoudre."
     },
     {
       "id": "jawshan",
@@ -311,7 +311,7 @@
       "integration": "catalog_only",
       "blocker": "Identifier l'auteur et commencer la transcription/traduction du corps ; titre provisoire corrigé après inspection du scan.",
       "pages": 36,
-      "sourceAssessment": "PDF scanné de 36 pages. Page 1 relue visuellement : le titre est السر المكشوف في طب الحروف (et non المكتوف). Pages 2–4 consultées ; auteur non confirmé ; corps non transcrit/traduit."
+      "sourceAssessment": "PDF scanné de 36 pages. Page 1 relue visuellement : le titre est السر المكشوف في طب الحروف (et non المكتوف). Pages 2–4 consultées ; auteur non confirmé ; corps non transcrit/traduit. Inspection visuelle supplémentaire des pages PDF 4–5 le 2026-12-07 : rubriques de lettres arabes et paragraphes de propriétés/traitements visibles, avec tableaux et signes. Le corps n'a pas encore été transcrit ni traduit ; les images sont lisibles mais exigent une transcription ligne par ligne."
     },
     {
       "id": "solution18572",
@@ -324,7 +324,7 @@
       "comparison": "cover_inspected_title_author_unresolved",
       "validation": "not_validated",
       "integration": "catalog_only",
-      "sourceAssessment": "PDF scanné de 150 pages. Page de titre PDF 1 inspectée : lecture candidate du titre مجربات الديربي الكبير et de l'attribution تأليف العلامة الشيخ أحمد الديربي. À confirmer par les pages liminaires. Corps non transcrit/traduit.",
+      "sourceAssessment": "PDF scanné de 150 pages. Page de titre PDF 1 inspectée : lecture candidate du titre مجربات الديربي الكبير et de l'attribution تأليف العلامة الشيخ أحمد الديربي. À confirmer par les pages liminaires. Corps non transcrit/traduit. Pages PDF 4–5 consultées visuellement le 2026-12-07 : introduction arabe dense, cadre/tableau de sommaire et texte marginal. La couverture PDF 1 montre aussi une mention d'un autre nom dans le bloc d'attribution ; la lecture exacte de l'auteur principal et des mentions secondaires reste à confirmer.",
       "blocker": "Confirmer la lecture du titre et de l'auteur sur la couverture et les pages liminaires ; aucune transcription/traduction du corps.",
       "titleArabicCandidate": "مجربات الديربي الكبير",
       "subtitleCandidate": "المسمى بفتح الملك المجيد المؤلف لنفع العبيد",
@@ -340,7 +340,9 @@
       "Al-Burda.docx : 161 vers principaux, 7 vers additionnels distincts, Al-Mudariyya 41 vers, Al-Muhammadiyya 16 vers ; les deux dernières qasidas ne sont pas encore traduites.",
       "Ajnās : copie de référence 150 pages enregistrée sous le nom kitab al-ajnas avec suffixe (1) ; copie alternative de 200 pages à garder séparée.",
       "Toukhi : 36 pages, titre candidat السر المكشوف في طب الحروف, auteur non confirmé.",
-      "Solution 18572 : 150 pages, titre et attribution encore candidats, non validés."
+      "Solution 18572 : 150 pages, titre et attribution encore candidats, non validés.",
+      "Divergence Ajnās vérifiée visuellement : fichier exact sans suffixe = 200 pages ; copie (1) = 150 pages. Garder les éditions distinctes.",
+      "Toukhi pages 4–5 et Solution 18572 pages 4–5 inspectées sur images ; aucune transcription complète ajoutée sur ces pages pendant ce cycle."
     ],
     "qualityGate": "Ne compter comme page complète que si tous les éléments de la page sont transcrits, traduits, comparés et validés. Les extraits partiels restent explicitement partiels."
   }
