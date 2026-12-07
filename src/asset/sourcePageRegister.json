@@ -775,16 +775,36 @@
           "validation": "not_validated",
           "integration": "not_integrated",
           "evidence": "Page PDF 78/566 ouverte depuis le fichier source. Suite de la section (14), For Increase of Wealth. Extraction arabe dégradée ; transcription arabe et traduction française non intégrées."
+        },
+        {
+          "pdfPage": 77,
+          "kind": "prayer_section_14",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Page PDF 77/566 rendue et lue directement : يَا دَلِيلَ الْمُتَحَيِّرِينَ يَا غِيَاثَ الْمُسْتَغِيثِينَ. Traduction établie depuis l'arabe ; contrôle limité aux deux invocations visibles."
+        },
+        {
+          "pdfPage": 78,
+          "kind": "prayer_section_14",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Page PDF 78/566 rendue et lue directement : يَا صَرِيخَ الْمُسْتَصْرِخِينَ يَا جَارَ الْمُسْتَجِيرِينَ. Traduction établie depuis l'arabe ; contrôle limité aux deux invocations visibles."
         }
       ],
-      "note": "PDF original 566 pages. Pages 6–10 ajoutées au registre comme extraits visuellement comparés le 2026-12-06 ; validation limitée aux invocations visibles. Pages 15–46 déjà comparées par extraits ; pages 11–14 à revoir visuellement ; page 47 extraction arabe dégradée ; pages 49–50 traitées par extraits ; pages 51–566 non traitées ; pages 47–48 transcrites et traduites depuis les scans. Aucun fac-similé embarqué dans corpusPages.ts.",
+      "note": "PDF original 566 pages. Pages 6–10 ajoutées au registre comme extraits visuellement comparés le 2026-12-06 ; validation limitée aux invocations visibles. Pages 15–46 déjà comparées par extraits ; pages 11–14 à revoir visuellement ; page 47 extraction arabe dégradée ; pages 49–50 traitées par extraits ; pages 51–566 non traitées ; pages 47–48 transcrites et traduites depuis les scans. Aucun fac-similé embarqué dans corpusPages.ts. Pages 77–78 ajoutées le 2026-12-07 après lecture directe des images : deux invocations par page, transcription et traduction intégrées ; validation limitée aux extraits.",
       "sourceAssessment": "Images originales PDF pages 6–10 affichées et comparées aux entrées arabes/françaises existantes dans le dépôt le 2026-12-06. Le contrôle confirme la correspondance des invocations visibles uniquement ; il ne valide pas le texte complet de chaque page ni la continuité de la section. Images PDF originales 47–48 inspectées le 2026-12-06 ; deux invocations par page transcrites et traduites depuis l'arabe. Pages PDF 49–50 consultées visuellement le 2026-12-06 ; deux lignes d'invocation en page 49 et formule de clôture page 50 ajoutées au lecteur. Validation par extrait uniquement.",
-      "arabic": "pages_6_to_70_excerpt_candidates",
-      "french": "pages_6_to_70_working_translations",
+      "arabic": "pages_6_to_78_excerpt_candidates",
+      "french": "pages_6_to_78_working_translations",
       "comparison": "pages_15_to_48_visual_compared; pages_6_to_14_visual_review_required",
       "validation": "pages_15_to_48_excerpt_only; remainder_not_validated",
       "integration": "catalog_and_transcription_translation_data_pages_6_to_48",
-      "blocker": "Pages 6–70 : extraits et invocations ; validation complète page par page non prononcée. Pages 71–566 non traitées.",
+      "blocker": "Pages 6–78 : extraits seulement, validation complète page par page non prononcée. Pages 79–566 non traitées.",
       "pageUpdates": [
         {
           "pdfPage": 68,
