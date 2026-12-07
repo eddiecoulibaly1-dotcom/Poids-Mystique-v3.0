@@ -170,7 +170,6 @@ for (const [page, ar, fr] of [
  assert.ok(arabic.includes(ar), 'Jawshan Arabic page '+page+' missing');
  assert.ok(french.includes(fr), 'Jawshan French page '+page+' missing');
 }
-const sourceRegister = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8'));
 for (const page of [41,42]) {
  const entry = sourceRegister.books.find(b=>b.id==='jawshan').pages.find(p=>p.pdfPage===page);
  assert.equal(entry.comparison, 'visual_compared');
