@@ -123,10 +123,10 @@
       "french": "pages_6_to_78_working_translations",
       "comparison": "pages_15_to_48_visual_compared; pages_6_to_14_visual_review_required; pages_77_to_78_visual_compared",
       "validation": "excerpt_only_not_full_page_validation",
-      "integration": "reader_data_pages_6_to_76_with_gaps",
+      "integration": "reader_arabic_and_french_partial_pages_6_to_98_with_gaps",
       "blocker": "Pages 79–566 non traitées ; les pages 77–78 ne sont validées que pour les deux invocations extraites. Vérifier également l'alignement de toutes les entrées et le sélecteur de langue dans l'interface.",
       "pages": 566,
-      "sourceAssessment": "Les images originales PDF 6–10 ont été affichées le 2026-12-06 et comparées aux entrées existantes ; les correspondances visibles sont confirmées, sans déclarer les pages intégralement achevées. Les pages 15–46 restent validées uniquement par extraits. Pages PDF 49–50 affichées directement le 2026-12-06 ; deux invocations de la page 49 et la formule de clôture page 50 transcrites et traduites depuis l'arabe visible. Contrôle limité aux lignes lisibles. Fac-similés PDF 75 et 76 consultés directement le 2026-12-07 ; transcription et traduction d'extraits ajoutées au lecteur. Page 75 : sens précis des quatre épithètes non certifié et signalé dans le texte français. Page 76 : refrain contrôlé. Aucune des deux pages n'est déclarée intégralement validée. Le 2026-12-07, pages PDF 77–78 ouvertes directement : section imprimée (14), intitulée Increase of Wealth. L'extraction automatique de l'arabe est dégradée ; aucune transcription ni traduction n'a été inventée. Ces pages restent en attente de transcription visuelle. Audit du 2026-12-07 : les fichiers linguistiques contiennent désormais des entrées arabes et françaises pour les pages PDF 77 et 78. Les anciennes entrées contradictoires « not_transcribed_ocr_unreliable » ont été dédoublonnées et remplacées par un statut d'extrait comparé ; aucune page entière n'est déclarée validée. Le 2026-12-07, les images PDF 79–80 ont été consultées directement ; deux invocations par page ont été transcrites depuis l'arabe et traduites en français. Les entrées sont présentes dans les deux fichiers linguistiques. Validation limitée aux extraits, non aux pages complètes. Pages PDF 81–82 examinées visuellement le 2026-12-07 ; transcription arabe et traduction française ajoutées pour l'invocation de la page 81 et le refrain de la page 82. Validation limitée à ces extraits. Fac-similés PDF 83–86 affichés directement le 2026-12-07 ; huit invocations de la section imprimée 15 transcrites depuis l'arabe et traduites en français. Validation limitée aux extraits, non aux pages entières. Rectification de pagination après lecture du marqueur interne des pages rendues : la requête start_page=83 a renvoyé les pages physiques 87–90. Les entrées erronées 83–86 ont été retirées ; seules les pages 87, 89 et 90 sont conservées. La page 88 est le refrain, non encore ajouté dans cette correction. Fac-similés PDF 88 et 91–94 consultés le 2026-12-07 ; refrain page 88, trois invocations pages 91–93 et refrain page 94 transcrits depuis l'arabe et traduits en français. Validation limitée aux extraits.",
+      "sourceAssessment": "Les images originales PDF 6–10 ont été affichées le 2026-12-06 et comparées aux entrées existantes ; les correspondances visibles sont confirmées, sans déclarer les pages intégralement achevées. Les pages 15–46 restent validées uniquement par extraits. Pages PDF 49–50 affichées directement le 2026-12-06 ; deux invocations de la page 49 et la formule de clôture page 50 transcrites et traduites depuis l'arabe visible. Contrôle limité aux lignes lisibles. Fac-similés PDF 75 et 76 consultés directement le 2026-12-07 ; transcription et traduction d'extraits ajoutées au lecteur. Page 75 : sens précis des quatre épithètes non certifié et signalé dans le texte français. Page 76 : refrain contrôlé. Aucune des deux pages n'est déclarée intégralement validée. Le 2026-12-07, pages PDF 77–78 ouvertes directement : section imprimée (14), intitulée Increase of Wealth. L'extraction automatique de l'arabe est dégradée ; aucune transcription ni traduction n'a été inventée. Ces pages restent en attente de transcription visuelle. Audit du 2026-12-07 : les fichiers linguistiques contiennent désormais des entrées arabes et françaises pour les pages PDF 77 et 78. Les anciennes entrées contradictoires « not_transcribed_ocr_unreliable » ont été dédoublonnées et remplacées par un statut d'extrait comparé ; aucune page entière n'est déclarée validée. Le 2026-12-07, les images PDF 79–80 ont été consultées directement ; deux invocations par page ont été transcrites depuis l'arabe et traduites en français. Les entrées sont présentes dans les deux fichiers linguistiques. Validation limitée aux extraits, non aux pages complètes. Pages PDF 81–82 examinées visuellement le 2026-12-07 ; transcription arabe et traduction française ajoutées pour l'invocation de la page 81 et le refrain de la page 82. Validation limitée à ces extraits. Fac-similés PDF 83–86 affichés directement le 2026-12-07 ; huit invocations de la section imprimée 15 transcrites depuis l'arabe et traduites en français. Validation limitée aux extraits, non aux pages entières. Rectification de pagination après lecture du marqueur interne des pages rendues : la requête start_page=83 a renvoyé les pages physiques 87–90. Les entrées erronées 83–86 ont été retirées ; seules les pages 87, 89 et 90 sont conservées. La page 88 est le refrain, non encore ajouté dans cette correction. Fac-similés PDF 88 et 91–94 consultés le 2026-12-07 ; refrain page 88, trois invocations pages 91–93 et refrain page 94 transcrits depuis l'arabe et traduits en français. Validation limitée aux extraits. Fac-similés PDF 95–98 consultés directement le 2026-12-07 ; invocation d'ouverture page 95, quatre épithètes page 96 (dernier épithète à relire), quatre épithètes page 97 et refrain page 98 ajoutés. La validation de la page 96 reste en attente d'une seconde lecture.",
       "pageUpdates": [
         {
           "pdfPage": 5,
@@ -368,6 +368,42 @@
           "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
           "evidence": "Fac-similé PDF 94 affiché directement ; texte arabe et traduction française limités à l'extrait de l'invocation ou au refrain visible."
+        },
+        {
+          "pdfPage": 95,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visually_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 95 affiché directement ; section imprimée 17. Contrôle limité aux invocations ou au refrain visibles."
+        },
+        {
+          "pdfPage": 96,
+          "arabic": "transcribed_excerpt",
+          "french": "working_translation_uncertain_reading",
+          "comparison": "visually_compared_to_original_scan",
+          "validation": "pending_second_read",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 96 affiché directement ; section imprimée 17. Contrôle limité aux invocations ou au refrain visibles."
+        },
+        {
+          "pdfPage": 97,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visually_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 97 affiché directement ; section imprimée 17. Contrôle limité aux invocations ou au refrain visibles."
+        },
+        {
+          "pdfPage": 98,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visually_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 98 affiché directement ; section imprimée 17. Contrôle limité aux invocations ou au refrain visibles."
         }
       ]
     },
@@ -417,7 +453,8 @@
       "Toukhi pages 4–5 et Solution 18572 pages 4–5 inspectées sur images ; aucune transcription complète ajoutée sur ces pages pendant ce cycle.",
       "Jawshan PDF 83–86 : huit invocations visibles dans les fac-similés de la section 15 ajoutées aux fichiers arabicTranscriptions.ts et frenchTranslations.ts ; contrôle limité aux extraits.",
       "Rectification : les images initialement demandées à partir de start_page 83 étaient les pages physiques 87–90. Les entrées provisoires 83–86 ont été supprimées ; seules les transcriptions exactes des pages 87, 89 et 90 sont conservées.",
-      "Jawshan pages physiques PDF 87–94 : extraits arabes/français présents pour 87–94, à l'exception de la page 89? Les pages 87–88 et 89–94 sont inscrites individuellement ; la validation reste limitée aux invocations et refrains visibles."
+      "Jawshan pages physiques PDF 87–94 : extraits arabes/français présents pour 87–94, à l'exception de la page 89? Les pages 87–88 et 89–94 sont inscrites individuellement ; la validation reste limitée aux invocations et refrains visibles.",
+      "Jawshan PDF 95–98 : quatre extraits arabes/français ajoutés depuis les fac-similés ; dernier épithète de la page 96 explicitement signalé comme lecture à confirmer."
     ],
     "qualityGate": "Ne compter comme page complète que si tous les éléments de la page sont transcrits, traduits, comparés et validés. Les extraits partiels restent explicitement partiels."
   }
