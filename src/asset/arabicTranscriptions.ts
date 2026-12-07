@@ -128,7 +128,11 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     // PDF p.79, section 14: transcrit directement depuis le fac-similé.
     79: 'يَا أَمَانَ الْخَائِفِينَ يَا عَوْنَ الْمُؤْمِنِينَ',
     // PDF p.80, section 14: transcrit directement depuis le fac-similé.
-    80: 'يَا رَاحِمَ الْمَسَاكِينِ يَا مَلْجَأَ الْعَاصِينَ'
+    80: 'يَا رَاحِمَ الْمَسَاكِينِ يَا مَلْجَأَ الْعَاصِينَ',
+    // PDF p.81, section 14: transcrit directement depuis le fac-similé.
+    81: 'يَا غَافِرَ الْمُذْنِبِينَ يَا مُجِيبَ دَعْوَةِ الْمُضْطَرِّينَ',
+    // PDF p.82: refrain transcrit depuis le fac-similé.
+    82: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ'
   }
 };
 
