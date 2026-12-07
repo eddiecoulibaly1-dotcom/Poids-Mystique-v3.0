@@ -8,7 +8,7 @@
       "title": "Al-Burda et deux qasidas",
       "sourceStatus": "received_candidate",
       "source": "Library: Al Bourda.docx",
-      "sourceAssessment": "Inspection directe du DOCX : 161 vers numérotés d'Al-Burda, sept vers additionnels distincts, 41 vers d'Al-Mudariyya et 16 vers d'Al-Muhammadiyya sont présents. Les séquences arabes sont extraites comme candidats, mais l'extraction textuelle présente des glyphes/diacritiques déplacés et aucune image de l'édition imprimée n'est jointe pour comparer les poèmes. Les sept vers additionnels sont localisés aux paragraphes Word 179–185, après l'en-tête du paragraphe 178.",
+      "sourceAssessment": "Inspection directe du DOCX : 161 vers numérotés d'Al-Burda, sept vers additionnels distincts, 41 vers d'Al-Mudariyya et 16 vers d'Al-Muhammadiyya sont présents. Les séquences arabes sont extraites comme candidats, mais l'extraction textuelle présente des glyphes/diacritiques déplacés et aucune image de l'édition imprimée n'est jointe pour comparer les poèmes. Les sept vers additionnels sont localisés aux paragraphes Word 179–185, après l'en-tête du paragraphe 178. Cycle du 2026-12-07 : transcription arabe et traduction française de travail ajoutées pour les 41 vers d'Al-Mudariyya et les 16 vers d'Al-Muhammadiyya ; les lectures incertaines sont balisées dans le français.",
       "parts": [
         {
           "id": "al-burda",
@@ -36,11 +36,11 @@
           "id": "al-mudariyya",
           "title": "Qasîda Al-Mudariyya",
           "expectedVerses": 41,
-          "arabic": "candidate_unverified",
-          "french": "not_started",
+          "arabic": "verses_1_to_41_transcribed_candidate",
+          "french": "verses_1_to_41_working_translation",
           "comparison": "not_compared",
           "validation": "not_validated",
-          "integration": "catalog_only",
+          "integration": "reader_verses_1_to_41",
           "sourceParagraphRange": [
             187,
             227
@@ -48,20 +48,21 @@
           "sourceDocumentPages": [],
           "sourcePageMapping": "not_established",
           "arabicSourceStatus": "candidate_unverified",
-          "frenchTranslationStatus": "not_started",
+          "frenchTranslationStatus": "verses_1_to_41_working_translation",
           "visualComparisonStatus": "not_compared",
           "pageValidationStatus": "not_validated",
-          "integrationStatus": "catalog_only"
+          "integrationStatus": "reader_verses_1_to_41",
+          "sourceAssessment": "41 vers extraits des paragraphes Word 187–227 du DOCX ; transcription arabe et traduction française de travail alignées vers par vers. Aucun fac-similé imprimé comparé ; validation éditoriale non acquise."
         },
         {
           "id": "al-muhammadiyya",
           "title": "Qasîda Al-Muhammadiyya",
           "expectedVerses": 16,
-          "arabic": "candidate_unverified",
-          "french": "not_started",
+          "arabic": "verses_1_to_16_transcribed_candidate",
+          "french": "verses_1_to_16_working_translation",
           "comparison": "not_compared",
           "validation": "not_validated",
-          "integration": "catalog_only",
+          "integration": "reader_verses_1_to_16",
           "sourceParagraphRange": [
             229,
             244
@@ -69,13 +70,14 @@
           "sourceDocumentPages": [],
           "sourcePageMapping": "not_established",
           "arabicSourceStatus": "candidate_unverified",
-          "frenchTranslationStatus": "not_started",
+          "frenchTranslationStatus": "verses_1_to_16_working_translation",
           "visualComparisonStatus": "not_compared",
           "pageValidationStatus": "not_validated",
-          "integrationStatus": "catalog_only"
+          "integrationStatus": "reader_verses_1_to_16",
+          "sourceAssessment": "16 vers extraits des paragraphes Word 229–244 du DOCX ; transcription arabe et traduction française de travail alignées vers par vers. Aucun fac-similé imprimé comparé ; validation éditoriale non acquise."
         }
       ],
-      "blocker": "Source DOCX présente, mais la fidélité mot à mot et les signes ne peuvent pas être certifiés à partir de l'extraction RTL dégradée. Les scans de l'édition imprimée sont nécessaires pour la comparaison visuelle.",
+      "blocker": "Aucun scan de l'édition imprimée n'est joint ; comparaison des signes, variantes et vocalisation encore nécessaire avant validation.",
       "additionalVerses": {
         "count": 7,
         "sourceParagraphs": [
@@ -510,7 +512,9 @@
       "Jawshan : pages physiques 87–102 consultées ; extraits bilingues intégrés, avec lecture du dernier épithète de la page 96 en attente de seconde vérification.",
       "Toukhi : pages PDF 6–8 agrandies et examinées ; texte explicatif lisible visuellement mais non transcrit, OCR arabe trop bruité pour une saisie automatique fiable.",
       "Solution 18572 : la ligne principale d'attribution تأليف العالم العلامة الشيخ أحمد الديربي est lisible sur la couverture ; mention secondaire distincte non résolue.",
-      "Ajnās : la chaîne لاصف بن برخيا est lisible sur la couverture des deux copies ; sa fonction bibliographique n'est pas déduite de la seule ligne de couverture."
+      "Ajnās : la chaîne لاصف بن برخيا est lisible sur la couverture des deux copies ; sa fonction bibliographique n'est pas déduite de la seule ligne de couverture.",
+      "Al-Mudariyya : 41/41 vers transcrits depuis les paragraphes 187–227 du DOCX et traduits en français de travail ; aucune comparaison au scan imprimé.",
+      "Al-Muhammadiyya : 16/16 vers transcrits depuis les paragraphes 229–244 du DOCX et traduits en français de travail ; lectures incertaines des vers 8 et 13 signalées ; aucune comparaison au scan imprimé."
     ],
     "qualityGate": "Ne compter comme page complète que si tous les éléments de la page sont transcrits, traduits, comparés et validés. Les extraits partiels restent explicitement partiels."
   }
