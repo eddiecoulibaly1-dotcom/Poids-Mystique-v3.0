@@ -115,7 +115,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     // PDF p.73: traduction établie depuis le texte arabe de l’image.
     73: 'Ô Allah, je T’implore par Ton Nom : ô Majestueux, ô Beau.',
     // PDF p.74: lecture retenue « يا قابل » ; translittération du fac-similé : ya qabil.
-    74: 'Ô Celui à qui l’on confie toute chose, ô Garant, ô Guide, ô Celui qui accepte.',
+    74: 'Ô Celui à qui l’on confie toute chose, ô Garant, ô Guide, ô Répondant.',
   },
   toukhi: {},
   barhout: {},
