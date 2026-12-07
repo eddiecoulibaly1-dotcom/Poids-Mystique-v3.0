@@ -112,6 +112,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     71: 'Ô Celui qui dissipe les soucis, ô Celui qui soulage les angoisses.',
     // PDF p.72: refrain traduit directement depuis l'arabe du fac-similé.
     72: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
+    // PDF p.73: traduction établie depuis le texte arabe de l’image.
+    73: 'Ô Allah, je T’implore par Ton Nom : ô Majestueux, ô Beau.',
+    // PDF p.74: « يا قبيل » est conservé phonétiquement ; sens à confirmer sur une meilleure lecture.
+    74: 'Ô Celui à qui l’on confie toute chose, ô Garant, ô Guide, ô « Qabīl » [sens à confirmer].',
   },
   toukhi: {},
   barhout: {},
