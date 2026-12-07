@@ -31,7 +31,8 @@ const burda = register.books.find(book => book.id === 'burda');
 assert.deepEqual(burda.parts.map(part => part.expectedVerses), [161, 41, 16]);
 assert.equal(burda.parts.find(part => part.id === 'al-burda').french, 'vers_1_to_5_working_translation');
 const arabicCorpusForBurda = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
-const normalizeArabicForComparison = value => value.normalize('NFD').replace(/[\\u064B-\\u065F\\u0670\\u06D6-\\u06ED\\u0640]/g, '').replace(/\\s+/g, ' ').trim();\nfor (const [verse, arabic] of Object.entries({
+const normalizeArabicForComparison = value => value.normalize('NFD').replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '').replace(/\s+/g, ' ').trim();
+for (const [verse, arabic] of Object.entries({
   1: 'أمن تذكر جيران بذي سلم مزجت دمعا جرى من مقلة بدم',
   2: 'أم هبت الريح من تلقاء كاظمة وأومض البرق في الظلماء من إضم',
   3: 'فما لعينيك إن قلت اكففا همتا وما لقلبك إن قلت استفق يهم',
