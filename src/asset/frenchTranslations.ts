@@ -247,6 +247,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     109: 'Ô Celui dont le savoir embrasse toute chose, ô Celui qui n’a nul égal.',
     // PDF p.110 : refrain traduit depuis l'arabe du fac-similé.
     110: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
+    // PDF p.111 : traduction établie depuis l'arabe du fac-similé.
+    111: 'Ô Celui qui dissipe l’angoisse, ô Celui qui dissipe l’affliction.',
+    // PDF p.112 : traduction établie depuis l'arabe du fac-similé.
+    112: 'Ô Celui qui pardonne le péché, ô Celui qui accueille le repentir.',
   },
   toukhi: {},
   barhout: {},
