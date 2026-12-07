@@ -119,14 +119,14 @@
       "title": "Jawshan/Jawsan al-Kabīr",
       "sourceStatus": "received_candidate",
       "source": "Library: Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1)(1).pdf",
-      "arabic": "pages_6_to_76_excerpt_candidates",
-      "french": "pages_6_to_76_working_translations_with_marked_lexical_uncertainty",
+      "arabic": "pages_6_to_76_excerpt_candidates; pages_77_78_image_inspected_not_transcribed",
+      "french": "pages_6_to_76_working_translations_with_marked_lexical_uncertainty; pages_77_78_not_started",
       "comparison": "pages_15_to_50_visual_compared_by_excerpt",
       "validation": "excerpt_only_not_full_page_validation",
-      "integration": "reader_data_pages_6_to_70",
-      "blocker": "Pages 6–70 restent des extraits ; validation intégrale de chaque page non prononcée. Pages 71–566 non traitées.",
+      "integration": "reader_data_pages_6_to_76_with_gaps",
+      "blocker": "Pages 6–76 ne sont que des extraits et comportent des trous ; pages 77–78 consultées mais OCR arabe illisible, donc non intégrées. Pages 79–566 non traitées.",
       "pages": 566,
-      "sourceAssessment": "Les images originales PDF 6–10 ont été affichées le 2026-12-06 et comparées aux entrées existantes ; les correspondances visibles sont confirmées, sans déclarer les pages intégralement achevées. Les pages 15–46 restent validées uniquement par extraits. Pages PDF 49–50 affichées directement le 2026-12-06 ; deux invocations de la page 49 et la formule de clôture page 50 transcrites et traduites depuis l'arabe visible. Contrôle limité aux lignes lisibles. Fac-similés PDF 75 et 76 consultés directement le 2026-12-07 ; transcription et traduction d'extraits ajoutées au lecteur. Page 75 : sens précis des quatre épithètes non certifié et signalé dans le texte français. Page 76 : refrain contrôlé. Aucune des deux pages n'est déclarée intégralement validée.",
+      "sourceAssessment": "Les images originales PDF 6–10 ont été affichées le 2026-12-06 et comparées aux entrées existantes ; les correspondances visibles sont confirmées, sans déclarer les pages intégralement achevées. Les pages 15–46 restent validées uniquement par extraits. Pages PDF 49–50 affichées directement le 2026-12-06 ; deux invocations de la page 49 et la formule de clôture page 50 transcrites et traduites depuis l'arabe visible. Contrôle limité aux lignes lisibles. Fac-similés PDF 75 et 76 consultés directement le 2026-12-07 ; transcription et traduction d'extraits ajoutées au lecteur. Page 75 : sens précis des quatre épithètes non certifié et signalé dans le texte français. Page 76 : refrain contrôlé. Aucune des deux pages n'est déclarée intégralement validée. Le 2026-12-07, pages PDF 77–78 ouvertes directement : section imprimée (14), intitulée Increase of Wealth. L'extraction automatique de l'arabe est dégradée ; aucune transcription ni traduction n'a été inventée. Ces pages restent en attente de transcription visuelle.",
       "pageUpdates": [
         {
           "pdfPage": 5,
@@ -242,6 +242,24 @@
           "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
           "note": "Refrain relevé et traduit depuis l'arabe visible."
+        },
+        {
+          "pdfPage": 77,
+          "arabic": "not_transcribed_ocr_unreliable",
+          "french": "not_started",
+          "comparison": "image_opened_ocr_garbled",
+          "validation": "not_validated",
+          "integration": "not_integrated",
+          "evidence": "Image de page consultée ; OCR arabe insuffisant, transcription et traduction différées jusqu'à lecture visuelle fiable."
+        },
+        {
+          "pdfPage": 78,
+          "arabic": "not_transcribed_ocr_unreliable",
+          "french": "not_started",
+          "comparison": "image_opened_ocr_garbled",
+          "validation": "not_validated",
+          "integration": "not_integrated",
+          "evidence": "Image de page consultée ; OCR arabe insuffisant, transcription et traduction différées jusqu'à lecture visuelle fiable."
         }
       ]
     },
