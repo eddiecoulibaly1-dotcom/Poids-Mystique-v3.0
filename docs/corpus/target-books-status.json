@@ -31,10 +31,16 @@
         "barhout",
         "idrisiyya"
       ],
-      "frenchReader": "Only Barhout currently exposes the Original/Français selector in App.tsx; other catalogued books display a missing-document state.",
+      "frenchReader": "Barhout retains its existing Original/Français selector; Jawshan now also exposes Original/Français for the two transcribed pages 21–22 through the shared corpus reader. Other requested pages remain unavailable until their sources are transcribed and embedded.",
       "translationFile": "src/asset/frenchTranslations.ts",
       "pageImageMap": "src/asset/corpusPages.ts",
-      "catalogueNote": "src/corpus.ts explicitly includes all five requested target works; available=false means no complete page corpus is embedded yet."
+      "catalogueNote": "src/corpus.ts explicitly includes all five requested target works; available=false means no complete page corpus is embedded yet.",
+      "arabicTranscriptionFile": "src/asset/arabicTranscriptions.ts",
+      "jawshanReaderPages": [
+        21,
+        22
+      ],
+      "readerNavigation": "Corpus page navigation is enabled for catalogued works with a known page count; missing pages continue to show an explicit not-integrated state."
     }
   },
   "works": [
