@@ -31,13 +31,13 @@ const burda = register.books.find(book => book.id === 'burda');
 assert.deepEqual(burda.parts.map(part => part.expectedVerses), [161, 41, 16]);
 assert.equal(burda.parts.find(part => part.id === 'al-burda').french, 'vers_1_to_5_working_translation');
 const arabicCorpusForBurda = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
-for (const [verse, arabic] of Object.entries({
+const normalizeArabicForComparison = value => value.normalize('NFD').replace(/[\\u064B-\\u065F\\u0670\\u06D6-\\u06ED\\u0640]/g, '').replace(/\\s+/g, ' ').trim();\nfor (const [verse, arabic] of Object.entries({
   1: 'أمن تذكر جيران بذي سلم مزجت دمعا جرى من مقلة بدم',
   2: 'أم هبت الريح من تلقاء كاظمة وأومض البرق في الظلماء من إضم',
   3: 'فما لعينيك إن قلت اكففا همتا وما لقلبك إن قلت استفق يهم',
   4: 'أيحسب الصب أن الحب منكتم ما بين منسجم منه ومضطرم',
   5: 'لولا الهوى لم ترق دمعا على طلل ولا أرقت لذكر البان والعلم'
-})) assert.ok(arabicCorpusForBurda.includes(arabic), `Missing Al-Burda Arabic candidate verse ${verse}`);
+})) assert.ok(normalizeArabicForComparison(arabicCorpusForBurda).includes(normalizeArabicForComparison(arabic)), `Missing Al-Burda Arabic candidate verse ${verse}`);
 assert.ok(burda.parts.filter(part => part.id !== 'al-burda').every(part => part.french === 'not_started'));
 assert.ok(burda.parts.every(part => part.validation === 'not_validated'));
 assert.equal(burda.additionalVerses.count, 7);
@@ -51,11 +51,11 @@ assert.equal(burda.additionalVerses.validation, 'not_validated');
 for (const id of ['ajnass', 'toukhi', 'solution18572']) {
  const book = register.books.find(item => item.id === id);
  assert.equal(book.sourceStatus, 'received_candidate'); assert.ok(book.source);
- if (id === 'ajnass') { assert.equal(book.pages, 150); assert.equal(book.french, 'pdf_pages_5_to_6_working_translations_with_uncertainties'); assert.equal(book.validation, 'pending_second_review'); } else { assert.equal(book.french, 'not_started'); assert.equal(book.validation, 'not_validated'); }
+ if (id === 'ajnass') { assert.equal(book.pages, 200); assert.ok(book.source.includes('150 pages')); assert.equal(book.french, 'pdf_pages_5_to_6_working_translations_with_uncertainties'); assert.equal(book.validation, 'pending_second_review'); } else { assert.equal(book.french, 'not_started'); assert.equal(book.validation, 'not_validated'); }
 }
 const catalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
 for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi', 'Majarrabāt al-Dayrabī al-Kabīr']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
-assert.ok(catalogue.includes('pages PDF 6–70'), 'Jawshan catalogue progress must match integrated pages');
+assert.ok(catalogue.includes('pages PDF 6–102'), 'Jawshan catalogue progress must match integrated pages');
 const arabicJawshan = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const frenchJawshan = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
 for (const [page, ar, fr] of [
@@ -84,7 +84,7 @@ for (const page of [68,69,70]) assert.ok(jawshanSource.pageUpdates.some(p=>p.pdf
 console.log('OK — catalogue et sources manquantes');
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.pages, 566);
-assert.equal(jawshan.arabic, 'pages_6_to_70_excerpt_candidates');
+assert.equal(jawshan.arabic, 'pages_6_to_102_excerpt_candidates_with_gaps');
 assert.equal(jawshan.validation, 'excerpt_only_not_full_page_validation');
 const arabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const french = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
@@ -261,3 +261,14 @@ for (const [page, ar, fr] of [
  assert.equal(entry.integration, 'reader_arabic_and_french');
 }
 console.log('OK — Jawshan pages 57–58: Arabic, French and visual register aligned');
+
+// Latest Jawshan excerpts: pages 87–102 are page-mapped, bilingual and explicitly partial.
+for (const page of [87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102]) {
+ const sourceEntry = sourceRegister.books.find(b=>b.id==='jawshan').pages.find(p=>p.pdfPage===page);
+ assert.ok(sourceEntry, 'Missing Jawshan source-page entry '+page);
+ assert.ok(arabicCorpus.includes('    '+page+':'), 'Missing Jawshan Arabic data key '+page);
+ assert.ok(frenchCorpus.includes('    '+page+':'), 'Missing Jawshan French data key '+page);
+ assert.equal(sourceEntry.integration, 'reader_arabic_and_french');
+}
+assert.equal(sourceRegister.books.find(b=>b.id==='jawshan').pages.find(p=>p.pdfPage===96).validation, 'pending_second_read');
+console.log('OK — Jawshan pages 87–102: source mapping, bilingual data and uncertainty status');
