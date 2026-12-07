@@ -239,6 +239,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     103: 'Ô Celui qui est subtil dans Sa sagesse, ô Celui dont la douceur est ancienne et constante.',
     // PDF p.104: refrain traduit depuis l’arabe visible sur le fac-similé.
     104: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
+    // PDF p.107 : traduction établie depuis l'arabe du fac-similé.
+    107: 'Ô Celui dont seul le royaume demeure, ô Celui dont seule la souveraineté subsiste.',
+    // PDF p.108 : traduction établie depuis l'arabe du fac-similé.
+    108: 'Ô Celui dont la miséricorde embrasse toute chose, ô Celui dont la miséricorde devance la colère.',
   },
   toukhi: {},
   barhout: {},
