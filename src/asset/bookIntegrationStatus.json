@@ -124,9 +124,9 @@
       "comparison": "pages_15_to_48_visual_compared; pages_6_to_14_visual_review_required; pages_77_to_78_visual_compared",
       "validation": "excerpt_only_not_full_page_validation",
       "integration": "reader_data_pages_6_to_76_with_gaps",
-      "blocker": "Pages 6–78 : extraits et invocations, validation complète page par page non prononcée. Pages 79–566 non traitées.",
+      "blocker": "Pages 79–566 non traitées ; les pages 77–78 ne sont validées que pour les deux invocations extraites. Vérifier également l'alignement de toutes les entrées et le sélecteur de langue dans l'interface.",
       "pages": 566,
-      "sourceAssessment": "Les images originales PDF 6–10 ont été affichées le 2026-12-06 et comparées aux entrées existantes ; les correspondances visibles sont confirmées, sans déclarer les pages intégralement achevées. Les pages 15–46 restent validées uniquement par extraits. Pages PDF 49–50 affichées directement le 2026-12-06 ; deux invocations de la page 49 et la formule de clôture page 50 transcrites et traduites depuis l'arabe visible. Contrôle limité aux lignes lisibles. Fac-similés PDF 75 et 76 consultés directement le 2026-12-07 ; transcription et traduction d'extraits ajoutées au lecteur. Page 75 : sens précis des quatre épithètes non certifié et signalé dans le texte français. Page 76 : refrain contrôlé. Aucune des deux pages n'est déclarée intégralement validée. Le 2026-12-07, pages PDF 77–78 ouvertes directement : section imprimée (14), intitulée Increase of Wealth. L'extraction automatique de l'arabe est dégradée ; aucune transcription ni traduction n'a été inventée. Ces pages restent en attente de transcription visuelle.",
+      "sourceAssessment": "Les images originales PDF 6–10 ont été affichées le 2026-12-06 et comparées aux entrées existantes ; les correspondances visibles sont confirmées, sans déclarer les pages intégralement achevées. Les pages 15–46 restent validées uniquement par extraits. Pages PDF 49–50 affichées directement le 2026-12-06 ; deux invocations de la page 49 et la formule de clôture page 50 transcrites et traduites depuis l'arabe visible. Contrôle limité aux lignes lisibles. Fac-similés PDF 75 et 76 consultés directement le 2026-12-07 ; transcription et traduction d'extraits ajoutées au lecteur. Page 75 : sens précis des quatre épithètes non certifié et signalé dans le texte français. Page 76 : refrain contrôlé. Aucune des deux pages n'est déclarée intégralement validée. Le 2026-12-07, pages PDF 77–78 ouvertes directement : section imprimée (14), intitulée Increase of Wealth. L'extraction automatique de l'arabe est dégradée ; aucune transcription ni traduction n'a été inventée. Ces pages restent en attente de transcription visuelle. Audit du 2026-12-07 : les fichiers linguistiques contiennent désormais des entrées arabes et françaises pour les pages PDF 77 et 78. Les anciennes entrées contradictoires « not_transcribed_ocr_unreliable » ont été dédoublonnées et remplacées par un statut d'extrait comparé ; aucune page entière n'est déclarée validée.",
       "pageUpdates": [
         {
           "pdfPage": 5,
@@ -245,30 +245,12 @@
         },
         {
           "pdfPage": 77,
-          "arabic": "not_transcribed_ocr_unreliable",
-          "french": "not_started",
-          "comparison": "image_opened_ocr_garbled",
-          "validation": "not_validated",
-          "integration": "not_integrated",
-          "evidence": "Image de page consultée ; OCR arabe insuffisant, transcription et traduction différées jusqu'à lecture visuelle fiable."
-        },
-        {
-          "pdfPage": 78,
-          "arabic": "not_transcribed_ocr_unreliable",
-          "french": "not_started",
-          "comparison": "image_opened_ocr_garbled",
-          "validation": "not_validated",
-          "integration": "not_integrated",
-          "evidence": "Image de page consultée ; OCR arabe insuffisant, transcription et traduction différées jusqu'à lecture visuelle fiable."
-        },
-        {
-          "pdfPage": 77,
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
           "comparison": "visual_compared_to_original_scan",
           "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
-          "note": "Section imprimée 14. Deux invocations lues sur l’image originale et traduites directement depuis l’arabe."
+          "evidence": "Arabe et traduction française présents dans arabicTranscriptions.ts et frenchTranslations.ts ; validation limitée aux deux invocations visibles, pas à la page entière."
         },
         {
           "pdfPage": 78,
@@ -277,7 +259,7 @@
           "comparison": "visual_compared_to_original_scan",
           "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
-          "note": "Section imprimée 14. Deux invocations lues sur l’image originale et traduites directement depuis l’arabe."
+          "evidence": "Arabe et traduction française présents dans arabicTranscriptions.ts et frenchTranslations.ts ; validation limitée aux deux invocations visibles, pas à la page entière."
         }
       ]
     },
@@ -312,5 +294,18 @@
       "subtitleCandidate": "المسمى بفتح الملك المجيد المؤلف لنفع العبيد",
       "authorCandidate": "العلامة الشيخ أحمد الديربي"
     }
-  ]
+  ],
+  "lastAudit": {
+    "date": "2026-12-07",
+    "branch": "content/four-books-integration-cycle11",
+    "repository": "eddiecoulibaly1-dotcom/Poids-Mystique-v3.0",
+    "findings": [
+      "Jawshan PDF 77–78 : arabe et français présents dans les deux fichiers de données ; contrôle limité aux invocations inscrites.",
+      "Al-Burda.docx : 161 vers principaux, 7 vers additionnels distincts, Al-Mudariyya 41 vers, Al-Muhammadiyya 16 vers ; les deux dernières qasidas ne sont pas encore traduites.",
+      "Ajnās : copie de référence 150 pages enregistrée sous le nom kitab al-ajnas avec suffixe (1) ; copie alternative de 200 pages à garder séparée.",
+      "Toukhi : 36 pages, titre candidat السر المكشوف في طب الحروف, auteur non confirmé.",
+      "Solution 18572 : 150 pages, titre et attribution encore candidats, non validés."
+    ],
+    "qualityGate": "Ne compter comme page complète que si tous les éléments de la page sont transcrits, traduits, comparés et validés. Les extraits partiels restent explicitement partiels."
+  }
 }
