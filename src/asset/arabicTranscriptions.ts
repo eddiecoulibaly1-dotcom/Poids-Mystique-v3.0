@@ -112,7 +112,11 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     // PDF p.71: transcription contrôlée sur le fac-similé arabe.
     71: 'يَا مُفَرِّجَ الْهُمُومِ يَا مُنَفِّسَ الْغُمُومِ',
     // PDF p.72: refrain contrôlé sur le fac-similé arabe.
-    72: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ'
+    72: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
+    // PDF p.73: texte arabe relevé sur le fac-similé original.
+    73: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا جَلِيلُ يَا جَمِيلُ',
+    // PDF p.74: lecture du dernier épithète à confirmer.
+    74: 'يَا وَكِيلُ يَا كَفِيلُ يَا دَلِيلُ يَا قَبِيلُ'
   }
 };
 
