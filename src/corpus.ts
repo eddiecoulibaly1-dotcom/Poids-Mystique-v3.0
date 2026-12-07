@@ -1,5 +1,5 @@
 export type CorpusBook = {
-  id: 'barhout' | 'idrisiyya' | 'burda' | 'ajnas' | 'jawshan' | 'toukhi';
+  id: 'barhout' | 'idrisiyya' | 'burda' | 'ajnas' | 'jawshan' | 'toukhi' | 'solution-18572';
   title: string;
   subtitle: string;
   pages: number | null;
@@ -9,9 +9,9 @@ export type CorpusBook = {
 };
 
 /**
- * Corpus de référence convenu pour Poids Mystique.
- * available indique que les pages sont déjà embarquées dans cette application,
- * et non que l'ouvrage est simplement répertorié.
+ * Catalogue documentaire de référence.
+ * available signifie que les pages sont embarquées dans l'application,
+ * et non que la source a simplement été reçue ou identifiée.
  */
 export const CORPUS: CorpusBook[] = [
   {
@@ -34,34 +34,45 @@ export const CORPUS: CorpusBook[] = [
   },
   {
     id: 'burda',
-    title: 'Al-Bourda — Cheikh Samba Diagne',
-    subtitle: 'La Bourdah',
-    pages: 87,
-    source: '87 images de pages repérées dans le dépôt Miftah-al-huruf. Leur transfert dans Poids Mystique reste à effectuer.',
+    title: 'Al-Burda, Al-Mudariyya et Al-Muhammadiyya',
+    subtitle: 'الكواكب الدرية في مدح خير البرية المعروفة بـ : البردة',
+    pages: 73,
+    source: 'Source Library reçue : Al Bourda.docx. Elle contient Al-Burda (161 vers et vers additionnels), Al-Mudariyya (41 vers), Al-Muhammadiyya (16 vers), introduction et commentaire. Transcription arabe disponible dans le document ; comparaison et intégration au lecteur à effectuer.',
+    file: 'Al Bourda.docx',
     available: false
   },
   {
     id: 'ajnas',
     title: 'Kitāb al-Ajnās',
-    subtitle: 'كتاب الأجناس',
-    pages: null,
-    source: 'Ouvrage répertorié dans le corpus convenu. Le document original reste à intégrer.',
+    subtitle: 'كتاب الأجناس — attribution de couverture à confirmer',
+    pages: 150,
+    source: 'Source signalée comme reçue : کتاب_الاجناس__arbic.pdf. Couverture annoncée page 2 ; lecture du nom لاصف بن برخيا à confirmer sur le scan. Ne pas confondre avec une autre édition ou pagination.',
+    file: 'کتاب_الاجناس__arbic.pdf',
     available: false
   },
   {
     id: 'jawshan',
     title: 'Duʿāʾ al-Jawshan al-Kabīr',
-    subtitle: 'الجوشن الكبير',
-    pages: null,
-    source: 'Ouvrage répertorié dans le corpus convenu. Le document original reste à intégrer.',
+    subtitle: 'دعاء الجوشن الكبير',
+    pages: 566,
+    source: 'PDF Library retrouvé : Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf. Traduction française à établir depuis l’arabe ; des segments éditoriaux existent mais ne sont pas encore raccordés au lecteur.',
+    file: 'Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf',
     available: false
   },
   {
     id: 'toukhi',
     title: 'Toukhi — Utilisation des lettres et guérisons',
-    subtitle: 'Document de référence',
-    pages: null,
-    source: 'Ouvrage répertorié dans le corpus convenu. Le document original reste à intégrer.',
+    subtitle: 'Document arabe scanné — titre bibliographique à vérifier',
+    pages: 36,
+    source: 'Source signalée comme reçue : PDF arabe de 36 pages scannées. Transcription visuelle et traduction française à effectuer.',
+    available: false
+  },
+  {
+    id: 'solution-18572',
+    title: 'Livre Solution 18572',
+    subtitle: 'Titre et auteur à identifier sur les pages originales',
+    pages: 150,
+    source: 'Source signalée comme reçue : PDF arabe scanné de 150 pages. Ne pas attribuer de titre ni d’auteur avant examen direct de la couverture et de la page de titre.',
     available: false
   }
 ];
