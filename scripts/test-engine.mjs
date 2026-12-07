@@ -87,7 +87,7 @@ for (const page of [68,69,70]) assert.ok(jawshanSource.pageUpdates.some(p=>p.pdf
 console.log('OK — catalogue et sources manquantes');
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.pages, 566);
-assert.equal(jawshan.arabic, 'pages_6_to_102_excerpt_candidates_with_gaps');
+assert.equal(jawshan.arabic, 'pages_6_to_116_excerpt_candidates_with_gaps');
 assert.equal(jawshan.validation, 'excerpt_only_not_full_page_validation');
 const arabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const french = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
