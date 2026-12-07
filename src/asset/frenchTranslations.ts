@@ -4,7 +4,7 @@
  */
 export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
   burda: {
-    // Traduction de travail vers par vers, alignée sur les vers 1–5 du DOCX.
+    // Traduction de travail vers par vers, alignée sur les vers 1–20 du DOCX.
     1: 'Est-ce le souvenir des voisins de Dhū Salam qui a mêlé au sang les larmes coulant de tes yeux ?',
     2: 'Ou bien le vent a-t-il soufflé du côté de Kāẓima, et l’éclair a-t-il brillé dans l’obscurité depuis Iḍam ?',
     3: 'Qu’ont donc tes deux yeux : lorsque tu leur dis « retenez-vous », ils débordent ? Et qu’a donc ton cœur : lorsque tu lui dis « reprends-toi », il s’égare ?',
@@ -23,7 +23,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     16: 'Si j’avais su que je ne lui rendrais pas l’honneur qui lui est dû, j’aurais caché le secret qui m’est apparu par le « katam ». [Le sens de الْكَتَم et le jeu de mots de ce vers demandent une vérification.]',
     17: 'Qui donc pourra retenir son élan lorsqu’elle s’égare, comme on retient l’élan des chevaux au moyen des rênes ?',
     18: 'Ne cherche donc pas à briser son appétit par les péchés : la nourriture ne fait qu’accroître l’appétit du glouton.',
-    19: 'L’âme est comme un enfant : si tu le laisses sans discipline, il grandit en aimant la tétée ; si tu le sevr es, il se laisse sevrer.',
+    19: 'L’âme est comme un enfant : si tu le laisses sans discipline, il grandit en aimant la tétée ; si tu le sevrer, il se laisse sevrer.',
     20: 'Détourne donc son désir et prends garde à ne pas lui en confier la conduite : le désir, lorsqu’il domine, rend sourd ou déshonore. [Le double emploi de يُصِمْ / يَصِمِ est à confirmer.]'
   },
   'al-mudariyya': {
