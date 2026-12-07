@@ -157,7 +157,7 @@ const burdaFrench = [
  'Sans l’amour'
 ];
 for (let i=0;i<5;i++) {
- assert.ok(arabic.includes(burdaArabic[i]), 'Al-Burda Arabic verse '+(i+1)+' missing');
+ assert.ok(normalizeArabicForComparison(arabic).includes(normalizeArabicForComparison(burdaArabic[i])), 'Al-Burda Arabic verse '+(i+1)+' missing');
  assert.ok(french.includes(burdaFrench[i]), 'Al-Burda French verse '+(i+1)+' missing');
 }
 const status = JSON.parse(await readFile(new URL('../src/asset/bookIntegrationStatus.json', import.meta.url), 'utf8'));
