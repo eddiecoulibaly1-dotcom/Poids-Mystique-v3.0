@@ -243,6 +243,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     107: 'Ô Celui dont seul le royaume demeure, ô Celui dont seule la souveraineté subsiste.',
     // PDF p.108 : traduction établie depuis l'arabe du fac-similé.
     108: 'Ô Celui dont la miséricorde embrasse toute chose, ô Celui dont la miséricorde devance la colère.',
+    // PDF p.109 : traduction établie depuis l'arabe du fac-similé.
+    109: 'Ô Celui dont le savoir embrasse toute chose, ô Celui qui n’a nul égal.',
+    // PDF p.110 : refrain traduit depuis l'arabe du fac-similé.
+    110: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
   },
   toukhi: {},
   barhout: {},
