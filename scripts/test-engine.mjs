@@ -39,13 +39,15 @@ for (const [verse, arabic] of Object.entries({
   4: 'أيحسب الصب أن الحب منكتم ما بين منسجم منه ومضطرم',
   5: 'لولا الهوى لم ترق دمعا على طلل ولا أرقت لذكر البان والعلم'
 })) assert.ok(normalizeArabicForComparison(arabicCorpusForBurda).includes(normalizeArabicForComparison(arabic)), `Missing Al-Burda Arabic candidate verse ${verse}`);
-assert.ok(burda.parts.filter(part => part.id !== 'al-burda').every(part => part.french === 'not_started'));
+assert.equal(burda.parts.find(part => part.id === 'al-mudariyya').french, 'verses_1_to_41_working_translation');
+assert.equal(burda.parts.find(part => part.id === 'al-muhammadiyya').french, 'verses_1_to_16_working_translation');
 assert.ok(burda.parts.every(part => part.validation === 'not_validated'));
 assert.equal(burda.additionalVerses.count, 7);
 assert.deepEqual(burda.parts.map(part => part.sourceParagraphRange), [[17,177],[187,227],[229,244]]);
 assert.ok(burda.parts.every(part => part.arabicSourceStatus === 'candidate_unverified' && part.visualComparisonStatus === 'not_compared' && part.pageValidationStatus === 'not_validated'));
 assert.equal(burda.parts.find(part => part.id === 'al-burda').frenchTranslationStatus, 'verses_1_to_5_working_translation');
-assert.ok(burda.parts.filter(part => part.id !== 'al-burda').every(part => part.frenchTranslationStatus === 'not_started'));
+assert.equal(burda.parts.find(part => part.id === 'al-mudariyya').frenchTranslationStatus, 'verses_1_to_41_working_translation');
+assert.equal(burda.parts.find(part => part.id === 'al-muhammadiyya').frenchTranslationStatus, 'verses_1_to_16_working_translation');
 assert.deepEqual(burda.additionalVerses.sourceParagraphs, [179,180,181,182,183,184,185]);
 assert.equal(burda.additionalVerses.integration, 'not_integrated');
 assert.equal(burda.additionalVerses.validation, 'not_validated');
@@ -273,3 +275,16 @@ for (const page of [87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102]) {
 }
 assert.equal(sourceRegister.books.find(b=>b.id==='jawshan').pages.find(p=>p.pdfPage===96).validation, 'pending_second_read');
 console.log('OK — Jawshan pages 87–102: source mapping, bilingual data and uncertainty status');
+
+// Al-Mudariyya and Al-Muhammadiyya: full source verse counts and working French translations.
+for (const [id,count] of [['al-mudariyya',41],['al-muhammadiyya',16]]) {
+ const arPart = arabicExports.getArabicTranscription(id, count);
+ assert.ok(arPart, 'Missing final Arabic verse for '+id);
+ const partStatus = register.books.find(b=>b.id==='burda').parts.find(p=>p.id===id);
+ assert.equal(partStatus.integration, 'reader_verses_1_to_'+count);
+ assert.equal(partStatus.validation, 'not_validated');
+}
+const qasidaCatalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
+assert.ok(qasidaCatalogue.includes("id: 'al-mudariyya'"));
+assert.ok(qasidaCatalogue.includes("id: 'al-muhammadiyya'"));
+console.log('OK — Al-Mudariyya 41 vers et Al-Muhammadiyya 16 vers, arabe/français en lecteur');
