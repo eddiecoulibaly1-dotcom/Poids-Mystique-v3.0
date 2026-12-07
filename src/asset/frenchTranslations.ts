@@ -102,7 +102,11 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     // PDF p.69: traduction établie directement depuis l’arabe du fac-similé.
     69: 'Ô Toi qui retournes les cœurs, ô Guérisseur des cœurs.',
     // PDF p.70: traduction établie directement depuis l’arabe du fac-similé.
-    70: 'Ô Illuminateur des cœurs, ô Compagnon intime des cœurs.',
+    70: 'Ô Illuminateur des cœurs, ô Compagnon intime des cœurs.'
+    // PDF p.71: traduction établie directement depuis l'arabe du fac-similé.
+    71: 'Ô Celui qui dissipe les soucis, ô Celui qui soulage les angoisses.',
+    // PDF p.72: refrain traduit directement depuis l'arabe du fac-similé.
+    72: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
   },
   toukhi: {},
   barhout: {},
