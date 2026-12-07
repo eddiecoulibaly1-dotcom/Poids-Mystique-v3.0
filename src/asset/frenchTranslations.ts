@@ -45,7 +45,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     23: "Ô Celui à qui appartiennent la royauté et la majesté ! Ô Celui qui est le Très-Grand, le Sublime !",
     24: "Ô Créateur des lourds nuages ! Ô Celui dont la puissance est redoutable !",
     21: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.",
-    22: "Ô Celui à qui appartiennent la puissance et la beauté ! Ô Celui à qui appartiennent le pouvoir et la perfection !"
+    22: "Ô Celui à qui appartiennent la puissance et la beauté ! Ô Celui à qui appartiennent le pouvoir et la perfection !",
+    25: "Ô Celui qui est prompt dans le compte ! Ô Celui dont le châtiment est redoutable !",
+    26: "Ô Celui auprès de qui se trouve la belle récompense ! Ô Celui auprès de qui se trouve la Mère du Livre !"
   },
   idrisiyya: {}
 };
