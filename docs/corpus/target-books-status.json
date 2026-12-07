@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T19:59:00Z",
+  "updatedAt": "2026-12-07T20:00:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -92,23 +92,23 @@
         123,
         124
       ],
-      "arabicTranscription": "pages 19-20 transcribed from original page images; see docs/corpus/jawshan/segment-019-020.md; earlier 117-120 work remains editorial draft",
-      "frenchTranslation": "draft translation for pages 19-20 added; not final-validated and not integrated in application reader",
+      "arabicTranscription": "pages 19-22: pages 19-20 retained in editorial draft; pages 21-22 transcribed from original images and added to src/asset/arabicTranscriptions.ts",
+      "frenchTranslation": "draft French for pages 19-22; pages 21-22 added to src/asset/frenchTranslations.ts, pending linguistic review",
       "comparison": "pages 19-20 image compared with printed transliteration and English as secondary cross-check",
       "validation": "pending final linguistic review",
-      "applicationIntegration": "editorial document only; reader wiring not done",
-      "tests": "not run",
+      "applicationIntegration": "reader App.tsx now displays Arabic transcription and Original/Français selector for Jawshan pages 21-22; other pages and books remain incomplete",
+      "tests": "not run; no push workflow run returned for latest app commit",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
           21,
           22
         ],
-        "arabicTranscription": "transcribed from both original page images",
-        "frenchTranslation": "drafts written directly from Arabic",
-        "comparison": "page images compared with printed transliteration and English as secondary check",
+        "arabicTranscription": "source-image transcription committed",
+        "frenchTranslation": "draft committed",
+        "comparison": "original image compared with printed transliteration and English secondary control",
         "validation": "pending final linguistic review",
-        "applicationIntegration": "editorial document only; not wired into reader",
+        "applicationIntegration": "wired into App.tsx reader",
         "tests": "not run",
         "note": "PDF page 21 is the recurring refrain, not a numbered invocation; page 22 begins section 4."
       }
