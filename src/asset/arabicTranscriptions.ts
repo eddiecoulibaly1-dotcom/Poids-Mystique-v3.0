@@ -246,6 +246,10 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     107: 'يَا مَنْ لَا يَدُومُ إِلَّا مُلْكُهُ يَا مَنْ لَا سُلْطَانَ إِلَّا سُلْطَانُهُ',
     // PDF p.108, section 19: transcrit directement depuis le fac-similé arabe.
     108: 'يَا مَنْ وَسِعَتْ كُلَّ شَيْءٍ رَحْمَتُهُ يَا مَنْ سَبَقَتْ رَحْمَتُهُ غَضَبَهُ',
+    // PDF p.109, section 19: transcription lue sur l'image originale.
+    109: 'يَا مَنْ أَحَاطَ بِكُلِّ شَيْءٍ عِلْمُهُ يَا مَنْ لَيْسَ لِأَحَدٍ مِثْلُهُ',
+    // PDF p.110: refrain lu sur l'image originale.
+    110: 'سُبْحَانَكَ يَا لَا إِلَهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
   }
 };
 
