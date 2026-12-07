@@ -139,6 +139,16 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     89: 'يَا مَنْ هُوَ رَبُّ كُلِّ شَيْءٍ يَا مَنْ هُوَ إِلَهُ كُلِّ شَيْءٍ',
     // PDF p.90, section 16: transcription vérifiée sur le fac-similé arabe.
     90: 'يَا مَنْ هُوَ خَالِقُ كُلِّ شَيْءٍ يَا مَنْ هُوَ صَانِعُ كُلِّ شَيْءٍ',
+    // PDF p.88: refrain transcrit depuis le fac-similé arabe.
+    88: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
+    // PDF p.91, section 16: transcription vérifiée sur le fac-similé arabe.
+    91: 'يَا مَنْ هُوَ قَبْلَ كُلِّ شَيْءٍ يَا مَنْ هُوَ بَعْدَ كُلِّ شَيْءٍ',
+    // PDF p.92, section 16: transcription vérifiée sur le fac-similé arabe.
+    92: 'يَا مَنْ هُوَ فَوْقَ كُلِّ شَيْءٍ يَا مَنْ هُوَ عَالِمٌ بِكُلِّ شَيْءٍ',
+    // PDF p.93, section 16: transcription vérifiée sur le fac-similé arabe.
+    93: 'يَا مَنْ هُوَ قَادِرٌ عَلَى كُلِّ شَيْءٍ يَا مَنْ هُوَ يُبْقِي وَيُفْنِي كُلَّ شَيْءٍ',
+    // PDF p.94: refrain transcrit depuis le fac-similé arabe.
+    94: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
   }
 };
 
