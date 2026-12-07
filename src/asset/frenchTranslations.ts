@@ -148,6 +148,14 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     93: 'Ô Celui qui a pouvoir sur toute chose, ô Celui qui fait subsister et disparaître toute chose.',
     // PDF p.94: refrain traduit depuis l'arabe du fac-similé.
     94: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
+    // PDF p.95: traduction établie directement depuis l'arabe du fac-similé.
+    95: 'Ô Garant de la sécurité, ô Protecteur vigilant.',
+    // PDF p.96: traduction de travail ; lecture du dernier épithète à confirmer.
+    96: 'Ô Celui qui donne l’existence, ô Celui qui instruit, ô Celui qui manifeste clairement, ô Celui qui facilite.',
+    // PDF p.97: traduction établie directement depuis l'arabe du fac-similé.
+    97: 'Ô Celui qui rend possible, ô Celui qui embellit, ô Celui qui proclame, ô Celui qui répartit.',
+    // PDF p.98: refrain traduit depuis l'arabe du fac-similé.
+    98: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
   },
   toukhi: {},
   barhout: {},
