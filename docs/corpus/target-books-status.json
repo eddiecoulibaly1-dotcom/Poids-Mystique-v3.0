@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T16:04:00Z",
+  "updatedAt": "2026-12-07T17:56:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -51,7 +51,7 @@
       "validation": "pending",
       "applicationIntegration": "not present in current corpus page map",
       "tests": "not run",
-      "sourceContents": "Document transcription states it contains the full Al-Burda (161 verses plus additional verses), Al-Mudariyya (41 verses), Al-Muhammadiyya (16 verses), plus introduction and commentary; text extraction has OCR/RTL artifacts and requires visual/source comparison."
+      "sourceContents": "Library DOCX opened and read. It explicitly contains title/introduction, Al-Burda 161 verses plus additional verses, Al-Mudariyya 41 verses, Al-Muhammadiyya 16 verses, and commentary. Arabic extraction on pages 2 onward shows broken glyph order/diacritics; requires source-image comparison before clean transcription or translation."
     },
     {
       "id": "ajnas",
@@ -80,14 +80,19 @@
         117,
         118,
         119,
-        120
+        120,
+        121,
+        122,
+        123,
+        124
       ],
       "arabicTranscription": "pages 117-120 transcribed from page images in segment-117-118.md and segment-119-120.md",
       "frenchTranslation": "draft French for pages 117-120; pages 117-119 contain lexical/translation notes",
       "comparison": "images inspected; Arabic-English variant at page 119 recorded",
       "validation": "not fully validated",
       "applicationIntegration": "editorial segments recorded; not yet wired into App.tsx reader",
-      "tests": "not run"
+      "tests": "not run",
+      "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages."
     },
     {
       "id": "toukhi",
