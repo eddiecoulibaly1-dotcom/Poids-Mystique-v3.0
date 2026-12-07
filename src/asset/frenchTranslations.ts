@@ -251,6 +251,14 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     111: 'Ô Celui qui dissipe l’angoisse, ô Celui qui dissipe l’affliction.',
     // PDF p.112 : traduction établie depuis l'arabe du fac-similé.
     112: 'Ô Celui qui pardonne le péché, ô Celui qui accueille le repentir.',
+    // PDF p.113 : traduction depuis l'arabe du fac-similé.
+    113: 'Ô Créateur des créatures, ô Véridique dans Ta promesse.',
+    // PDF p.114 : traduction depuis l'arabe du fac-similé.
+    114: 'Ô Celui qui tient Sa promesse, ô Connaisseur des secrets.',
+    // PDF p.115 : traduction depuis l'arabe du fac-similé.
+    115: 'Ô Celui qui fend le grain, ô Celui qui pourvoit aux créatures.',
+    // PDF p.116 : refrain traduit depuis l'arabe du fac-similé.
+    116: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
   },
   toukhi: {},
   barhout: {},
