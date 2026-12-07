@@ -235,6 +235,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     101: 'Ô Celui qui sait toute chose, ô Celui qui se montre indulgent envers celui qui Lui désobéit.',
     // PDF p.102: traduction établie directement depuis l'arabe du fac-similé.
     102: 'Ô Celui qui est généreux envers celui qui place son espoir en Lui, ô Celui qui est sage dans Son œuvre.',
+    // PDF p.103: traduction établie depuis l’arabe visible sur le fac-similé.
+    103: 'Ô Celui qui est subtil dans Sa sagesse, ô Celui dont la douceur est ancienne et constante.',
+    // PDF p.104: refrain traduit depuis l’arabe visible sur le fac-similé.
+    104: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
   },
   toukhi: {},
   barhout: {},
