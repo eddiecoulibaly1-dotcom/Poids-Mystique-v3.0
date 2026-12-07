@@ -156,6 +156,14 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     97: 'Ô Celui qui rend possible, ô Celui qui embellit, ô Celui qui proclame, ô Celui qui répartit.',
     // PDF p.98: refrain traduit depuis l'arabe du fac-similé.
     98: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
+    // PDF p.99: traduction établie directement depuis l'arabe du fac-similé.
+    99: 'Ô Celui qui demeure dans Son royaume, ô Celui dont la souveraineté est éternelle.',
+    // PDF p.100: traduction établie directement depuis l'arabe du fac-similé.
+    100: 'Ô Celui dont la majesté est immense, ô Celui qui est miséricordieux envers Ses serviteurs.',
+    // PDF p.101: traduction établie directement depuis l'arabe du fac-similé.
+    101: 'Ô Celui qui sait toute chose, ô Celui qui se montre indulgent envers celui qui Lui désobéit.',
+    // PDF p.102: traduction établie directement depuis l'arabe du fac-similé.
+    102: 'Ô Celui qui est généreux envers celui qui place son espoir en Lui, ô Celui qui est sage dans Son œuvre.',
   },
   toukhi: {},
   barhout: {},
