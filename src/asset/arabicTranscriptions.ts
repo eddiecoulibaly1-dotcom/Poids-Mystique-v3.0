@@ -91,7 +91,13 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     // PDF p.63: transcription checked against the page image.
     63: 'يَا وَلِيِّي عِنْدَ نِعْمَتِي يَا غِيَاثِي عِنْدَ كُرْبَتِي',
     // PDF p.64: transcription checked against the page image.
-    64: 'يَا دَلِيلِي عِنْدَ حَيْرَتِي يَا غِنَائِي عِنْدَ افْتِقَارِي'
+    64: 'يَا دَلِيلِي عِنْدَ حَيْرَتِي يَا غِنَائِي عِنْدَ افْتِقَارِي',
+    // PDF p.65: checked against the page facsimile; printed section 11.
+    65: 'يَا مَلْجَئِي عِنْدَ اضْطِرَارِي يَا مُعِينِي عِنْدَ مَفْزَعِي',
+    // PDF p.66: refrain checked against the page facsimile.
+    66: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
+    // PDF p.67: checked against the page facsimile; printed section 12.
+    67: 'يَا عَلَّامَ الْغُيُوبِ يَا غَفَّارَ الذُّنُوبِ'
   }
 };
 
