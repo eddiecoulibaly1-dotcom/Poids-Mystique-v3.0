@@ -132,7 +132,15 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     // PDF p.81, section 14: transcrit directement depuis le fac-similé.
     81: 'يَا غَافِرَ الْمُذْنِبِينَ يَا مُجِيبَ دَعْوَةِ الْمُضْطَرِّينَ',
     // PDF p.82: refrain transcrit depuis le fac-similé.
-    82: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ'
+    82: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
+    // PDF p.83, section 15: transcription vérifiée sur le fac-similé arabe.
+    83: 'يَا ذَا الْجُودِ وَالْإِحْسَانِ يَا ذَا الْفَضْلِ وَالِامْتِنَانِ',
+    // PDF p.84, section 15: transcription vérifiée sur le fac-similé arabe.
+    84: 'يَا ذَا الْأَمْنِ وَالْأَمَانِ يَا ذَا الْقُدْسِ وَالسُّبْحَانِ',
+    // PDF p.85, section 15: transcription vérifiée sur le fac-similé arabe.
+    85: 'يَا ذَا الْحِكْمَةِ وَالْبَيَانِ يَا ذَا الرَّحْمَةِ وَالرِّضْوَانِ',
+    // PDF p.86, section 15: transcription vérifiée sur le fac-similé arabe.
+    86: 'يَا ذَا الْحُجَّةِ وَالْبُرْهَانِ يَا ذَا الْعَظَمَةِ وَالسُّلْطَانِ',
   }
 };
 
