@@ -103,7 +103,11 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     // PDF p.69: section 12, verified against the rendered Arabic facsimile.
     69: 'يَا مُقَلِّبَ الْقُلُوبِ يَا طَبِيبَ الْقُلُوبِ',
     // PDF p.70: section 12, verified against the rendered Arabic facsimile.
-    70: 'يَا مُنَوِّرَ الْقُلُوبِ يَا أَنِيسَ الْقُلُوبِ'
+    70: 'يَا مُنَوِّرَ الْقُلُوبِ يَا أَنِيسَ الْقُلُوبِ',
+    // PDF p.71: transcription contrôlée sur le fac-similé arabe.
+    71: 'يَا مُفَرِّجَ الْهُمُومِ يَا مُنَفِّسَ الْغُمُومِ',
+    // PDF p.72: refrain contrôlé sur le fac-similé arabe.
+    72: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ'
   }
 };
 
