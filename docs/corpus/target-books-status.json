@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T20:57:00Z",
+  "updatedAt": "2026-12-07T21:58:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -145,5 +145,25 @@
       "applicationIntegration": "not present in current corpus catalogue",
       "tests": "not run"
     }
-  ]
+  ],
+  "nextVerifiedBatch": {
+    "book": "jawshan",
+    "pdfPages": [
+      25,
+      26
+    ],
+    "sourceImageReviewed": true,
+    "arabicTranscription": "recorded",
+    "frenchTranslation": "draft",
+    "comparison": "checked against page images and printed transliteration/English",
+    "independentReview": "pending",
+    "readerIntegration": "data files updated in this commit",
+    "automatedTests": "not run"
+  },
+  "latestChanges": {
+    "arabicCommit": "84d60d8985c8651cf3603c7edcaa5bcedc3e118c",
+    "frenchCommit": "b251e50ad26230037f02d313ac2e82110e30a5a9",
+    "editorialCommit": "80954830e9d3cf198acf66fcbb37c0fc05369546",
+    "scope": "development branch only"
+  }
 }
