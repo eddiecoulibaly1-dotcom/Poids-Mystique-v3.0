@@ -120,7 +120,11 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     // PDF p.76: refrain relevé sur le fac-similé original.
     76: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
     // PDF p.74: lecture du dernier épithète à confirmer.
-    74: 'يَا وَكِيلُ يَا كَفِيلُ يَا دَلِيلُ يَا قَبِيلُ'
+    74: 'يَا وَكِيلُ يَا كَفِيلُ يَا دَلِيلُ يَا قَبِيلُ',
+    // PDF p.77: transcription read directly from the rendered Arabic scan.
+    77: 'يَا دَلِيلَ الْمُتَحَيِّرِينَ يَا غِيَاثَ الْمُسْتَغِيثِينَ',
+    // PDF p.78: transcription read directly from the rendered Arabic scan.
+    78: 'يَا صَرِيخَ الْمُسْتَصْرِخِينَ يَا جَارَ الْمُسْتَجِيرِينَ'
   }
 };
 
