@@ -97,7 +97,13 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     // PDF p.66: refrain checked against the page facsimile.
     66: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
     // PDF p.67: checked against the page facsimile; printed section 12.
-    67: 'يَا عَلَّامَ الْغُيُوبِ يَا غَفَّارَ الذُّنُوبِ'
+    67: 'يَا عَلَّامَ الْغُيُوبِ يَا غَفَّارَ الذُّنُوبِ',
+    // PDF p.68: section 12, verified against the rendered Arabic facsimile.
+    68: 'يَا سَتَّارَ الْعُيُوبِ يَا كَاشِفَ الْكُرُوبِ',
+    // PDF p.69: section 12, verified against the rendered Arabic facsimile.
+    69: 'يَا مُقَلِّبَ الْقُلُوبِ يَا طَبِيبَ الْقُلُوبِ',
+    // PDF p.70: section 12, verified against the rendered Arabic facsimile.
+    70: 'يَا مُنَوِّرَ الْقُلُوبِ يَا أَنِيسَ الْقُلُوبِ'
   }
 };
 
