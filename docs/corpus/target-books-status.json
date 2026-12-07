@@ -31,7 +31,7 @@
         "barhout",
         "idrisiyya"
       ],
-      "frenchReader": "Jawshan pages 21-28 have Arabic/French dictionary entries; pages 27-28 added in this cycle. Runtime tests and page-image rendering still pending.",
+      "frenchReader": "Jawshan PDF pages 21-28 have Arabic/French dictionary entries; this is partial coverage, not the complete 566-page corpus. Full corpus availability remains false.",
       "translationFile": "src/asset/frenchTranslations.ts",
       "pageImageMap": "src/asset/corpusPages.ts",
       "catalogueNote": "src/corpus.ts explicitly includes all five requested target works; available=false means no complete page corpus is embedded yet.",
@@ -108,11 +108,11 @@
         123,
         124
       ],
-      "arabicTranscription": "pages 21-28 present in app transcription dictionary; pages 27-28 transcribed directly from PDF page images in this cycle",
-      "frenchTranslation": "draft French entries pages 21-28 present in app translation dictionary; pages 27-28 added this cycle",
-      "comparison": "pages 27-28 checked against page images, printed transliteration and English rendering; page 27 is the recurring refrain, page 28 opens section 5",
+      "arabicTranscription": "pages 21-28 in Arabic transcription dictionary; pages 27-28 visually transcribed from source images this cycle",
+      "frenchTranslation": "draft French dictionary entries for PDF pages 21-28; pages 27-28 added this cycle",
+      "comparison": "pages 27-28 checked against source images, printed transliteration and English secondary rendering",
       "validation": "linguistic review pending",
-      "applicationIntegration": "dictionary entries pages 21-28 present; image/page-map coverage and runtime behavior not yet verified",
+      "applicationIntegration": "partial Arabic/French dictionary data through PDF page 28; no full page-image corpus or complete 566-page integration",
       "tests": "not run",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
@@ -157,21 +157,23 @@
   "nextVerifiedBatch": {
     "book": "jawshan",
     "pdfPages": [
-      25,
-      26
+      29,
+      30
     ],
-    "sourceImageReviewed": true,
-    "arabicTranscription": "recorded",
-    "frenchTranslation": "draft recorded in reader data",
-    "comparison": "checked against page images and printed transliteration/English",
+    "sourceImageReviewed": false,
+    "arabicTranscription": "pending",
+    "frenchTranslation": "pending",
+    "comparison": "pending",
     "independentReview": "pending",
-    "readerIntegration": "Jawshan pages 21–26 are backed by Arabic/French dictionaries consumed by the existing shared reader; no device runtime test in this cycle.",
-    "automatedTests": "not run; no runtime test execution available in this run"
+    "readerIntegration": "pending",
+    "automatedTests": "pending"
   },
   "latestChanges": {
-    "arabicCommit": "84d60d8985c8651cf3603c7edcaa5bcedc3e118c",
-    "frenchCommit": "705a0776fb37023cd29b29213ff318efc10a7c25",
-    "editorialCommit": "80954830e9d3cf198acf66fcbb37c0fc05369546",
+    "arabicCommit": "131b6754dd681516d43fa8bb6754f00f2c92ff34",
+    "frenchCommit": "fb81167e83a359789cdcc71707f1cdab3d69f212",
+    "editorialCommit": "d499c4dc3e72e178b69818d5fa152da226671586",
+    "catalogueCommit": "67cf6a16e127e5d74387520f2ed151da9971779a",
+    "statusCommit": "pending",
     "scope": "development branch only"
   }
 }
