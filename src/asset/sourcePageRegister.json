@@ -757,53 +757,173 @@
           "evidence": "Fac-similé PDF 76 affiché directement ; refrain arabe transcrit et traduit. Contrôle limité au refrain."
         },
         {
-          "pdfPage": 77,
-          "kind": "prayer_section_14",
-          "arabic": "image_inspected_ocr_unreliable_not_transcribed",
-          "french": "not_started",
-          "comparison": "visual_page_opened_text_extraction_garbled",
-          "validation": "not_validated",
-          "integration": "not_integrated",
-          "evidence": "Page PDF 77/566 ouverte depuis le fichier source. En-tête imprimé : section (14), For Increase of Wealth. Texte arabe extrait automatiquement dégradé ; translittération imprimée lisible mais non utilisée comme substitut de transcription arabe."
-        },
-        {
-          "pdfPage": 78,
-          "kind": "prayer_section_14",
-          "arabic": "image_inspected_ocr_unreliable_not_transcribed",
-          "french": "not_started",
-          "comparison": "visual_page_opened_text_extraction_garbled",
-          "validation": "not_validated",
-          "integration": "not_integrated",
-          "evidence": "Page PDF 78/566 ouverte depuis le fichier source. Suite de la section (14), For Increase of Wealth. Extraction arabe dégradée ; transcription arabe et traduction française non intégrées."
-        },
-        {
-          "pdfPage": 77,
-          "kind": "prayer_section_14",
+          "pdfPage": 87,
+          "kind": "prayer_section_15",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
           "comparison": "visual_compared_to_original_scan",
           "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
-          "evidence": "Page PDF 77/566 rendue et lue directement : يَا دَلِيلَ الْمُتَحَيِّرِينَ يَا غِيَاثَ الْمُسْتَغِيثِينَ. Traduction établie depuis l'arabe ; contrôle limité aux deux invocations visibles."
+          "evidence": "Fac-similé PDF 87 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Bienveillance, secours, pardon et rémission."
         },
         {
-          "pdfPage": 78,
-          "kind": "prayer_section_14",
+          "pdfPage": 88,
+          "kind": "prayer_section_15_refrain",
           "arabic": "transcribed_excerpt",
           "french": "translated_excerpt",
           "comparison": "visual_compared_to_original_scan",
           "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
-          "evidence": "Page PDF 78/566 rendue et lue directement : يَا صَرِيخَ الْمُسْتَصْرِخِينَ يَا جَارَ الْمُسْتَجِيرِينَ. Traduction établie depuis l'arabe ; contrôle limité aux deux invocations visibles."
+          "evidence": "Fac-similé PDF 88 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Refrain de clôture de la section 15."
+        },
+        {
+          "pdfPage": 89,
+          "kind": "prayer_section_16",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 89 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Seigneur de toute chose ; Divinité de toute chose."
+        },
+        {
+          "pdfPage": 90,
+          "kind": "prayer_section_16",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 90 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Créateur de toute chose ; Celui qui façonne toute chose."
+        },
+        {
+          "pdfPage": 91,
+          "kind": "prayer_section_16",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 91 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Celui qui précède et Celui qui vient après toute chose."
+        },
+        {
+          "pdfPage": 92,
+          "kind": "prayer_section_16",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 92 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Celui qui est au-dessus de toute chose et qui connaît toute chose."
+        },
+        {
+          "pdfPage": 93,
+          "kind": "prayer_section_16",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 93 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Celui qui a pouvoir sur toute chose et fait subsister/disparaître toute chose."
+        },
+        {
+          "pdfPage": 94,
+          "kind": "prayer_section_16_refrain",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 94 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Refrain de clôture de la section 16."
+        },
+        {
+          "pdfPage": 95,
+          "kind": "prayer_section_17",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 95 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Ô Garant de la sécurité, ô Protecteur vigilant."
+        },
+        {
+          "pdfPage": 96,
+          "kind": "prayer_section_17",
+          "arabic": "transcribed_excerpt",
+          "french": "working_translation_uncertain_reading",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "pending_second_read",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 96 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Dernier épithète lu مهوّن ; seconde lecture requise."
+        },
+        {
+          "pdfPage": 97,
+          "kind": "prayer_section_17",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 97 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Celui qui rend possible, embellit, proclame et répartit."
+        },
+        {
+          "pdfPage": 98,
+          "kind": "prayer_section_17_refrain",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 98 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Refrain de clôture de la section 17."
+        },
+        {
+          "pdfPage": 99,
+          "kind": "prayer_section_18",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 99 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Celui qui demeure dans Son royaume ; éternité de Sa souveraineté."
+        },
+        {
+          "pdfPage": 100,
+          "kind": "prayer_section_18",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 100 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Grandeur de Sa majesté et miséricorde envers Ses serviteurs."
+        },
+        {
+          "pdfPage": 101,
+          "kind": "prayer_section_18",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 101 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Science de toute chose et indulgence envers celui qui désobéit."
+        },
+        {
+          "pdfPage": 102,
+          "kind": "prayer_section_18",
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 102 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Générosité envers celui qui espère en Lui et sagesse dans Son œuvre."
         }
       ],
       "note": "PDF original 566 pages. Pages 6–10 ajoutées au registre comme extraits visuellement comparés le 2026-12-06 ; validation limitée aux invocations visibles. Pages 15–46 déjà comparées par extraits ; pages 11–14 à revoir visuellement ; page 47 extraction arabe dégradée ; pages 49–50 traitées par extraits ; pages 51–566 non traitées ; pages 47–48 transcrites et traduites depuis les scans. Aucun fac-similé embarqué dans corpusPages.ts. Pages 77–78 ajoutées le 2026-12-07 après lecture directe des images : deux invocations par page, transcription et traduction intégrées ; validation limitée aux extraits.",
-      "sourceAssessment": "Images originales PDF pages 6–10 affichées et comparées aux entrées arabes/françaises existantes dans le dépôt le 2026-12-06. Le contrôle confirme la correspondance des invocations visibles uniquement ; il ne valide pas le texte complet de chaque page ni la continuité de la section. Images PDF originales 47–48 inspectées le 2026-12-06 ; deux invocations par page transcrites et traduites depuis l'arabe. Pages PDF 49–50 consultées visuellement le 2026-12-06 ; deux lignes d'invocation en page 49 et formule de clôture page 50 ajoutées au lecteur. Validation par extrait uniquement.",
-      "arabic": "pages_6_to_78_excerpt_candidates",
-      "french": "pages_6_to_78_working_translations",
+      "sourceAssessment": "Images originales PDF pages 6–10 affichées et comparées aux entrées arabes/françaises existantes dans le dépôt le 2026-12-06. Le contrôle confirme la correspondance des invocations visibles uniquement ; il ne valide pas le texte complet de chaque page ni la continuité de la section. Images PDF originales 47–48 inspectées le 2026-12-06 ; deux invocations par page transcrites et traduites depuis l'arabe. Pages PDF 49–50 consultées visuellement le 2026-12-06 ; deux lignes d'invocation en page 49 et formule de clôture page 50 ajoutées au lecteur. Validation par extrait uniquement. Pages physiques PDF 87–102 consultées directement le 2026-12-07 ; extraits des invocations et refrains ajoutés aux deux fichiers linguistiques. La page 96 conserve une lecture incertaine. Les anciennes entrées contradictoires non transcrites des pages 77–78 ont été retirées du registre de source après leur transcription d'extraits.",
+      "arabic": "pages_6_to_102_excerpt_candidates_with_gaps",
+      "french": "pages_6_to_102_working_translations_with_gaps",
       "comparison": "pages_15_to_48_visual_compared; pages_6_to_14_visual_review_required",
       "validation": "pages_15_to_48_excerpt_only; remainder_not_validated",
-      "integration": "catalog_and_transcription_translation_data_pages_6_to_48",
+      "integration": "reader_partial_with_gaps",
       "blocker": "Pages 6–78 : extraits seulement, validation complète page par page non prononcée. Pages 79–566 non traitées.",
       "pageUpdates": [
         {
@@ -832,6 +952,150 @@
           "validation": "pending_editorial_review",
           "integration": "reader_arabic_and_french",
           "evidence": "Image originale PDF 70 affichée et lue directement le 2026-12-07 : يَا مُنَوِّرَ الْقُلُوبِ يَا أَنِيسَ الْقُلُوبِ. Traduction française établie depuis l'arabe visible : Ô Illuminateur des cœurs, ô Compagnon intime des cœurs. Contrôle limité aux deux invocations de la page."
+        },
+        {
+          "pdfPage": 87,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 87 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Bienveillance, secours, pardon et rémission."
+        },
+        {
+          "pdfPage": 88,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 88 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Refrain de clôture de la section 15."
+        },
+        {
+          "pdfPage": 89,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 89 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Seigneur de toute chose ; Divinité de toute chose."
+        },
+        {
+          "pdfPage": 90,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 90 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Créateur de toute chose ; Celui qui façonne toute chose."
+        },
+        {
+          "pdfPage": 91,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 91 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Celui qui précède et Celui qui vient après toute chose."
+        },
+        {
+          "pdfPage": 92,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 92 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Celui qui est au-dessus de toute chose et qui connaît toute chose."
+        },
+        {
+          "pdfPage": 93,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 93 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Celui qui a pouvoir sur toute chose et fait subsister/disparaître toute chose."
+        },
+        {
+          "pdfPage": 94,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 94 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Refrain de clôture de la section 16."
+        },
+        {
+          "pdfPage": 95,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 95 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Ô Garant de la sécurité, ô Protecteur vigilant."
+        },
+        {
+          "pdfPage": 96,
+          "arabic": "transcribed_excerpt",
+          "french": "working_translation_uncertain_reading",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "pending_second_read",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 96 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Dernier épithète lu مهوّن ; seconde lecture requise."
+        },
+        {
+          "pdfPage": 97,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 97 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Celui qui rend possible, embellit, proclame et répartit."
+        },
+        {
+          "pdfPage": 98,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 98 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Refrain de clôture de la section 17."
+        },
+        {
+          "pdfPage": 99,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 99 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Celui qui demeure dans Son royaume ; éternité de Sa souveraineté."
+        },
+        {
+          "pdfPage": 100,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 100 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Grandeur de Sa majesté et miséricorde envers Ses serviteurs."
+        },
+        {
+          "pdfPage": 101,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 101 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Science de toute chose et indulgence envers celui qui désobéit."
+        },
+        {
+          "pdfPage": 102,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "validated_excerpt_only",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Fac-similé PDF 102 affiché directement le 2026-12-07 ; contrôle limité à l'extrait visible. Générosité envers celui qui espère en Lui et sagesse dans Son œuvre."
         }
       ]
     },
