@@ -29,7 +29,7 @@ export const CORPUS: CorpusBook[] = [
   { id: 'dalail', title: 'Dalā’il al-Khayrāt', subtitle: 'دلائل الخيرات', pages: null, source: 'Corpus à intégrer depuis une édition autorisée.', available: false },
   {
     id: 'burda', title: 'Al-Burda et deux qasidas', subtitle: 'الكواكب الدرية في مدح خير البرية', pages: 161,
-    source: 'Al Bourda.docx reçu : 161 vers d’Al-Burda, 7 vers additionnels distincts, 41 vers d’Al-Mudariyya et 16 vers d’Al-Muhammadiyya. Les vers 1–10 d’Al-Burda sont intégrés au lecteur comme transcription issue du DOCX et traduction française de travail ; comparaison avec un fac-similé imprimé non effectuée, validation éditoriale non prononcée ; numérotation par vers, sans pagination imprimée établie.',
+    source: 'Al Bourda.docx reçu : 161 vers d’Al-Burda, 7 vers additionnels distincts, 41 vers d’Al-Mudariyya et 16 vers d’Al-Muhammadiyya. Les vers 1–20 d’Al-Burda sont intégrés au lecteur comme transcription issue du DOCX et traduction française de travail ; comparaison avec un fac-similé imprimé non effectuée, validation éditoriale non prononcée ; numérotation par vers, sans pagination imprimée établie.',
     file: 'Al Bourda.docx', available: false, sourceStatus: 'received_candidate',
     parts: [
       { id: 'al-burda', title: 'Qasîda Al-Burda', originalLanguage: 'ar', frenchLanguage: 'fr', expectedVerses: 161, sourceStatus: 'received_candidate', transcriptionStatus: 'partial_candidate_integrated', translationStatus: 'partial_working_translation', comparisonStatus: 'not_compared', validationStatus: 'not_validated', integrationStatus: 'reader_partial' },
