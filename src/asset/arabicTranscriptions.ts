@@ -254,6 +254,14 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     111: 'يَا فَارِجَ الْهَمِّ يَا كَاشِفَ الْغَمِّ',
     // PDF p.112, section 20: transcription read directly from the original image.
     112: 'يَا غَافِرَ الذَّنْبِ يَا قَابِلَ التَّوْبِ',
+    // PDF p.113, section 20: deux invocations lues sur le fac-similé original.
+    113: 'يَا خَالِقَ الْخَلْقِ يَا صَادِقَ الْوَعْدِ',
+    // PDF p.114, section 20: deux invocations lues sur le fac-similé original.
+    114: 'يَا مُوفِيَ الْعَهْدِ يَا عَالِمَ السِّرِّ',
+    // PDF p.115, section 20: deux invocations lues sur le fac-similé original.
+    115: 'يَا فَالِقَ الْحَبِّ يَا رَازِقَ الْأَنَامِ',
+    // PDF p.116, refrain lu sur le fac-similé original.
+    116: 'سُبْحَانَكَ يَا لَا إِلَهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
   }
 };
 
