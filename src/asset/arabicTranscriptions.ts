@@ -149,6 +149,14 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     93: 'يَا مَنْ هُوَ قَادِرٌ عَلَى كُلِّ شَيْءٍ يَا مَنْ هُوَ يُبْقِي وَيُفْنِي كُلَّ شَيْءٍ',
     // PDF p.94: refrain transcrit depuis le fac-similé arabe.
     94: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
+    // PDF p.95, section 17: transcription vérifiée sur le fac-similé arabe.
+    95: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا مُؤْمِنُ يَا مُهَيْمِنُ',
+    // PDF p.96, section 17: lecture du dernier épithète à confirmer sur un second examen.
+    96: 'يَا مُكَوِّنُ يَا مُلَقِّنُ يَا مُبَيِّنُ يَا مُهَوِّنُ',
+    // PDF p.97, section 17: transcription vérifiée sur le fac-similé arabe.
+    97: 'يَا مُمَكِّنُ يَا مُزَيِّنُ يَا مُعْلِنُ يَا مُقَسِّمُ',
+    // PDF p.98: refrain transcrit depuis le fac-similé arabe.
+    98: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
   }
 };
 
