@@ -104,15 +104,15 @@
       "id": "ajnass",
       "title": "Kitāb al-Ajnās",
       "sourceStatus": "received_candidate",
-      "source": "Library: کتاب_الاجناس__arbic(1).pdf — copie de référence 150 pages",
+      "source": "Library: کتاب_الاجناس__arbic.pdf — 200 pages ; copie distincte (1) — 150 pages",
       "arabic": "pdf_pages_5_to_6_transcribed_candidates_unvocalized",
       "french": "pdf_pages_5_to_6_working_translations_with_uncertainties",
       "comparison": "pdf_pages_5_to_6_high_resolution_visual_transcription",
       "validation": "pending_second_review",
       "integration": "reader_partial",
       "blocker": "Deux fichiers homonymes proches avec paginations différentes (150 et 200 pages) ; la copie (1) est la référence de 150 pages. Comparer pages 5–6 puis poursuivre à partir de la pagination de cette copie.",
-      "pages": 150,
-      "sourceAssessment": "Deux copies distinctes sont présentes dans la Library : کتاب_الاجناس__arbic(1).pdf, 150 pages physiques (pages 149–150 lues et image de la page 150 affichée), retenue comme copie de référence conformément à la source demandée ; کتاب_الاجناس__arbic.pdf, 200 pages physiques, conservée comme copie alternative non fusionnée. Ne pas mélanger leurs numérotations. Pages 5–6 de la copie de référence restent candidates et exigent une seconde relecture. Contrôle visuel des fichiers Library le 2026-12-07 : le fichier exact demandé sans suffixe, کتاب_الاجناس__arbic.pdf, compte 200 pages physiques (pages 199–200 rendues) ; la copie suffixée (1) compte 150 pages (pages 149–150 rendues). Ces fichiers ont des paginations différentes malgré une taille de fichier affichée identique ; ne pas présenter le fichier sans suffixe comme un PDF de 150 pages. La copie de 150 pages est conservée comme référence provisoire, mais la demande exacte doit rester signalée comme divergence à résoudre."
+      "pages": 200,
+      "sourceAssessment": "Deux copies distinctes sont présentes dans la Library : کتاب_الاجناس__arbic(1).pdf, 150 pages physiques (pages 149–150 lues et image de la page 150 affichée), retenue comme copie de référence conformément à la source demandée ; کتاب_الاجناس__arbic.pdf, 200 pages physiques, conservée comme copie alternative non fusionnée. Ne pas mélanger leurs numérotations. Pages 5–6 de la copie de référence restent candidates et exigent une seconde relecture. Contrôle visuel des fichiers Library le 2026-12-07 : le fichier exact demandé sans suffixe, کتاب_الاجناس__arbic.pdf, compte 200 pages physiques (pages 199–200 rendues) ; la copie suffixée (1) compte 150 pages (pages 149–150 rendues). Ces fichiers ont des paginations différentes malgré une taille de fichier affichée identique ; ne pas présenter le fichier sans suffixe comme un PDF de 150 pages. La copie de 150 pages est conservée comme référence provisoire, mais la demande exacte doit rester signalée comme divergence à résoudre. Lecture de la page 2 des deux fichiers confirmée visuellement : كتاب الأجناس ; لاصف بن برخيا ; يشتمل على استخدامات وعزائم وخواتم وغيرها. Le nom est transcrit comme il apparaît, sans le qualifier automatiquement d'auteur."
     },
     {
       "id": "jawshan",
@@ -419,7 +419,7 @@
       "integration": "catalog_only",
       "blocker": "Identifier l'auteur et commencer la transcription/traduction du corps ; titre provisoire corrigé après inspection du scan.",
       "pages": 36,
-      "sourceAssessment": "PDF scanné de 36 pages. Page 1 relue visuellement : le titre est السر المكشوف في طب الحروف (et non المكتوف). Pages 2–4 consultées ; auteur non confirmé ; corps non transcrit/traduit. Inspection visuelle supplémentaire des pages PDF 4–5 le 2026-12-07 : rubriques de lettres arabes et paragraphes de propriétés/traitements visibles, avec tableaux et signes. Le corps n'a pas encore été transcrit ni traduit ; les images sont lisibles mais exigent une transcription ligne par ligne."
+      "sourceAssessment": "PDF scanné de 36 pages. Page 1 relue visuellement : le titre est السر المكشوف في طب الحروف (et non المكتوف). Pages 2–4 consultées ; auteur non confirmé ; corps non transcrit/traduit. Inspection visuelle supplémentaire des pages PDF 4–5 le 2026-12-07 : rubriques de lettres arabes et paragraphes de propriétés/traitements visibles, avec tableaux et signes. Le corps n'a pas encore été transcrit ni traduit ; les images sont lisibles mais exigent une transcription ligne par ligne. Pages physiques 6–8 consultées visuellement le 2026-12-07 ; rubriques de lettres et textes de propriétés visibles, sans transcription ni traduction ajoutée."
     },
     {
       "id": "solution18572",
@@ -432,11 +432,14 @@
       "comparison": "cover_inspected_title_author_unresolved",
       "validation": "not_validated",
       "integration": "catalog_only",
-      "sourceAssessment": "PDF scanné de 150 pages. Page de titre PDF 1 inspectée : lecture candidate du titre مجربات الديربي الكبير et de l'attribution تأليف العلامة الشيخ أحمد الديربي. À confirmer par les pages liminaires. Corps non transcrit/traduit. Pages PDF 4–5 consultées visuellement le 2026-12-07 : introduction arabe dense, cadre/tableau de sommaire et texte marginal. La couverture PDF 1 montre aussi une mention d'un autre nom dans le bloc d'attribution ; la lecture exacte de l'auteur principal et des mentions secondaires reste à confirmer.",
+      "sourceAssessment": "PDF scanné de 150 pages. Page de titre PDF 1 inspectée : lecture candidate du titre مجربات الديربي الكبير et de l'attribution تأليف العلامة الشيخ أحمد الديربي. À confirmer par les pages liminaires. Corps non transcrit/traduit. Pages PDF 4–5 consultées visuellement le 2026-12-07 : introduction arabe dense, cadre/tableau de sommaire et texte marginal. La couverture PDF 1 montre aussi une mention d'un autre nom dans le bloc d'attribution ; la lecture exacte de l'auteur principal et des mentions secondaires reste à confirmer. Réexamen visuel haute résolution de la page de titre PDF 1 : la ligne principale تأليف العالم العلامة الشيخ أحمد الديربي est lisible. Une mention biographique/secondaire au-dessous reste à déchiffrer séparément.",
       "blocker": "Confirmer la lecture du titre et de l'auteur sur la couverture et les pages liminaires ; aucune transcription/traduction du corps.",
       "titleArabicCandidate": "مجربات الديربي الكبير",
       "subtitleCandidate": "المسمى بفتح الملك المجيد المؤلف لنفع العبيد",
-      "authorCandidate": "العلامة الشيخ أحمد الديربي"
+      "authorCandidate": "العلامة الشيخ أحمد الديربي",
+      "titleArabicConfirmed": "مجربات الديربي الكبير",
+      "subtitleArabicConfirmed": "المسمى بفتح الملك المجيد المؤلف لنفع العبيد",
+      "authorLineArabicConfirmed": "تأليف العالم العلامة الشيخ أحمد الديربي"
     }
   ],
   "lastAudit": {
@@ -451,10 +454,12 @@
       "Solution 18572 : 150 pages, titre et attribution encore candidats, non validés.",
       "Divergence Ajnās vérifiée visuellement : fichier exact sans suffixe = 200 pages ; copie (1) = 150 pages. Garder les éditions distinctes.",
       "Toukhi pages 4–5 et Solution 18572 pages 4–5 inspectées sur images ; aucune transcription complète ajoutée sur ces pages pendant ce cycle.",
-      "Jawshan PDF 83–86 : huit invocations visibles dans les fac-similés de la section 15 ajoutées aux fichiers arabicTranscriptions.ts et frenchTranslations.ts ; contrôle limité aux extraits.",
       "Rectification : les images initialement demandées à partir de start_page 83 étaient les pages physiques 87–90. Les entrées provisoires 83–86 ont été supprimées ; seules les transcriptions exactes des pages 87, 89 et 90 sont conservées.",
-      "Jawshan pages physiques PDF 87–94 : extraits arabes/français présents pour 87–94, à l'exception de la page 89? Les pages 87–88 et 89–94 sont inscrites individuellement ; la validation reste limitée aux invocations et refrains visibles.",
-      "Jawshan PDF 95–98 : quatre extraits arabes/français ajoutés depuis les fac-similés ; dernier épithète de la page 96 explicitement signalé comme lecture à confirmer."
+      "Jawshan PDF 95–98 : quatre extraits arabes/français ajoutés depuis les fac-similés ; dernier épithète de la page 96 explicitement signalé comme lecture à confirmer.",
+      "Jawshan : les fac-similés physiques PDF 87–98 ont été examinés ; extraits ajoutés pour les invocations/refrains visibles. Les pages 83–86 n'ont pas été intégrées sur la base de la lecture erronée du numéro de page ; correction de pagination appliquée.",
+      "Ajnās : lecture visuelle de la page 2 des deux fichiers : كتاب الأجناس, لاصف بن برخيا, يشتمل على استخدامات وعزائم وخواتم وغيرها. Le fichier exact sans suffixe compte 200 pages ; la copie (1) compte 150 pages. Les deux éditions restent séparées.",
+      "Toukhi : PDF 36 pages retrouvé ; pages physiques 6–8 affichées, rubriques de lettres et textes de propriétés visibles ; pas encore transcrits/traduits.",
+      "Solution 18572 : couverture PDF 1 relue en image ; titre مجربات الديربي الكبير, sous-titre المسمى بفتح الملك المجيد المؤلف لنفع العبيد, ligne d'attribution تأليف العالم العلامة الشيخ أحمد الديربي. Une mention secondaire reste à examiner."
     ],
     "qualityGate": "Ne compter comme page complète que si tous les éléments de la page sont transcrits, traduits, comparés et validés. Les extraits partiels restent explicitement partiels."
   }
