@@ -134,7 +134,7 @@
       "id": "ajnass",
       "sourceStatus": "received_scan_only",
       "pages": 150,
-      "blocker": "Conserver séparément la copie alternative de 200 pages ; comparer la page de titre et les pages 5–6 de la copie 150 pages avant de valider le texte déjà intégré.",
+      "blocker": "Source 150 pages reçue et identifiée. La page 2 de couverture est une lecture candidate ; confirmer l'auteur. Pages 5–6 candidates à comparer avant validation ; la copie alternative de 200 pages reste distincte.",
       "sourceFile": "کتاب_الاجناس__arbic(1).pdf",
       "physicalPages": 150,
       "titlePage": {
@@ -739,12 +739,41 @@
       ],
       "note": "PDF original 566 pages. Pages 6–10 ajoutées au registre comme extraits visuellement comparés le 2026-12-06 ; validation limitée aux invocations visibles. Pages 15–46 déjà comparées par extraits ; pages 11–14 à revoir visuellement ; page 47 extraction arabe dégradée ; pages 49–50 traitées par extraits ; pages 51–566 non traitées ; pages 47–48 transcrites et traduites depuis les scans. Aucun fac-similé embarqué dans corpusPages.ts.",
       "sourceAssessment": "Images originales PDF pages 6–10 affichées et comparées aux entrées arabes/françaises existantes dans le dépôt le 2026-12-06. Le contrôle confirme la correspondance des invocations visibles uniquement ; il ne valide pas le texte complet de chaque page ni la continuité de la section. Images PDF originales 47–48 inspectées le 2026-12-06 ; deux invocations par page transcrites et traduites depuis l'arabe. Pages PDF 49–50 consultées visuellement le 2026-12-06 ; deux lignes d'invocation en page 49 et formule de clôture page 50 ajoutées au lecteur. Validation par extrait uniquement.",
-      "arabic": "pages_6_to_48_candidate_with_pages_15_to_48_visual_excerpt_check",
-      "french": "pages_6_to_48_provisional_with_pages_15_to_48_excerpt_translation",
+      "arabic": "pages_6_to_70_excerpt_candidates",
+      "french": "pages_6_to_70_working_translations",
       "comparison": "pages_15_to_48_visual_compared; pages_6_to_14_visual_review_required",
       "validation": "pages_15_to_48_excerpt_only; remainder_not_validated",
       "integration": "catalog_and_transcription_translation_data_pages_6_to_48",
-      "blocker": "Pages 6–48 comparées par extraits ; pages 6–14 à revoir ; pages 49–566 non traitées."
+      "blocker": "Pages 6–70 : extraits et invocations ; validation complète page par page non prononcée. Pages 71–566 non traitées.",
+      "pageUpdates": [
+        {
+          "pdfPage": 68,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "pending_editorial_review",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Image originale PDF 68 affichée et lue directement le 2026-12-07 : يَا سَتَّارَ الْعُيُوبِ يَا كَاشِفَ الْكُرُوبِ. Traduction française établie depuis l'arabe visible : Ô Celui qui voile les défauts, ô Celui qui dissipe les afflictions. Contrôle limité aux deux invocations de la page."
+        },
+        {
+          "pdfPage": 69,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "pending_editorial_review",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Image originale PDF 69 affichée et lue directement le 2026-12-07 : يَا مُقَلِّبَ الْقُلُوبِ يَا طَبِيبَ الْقُلُوبِ. Traduction française établie depuis l'arabe visible : Ô Toi qui retournes les cœurs, ô Guérisseur des cœurs. Contrôle limité aux deux invocations de la page."
+        },
+        {
+          "pdfPage": 70,
+          "arabic": "transcribed_excerpt",
+          "french": "translated_excerpt",
+          "comparison": "visual_compared_to_original_scan",
+          "validation": "pending_editorial_review",
+          "integration": "reader_arabic_and_french",
+          "evidence": "Image originale PDF 70 affichée et lue directement le 2026-12-07 : يَا مُنَوِّرَ الْقُلُوبِ يَا أَنِيسَ الْقُلُوبِ. Traduction française établie depuis l'arabe visible : Ô Illuminateur des cœurs, ô Compagnon intime des cœurs. Contrôle limité aux deux invocations de la page."
+        }
+      ]
     },
     {
       "id": "toukhi",
