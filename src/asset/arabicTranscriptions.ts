@@ -250,6 +250,10 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     109: 'يَا مَنْ أَحَاطَ بِكُلِّ شَيْءٍ عِلْمُهُ يَا مَنْ لَيْسَ لِأَحَدٍ مِثْلُهُ',
     // PDF p.110: refrain lu sur l'image originale.
     110: 'سُبْحَانَكَ يَا لَا إِلَهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
+    // PDF p.111, section 20: transcription read directly from the original image.
+    111: 'يَا فَارِجَ الْهَمِّ يَا كَاشِفَ الْغَمِّ',
+    // PDF p.112, section 20: transcription read directly from the original image.
+    112: 'يَا غَافِرَ الذَّنْبِ يَا قَابِلَ التَّوْبِ',
   }
 };
 
