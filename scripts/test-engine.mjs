@@ -55,7 +55,7 @@ for (const id of ['ajnass', 'toukhi', 'solution18572']) {
 }
 const catalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
 for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi', 'Majarrabāt al-Dayrabī al-Kabīr']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
-assert.ok(catalogue.includes('pages PDF 6–58'), 'Jawshan catalogue progress must match checked pages');
+assert.ok(catalogue.includes('pages PDF 6–70'), 'Jawshan catalogue progress must match integrated pages');
 const arabicJawshan = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const frenchJawshan = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
 for (const [page, ar, fr] of [
@@ -72,15 +72,19 @@ assert.ok(ajnassArabic.includes('⟦عاردا؟⟧'), 'Ajnass page 5 uncertain 
 assert.ok(ajnassArabic.includes('⟦ميططرون؟⟧') && ajnassArabic.includes('⟦رقيائيل؟⟧'), 'Ajnass page 6 uncertain names must remain explicitly marked');
 assert.ok(ajnassFrench.includes('mot arabe lu « عاردا », lecture incertaine'), 'Ajnass page 5 uncertainty must be preserved in French');
 assert.ok(ajnassFrench.includes('lecture incertaine : « ميططرون »') && ajnassFrench.includes('lecture incertaine : « رقيائيل »'), 'Ajnass page 6 uncertain names must be preserved in French');
-const ajnassPage5 = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8')).books.find(b=>b.id==='ajnass').pages.find(p=>p.pdfPage===5);
-assert.equal(ajnassPage5.arabic, 'transcribed_candidate_unvocalized_with_one_uncertain_word');
-assert.equal(ajnassPage5.validation, 'pending_second_review');
-const ajnassPage6 = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8')).books.find(b=>b.id==='ajnass').pages.find(p=>p.pdfPage===6);
-assert.equal(ajnassPage6.validation, 'pending_second_review');
+const sourceRegister = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8'));
+const ajnassSource = sourceRegister.books.find(b=>b.id==='ajnass');
+assert.equal(ajnassSource.pages, 150);
+assert.equal(ajnassSource.physicalPages, 150);
+assert.equal(ajnassSource.titlePage.pdfPage, 2);
+assert.equal(ajnassSource.titlePage.arabicTitle, 'كتاب الأجناس');
+assert.equal(ajnassSource.titlePage.authorReadingStatus, 'visual_reading_candidate');
+const jawshanSource = sourceRegister.books.find(b=>b.id==='jawshan');
+for (const page of [68,69,70]) assert.ok(jawshanSource.pageUpdates.some(p=>p.pdfPage===page && p.validation==='pending_editorial_review'), 'Missing Jawshan source-page record '+page);
 console.log('OK — catalogue et sources manquantes');
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.pages, 566);
-assert.equal(jawshan.arabic, 'pages_6_to_58_excerpt_candidates');
+assert.equal(jawshan.arabic, 'pages_6_to_70_excerpt_candidates');
 assert.equal(jawshan.validation, 'excerpt_only_not_full_page_validation');
 const arabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const french = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
