@@ -76,38 +76,555 @@
           "id": "al-mudariyya",
           "pages": [],
           "status": "candidate_unverified",
-          "note": "41 paragraphes de vers numérotés retrouvés dans le DOCX ; pas de scans originaux.",
+          "note": "41 paragraphes de vers numérotés retrouvés dans le DOCX ; pas de scans originaux. 41 vers extraits des paragraphes Word 187–227, transcription arabe et traduction française de travail ajoutées au lecteur ; comparaison au scan imprimé non effectuée.",
           "sourceParagraphRange": [
             187,
             227
           ],
           "sourceDocumentPages": [],
           "sourcePageMapping": "not_established",
-          "arabicStatus": "candidate_unverified",
-          "frenchStatus": "not_started",
+          "arabicStatus": "transcribed_candidate",
+          "frenchStatus": "verses_1_to_41_working_translation",
           "comparison": "not_compared",
           "validation": "not_validated",
-          "integration": "catalog_only"
+          "integration": "reader_partial",
+          "verseEntries": [
+            {
+              "verse": 1,
+              "sourceParagraph": 187,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 2,
+              "sourceParagraph": 188,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 3,
+              "sourceParagraph": 189,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 4,
+              "sourceParagraph": 190,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 5,
+              "sourceParagraph": 191,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 6,
+              "sourceParagraph": 192,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 7,
+              "sourceParagraph": 193,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 8,
+              "sourceParagraph": 194,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 9,
+              "sourceParagraph": 195,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 10,
+              "sourceParagraph": 196,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 11,
+              "sourceParagraph": 197,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 12,
+              "sourceParagraph": 198,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 13,
+              "sourceParagraph": 199,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 14,
+              "sourceParagraph": 200,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 15,
+              "sourceParagraph": 201,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 16,
+              "sourceParagraph": 202,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 17,
+              "sourceParagraph": 203,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 18,
+              "sourceParagraph": 204,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 19,
+              "sourceParagraph": 205,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 20,
+              "sourceParagraph": 206,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 21,
+              "sourceParagraph": 207,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 22,
+              "sourceParagraph": 208,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 23,
+              "sourceParagraph": 209,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 24,
+              "sourceParagraph": 210,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 25,
+              "sourceParagraph": 211,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 26,
+              "sourceParagraph": 212,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 27,
+              "sourceParagraph": 213,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 28,
+              "sourceParagraph": 214,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 29,
+              "sourceParagraph": 215,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 30,
+              "sourceParagraph": 216,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 31,
+              "sourceParagraph": 217,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 32,
+              "sourceParagraph": 218,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 33,
+              "sourceParagraph": 219,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 34,
+              "sourceParagraph": 220,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 35,
+              "sourceParagraph": 221,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 36,
+              "sourceParagraph": 222,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 37,
+              "sourceParagraph": 223,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 38,
+              "sourceParagraph": 224,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 39,
+              "sourceParagraph": 225,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 40,
+              "sourceParagraph": 226,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 41,
+              "sourceParagraph": 227,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            }
+          ]
         },
         {
           "id": "al-muhammadiyya",
           "pages": [],
           "status": "candidate_unverified",
-          "note": "16 paragraphes de vers numérotés retrouvés dans le DOCX ; pas de scans originaux.",
+          "note": "16 paragraphes de vers numérotés retrouvés dans le DOCX ; pas de scans originaux. 16 vers extraits des paragraphes Word 229–244, transcription arabe et traduction française de travail ajoutées au lecteur ; comparaison au scan imprimé non effectuée.",
           "sourceParagraphRange": [
             229,
             244
           ],
           "sourceDocumentPages": [],
           "sourcePageMapping": "not_established",
-          "arabicStatus": "candidate_unverified",
-          "frenchStatus": "not_started",
+          "arabicStatus": "transcribed_candidate",
+          "frenchStatus": "verses_1_to_16_working_translation",
           "comparison": "not_compared",
           "validation": "not_validated",
-          "integration": "catalog_only"
+          "integration": "reader_partial",
+          "verseEntries": [
+            {
+              "verse": 1,
+              "sourceParagraph": 229,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 2,
+              "sourceParagraph": 230,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 3,
+              "sourceParagraph": 231,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 4,
+              "sourceParagraph": 232,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 5,
+              "sourceParagraph": 233,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 6,
+              "sourceParagraph": 234,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 7,
+              "sourceParagraph": 235,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 8,
+              "sourceParagraph": 236,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 9,
+              "sourceParagraph": 237,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 10,
+              "sourceParagraph": 238,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 11,
+              "sourceParagraph": 239,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 12,
+              "sourceParagraph": 240,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 13,
+              "sourceParagraph": 241,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 14,
+              "sourceParagraph": 242,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 15,
+              "sourceParagraph": 243,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 16,
+              "sourceParagraph": 244,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            }
+          ]
         }
       ],
-      "note": "Audit DOCX affiné : 248 paragraphes. Al-Burda vers 1–161 aux paragraphes Word 17–177 ; sept vers additionnels explicitement présents aux paragraphes 179–185 (en-tête au paragraphe 178) ; Al-Mudariyya vers 1–41 aux paragraphes 187–227 ; Al-Muhammadiyya vers 1–16 aux paragraphes 229–244. Les vers additionnels sont une séquence distincte, pas un supplément implicite au décompte canonique. Aucun scan de l'édition imprimée n'est joint : aucune comparaison visuelle de ces poèmes n'est attestée.",
+      "note": "Audit DOCX affiné : 248 paragraphes. Al-Burda vers 1–161 aux paragraphes Word 17–177 ; sept vers additionnels explicitement présents aux paragraphes 179–185 (en-tête au paragraphe 178) ; Al-Mudariyya vers 1–41 aux paragraphes 187–227 ; Al-Muhammadiyya vers 1–16 aux paragraphes 229–244. Les vers additionnels sont une séquence distincte, pas un supplément implicite au décompte canonique. Aucun scan de l'édition imprimée n'est joint : aucune comparaison visuelle de ces poèmes n'est attestée. Les 41 vers d'Al-Mudariyya et les 16 vers d'Al-Muhammadiyya sont désormais transcrits et traduits en français de travail depuis les paragraphes source du DOCX ; comparaison au fac-similé imprimé non effectuée.",
       "addenda": [
         {
           "id": "al-burda-additional-verses",
