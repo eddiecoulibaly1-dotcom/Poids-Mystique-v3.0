@@ -157,6 +157,14 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     97: 'يَا مُمَكِّنُ يَا مُزَيِّنُ يَا مُعْلِنُ يَا مُقَسِّمُ',
     // PDF p.98: refrain transcrit depuis le fac-similé arabe.
     98: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
+    // PDF p.99, section 18: transcription vérifiée sur le fac-similé arabe.
+    99: 'يَا مَنْ هُوَ فِي مُلْكِهِ مُقِيمٌ يَا مَنْ هُوَ فِي سُلْطَانِهِ قَدِيمٌ',
+    // PDF p.100, section 18: transcription vérifiée sur le fac-similé arabe.
+    100: 'يَا مَنْ هُوَ فِي جَلَالِهِ عَظِيمٌ يَا مَنْ هُوَ عَلَى عِبَادِهِ رَحِيمٌ',
+    // PDF p.101, section 18: transcription vérifiée sur le fac-similé arabe.
+    101: 'يَا مَنْ هُوَ بِكُلِّ شَيْءٍ عَلِيمٌ يَا مَنْ هُوَ بِمَنْ عَصَاهُ حَلِيمٌ',
+    // PDF p.102, section 18: transcription vérifiée sur le fac-similé arabe.
+    102: 'يَا مَنْ هُوَ بِمَنْ رَجَاهُ كَرِيمٌ يَا مَنْ هُوَ فِي صُنْعِهِ حَكِيمٌ',
   }
 };
 
