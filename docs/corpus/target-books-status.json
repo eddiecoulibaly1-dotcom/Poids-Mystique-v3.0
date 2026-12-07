@@ -31,7 +31,7 @@
         "barhout",
         "idrisiyya"
       ],
-      "frenchReader": "Barhout retains its existing Original/Français selector; Jawshan now also exposes Original/Français for the two transcribed pages 21–22 through the shared corpus reader. Other requested pages remain unavailable until their sources are transcribed and embedded.",
+      "frenchReader": "Barhout existing selector; Jawshan Original/Français data now covers PDF pages 21–26. Other target corpus pages remain unavailable until transcribed and embedded.",
       "translationFile": "src/asset/frenchTranslations.ts",
       "pageImageMap": "src/asset/corpusPages.ts",
       "catalogueNote": "src/corpus.ts explicitly includes all five requested target works; available=false means no complete page corpus is embedded yet.",
@@ -157,7 +157,7 @@
     "frenchTranslation": "draft recorded in reader data",
     "comparison": "checked against page images and printed transliteration/English",
     "independentReview": "pending",
-    "readerIntegration": "data files updated in this commit",
+    "readerIntegration": "Jawshan pages 21–26 are backed by Arabic/French dictionaries consumed by the existing shared reader; no device runtime test in this cycle.",
     "automatedTests": "not run; no runtime test execution available in this run"
   },
   "latestChanges": {
