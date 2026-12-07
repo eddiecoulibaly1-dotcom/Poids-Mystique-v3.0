@@ -116,7 +116,7 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     // PDF p.73: texte arabe relevé sur le fac-similé original.
     73: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا جَلِيلُ يَا جَمِيلُ',
     // PDF p.74: lecture du dernier épithète à confirmer.
-    74: 'يَا وَكِيلُ يَا كَفِيلُ يَا دَلِيلُ يَا قَبِيلُ'
+    74: 'يَا وَكِيلُ يَا كَفِيلُ يَا دَلِيلُ يَا قَابِلُ'
   }
 };
 
