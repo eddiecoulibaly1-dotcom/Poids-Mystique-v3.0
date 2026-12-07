@@ -132,14 +132,12 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     81: 'Ô Pardonneur des pécheurs, ô Celui qui exauce l’invocation de ceux qui sont dans la détresse.',
     // PDF p.82, refrain traduit depuis l’arabe du fac-similé.
     82: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
-    // PDF p.83: traduction établie directement depuis l'arabe du fac-similé.
-    83: 'Ô Détenteur de la générosité et de la bienfaisance, ô Détenteur de la faveur et de la reconnaissance.',
-    // PDF p.84: traduction établie directement depuis l'arabe du fac-similé.
-    84: 'Ô Détenteur de la sécurité et de la sûreté, ô Détenteur de la sainteté et de la glorification.',
-    // PDF p.85: traduction établie directement depuis l'arabe du fac-similé.
-    85: 'Ô Détenteur de la sagesse et de l’expression claire, ô Détenteur de la miséricorde et de l’agrément.',
-    // PDF p.86: traduction établie directement depuis l'arabe du fac-similé.
-    86: 'Ô Détenteur de l’argument et de la preuve, ô Détenteur de la grandeur et de la souveraineté.',
+    // PDF p.87: traduction établie directement depuis l'arabe du fac-similé.
+    87: 'Ô Détenteur de la bienveillance, Toi dont on implore le secours, ô Détenteur du pardon et de la rémission.',
+    // PDF p.89: traduction établie directement depuis l'arabe du fac-similé.
+    89: 'Ô Celui qui est le Seigneur de toute chose, ô Celui qui est la Divinité de toute chose.',
+    // PDF p.90: traduction établie directement depuis l'arabe du fac-similé.
+    90: 'Ô Celui qui est le Créateur de toute chose, ô Celui qui façonne toute chose.',
   },
   toukhi: {},
   barhout: {},
