@@ -42,6 +42,8 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     34: "Accorde Tes bénédictions aussi nombreuses que les pluies qui tombent des nuages accompagnées d’éclairs étincelants, et en quantité suffisante pour remplir la terre et le ciel ! Il te suffit de savoir que Dieu Lui-même et Ses anges prient sur lui et lui adressent leurs salutations — ce qui manifeste sa grandeur. Toi aussi, alors, tant que les années et les jours se succèdent et que le soleil continue de répandre sa lumière, prie constamment sur lui en sollicitant son intercession. Accorde Tes salutations aux purs descendants de Hāshim, aussi nombreuses que les fois où les pèlerins visitent la Kaaba et la saluent ! Ô mon Dieu ! Agrée Abū Bakr et ʿUmar, ʿUthmān et le ferme Haydar (le Lion de Dieu, ʿAlī). Agrée également toute la famille du Prophète, ses compagnons, les saints, les vertueux et tous ceux qui les suivent. Ces paroles sont attribuées à ʿAlī, cousin paternel de Muhammad (que la paix et les bénédictions soient sur lui). Elles rassemblent, pour les créatures, l’essence et le secret des sciences."
   },
   jawshan: {
+    23: "Ô Celui à qui appartiennent la royauté et la majesté ! Ô Celui qui est le Très-Grand, le Sublime !",
+    24: "Ô Créateur des lourds nuages ! Ô Celui dont la puissance est redoutable !",
     21: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.",
     22: "Ô Celui à qui appartiennent la puissance et la beauté ! Ô Celui à qui appartiennent le pouvoir et la perfection !"
   },
