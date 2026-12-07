@@ -13,7 +13,7 @@ export type CorpusPart = {
 };
 
 export type CorpusBook = {
-  id: 'quran' | 'dalail' | 'burda' | 'ajnass' | 'jawshan' | 'toukhi' | 'barhout' | 'idrisiyya' | 'solution18572';
+  id: 'quran' | 'dalail' | 'burda' | 'al-mudariyya' | 'al-muhammadiyya' | 'ajnass' | 'jawshan' | 'toukhi' | 'barhout' | 'idrisiyya' | 'solution18572';
   title: string;
   subtitle: string;
   pages: number | null;
@@ -36,6 +36,16 @@ export const CORPUS: CorpusBook[] = [
       { id: 'al-mudariyya', title: 'Qasîda Al-Mudariyya', originalLanguage: 'ar', frenchLanguage: 'fr', expectedVerses: 41, sourceStatus: 'received_candidate', transcriptionStatus: 'candidate_unverified', translationStatus: 'not_started', comparisonStatus: 'not_compared', validationStatus: 'not_validated', integrationStatus: 'catalog_only' },
       { id: 'al-muhammadiyya', title: 'Qasîda Al-Muhammadiyya', originalLanguage: 'ar', frenchLanguage: 'fr', expectedVerses: 16, sourceStatus: 'received_candidate', transcriptionStatus: 'candidate_unverified', translationStatus: 'not_started', comparisonStatus: 'not_compared', validationStatus: 'not_validated', integrationStatus: 'catalog_only' }
     ]
+  },
+  {
+    id: 'al-mudariyya', title: 'Qasîda Al-Mudariyya', subtitle: 'القصيدة المضرية في الصلاة على خير البرية', pages: 41,
+    source: 'Al Bourda.docx, paragraphes Word 187–227. 41 vers arabes transcrits depuis le texte du DOCX et traduits vers par vers en français de travail. Comparaison au fac-similé imprimé non effectuée ; lectures signalées aux vers 2 et 4.',
+    file: 'Al Bourda.docx', available: false, sourceStatus: 'received_candidate'
+  },
+  {
+    id: 'al-muhammadiyya', title: 'Qasîda Al-Muhammadiyya', subtitle: 'القصيدة المحمدية للإمام البوصيري', pages: 16,
+    source: 'Al Bourda.docx, paragraphes Word 229–244. 16 vers arabes transcrits depuis le texte du DOCX et traduits vers par vers en français de travail. Comparaison au fac-similé imprimé non effectuée ; lectures signalées aux vers 8 et 13.',
+    file: 'Al Bourda.docx', available: false, sourceStatus: 'received_candidate'
   },
   { id: 'ajnass', title: 'Kitāb al-Ajnās', subtitle: 'كتاب الأجناس', pages: 200, source: 'Deux fichiers distincts retrouvés dans la Library. Le fichier exact کتاب_الاجناس__arbic.pdf compte 200 pages physiques ; sa page 2 porte visuellement كتاب الأجناس, لاصف بن برخيا et يشتمل على استخدامات وعزائم وخواتم وغيرها. La copie suffixée کتاب_الاجناس__arbic(1).pdf compte 150 pages physiques et porte la même couverture. Le nom لاصف بن برخيا est confirmé comme texte imprimé sous le titre, sans conclure à lui seul qu’il s’agit formellement d’une attribution d’auteur. Ne pas fusionner les paginations ; transcription/traduction intérieure à poursuivre.', file: 'کتاب_الاجناس__arbic.pdf', available: false, sourceStatus: 'received_candidate' },
   { id: 'jawshan', title: 'Jawshan al-Kabīr', subtitle: 'دعاء الجوشن الكبير', pages: 566, source: 'PDF reçu dans la Library : Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf, 566 pages. Arabe, translittération et anglais imprimé. Les fichiers de données du lecteur contiennent des extraits arabes/français jusqu’à la page PDF 102 avec des lacunes ; les pages 87–102 ont été examinées visuellement lors de ce cycle et les invocations/refrains visibles ont été transcrits/traduits. La page 96 conserve une lecture incertaine explicitement signalée. Aucune page entière n’est déclarée achevée ; les fac-similés ne sont pas embarqués dans corpusPages.ts.', file: 'Dua_Jawshan_Kabeer_Ara_Eng_Transliteration (1)(1).pdf', available: false, sourceStatus: 'received_candidate' },
