@@ -162,8 +162,8 @@ for (let i=0;i<5;i++) {
 }
 const status = JSON.parse(await readFile(new URL('../src/asset/bookIntegrationStatus.json', import.meta.url), 'utf8'));
 const burdaPart = status.books.find(b=>b.id==='burda').parts.find(p=>p.id==='al-burda');
-assert.equal(burdaPart.arabic, 'vers_1_to_5_transcribed_candidate');
-assert.equal(burdaPart.french, 'vers_1_to_5_working_translation');
+assert.equal(burdaPart.arabic, 'vers_1_to_10_transcribed_candidate');
+assert.equal(burdaPart.french, 'vers_1_to_10_working_translation');
 console.log('OK — Al-Burda vers 1–5 présents en arabe/français, statut candidat explicite');
 
 for (const [page, ar, fr] of [
@@ -206,7 +206,7 @@ console.log('OK — Jawshan pages 43–46: source-image comparison, Arabic, Fren
 
 const pageRegisterAudit = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8'));
 const burdaPartAudit = pageRegisterAudit.books.find(b=>b.id==='burda').parts.find(p=>p.id==='al-burda');
-assert.equal(burdaPartAudit.frenchStatus, 'verses_1_to_5_working_translation');
+assert.equal(burdaPartAudit.frenchStatus, 'verses_1_to_10_working_translation');
 assert.equal(burdaPartAudit.integration, 'reader_partial');
 assert.equal(burdaPartAudit.verseEntries.length, 10);
 console.log('OK — Al-Burda verses 1–5 source and integration statuses are traceable');
