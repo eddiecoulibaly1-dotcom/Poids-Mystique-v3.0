@@ -29,7 +29,7 @@ const register = JSON.parse(await readFile(new URL('../src/asset/bookIntegration
 assert.equal(register.books.length, 5);
 const burda = register.books.find(book => book.id === 'burda');
 assert.deepEqual(burda.parts.map(part => part.expectedVerses), [161, 41, 16]);
-assert.equal(burda.parts.find(part => part.id === 'al-burda').french, 'vers_1_to_5_working_translation');
+assert.equal(burda.parts.find(part => part.id === 'al-burda').french, 'vers_1_to_10_working_translation');
 const arabicCorpusForBurda = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const normalizeArabicForComparison = value => value.normalize('NFD').replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '').replace(/\s+/g, ' ').trim();
 for (const [verse, arabic] of Object.entries({
@@ -45,7 +45,7 @@ assert.ok(burda.parts.every(part => part.validation === 'not_validated'));
 assert.equal(burda.additionalVerses.count, 7);
 assert.deepEqual(burda.parts.map(part => part.sourceParagraphRange), [[17,177],[187,227],[229,244]]);
 assert.ok(burda.parts.every(part => part.arabicSourceStatus === 'candidate_unverified' && part.visualComparisonStatus === 'not_compared' && part.pageValidationStatus === 'not_validated'));
-assert.equal(burda.parts.find(part => part.id === 'al-burda').frenchTranslationStatus, 'verses_1_to_5_working_translation');
+assert.equal(burda.parts.find(part => part.id === 'al-burda').frenchTranslationStatus, 'verses_1_to_10_working_translation');
 assert.equal(burda.parts.find(part => part.id === 'al-mudariyya').frenchTranslationStatus, 'verses_1_to_41_working_translation');
 assert.equal(burda.parts.find(part => part.id === 'al-muhammadiyya').frenchTranslationStatus, 'verses_1_to_16_working_translation');
 assert.deepEqual(burda.additionalVerses.sourceParagraphs, [179,180,181,182,183,184,185]);
@@ -208,7 +208,7 @@ const pageRegisterAudit = JSON.parse(await readFile(new URL('../src/asset/source
 const burdaPartAudit = pageRegisterAudit.books.find(b=>b.id==='burda').parts.find(p=>p.id==='al-burda');
 assert.equal(burdaPartAudit.frenchStatus, 'verses_1_to_5_working_translation');
 assert.equal(burdaPartAudit.integration, 'reader_partial');
-assert.equal(burdaPartAudit.verseEntries.length, 5);
+assert.equal(burdaPartAudit.verseEntries.length, 10);
 console.log('OK — Al-Burda verses 1–5 source and integration statuses are traceable');
 
 const arabicAsset = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
