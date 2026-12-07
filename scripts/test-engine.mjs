@@ -163,8 +163,8 @@ for (let i=0;i<5;i++) {
 const status = JSON.parse(await readFile(new URL('../src/asset/bookIntegrationStatus.json', import.meta.url), 'utf8'));
 const burdaPart = status.books.find(b=>b.id==='burda').parts.find(p=>p.id==='al-burda');
 assert.equal(burdaPart.arabic, 'vers_1_to_20_transcribed_candidate');
-assert.equal(burdaPart.french, 'vers_1_to_10_working_translation');
-console.log('OK — Al-Burda vers 1–5 présents en arabe/français, statut candidat explicite');
+assert.equal(burdaPart.french, 'vers_1_to_20_working_translation');
+console.log('OK — Al-Burda vers 1–20 présents en arabe/français, statut candidat explicite');
 
 for (const [page, ar, fr] of [
  [41,'يَا وَاهِبَ الْهَدَايَا يَا رَازِقَ الْبَرَايَا','Donateur des présents'],
