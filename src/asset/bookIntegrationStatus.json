@@ -14,11 +14,11 @@
           "id": "al-burda",
           "title": "Qasîda Al-Burda",
           "expectedVerses": 161,
-          "arabic": "vers_1_to_10_transcribed_candidate",
-          "french": "vers_1_to_10_working_translation",
+          "arabic": "vers_1_to_20_transcribed_candidate",
+          "french": "vers_1_to_20_working_translation",
           "comparison": "not_compared",
           "validation": "not_validated",
-          "integration": "reader_verses_1_to_10",
+          "integration": "reader_verses_1_to_20",
           "sourceParagraphRange": [
             17,
             177
@@ -26,11 +26,11 @@
           "sourceDocumentPages": [],
           "sourcePageMapping": "not_established",
           "arabicSourceStatus": "candidate_unverified",
-          "frenchTranslationStatus": "verses_1_to_10_working_translation",
+          "frenchTranslationStatus": "verses_1_to_20_working_translation",
           "visualComparisonStatus": "not_compared",
           "pageValidationStatus": "not_validated",
-          "integrationStatus": "reader_verses_1_to_10",
-          "sourceAssessment": "DOCX matérialisé et lu directement (248 paragraphes). Vers 1–5 extraits des paragraphes Word 17–21 et ajoutés au lecteur ; traduction française de travail alignée vers par vers. Aucun scan imprimé : comparaison visuelle et validation éditoriale non acquises. Audit du lecteur : les vers 6–10 des paragraphes Word 22–26 sont présents en arabe et en français de travail ; le compteur est porté à dix vers candidats, sans comparaison au scan imprimé."
+          "integrationStatus": "reader_verses_1_to_20",
+          "sourceAssessment": "DOCX matérialisé et lu directement (248 paragraphes). Vers 1–5 extraits des paragraphes Word 17–21 et ajoutés au lecteur ; traduction française de travail alignée vers par vers. Aucun scan imprimé : comparaison visuelle et validation éditoriale non acquises. Audit du lecteur : les vers 6–10 des paragraphes Word 22–26 sont présents en arabe et en français de travail ; le compteur est porté à dix vers candidats, sans comparaison au scan imprimé. Vers 11–20 des paragraphes Word 27–36 ajoutés en arabe et en français de travail ; les vers 16 et 20 signalent des lectures lexicales à confirmer."
         },
         {
           "id": "al-mudariyya",
@@ -515,7 +515,8 @@
       "Ajnās : la chaîne لاصف بن برخيا est lisible sur la couverture des deux copies ; sa fonction bibliographique n'est pas déduite de la seule ligne de couverture.",
       "Al-Mudariyya : 41/41 vers transcrits depuis les paragraphes 187–227 du DOCX et traduits en français de travail ; aucune comparaison au scan imprimé.",
       "Al-Muhammadiyya : 16/16 vers transcrits depuis les paragraphes 229–244 du DOCX et traduits en français de travail ; lectures incertaines des vers 8 et 13 signalées ; aucune comparaison au scan imprimé.",
-      "Al-Burda : registre réaligné sur les dix vers (paragraphes Word 17–26) présents dans les fichiers arabe et français ; comparaison au fac-similé imprimé toujours absente."
+      "Al-Burda : registre réaligné sur les dix vers (paragraphes Word 17–26) présents dans les fichiers arabe et français ; comparaison au fac-similé imprimé toujours absente.",
+      "Al-Burda : vers 11–20 (paragraphes Word 27–36) transcrits et traduits en français de travail ; incertitudes lexicales explicites aux vers 16 et 20 ; comparaison imprimée non effectuée."
     ],
     "qualityGate": "Ne compter comme page complète que si tous les éléments de la page sont transcrits, traduits, comparés et validés. Les extraits partiels restent explicitement partiels."
   }
