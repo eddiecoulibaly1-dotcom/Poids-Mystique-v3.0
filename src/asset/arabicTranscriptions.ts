@@ -238,6 +238,10 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     101: 'يَا مَنْ هُوَ بِكُلِّ شَيْءٍ عَلِيمٌ يَا مَنْ هُوَ بِمَنْ عَصَاهُ حَلِيمٌ',
     // PDF p.102, section 18: transcription vérifiée sur le fac-similé arabe.
     102: 'يَا مَنْ هُوَ بِمَنْ رَجَاهُ كَرِيمٌ يَا مَنْ هُوَ فِي صُنْعِهِ حَكِيمٌ',
+    // PDF p.103, section 18: lu sur l’image originale ; l’OCR arabe est corrompu.
+    103: 'يَا مَنْ هُوَ فِي حِكْمَتِهِ لَطِيفٌ يَا مَنْ هُوَ فِي لُطْفِهِ قَدِيمٌ',
+    // PDF p.104: refrain lu sur l’image originale.
+    104: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
   }
 };
 
