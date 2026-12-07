@@ -755,6 +755,26 @@
           "validation": "validated_excerpt_only",
           "integration": "reader_arabic_and_french",
           "evidence": "Fac-similé PDF 76 affiché directement ; refrain arabe transcrit et traduit. Contrôle limité au refrain."
+        },
+        {
+          "pdfPage": 77,
+          "kind": "prayer_section_14",
+          "arabic": "image_inspected_ocr_unreliable_not_transcribed",
+          "french": "not_started",
+          "comparison": "visual_page_opened_text_extraction_garbled",
+          "validation": "not_validated",
+          "integration": "not_integrated",
+          "evidence": "Page PDF 77/566 ouverte depuis le fichier source. En-tête imprimé : section (14), For Increase of Wealth. Texte arabe extrait automatiquement dégradé ; translittération imprimée lisible mais non utilisée comme substitut de transcription arabe."
+        },
+        {
+          "pdfPage": 78,
+          "kind": "prayer_section_14",
+          "arabic": "image_inspected_ocr_unreliable_not_transcribed",
+          "french": "not_started",
+          "comparison": "visual_page_opened_text_extraction_garbled",
+          "validation": "not_validated",
+          "integration": "not_integrated",
+          "evidence": "Page PDF 78/566 ouverte depuis le fichier source. Suite de la section (14), For Increase of Wealth. Extraction arabe dégradée ; transcription arabe et traduction française non intégrées."
         }
       ],
       "note": "PDF original 566 pages. Pages 6–10 ajoutées au registre comme extraits visuellement comparés le 2026-12-06 ; validation limitée aux invocations visibles. Pages 15–46 déjà comparées par extraits ; pages 11–14 à revoir visuellement ; page 47 extraction arabe dégradée ; pages 49–50 traitées par extraits ; pages 51–566 non traitées ; pages 47–48 transcrites et traduites depuis les scans. Aucun fac-similé embarqué dans corpusPages.ts.",
