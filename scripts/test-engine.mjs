@@ -79,7 +79,7 @@ assert.equal(ajnassSource.pages, 150);
 assert.equal(ajnassSource.physicalPages, 150);
 assert.equal(ajnassSource.titlePage.pdfPage, 2);
 assert.equal(ajnassSource.titlePage.arabicTitle, 'كتاب الأجناس');
-assert.equal(ajnassSource.titlePage.authorReadingStatus, 'visual_reading_candidate');
+assert.equal(ajnassSource.titlePage.authorReadingStatus, 'visual_text_confirmed_authorship_not_established');
 const jawshanSource = sourceRegister.books.find(b=>b.id==='jawshan');
 for (const page of [68,69,70]) assert.ok(jawshanSource.pageUpdates.some(p=>p.pdfPage===page && p.validation==='pending_editorial_review'), 'Missing Jawshan source-page record '+page);
 console.log('OK — catalogue et sources manquantes');
