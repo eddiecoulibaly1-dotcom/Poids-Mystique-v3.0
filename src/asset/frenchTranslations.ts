@@ -120,6 +120,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     76: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
     // PDF p.74: lecture retenue « يا قبيل » ; translittération du fac-similé : ya qabil.
     74: 'Ô Protecteur, ô Patron, ô Guide, ô Garant.',
+    // PDF p.77: traduction directe du texte arabe lu sur le fac-similé.
+    77: 'Ô Guide de ceux qui sont désemparés, ô Secours de ceux qui implorent secours.',
+    // PDF p.78: traduction directe du texte arabe lu sur le fac-similé.
+    78: 'Ô Celui qu’appellent au secours ceux qui crient à l’aide, ô Protecteur de ceux qui cherchent protection.',
   },
   toukhi: {},
   barhout: {},
