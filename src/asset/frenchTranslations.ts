@@ -16,7 +16,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     9: 'Oui, l’apparition fugitive de celle que j’aime m’a visité durant la nuit et m’a privé de sommeil ; l’amour s’interpose entre les plaisirs et la douleur.',
     10: 'Ô toi qui me blâmes pour mon amour chaste, reçois mes excuses ; si tu avais été équitable, tu ne m’aurais pas blâmé.'
   },
-  al-mudariyya: {
+  'al-mudariyya': {
     1: "Ô Seigneur, répands Tes bénédictions sur l’Élu issu de Muḍar, sur les prophètes et sur tous les messagers, aussi longtemps qu’ils sont évoqués.",
     2: "Et bénis, Seigneur, le Guide, sa communauté et ses compagnons, ceux qui ont diffusé les plis de la religion. [Lecture de « لِطَيِّ الدِّينِ » à confirmer.]",
     3: "Ils ont combattu avec lui pour Dieu, se sont appliqués, ont émigré, lui ont donné refuge et l’ont soutenu.",
@@ -59,7 +59,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     40: "À Ḥamza, ainsi qu’à notre maître al-ʿAbbās et à son fils le savant, par lequel les épreuves furent écartées.",
     41: "Et à la Famille, aux Compagnons et à tous ceux qui les ont suivis, tant que la nuit profonde s’étend ou que l’aube paraît.",
   },
-  al-muhammadiyya: {
+  'al-muhammadiyya': {
     1: "Muḥammad est le plus noble des Arabes et des non-Arabes ; Muḥammad est le meilleur de ceux qui marchent sur leurs pieds.",
     2: "Muḥammad répand le bien et le rassemble ; Muḥammad est le détenteur de la bienfaisance et de la générosité.",
     3: "Muḥammad est la couronne de l’ensemble des messagers de Dieu ; Muḥammad est véridique dans ses paroles et ses propos.",
