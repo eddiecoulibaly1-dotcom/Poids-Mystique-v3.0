@@ -14,7 +14,17 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     7: 'Comment peux-tu nier un amour après que les témoins impartiaux que sont les larmes et la maladie en ont attesté contre toi ?',
     8: 'Le désir a tracé sur tes joues deux lignes : celles des larmes et de la maigreur, semblables au bahār et à l’anam.',
     9: 'Oui, l’apparition fugitive de celle que j’aime m’a visité durant la nuit et m’a privé de sommeil ; l’amour s’interpose entre les plaisirs et la douleur.',
-    10: 'Ô toi qui me blâmes pour mon amour chaste, reçois mes excuses ; si tu avais été équitable, tu ne m’aurais pas blâmé.'
+    10: 'Ô toi qui me blâmes pour mon amour chaste, reçois mes excuses ; si tu avais été équitable, tu ne m’aurais pas blâmé.',
+    11: 'Mon état t’a révélé ce que je suis : mon secret n’est pas caché aux détracteurs, et mon mal ne s’est pas dissipé.',
+    12: 'Tu m’as prodigué un conseil sincère, mais je ne l’écoute pas : l’amoureux est sourd à ceux qui le blâment.',
+    13: 'J’ai suspecté le conseil des cheveux blancs lorsqu’ils me réprimandaient, alors que les cheveux blancs sont loin d’être suspects lorsqu’ils conseillent.',
+    14: 'Car mon âme qui incite au mal n’a pas tiré leçon, par ignorance, de l’avertissement des cheveux blancs et de la vieillesse.',
+    15: 'Elle n’a préparé aucun accueil par une belle action pour l’hôte qui s’est installé sur ma tête sans retenue — allusion aux cheveux blancs.',
+    16: 'Si j’avais su que je ne lui rendrais pas l’honneur qui lui est dû, j’aurais caché le secret qui m’est apparu par le « katam ». [Le sens de الْكَتَم et le jeu de mots de ce vers demandent une vérification.]',
+    17: 'Qui donc pourra retenir son élan lorsqu’elle s’égare, comme on retient l’élan des chevaux au moyen des rênes ?',
+    18: 'Ne cherche donc pas à briser son appétit par les péchés : la nourriture ne fait qu’accroître l’appétit du glouton.',
+    19: 'L’âme est comme un enfant : si tu le laisses sans discipline, il grandit en aimant la tétée ; si tu le sevr es, il se laisse sevrer.',
+    20: 'Détourne donc son désir et prends garde à ne pas lui en confier la conduite : le désir, lorsqu’il domine, rend sourd ou déshonore. [Le double emploi de يُصِمْ / يَصِمِ est à confirmer.]'
   },
   'al-mudariyya': {
     1: "Ô Seigneur, répands Tes bénédictions sur l’Élu issu de Muḍar, sur les prophètes et sur tous les messagers, aussi longtemps qu’ils sont évoqués.",
