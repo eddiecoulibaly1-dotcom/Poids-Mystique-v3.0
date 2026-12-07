@@ -455,7 +455,16 @@
       "integration": "catalog_only",
       "blocker": "Identifier l'auteur et commencer la transcription/traduction du corps ; titre provisoire corrigé après inspection du scan.",
       "pages": 36,
-      "sourceAssessment": "PDF scanné de 36 pages. Page 1 relue visuellement : le titre est السر المكشوف في طب الحروف (et non المكتوف). Pages 2–4 consultées ; auteur non confirmé ; corps non transcrit/traduit. Inspection visuelle supplémentaire des pages PDF 4–5 le 2026-12-07 : rubriques de lettres arabes et paragraphes de propriétés/traitements visibles, avec tableaux et signes. Le corps n'a pas encore été transcrit ni traduit ; les images sont lisibles mais exigent une transcription ligne par ligne. Pages physiques 6–8 consultées visuellement le 2026-12-07 ; rubriques de lettres et textes de propriétés visibles, sans transcription ni traduction ajoutée."
+      "sourceAssessment": "PDF scanné de 36 pages. Page 1 relue visuellement : le titre est السر المكشوف في طب الحروف (et non المكتوف). Pages 2–4 consultées ; auteur non confirmé ; corps non transcrit/traduit. Inspection visuelle supplémentaire des pages PDF 4–5 le 2026-12-07 : rubriques de lettres arabes et paragraphes de propriétés/traitements visibles, avec tableaux et signes. Le corps n'a pas encore été transcrit ni traduit ; les images sont lisibles mais exigent une transcription ligne par ligne. Pages physiques 6–8 consultées visuellement le 2026-12-07 ; rubriques de lettres et textes de propriétés visibles, sans transcription ni traduction ajoutée. Pages PDF 6–8 affichées à haute résolution et recadrées en pages gauche/droite ; rubriques et paragraphes visibles, transcription/traduction non commencées.",
+      "pagesInspected": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ]
     },
     {
       "id": "solution18572",
@@ -468,14 +477,15 @@
       "comparison": "cover_inspected_title_author_unresolved",
       "validation": "not_validated",
       "integration": "catalog_only",
-      "sourceAssessment": "PDF scanné de 150 pages. Page de titre PDF 1 inspectée : lecture candidate du titre مجربات الديربي الكبير et de l'attribution تأليف العلامة الشيخ أحمد الديربي. À confirmer par les pages liminaires. Corps non transcrit/traduit. Pages PDF 4–5 consultées visuellement le 2026-12-07 : introduction arabe dense, cadre/tableau de sommaire et texte marginal. La couverture PDF 1 montre aussi une mention d'un autre nom dans le bloc d'attribution ; la lecture exacte de l'auteur principal et des mentions secondaires reste à confirmer. Réexamen visuel haute résolution de la page de titre PDF 1 : la ligne principale تأليف العالم العلامة الشيخ أحمد الديربي est lisible. Une mention biographique/secondaire au-dessous reste à déchiffrer séparément.",
+      "sourceAssessment": "PDF scanné de 150 pages. Page de titre PDF 1 inspectée : lecture candidate du titre مجربات الديربي الكبير et de l'attribution تأليف العلامة الشيخ أحمد الديربي. À confirmer par les pages liminaires. Corps non transcrit/traduit. Pages PDF 4–5 consultées visuellement le 2026-12-07 : introduction arabe dense, cadre/tableau de sommaire et texte marginal. La couverture PDF 1 montre aussi une mention d'un autre nom dans le bloc d'attribution ; la lecture exacte de l'auteur principal et des mentions secondaires reste à confirmer. Réexamen visuel haute résolution de la page de titre PDF 1 : la ligne principale تأليف العالم العلامة الشيخ أحمد الديربي est lisible. Une mention biographique/secondaire au-dessous reste à déchiffrer séparément. Page de titre PDF 1 réexaminée à haute résolution : la ligne principale d'attribution est confirmée ; mention secondaire non résolue.",
       "blocker": "Confirmer la lecture du titre et de l'auteur sur la couverture et les pages liminaires ; aucune transcription/traduction du corps.",
       "titleArabicCandidate": "مجربات الديربي الكبير",
       "subtitleCandidate": "المسمى بفتح الملك المجيد المؤلف لنفع العبيد",
       "authorCandidate": "العلامة الشيخ أحمد الديربي",
       "titleArabicConfirmed": "مجربات الديربي الكبير",
       "subtitleArabicConfirmed": "المسمى بفتح الملك المجيد المؤلف لنفع العبيد",
-      "authorLineArabicConfirmed": "تأليف العالم العلامة الشيخ أحمد الديربي"
+      "authorLineArabicConfirmed": "تأليف العالم العلامة الشيخ أحمد الديربي",
+      "secondaryAttributionStatus": "unresolved"
     }
   ],
   "lastAudit": {
@@ -497,7 +507,10 @@
       "Toukhi : PDF 36 pages retrouvé ; pages physiques 6–8 affichées, rubriques de lettres et textes de propriétés visibles ; pas encore transcrits/traduits.",
       "Solution 18572 : couverture PDF 1 relue en image ; titre مجربات الديربي الكبير, sous-titre المسمى بفتح الملك المجيد المؤلف لنفع العبيد, ligne d'attribution تأليف العالم العلامة الشيخ أحمد الديربي. Une mention secondaire reste à examiner.",
       "Jawshan PDF 99–102 : huit invocations de la section imprimée 18 transcrites depuis les images originales et traduites en français ; extraits seulement.",
-      "Jawshan : pages physiques 87–102 consultées ; extraits bilingues intégrés, avec lecture du dernier épithète de la page 96 en attente de seconde vérification."
+      "Jawshan : pages physiques 87–102 consultées ; extraits bilingues intégrés, avec lecture du dernier épithète de la page 96 en attente de seconde vérification.",
+      "Toukhi : pages PDF 6–8 agrandies et examinées ; texte explicatif lisible visuellement mais non transcrit, OCR arabe trop bruité pour une saisie automatique fiable.",
+      "Solution 18572 : la ligne principale d'attribution تأليف العالم العلامة الشيخ أحمد الديربي est lisible sur la couverture ; mention secondaire distincte non résolue.",
+      "Ajnās : la chaîne لاصف بن برخيا est lisible sur la couverture des deux copies ; sa fonction bibliographique n'est pas déduite de la seule ligne de couverture."
     ],
     "qualityGate": "Ne compter comme page complète que si tous les éléments de la page sont transcrits, traduits, comparés et validés. Les extraits partiels restent explicitement partiels."
   }
