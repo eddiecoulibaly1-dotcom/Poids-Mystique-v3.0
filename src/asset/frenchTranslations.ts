@@ -47,7 +47,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     21: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.",
     22: "Ô Celui à qui appartiennent la puissance et la beauté ! Ô Celui à qui appartiennent le pouvoir et la perfection !",
     25: "Ô Celui qui est prompt dans le compte ! Ô Celui dont le châtiment est redoutable !",
-    26: "Ô Celui auprès de qui se trouve la belle récompense ! Ô Celui auprès de qui se trouve la Mère du Livre !"
+    26: "Ô Celui auprès de qui se trouve la belle récompense ! Ô Celui auprès de qui se trouve la Mère du Livre !",
+    27: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur. (Refrain)",
+    28: "Ô Allah, je T’implore par Ton Nom : ô Très-Affectueux, ô Grand Donateur !"
   },
   idrisiyya: {}
 };
