@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-07T15:58:32Z",
+  "branch": "dev/corpus-integrity-2026-12-07",
+  "policy": {
+    "production": "untouched",
+    "releaseApk": "not authorized; do not sign or publish",
+    "completionRule": "A page is complete only after source image comparison, transcription, French translation, review, application integration and tests."
+  },
+  "repositoryAudit": {
+    "defaultBranch": "main",
+    "mainHead": "f5558c006394c759f2d22c28669b496ddb58dda5",
+    "developmentBranchCreatedFrom": "main",
+    "previouslyReportedBranch": {
+      "name": "content/four-books-integration-cycle11",
+      "verified": false,
+      "note": "GitHub branch search returned no matching branch; earlier reported commit hashes and workflow runs were not found on the live repository during this audit."
+    },
+    "currentApplicationBaseline": {
+      "corpusCatalog": "src/corpus.ts",
+      "cataloguedBooks": [
+        "barhout",
+        "idrisiyya",
+        "burda",
+        "ajnas",
+        "jawshan",
+        "toukhi"
+      ],
+      "embeddedPageImages": [
+        "barhout",
+        "idrisiyya"
+      ],
+      "frenchReader": "Only Barhout currently exposes the Original/Français selector in App.tsx; other catalogued books display a missing-document state.",
+      "translationFile": "src/asset/frenchTranslations.ts",
+      "pageImageMap": "src/asset/corpusPages.ts"
+    }
+  },
+  "works": [
+    {
+      "id": "burda",
+      "title": "Qasida Al-Burda",
+      "parts": [
+        "Al-Burda",
+        "Al-Mudariyya",
+        "Al-Muhammadiyya"
+      ],
+      "sourceStatus": "user-referenced; source files not independently matched in this Library search",
+      "arabicTranscription": "not audited in this repository baseline",
+      "frenchTranslation": "not audited in this repository baseline",
+      "comparison": "pending",
+      "validation": "pending",
+      "applicationIntegration": "not present in current corpus page map",
+      "tests": "not run"
+    },
+    {
+      "id": "ajnas",
+      "title": "Kitab al-Ajnas",
+      "sourceFilename": "کتاب_الاجناس__arbic.pdf",
+      "userReportedPages": 150,
+      "coverPage": 2,
+      "coverReading": "كتاب الأجناس",
+      "authorReadingCandidate": "لاصف بن برخيا",
+      "sourceStatus": "user-confirmed received; exact 150-page file not independently surfaced by Library search in this run",
+      "arabicTranscription": "pending visual examination",
+      "frenchTranslation": "pending",
+      "comparison": "pending",
+      "validation": "pending",
+      "applicationIntegration": "catalogue placeholder only",
+      "tests": "not run",
+      "note": "Do not mark source missing; preserve the 150-page user-specified edition separately from any other pagination."
+    },
+    {
+      "id": "jawshan",
+      "title": "Dua Jawshan al-Kabir",
+      "sourceFilename": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+      "sourcePages": 566,
+      "sourceStatus": "Library source found: libfile_6c387a1110fc8191ada2a5eb9fa2ea10",
+      "examinedPdfPages": [
+        117,
+        118
+      ],
+      "arabicTranscription": "pages 117-118 transcribed from page images in docs/corpus/jawshan/segment-117-118.md",
+      "frenchTranslation": "draft in segment file; lexical readings flagged for review",
+      "comparison": "image inspected for both pages",
+      "validation": "not fully validated",
+      "applicationIntegration": "editorial segment recorded; not yet wired into App.tsx reader",
+      "tests": "not run"
+    },
+    {
+      "id": "toukhi",
+      "title": "Utilisation des lettres et guérisons",
+      "sourcePages": 36,
+      "sourceStatus": "user-confirmed received; exact scan not independently surfaced by Library search in this run",
+      "arabicTranscription": "pending visual examination",
+      "frenchTranslation": "pending",
+      "comparison": "pending",
+      "validation": "pending",
+      "applicationIntegration": "catalogue placeholder only",
+      "tests": "not run"
+    },
+    {
+      "id": "solution-18572",
+      "title": "Livre Solution 18572",
+      "sourcePages": 150,
+      "sourceStatus": "user-confirmed received; exact scan not independently surfaced by Library search in this run",
+      "titleAndAuthorIdentification": "pending direct cover and title-page inspection",
+      "arabicTranscription": "pending visual examination",
+      "frenchTranslation": "pending",
+      "comparison": "pending",
+      "validation": "pending",
+      "applicationIntegration": "not present in current corpus catalogue",
+      "tests": "not run"
+    }
+  ]
+}
