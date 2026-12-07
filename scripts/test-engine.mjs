@@ -206,10 +206,10 @@ console.log('OK — Jawshan pages 43–46: source-image comparison, Arabic, Fren
 
 const pageRegisterAudit = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8'));
 const burdaPartAudit = pageRegisterAudit.books.find(b=>b.id==='burda').parts.find(p=>p.id==='al-burda');
-assert.equal(burdaPartAudit.frenchStatus, 'verses_1_to_10_working_translation');
+assert.equal(burdaPartAudit.frenchStatus, 'verses_1_to_20_working_translation');
 assert.equal(burdaPartAudit.integration, 'reader_partial');
 assert.equal(burdaPartAudit.verseEntries.length, 20);
-console.log('OK — Al-Burda verses 1–5 source and integration statuses are traceable');
+console.log('OK — Al-Burda verses 1–20 source and integration statuses are traceable');
 
 const arabicAsset = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const arabicCompiled = ts.transpile(arabicAsset, { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020, strict: true });
