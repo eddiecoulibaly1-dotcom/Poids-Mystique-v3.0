@@ -154,15 +154,15 @@
     ],
     "sourceImageReviewed": true,
     "arabicTranscription": "recorded",
-    "frenchTranslation": "draft",
+    "frenchTranslation": "draft recorded in reader data",
     "comparison": "checked against page images and printed transliteration/English",
     "independentReview": "pending",
     "readerIntegration": "data files updated in this commit",
-    "automatedTests": "not run"
+    "automatedTests": "not run; no runtime test execution available in this run"
   },
   "latestChanges": {
     "arabicCommit": "84d60d8985c8651cf3603c7edcaa5bcedc3e118c",
-    "frenchCommit": "b251e50ad26230037f02d313ac2e82110e30a5a9",
+    "frenchCommit": "705a0776fb37023cd29b29213ff318efc10a7c25",
     "editorialCommit": "80954830e9d3cf198acf66fcbb37c0fc05369546",
     "scope": "development branch only"
   }
