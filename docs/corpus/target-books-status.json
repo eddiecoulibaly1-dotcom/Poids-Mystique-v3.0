@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T16:03:00Z",
+  "updatedAt": "2026-12-07T16:04:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -44,13 +44,14 @@
         "Al-Mudariyya",
         "Al-Muhammadiyya"
       ],
-      "sourceStatus": "user-referenced; source files not independently matched in this Library search",
-      "arabicTranscription": "not audited in this repository baseline",
-      "frenchTranslation": "not audited in this repository baseline",
-      "comparison": "pending",
+      "sourceStatus": "Library source found: Al Bourda.docx (libfile_fc1ba2e8df8c81919875a3a4a3aa5d95)",
+      "arabicTranscription": "source document available; repository transcription not yet integrated or audited verse-by-verse",
+      "frenchTranslation": "not present for these poems in current repository baseline",
+      "comparison": "pending against clean Arabic source",
       "validation": "pending",
       "applicationIntegration": "not present in current corpus page map",
-      "tests": "not run"
+      "tests": "not run",
+      "sourceContents": "Document transcription states it contains the full Al-Burda (161 verses plus additional verses), Al-Mudariyya (41 verses), Al-Muhammadiyya (16 verses), plus introduction and commentary; text extraction has OCR/RTL artifacts and requires visual/source comparison."
     },
     {
       "id": "ajnas",
