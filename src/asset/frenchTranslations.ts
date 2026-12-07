@@ -41,6 +41,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     33: "En raison de son rang sublime, mentionne-le au début de chacun de tes souhaits et prends-le comme intercesseur, afin d’être délivré de l’injustice et de la transgression. Ô mon Dieu ! Accorde Tes bénédictions, chaque jour, à chaque instant et chaque fois que souffle le vent, à cet élu, Mustafa. Accorde Tes bénédictions à Muhammad l’Élu (que la paix et les bénédictions soient sur lui) et à toute sa famille, aussi nombreuses que les plantes de la terre et que les vents qui souffleront jusqu’au Jour de la Résurrection.",
     34: "Accorde Tes bénédictions aussi nombreuses que les pluies qui tombent des nuages accompagnées d’éclairs étincelants, et en quantité suffisante pour remplir la terre et le ciel ! Il te suffit de savoir que Dieu Lui-même et Ses anges prient sur lui et lui adressent leurs salutations — ce qui manifeste sa grandeur. Toi aussi, alors, tant que les années et les jours se succèdent et que le soleil continue de répandre sa lumière, prie constamment sur lui en sollicitant son intercession. Accorde Tes salutations aux purs descendants de Hāshim, aussi nombreuses que les fois où les pèlerins visitent la Kaaba et la saluent ! Ô mon Dieu ! Agrée Abū Bakr et ʿUmar, ʿUthmān et le ferme Haydar (le Lion de Dieu, ʿAlī). Agrée également toute la famille du Prophète, ses compagnons, les saints, les vertueux et tous ceux qui les suivent. Ces paroles sont attribuées à ʿAlī, cousin paternel de Muhammad (que la paix et les bénédictions soient sur lui). Elles rassemblent, pour les créatures, l’essence et le secret des sciences."
   },
+  jawshan: {
+    21: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.",
+    22: "Ô Celui à qui appartiennent la puissance et la beauté ! Ô Celui à qui appartiennent le pouvoir et la perfection !"
+  },
   idrisiyya: {}
 };
 
