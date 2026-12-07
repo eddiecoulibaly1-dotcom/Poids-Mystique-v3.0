@@ -128,6 +128,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     79: 'Ô Sécurité de ceux qui craignent, ô Soutien des croyants.',
     // PDF p.80, traduction française établie depuis l’arabe du fac-similé.
     80: 'Ô Miséricordieux envers les nécessiteux, ô Refuge des désobéissants.',
+    // PDF p.81, traduction française établie depuis l’arabe du fac-similé.
+    81: 'Ô Pardonneur des pécheurs, ô Celui qui exauce l’invocation de ceux qui sont dans la détresse.',
+    // PDF p.82, refrain traduit depuis l’arabe du fac-similé.
+    82: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
   },
   toukhi: {},
   barhout: {},
