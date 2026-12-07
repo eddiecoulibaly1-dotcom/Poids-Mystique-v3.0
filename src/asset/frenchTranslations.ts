@@ -124,6 +124,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     77: 'Ô Guide de ceux qui sont désemparés, ô Secours de ceux qui implorent secours.',
     // PDF p.78: traduction directe du texte arabe lu sur le fac-similé.
     78: 'Ô Celui qu’appellent au secours ceux qui crient à l’aide, ô Protecteur de ceux qui cherchent protection.',
+    // PDF p.79, traduction française établie depuis l’arabe du fac-similé.
+    79: 'Ô Sécurité de ceux qui craignent, ô Soutien des croyants.',
+    // PDF p.80, traduction française établie depuis l’arabe du fac-similé.
+    80: 'Ô Miséricordieux envers les nécessiteux, ô Refuge des désobéissants.',
   },
   toukhi: {},
   barhout: {},
