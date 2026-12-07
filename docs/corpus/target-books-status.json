@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T20:00:00Z",
+  "updatedAt": "2026-12-07T20:57:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -89,6 +89,8 @@
         20,
         21,
         22,
+        23,
+        24,
         117,
         118,
         119,
@@ -98,25 +100,24 @@
         123,
         124
       ],
-      "arabicTranscription": "pages 19-22: pages 19-20 retained in editorial draft; pages 21-22 transcribed from original images and added to src/asset/arabicTranscriptions.ts",
-      "frenchTranslation": "draft French for pages 19-22; pages 21-22 added to src/asset/frenchTranslations.ts, pending linguistic review",
-      "comparison": "pages 19-20 image compared with printed transliteration and English as secondary cross-check",
+      "arabicTranscription": "pages 21-24 committed to app transcription data; pages 23-24 directly read from embedded source images",
+      "frenchTranslation": "draft translations pages 21-24 stored in app data; linguistic review pending",
+      "comparison": "pages 23-24 checked against page images, transliteration and English secondary rendering",
       "validation": "pending final linguistic review",
-      "applicationIntegration": "reader App.tsx now displays Arabic transcription and Original/Français selector for Jawshan pages 21-22; other pages and books remain incomplete",
+      "applicationIntegration": "reader data entries added for pages 23-24; runtime behavior still requires tests",
       "tests": "not run; no push workflow run returned for latest app commit",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
-          21,
-          22
+          23,
+          24
         ],
-        "arabicTranscription": "source-image transcription committed",
-        "frenchTranslation": "draft committed",
-        "comparison": "original image compared with printed transliteration and English secondary control",
-        "validation": "pending final linguistic review",
-        "applicationIntegration": "wired into App.tsx reader",
-        "tests": "not run",
-        "note": "PDF page 21 is the recurring refrain, not a numbered invocation; page 22 begins section 4."
+        "arabicTranscription": "transcribed from source page images",
+        "frenchTranslation": "draft French translated from Arabic",
+        "comparison": "image + transliteration + English cross-check",
+        "validation": "pending independent linguistic review",
+        "applicationIntegration": "added to ARABIC_TRANSCRIPTIONS and FRENCH_TRANSLATIONS",
+        "tests": "not run"
       }
     },
     {
