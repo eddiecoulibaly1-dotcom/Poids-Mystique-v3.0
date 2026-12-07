@@ -115,6 +115,10 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     72: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
     // PDF p.73: texte arabe relevé sur le fac-similé original.
     73: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ بِاسْمِكَ يَا جَلِيلُ يَا جَمِيلُ',
+    // PDF p.75: quatre épithètes relevées sur le fac-similé ; vocalisation à confirmer.
+    75: 'يَا مُدِيلُ يَا مُنِيلُ يَا مُقِيلُ يَا مُحِيلُ',
+    // PDF p.76: refrain relevé sur le fac-similé original.
+    76: 'سُبْحَانَكَ يَا لَا إِلَٰهَ إِلَّا أَنْتَ الْغَوْثَ الْغَوْثَ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ',
     // PDF p.74: lecture du dernier épithète à confirmer.
     74: 'يَا وَكِيلُ يَا كَفِيلُ يَا دَلِيلُ يَا قَبِيلُ'
   }
