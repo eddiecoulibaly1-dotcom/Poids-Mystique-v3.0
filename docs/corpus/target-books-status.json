@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T21:58:00Z",
+  "updatedAt": "2026-12-07T22:57:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -31,14 +31,20 @@
         "barhout",
         "idrisiyya"
       ],
-      "frenchReader": "Barhout existing selector; Jawshan Original/Français data now covers PDF pages 21–26. Other target corpus pages remain unavailable until transcribed and embedded.",
+      "frenchReader": "Jawshan pages 21-28 have Arabic/French dictionary entries; pages 27-28 added in this cycle. Runtime tests and page-image rendering still pending.",
       "translationFile": "src/asset/frenchTranslations.ts",
       "pageImageMap": "src/asset/corpusPages.ts",
       "catalogueNote": "src/corpus.ts explicitly includes all five requested target works; available=false means no complete page corpus is embedded yet.",
       "arabicTranscriptionFile": "src/asset/arabicTranscriptions.ts",
       "jawshanReaderPages": [
         21,
-        22
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
       ],
       "readerNavigation": "Corpus page navigation is enabled for catalogued works with a known page count; missing pages continue to show an explicit not-integrated state."
     }
@@ -91,6 +97,8 @@
         22,
         23,
         24,
+        27,
+        28,
         117,
         118,
         119,
@@ -100,12 +108,12 @@
         123,
         124
       ],
-      "arabicTranscription": "pages 21-24 committed to app transcription data; pages 23-24 directly read from embedded source images",
-      "frenchTranslation": "draft translations pages 21-24 stored in app data; linguistic review pending",
-      "comparison": "pages 23-24 checked against page images, transliteration and English secondary rendering",
-      "validation": "pending final linguistic review",
-      "applicationIntegration": "reader data entries added for pages 23-24; runtime behavior still requires tests",
-      "tests": "not run; no push workflow run returned for latest app commit",
+      "arabicTranscription": "pages 21-28 present in app transcription dictionary; pages 27-28 transcribed directly from PDF page images in this cycle",
+      "frenchTranslation": "draft French entries pages 21-28 present in app translation dictionary; pages 27-28 added this cycle",
+      "comparison": "pages 27-28 checked against page images, printed transliteration and English rendering; page 27 is the recurring refrain, page 28 opens section 5",
+      "validation": "linguistic review pending",
+      "applicationIntegration": "dictionary entries pages 21-28 present; image/page-map coverage and runtime behavior not yet verified",
+      "tests": "not run",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
