@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T15:58:32Z",
+  "updatedAt": "2026-12-07T16:03:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -77,13 +77,15 @@
       "sourceStatus": "Library source found: libfile_6c387a1110fc8191ada2a5eb9fa2ea10",
       "examinedPdfPages": [
         117,
-        118
+        118,
+        119,
+        120
       ],
-      "arabicTranscription": "pages 117-118 transcribed from page images in docs/corpus/jawshan/segment-117-118.md",
-      "frenchTranslation": "draft in segment file; lexical readings flagged for review",
-      "comparison": "image inspected for both pages",
+      "arabicTranscription": "pages 117-120 transcribed from page images in segment-117-118.md and segment-119-120.md",
+      "frenchTranslation": "draft French for pages 117-120; pages 117-119 contain lexical/translation notes",
+      "comparison": "images inspected; Arabic-English variant at page 119 recorded",
       "validation": "not fully validated",
-      "applicationIntegration": "editorial segment recorded; not yet wired into App.tsx reader",
+      "applicationIntegration": "editorial segments recorded; not yet wired into App.tsx reader",
       "tests": "not run"
     },
     {
