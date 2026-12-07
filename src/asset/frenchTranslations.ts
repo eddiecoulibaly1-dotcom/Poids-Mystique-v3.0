@@ -138,6 +138,16 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     89: 'Ô Celui qui est le Seigneur de toute chose, ô Celui qui est la Divinité de toute chose.',
     // PDF p.90: traduction établie directement depuis l'arabe du fac-similé.
     90: 'Ô Celui qui est le Créateur de toute chose, ô Celui qui façonne toute chose.',
+    // PDF p.88: refrain traduit depuis l'arabe du fac-similé.
+    88: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
+    // PDF p.91: traduction établie directement depuis l'arabe du fac-similé.
+    91: 'Ô Celui qui précède toute chose, ô Celui qui vient après toute chose.',
+    // PDF p.92: traduction établie directement depuis l'arabe du fac-similé.
+    92: 'Ô Celui qui est au-dessus de toute chose, ô Celui qui connaît toute chose.',
+    // PDF p.93: traduction établie directement depuis l'arabe du fac-similé.
+    93: 'Ô Celui qui a pouvoir sur toute chose, ô Celui qui fait subsister et disparaître toute chose.',
+    // PDF p.94: refrain traduit depuis l'arabe du fac-similé.
+    94: 'Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.',
   },
   toukhi: {},
   barhout: {},
