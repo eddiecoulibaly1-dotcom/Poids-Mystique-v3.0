@@ -69,8 +69,8 @@ jobs:
           BUILD_ID="$(node -e "const d=require('./eas-build.json'); const all=Array.isArray(d)?d:(d.builds||[d]); const b=all.find(x=>x.id)||all[0]; if(!b?.id) process.exit(2); process.stdout.write(b.id)")"
           mkdir -p artifacts
           DOWNLOAD_LOG="$(eas build:download --build-id "$BUILD_ID" --non-interactive 2>&1)"
-          printf '%s\\n' "$DOWNLOAD_LOG"
-          APK_PATH="$(printf '%s\\n' "$DOWNLOAD_LOG" | sed -n 's/^Build downloaded to //p' | tail -n 1)"
+          printf '%s\n' "$DOWNLOAD_LOG"
+          APK_PATH="$(printf '%s\n' "$DOWNLOAD_LOG" | sed -n 's/^Build downloaded to //p' | tail -n 1)"
           if [ -z "$APK_PATH" ] || [ ! -s "$APK_PATH" ]; then
             echo "EAS reported a download but the APK path could not be verified."
             exit 1
