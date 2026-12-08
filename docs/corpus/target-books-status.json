@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T18:56:00Z",
+  "updatedAt": "2026-12-08T20:00:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -85,6 +85,24 @@
         68
       ],
       "readerNavigation": "Corpus page navigation is enabled for catalogued works with a known page count; missing pages continue to show an explicit not-integrated state."
+    },
+    "latestCycleAudit": {
+      "branchRead": "dev/corpus-integrity-2026-12-07",
+      "filesRead": [
+        "src/corpus.ts",
+        "src/asset/arabicTranscriptions.ts",
+        "src/asset/frenchTranslations.ts",
+        "docs/corpus/target-books-status.json"
+      ],
+      "sourceLibrarySearch": [
+        "Al Bourda.docx",
+        "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf"
+      ],
+      "findings": [
+        "The live Arabic dictionary contained a missing comma after Burda verse 20; corrected in commit 684b00de9d5981ab7787d0eda5488a99d234fc13.",
+        "The catalogue marks the five requested works as not fully embedded; this correctly reflects incomplete corpus coverage.",
+        "Library search reconfirmed Al Bourda.docx and the Jawshan PDF. This search did not return Kitab al-Ajnas, Toukhi, or Solution 18572 in this cycle; their previously recorded receipt status is retained, not reclassified as missing."
+      ]
     }
   },
   "works": [
@@ -116,6 +134,20 @@
         "independentReview": "pending",
         "readerIntegration": "dictionary entries added",
         "tests": "not run"
+      },
+      "latestWorkingDraft": {
+        "verses": [
+          31,
+          40
+        ],
+        "file": "docs/corpus/burda/segment-verses-031-040-work.md",
+        "commit": "60e9a4a4db7551be489d6c5b70af9777243734cd",
+        "arabicTranscription": "normalized working draft based on the common Arabic recension; DOCX OCR fragments compared, original page image not visually certified",
+        "frenchTranslation": "working translation based on the normalized Arabic text",
+        "validation": "pending visual source verification and independent review",
+        "applicationIntegration": "not integrated into reader dictionaries",
+        "tests": "not run",
+        "countedAsComplete": false
       }
     },
     {
@@ -277,7 +309,7 @@
     "frenchCommit": "f4f1bae6f749f907ae75ac6f0288234c5f033616",
     "editorialCommit": "c1710773b4fefd6b2a35e9fe05967360bad3e136",
     "statusCommit": "pending",
-    "scope": "development branch only; no Production changes; Preview not verified",
+    "scope": "development branch only; Production untouched; no Preview verified",
     "frenchBatchCommit": "same batch",
     "frenchBatchPages": [
       67,
@@ -291,7 +323,10 @@
       21,
       30
     ],
-    "catalogueCommit": "3c2cc14b473a47481a02afd7623f11ea9418cca9"
+    "catalogueCommit": "3c2cc14b473a47481a02afd7623f11ea9418cca9",
+    "syntaxFixCommit": "684b00de9d5981ab7787d0eda5488a99d234fc13",
+    "burdaVerses31to40WorkingDraftCommit": "60e9a4a4db7551be489d6c5b70af9777243734cd",
+    "tests": "No workflow runs or commit statuses returned for syntax-fix commit."
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md"
 }
