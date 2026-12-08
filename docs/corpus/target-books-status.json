@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T02:57:24Z",
+  "updatedAt": "2026-12-08T04:04:08Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -48,7 +48,11 @@
         29,
         30,
         33,
-        34
+        34,
+        35,
+        36,
+        37,
+        38
       ],
       "readerNavigation": "Corpus page navigation is enabled for catalogued works with a known page count; missing pages continue to show an explicit not-integrated state."
     }
@@ -119,23 +123,25 @@
         121,
         122,
         123,
-        124
+        124,
+        37,
+        38
       ],
-      "arabicTranscription": "Pages 21–30, 33–36 enregistrées dans le dictionnaire; pages 35–36 transcrites depuis les images originales.",
-      "frenchTranslation": "Brouillons français des pages 21–30 et 33–36 enregistrés; pages 35–36 ajoutées au lecteur.",
-      "comparison": "Pages 35–36 comparées aux images originales, translittération et anglais imprimés.",
-      "validation": "Comparaison visuelle effectuée; relecture linguistique indépendante en attente.",
-      "applicationIntegration": "Dictionnaires arabes/français raccordés pour les pages 21–30 et 33–36; pages 31–32 éditoriales seulement.",
-      "tests": "Typecheck, test:engine, export et rendu appareil non exécutés; workflow Android Preview manuel non déclenché.",
+      "arabicTranscription": "Pages 21–30, 33–38 enregistrées dans le dictionnaire du lecteur; pages 37–38 transcrites depuis les images PDF originales.",
+      "frenchTranslation": "Brouillons français des pages 21–30 et 33–38 enregistrés dans le lecteur.",
+      "comparison": "Pages 37–38 comparées aux images originales; anglais imprimé utilisé uniquement comme contrôle secondaire.",
+      "validation": "Comparaison visuelle effectuée; relecture linguistique indépendante et tests automatisés en attente.",
+      "applicationIntegration": "Dictionnaires arabes/français raccordés pour les pages 21–30 et 33–38; pages 31–32 restent éditoriales seulement.",
+      "tests": "TypeScript, tests moteur, navigation et rendu RTL non exécutés.",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
-          35,
-          36
+          37,
+          38
         ],
-        "arabicTranscription": "Transcrite depuis les images PDF 35–36",
+        "arabicTranscription": "Transcrite depuis les images PDF",
         "frenchTranslation": "Brouillon français ajouté au dictionnaire du lecteur",
-        "comparison": "Images originales + translittération et anglais imprimés",
+        "comparison": "Arabe original + anglais imprimé en contrôle secondaire",
         "validation": "Relecture linguistique indépendante en attente",
         "applicationIntegration": "Dictionnaires arabes/français mis à jour",
         "tests": "Non exécutés"
@@ -179,8 +185,8 @@
   "nextVerifiedBatch": {
     "book": "jawshan",
     "pdfPages": [
-      37,
-      38
+      39,
+      40
     ],
     "sourceImageReviewed": false,
     "arabicTranscription": "pending",
