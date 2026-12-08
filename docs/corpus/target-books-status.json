@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T00:56:51Z",
+  "updatedAt": "2026-12-08T01:59:41Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -31,7 +31,7 @@
         "barhout",
         "idrisiyya"
       ],
-      "frenchReader": "Jawshan PDF pages 21-28 have Arabic/French dictionary entries; this is partial coverage, not the complete 566-page corpus. Full corpus availability remains false.",
+      "frenchReader": "Jawshan PDF pages 21–30 and 33–34 have Arabic/French dictionary entries; pages 31–32 remain editorial-only. Partial coverage, not the complete 566-page corpus.",
       "translationFile": "src/asset/frenchTranslations.ts",
       "pageImageMap": "src/asset/corpusPages.ts",
       "catalogueNote": "src/corpus.ts explicitly includes all five requested target works; available=false means no complete page corpus is embedded yet.",
@@ -44,7 +44,11 @@
         25,
         26,
         27,
-        28
+        28,
+        29,
+        30,
+        33,
+        34
       ],
       "readerNavigation": "Corpus page navigation is enabled for catalogued works with a known page count; missing pages continue to show an explicit not-integrated state."
     }
@@ -75,8 +79,8 @@
       "coverPage": 2,
       "coverReading": "كتاب الأجناس",
       "authorReadingCandidate": "لاصف بن برخيا",
-      "sourceStatus": "user-confirmed received; exact 150-page file not independently surfaced by Library search in this run",
-      "arabicTranscription": "pending visual examination",
+      "sourceStatus": "Source Library retrouvée et pages 1–3 examinées visuellement; couverture PDF p.2 lit كتاب الأجناس, لاصف بن برخيا; sous-titre visible: يشتمل على استخدامات وعزائم وخواتم وغيرها. Attribution lue sur le scan, authenticité historique non établie.",
+      "arabicTranscription": "Couverture PDF p.2 transcrite visuellement; pages intérieures à traiter.",
       "frenchTranslation": "pending",
       "comparison": "pending",
       "validation": "pending",
@@ -103,6 +107,8 @@
         30,
         31,
         32,
+        33,
+        34,
         117,
         118,
         119,
@@ -112,32 +118,32 @@
         123,
         124
       ],
-      "arabicTranscription": "pages 21-30 in Arabic transcription dictionary; pages 29-30 visually transcribed this cycle",
-      "frenchTranslation": "draft French dictionary entries for PDF pages 21-30; pages 29-30 added this cycle",
-      "comparison": "pages 29-30 checked against source images, printed transliteration and English secondary rendering",
+      "arabicTranscription": "Pages 21–30 et 33–34 enregistrées dans le dictionnaire; pages 33–34 transcrites depuis les images originales.",
+      "frenchTranslation": "Brouillons français des pages 21–30 et 33–34 enregistrés; pages 33–34 ajoutées au lecteur.",
+      "comparison": "Pages 33–34 comparées aux images, translittération et anglais imprimés.",
       "validation": "independent linguistic review pending",
-      "applicationIntegration": "Données dictionnaires existantes jusqu'à page 30; lot 31–32 documenté mais pas encore raccordé au lecteur.",
+      "applicationIntegration": "Dictionnaires du lecteur raccordés jusqu'à p.30 et p.33–34; pages 31–32 demeurent seulement dans la fiche éditoriale.",
       "tests": "non exécutés",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
-          31,
-          32
+          33,
+          34
         ],
-        "arabicTranscription": "transcrite depuis les images des pages 31–32",
-        "frenchTranslation": "brouillon français enregistré dans segment-031-032.md",
-        "comparison": "image originale + anglais et translittération imprimés",
-        "validation": "relecture indépendante en attente",
-        "applicationIntegration": "fiche éditoriale GitHub créée; dictionnaires du lecteur non modifiés pour ce lot",
-        "tests": "non exécutés"
+        "arabicTranscription": "Transcrite depuis les images PDF 33–34",
+        "frenchTranslation": "Brouillon français ajouté au dictionnaire du lecteur",
+        "comparison": "Images originales + translittération et anglais imprimés",
+        "validation": "Relecture linguistique indépendante en attente",
+        "applicationIntegration": "Dictionnaires arabes/français mis à jour",
+        "tests": "Non exécutés"
       }
     },
     {
       "id": "toukhi",
       "title": "Utilisation des lettres et guérisons",
       "sourcePages": 36,
-      "sourceStatus": "user-confirmed received; exact scan not independently surfaced by Library search in this run",
-      "arabicTranscription": "pending visual examination",
+      "sourceStatus": "Source Library retrouvée: Toukhi utilisation des lettres et guerisons .(1).pdf (36 pages); images PDF p.1–3 examinées. Page 1 porte السر المكشوف (في) طب الحروف; transcription intérieure commencée, traduction à faire.",
+      "arabicTranscription": "Page PDF 1: titre visible السر المكشوف (في) طب الحروف; pages 2–3 contiennent كشف الرجال / حرف الألف puis حرف الباء; transcription complète non faite.",
       "frenchTranslation": "pending",
       "comparison": "pending",
       "validation": "pending",
@@ -148,8 +154,8 @@
       "id": "solution-18572",
       "title": "Livre Solution 18572",
       "sourcePages": 150,
-      "sourceStatus": "user-confirmed received; exact scan not independently surfaced by Library search in this run",
-      "titleAndAuthorIdentification": "pending direct cover and title-page inspection",
+      "sourceStatus": "Source Library retrouvée: Livre solution 18572.pdf (150 pages); images PDF p.1–3 examinées. Couverture p.1 visible mais titre/auteur restent à confirmer par lecture rapprochée.",
+      "titleAndAuthorIdentification": "En cours: page 1 examinée; lecture du titre et des lignes d'auteur trop incertaine pour attribution définitive.",
       "arabicTranscription": "pending visual examination",
       "frenchTranslation": "pending",
       "comparison": "pending",
@@ -161,8 +167,8 @@
   "nextVerifiedBatch": {
     "book": "jawshan",
     "pdfPages": [
-      33,
-      34
+      35,
+      36
     ],
     "sourceImageReviewed": false,
     "arabicTranscription": "pending",
