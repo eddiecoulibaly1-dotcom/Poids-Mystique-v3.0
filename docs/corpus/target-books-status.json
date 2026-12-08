@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T15:02:11Z",
+  "updatedAt": "2026-12-08T16:02:14Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -89,13 +89,26 @@
         "Al-Muhammadiyya"
       ],
       "sourceStatus": "Library source found: Al Bourda.docx (libfile_fc1ba2e8df8c81919875a3a4a3aa5d95)",
-      "arabicTranscription": "source document available; repository transcription not yet integrated or audited verse-by-verse",
-      "frenchTranslation": "not present for these poems in current repository baseline",
-      "comparison": "pending against clean Arabic source",
-      "validation": "pending",
-      "applicationIntegration": "not present in current corpus page map",
-      "tests": "not run",
-      "sourceContents": "Library DOCX opened and read. It explicitly contains title/introduction, Al-Burda 161 verses plus additional verses, Al-Mudariyya 41 verses, Al-Muhammadiyya 16 verses, and commentary. Arabic extraction on pages 2 onward shows broken glyph order/diacritics; requires source-image comparison before clean transcription or translation."
+      "arabicTranscription": "Al-Burda vers 1–10 extraits du XML natif du DOCX; transcription intégrée au dictionnaire arabe.",
+      "frenchTranslation": "Al-Burda vers 1–10 traduits directement depuis l'arabe et intégrés au dictionnaire français.",
+      "comparison": "Dix vers confrontés au texte arabe natif du DOCX; relecture indépendante en attente.",
+      "validation": "Comparaison source/dictionnaire effectuée; validation éditoriale indépendante en attente.",
+      "applicationIntegration": "Entrées 1–10 ajoutées aux dictionnaires arabes et français; fiche docs/corpus/burda/segment-verses-001-010.md.",
+      "tests": "TypeScript, navigation et sélecteur non exécutés.",
+      "sourceContents": "Library DOCX opened and read. It explicitly contains title/introduction, Al-Burda 161 verses plus additional verses, Al-Mudariyya 41 verses, Al-Muhammadiyya 16 verses, and commentary. Arabic extraction on pages 2 onward shows broken glyph order/diacritics; requires source-image comparison before clean transcription or translation.",
+      "latestBatch": {
+        "verses": [
+          1,
+          10
+        ],
+        "source": "Al Bourda.docx, XML natif",
+        "arabicTranscription": "completed and integrated",
+        "frenchTranslation": "completed and integrated",
+        "comparison": "source XML compared",
+        "independentReview": "pending",
+        "readerIntegration": "dictionary entries added",
+        "tests": "not run"
+      }
     },
     {
       "id": "ajnas",
@@ -238,11 +251,11 @@
     "book": "burda",
     "part": "Al-Burda",
     "verses": [
-      1,
-      10
+      11,
+      20
     ],
-    "sourceImageReviewed": false,
-    "arabicTranscription": "source extraction available but glyph order damaged; image comparison required",
+    "sourceImageReviewed": "not applicable: native DOCX text; verify XML text",
+    "arabicTranscription": "pending",
     "frenchTranslation": "pending",
     "comparison": "pending",
     "independentReview": "pending",
@@ -250,11 +263,11 @@
     "automatedTests": "pending"
   },
   "latestChanges": {
-    "arabicCommit": "same batch",
-    "frenchCommit": "same batch",
-    "editorialCommit": "same batch",
-    "statusCommit": "same batch",
-    "scope": "development branch only; no Production changes; Preview not verified in this run",
+    "arabicCommit": "0d947723de1fd7cd1f73dd0200087e6e3fade7d8",
+    "frenchCommit": "c4868b53e0fc36651740265e4fd4774a7c46eb9b",
+    "editorialCommit": "d2c5f24ba640ed915b76fe09d487c6932aea6291",
+    "statusCommit": "pending",
+    "scope": "development branch only; no Production changes; Preview not verified",
     "frenchBatchCommit": "same batch",
     "frenchBatchPages": [
       65,
@@ -262,7 +275,12 @@
     ],
     "solution18572Title": "Livre Solution 18572",
     "solution18572Author": "Inconnu",
-    "nextPriority": "Al-Burda verses 1-10; source OCR is damaged and must be visually verified before translation"
+    "nextPriority": "Al-Burda verses 11-20",
+    "frenchBatchBook": "burda",
+    "frenchBatchVerses": [
+      1,
+      10
+    ]
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md"
 }
