@@ -77,7 +77,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     53: "Ô Celui qui rassemble, ô Celui qui intercède, ô Celui dont l’étendue est sans limite, ô Celui qui accroît et accorde l’abondance.",
     54: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.",
     55: "Ô Façonneur de toute chose façonnée ! Ô Créateur de toute chose créée !",
-    56: "Ô Celui qui pourvoit toute chose pourvue de subsistance ! Ô Souverain de tout ce qui est possédé !"
+    56: "Ô Celui qui pourvoit toute chose pourvue de subsistance ! Ô Souverain de tout ce qui est possédé.",
+    57: "Ô Celui qui dissipe toute affliction ! Ô Celui qui soulage toute personne accablée !",
+    58: "Ô Celui qui fait miséricorde à tout être digne de compassion ! Ô Celui qui secourt tout être abandonné !"
   },
   idrisiyya: {}
 };
