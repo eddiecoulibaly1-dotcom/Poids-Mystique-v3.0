@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T17:00:00Z",
+  "updatedAt": "2026-12-08T18:02:53Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -97,22 +97,22 @@
         "Al-Muhammadiyya"
       ],
       "sourceStatus": "Library source found: Al Bourda.docx (libfile_fc1ba2e8df8c81919875a3a4a3aa5d95)",
-      "arabicTranscription": "Al-Burda vers 1–10 extraits du XML natif du DOCX; transcription intégrée au dictionnaire arabe.",
-      "frenchTranslation": "Al-Burda vers 1–10 traduits directement depuis l'arabe et intégrés au dictionnaire français.",
-      "comparison": "Dix vers confrontés au texte arabe natif du DOCX; relecture indépendante en attente.",
-      "validation": "Comparaison source/dictionnaire effectuée; validation éditoriale indépendante en attente.",
-      "applicationIntegration": "Entrées 1–10 ajoutées aux dictionnaires arabes et français; fiche docs/corpus/burda/segment-verses-001-010.md.",
+      "arabicTranscription": "Al-Burda vers 1–20 extraits du XML natif du DOCX et intégrés au dictionnaire arabe.",
+      "frenchTranslation": "Al-Burda vers 1–20 traduits depuis l’arabe et intégrés au dictionnaire français; vers 11–20 ajoutés durant le cycle du 8 décembre.",
+      "comparison": "Vers 11–20 comparés ligne par ligne au texte arabe natif extrait de word/document.xml; contrôle linguistique indépendant encore requis.",
+      "validation": "Transcription source XML vérifiée; traduction des vers 11–20 intégrée, relecture indépendante en attente.",
+      "applicationIntegration": "Dictionnaires arabes et français contiennent désormais les vers 1–20; fiche segment-verses-011-020.md.",
       "tests": "TypeScript, navigation et sélecteur non exécutés.",
       "sourceContents": "Library DOCX opened and read. It explicitly contains title/introduction, Al-Burda 161 verses plus additional verses, Al-Mudariyya 41 verses, Al-Muhammadiyya 16 verses, and commentary. Arabic extraction on pages 2 onward shows broken glyph order/diacritics; requires source-image comparison before clean transcription or translation.",
       "latestBatch": {
         "verses": [
-          1,
-          10
+          11,
+          20
         ],
-        "source": "Al Bourda.docx, XML natif",
+        "source": "Al Bourda.docx, XML natif word/document.xml; paragraphes 27–36",
         "arabicTranscription": "completed and integrated",
         "frenchTranslation": "completed and integrated",
-        "comparison": "source XML compared",
+        "comparison": "Arabic source XML compared line-by-line",
         "independentReview": "pending",
         "readerIntegration": "dictionary entries added",
         "tests": "not run"
@@ -273,8 +273,8 @@
     "automatedTests": "pending"
   },
   "latestChanges": {
-    "arabicCommit": "2e64cc3ef8dd78148c900d42ecde7cd4ab13a1e6",
-    "frenchCommit": "19027a9ffefed77d48c5f4587f5918a625359c78",
+    "arabicCommit": "5030c5be01c1341dd4dc5b645dbeda70755035e6",
+    "frenchCommit": "2d390de4d73ddeb7eec7745fbe69cb7b8932a2c4",
     "editorialCommit": "c1710773b4fefd6b2a35e9fe05967360bad3e136",
     "statusCommit": "pending",
     "scope": "development branch only; no Production changes; Preview not verified",
@@ -285,11 +285,11 @@
     ],
     "solution18572Title": "Livre Solution 18572",
     "solution18572Author": "Inconnu",
-    "nextPriority": "Al-Burda verses 11-20; source transcription must be repaired against readable page images before translation",
-    "frenchBatchBook": "jawshan",
+    "nextPriority": "Al-Burda verses 21–40; continue from verified native DOCX XML paragraphs",
+    "frenchBatchBook": "burda",
     "frenchBatchVerses": [
-      1,
-      10
+      11,
+      20
     ],
     "catalogueCommit": "3c2cc14b473a47481a02afd7623f11ea9418cca9"
   },
