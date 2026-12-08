@@ -144,11 +144,10 @@
           40
         ],
         "file": "docs/corpus/burda/segment-verses-031-040-work.md",
-        "commit": "60e9a4a4db7551be489d6c5b70af9777243734cd",
-        "arabicTranscription": "normalized working draft based on the common Arabic recension; DOCX OCR fragments compared, original page image not visually certified",
-        "frenchTranslation": "working translation based on the normalized Arabic text",
-        "validation": "pending visual source verification and independent review",
-        "applicationIntegration": "not integrated into reader dictionaries",
+        "status": "superseded as working-only status: source XML was subsequently extracted directly and verses 31–40 were integrated into both reader dictionaries.",
+        "arabicTranscription": "source XML paragraphs 47–56, integrated",
+        "frenchTranslation": "integrated into FRENCH_TRANSLATIONS.burda",
+        "validation": "independent review pending",
         "tests": "not run",
         "countedAsComplete": false
       },
@@ -313,18 +312,16 @@
     }
   ],
   "nextVerifiedBatch": {
-    "book": "ajnas",
-    "pages": [
-      1,
-      10
-    ],
-    "source": "Reprendre le fichier Library کتاب_الاجناس__arbic.pdf et examiner les pages originales.",
-    "arabicTranscription": "à transcrire",
-    "frenchTranslation": "à traduire",
-    "comparison": "à faire",
-    "independentReview": "en attente",
-    "readerIntegration": "en attente",
-    "automatedTests": "en attente"
+    "book": "burda",
+    "part": "lecteur multipoèmes",
+    "source": "DOCX XML native already extracted for Al-Mudariyya (41 verses) and Al-Muhammadiyya (16 verses).",
+    "task": "Add explicit poem identifiers and verse-level rendering so both completed editorial translations can be integrated without colliding with Al-Burda verse indexes.",
+    "arabicTranscription": "Al-Mudariyya 41/41 and Al-Muhammadiyya 16/16 extracted",
+    "frenchTranslation": "both editorial drafts completed",
+    "comparison": "second-edition comparison pending",
+    "independentReview": "pending",
+    "readerIntegration": "pending",
+    "automatedTests": "pending"
   },
   "latestChanges": {
     "arabicCommit": "78650d9d9d3cf05f01963fbefe8dfdee247f93f2",
@@ -360,7 +357,8 @@
     "frenchDictionaryPlacementFixCommit": "f19258ee84cf1fa986cf8052ff2fc2962e56956b",
     "latestFrenchDictionaryCommit": "2769c63dc674d9bb0d538a9bbde1eff392918ec3",
     "note": "Al-Burda verses 31–40 are in the burda dictionary block; do not count as tested until CI run completes.",
-    "frenchDictionaryFinalSyntaxFixCommit": "2769c63dc674d9bb0d538a9bbde1eff392918ec3"
+    "frenchDictionaryFinalSyntaxFixCommit": "2769c63dc674d9bb0d538a9bbde1eff392918ec3",
+    "registryNote": "Al-Burda verses 31–40 have since been integrated; the earlier working-draft record is retained only as provenance and marked superseded."
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
