@@ -118,24 +118,24 @@
         "Al-Muhammadiyya"
       ],
       "sourceStatus": "Library source found: Al Bourda.docx (libfile_fc1ba2e8df8c81919875a3a4a3aa5d95)",
-      "arabicTranscription": "Al-Burda vers 1–30 extraits du texte source DOCX et intégrés au dictionnaire arabe.",
-      "frenchTranslation": "Al-Burda vers 1–30 traduits en français et intégrés au dictionnaire français; vers 21–30 ajoutés lors du cycle du 8 décembre.",
-      "comparison": "Vers 21–30 confrontés à la transcription du DOCX et à une édition arabe de référence; variantes de vocalisation mineures à revoir.",
-      "validation": "Transcription et traduction 21–30 intégrées; relecture éditoriale indépendante en attente.",
-      "applicationIntegration": "Dictionnaires arabes/français contiennent les vers 1–30; fiche segment-verses-021-030.md.",
+      "arabicTranscription": "Al-Burda vers 1–40 extraits du XML natif du DOCX et intégrés au dictionnaire arabe.",
+      "frenchTranslation": "Al-Burda vers 1–40 traduits en français et intégrés au dictionnaire français.",
+      "comparison": "Vers 31–40 confrontés au XML natif du DOCX ; comparaison à une seconde édition et relecture indépendante encore en attente.",
+      "validation": "Vers 31–40 intégrés au lecteur ; validation indépendante en attente.",
+      "applicationIntegration": "Dictionnaires arabes/français mis à jour pour les vers 31–40 ; fiche de travail antérieure conservée comme trace documentaire.",
       "tests": "TypeScript, RTL, navigation et sélecteur non exécutés.",
       "sourceContents": "Library DOCX opened and read. It explicitly contains title/introduction, Al-Burda 161 verses plus additional verses, Al-Mudariyya 41 verses, Al-Muhammadiyya 16 verses, and commentary. Arabic extraction on pages 2 onward shows broken glyph order/diacritics; requires source-image comparison before clean transcription or translation.",
       "latestBatch": {
         "verses": [
-          21,
-          30
+          31,
+          40
         ],
-        "source": "Al Bourda.docx, page PDF 2, comparée à une édition arabe de référence consultée pour les lectures difficiles",
-        "arabicTranscription": "completed and integrated",
-        "frenchTranslation": "completed and integrated",
-        "comparison": "source transcription checked against Arabic reference edition",
+        "source": "Al Bourda.docx, paragraphes XML 47–56 (source arabe native, sans OCR)",
+        "arabicTranscription": "10/10 extraits et intégrés",
+        "frenchTranslation": "10/10 traduits et intégrés",
+        "comparison": "XML natif consulté ; comparaison indépendante en attente",
         "independentReview": "pending",
-        "readerIntegration": "dictionary entries added",
+        "readerIntegration": "integrated in ARABIC_TRANSCRIPTIONS.burda and FRENCH_TRANSLATIONS.burda",
         "tests": "not run"
       },
       "latestWorkingDraft": {
@@ -153,21 +153,21 @@
         "countedAsComplete": false
       },
       "alMuhammadiyya": {
-        "source": "Al Bourda.docx, XML natif, section القصيدة المحمدية, 16 vers extraits (paragraphes Word 229–244).",
-        "arabicTranscription": "16/16 extraits du XML source ; espaces et ponctuation normalisés.",
+        "source": "Al Bourda.docx, XML natif, paragraphes 229–244.",
+        "arabicTranscription": "16/16 extraits du XML.",
         "frenchTranslation": "16/16 traduits dans docs/corpus/burda/al-muhammadiyya-verses-001-016-fr.md.",
         "comparison": "Comparaison à une seconde édition en attente.",
         "validation": "Relecture indépendante en attente.",
-        "applicationIntegration": "Non intégrée aux dictionnaires ; structure actuelle du lecteur ne sépare pas encore les trois poèmes par identifiant.",
+        "applicationIntegration": "Non intégrée au lecteur ; modèle actuel ne sépare pas les poèmes par identifiant/vers.",
         "tests": "RTL, navigation, sélecteur Original/Français et régression non exécutés."
       },
       "alMudariyya": {
-        "source": "Al Bourda.docx, XML natif, section القصيدة المضرية في الصلاة على خير البرية, 41 vers (paragraphes Word 186–227).",
-        "arabicTranscription": "41/41 extraits du XML natif ; séparation typographique des hémistiches.",
+        "source": "Al Bourda.docx, XML natif, paragraphes 186–227.",
+        "arabicTranscription": "41/41 extraits du XML.",
         "frenchTranslation": "41/41 traduits dans docs/corpus/burda/al-mudariyya-verses-001-041-fr.md.",
         "comparison": "Comparaison à une seconde édition en attente.",
         "validation": "Relecture indépendante en attente.",
-        "applicationIntegration": "Non intégrée au lecteur ; modèle actuel ne sépare pas les trois poèmes par identifiant/vers.",
+        "applicationIntegration": "Non intégrée au lecteur ; modèle actuel ne sépare pas les poèmes par identifiant/vers.",
         "tests": "RTL, navigation, sélecteur Original/Français et régression non exécutés."
       }
     },
@@ -318,7 +318,7 @@
       1,
       10
     ],
-    "source": "Retrouver la source Library exacte et examiner les images originales page par page.",
+    "source": "Reprendre le fichier Library کتاب_الاجناس__arbic.pdf et examiner les pages originales.",
     "arabicTranscription": "à transcrire",
     "frenchTranslation": "à traduire",
     "comparison": "à faire",
@@ -331,7 +331,7 @@
     "frenchCommit": "f4f1bae6f749f907ae75ac6f0288234c5f033616",
     "editorialCommit": "c1710773b4fefd6b2a35e9fe05967360bad3e136",
     "statusCommit": "pending",
-    "scope": "development branch only; Production untouched; no Preview verified",
+    "scope": "development branch only; Production untouched; no new Preview verified",
     "frenchBatchCommit": "same batch",
     "frenchBatchPages": [
       67,
@@ -348,7 +348,12 @@
     "catalogueCommit": "3c2cc14b473a47481a02afd7623f11ea9418cca9",
     "syntaxFixCommit": "684b00de9d5981ab7787d0eda5488a99d234fc13",
     "burdaVerses31to40WorkingDraftCommit": "60e9a4a4db7551be489d6c5b70af9777243734cd",
-    "tests": "No workflow runs or commit statuses returned for syntax-fix commit."
+    "tests": "Not run for this cycle",
+    "burdaVerses31to40ArabicCommit": "157df2d556cb6d57a94694a3ff48ee3f51215e99",
+    "burdaVerses31to40FrenchCommit": "cceea0172a23d099dab3d3895f7b02acc6bf440e",
+    "alMudariyyaDraftCommit": "b15bdc3541cfb85b2c32d96ccee55f28410ac0dd",
+    "alMuhammadiyyaDraftCommit": "d094326fcb0a1c82e67c3f6edcb2d7f6df249eb5",
+    "latestRegistryCommit": "pending"
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
@@ -361,14 +366,15 @@
       "docs/corpus/burda/segment-verses-031-040-work.md"
     ],
     "sourceLibrarySearch": [
-      "Al Bourda.docx retrouvé et XML natif extrait ; Jawshan PDF retrouvé ; recherches ciblées Ajnās/Toukhi/Solution à compléter"
+      "Al Bourda.docx XML natif examiné",
+      "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf retrouvé",
+      "recherche Ajnas/Toukhi/Livre Solution exécutée"
     ],
     "findings": [
-      "Le dictionnaire arabe contient réellement Al-Burda vers 1–30 ; les vers 31–40 restent dans un brouillon non intégré.",
-      "Le DOCX contient des paragraphes XML arabes propres pour Al-Burda, Al-Mudariyya (41 vers) et Al-Muhammadiyya (16 vers).",
-      "Al-Muhammadiyya vers 1–16 traduits dans une fiche éditoriale dédiée ; comparaison indépendante et intégration application restent en attente.",
-      "Le catalogue ne possède qu'un identifiant burda pour les trois poèmes ; éviter de détourner les numéros de pages pour représenter les vers.",
-      "Branche de développement uniquement ; aucune modification Production."
+      "Al-Burda vers 31–40 désormais intégrés aux deux dictionnaires depuis le XML natif du DOCX.",
+      "Al-Muḍariyya 41/41 et Al-Muhammadiyya 16/16 traduits dans des fiches éditoriales dédiées, pas encore intégrés au lecteur.",
+      "Le catalogue actuel regroupe les trois poèmes sous un seul identifiant burda ; ne pas utiliser les index de page pour indexer les vers.",
+      "Aucune modification Production ; branche de développement uniquement."
     ]
   }
 }
