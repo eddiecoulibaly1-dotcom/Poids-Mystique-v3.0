@@ -355,7 +355,8 @@
     "alMuhammadiyyaDraftCommit": "d094326fcb0a1c82e67c3f6edcb2d7f6df249eb5",
     "latestRegistryCommit": "pending",
     "burdaArabicNumberCleanupCommit": "845e176bcd5d39d03e47255944f21ec40e2d1bc1",
-    "mudariyyaFinalVerseCorrectionCommit": "dea4fcb5ebe7e57cc0fb08f7fd16271609e51548"
+    "mudariyyaFinalVerseCorrectionCommit": "dea4fcb5ebe7e57cc0fb08f7fd16271609e51548",
+    "burdaArabicStringRepairCommit": "6f137e86e7a50e86531a80e8842f3f147a7b1517"
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
