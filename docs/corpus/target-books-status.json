@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T23:00:34Z",
+  "updatedAt": "2026-12-08T23:56:30Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -118,12 +118,12 @@
         "Al-Muhammadiyya"
       ],
       "sourceStatus": "Library source found: Al Bourda.docx (libfile_fc1ba2e8df8c81919875a3a4a3aa5d95)",
-      "arabicTranscription": "Al-Burda vers 1–40 extraits du XML natif du DOCX et intégrés au dictionnaire arabe.",
-      "frenchTranslation": "Al-Burda vers 1–40 traduits en français et intégrés au dictionnaire français.",
-      "comparison": "Vers 31–40 confrontés au XML natif du DOCX ; comparaison à une seconde édition et relecture indépendante encore en attente.",
-      "validation": "Vers 31–40 intégrés au lecteur ; validation indépendante en attente.",
-      "applicationIntegration": "Dictionnaires arabes/français mis à jour pour les vers 31–40 ; fiche de travail antérieure conservée comme trace documentaire.",
-      "tests": "TypeScript, RTL, navigation et sélecteur non exécutés.",
+      "arabicTranscription": "Al-Burda vers 1–40 intégrés au dictionnaire arabe. Vers 41–50 normalisés provisoirement dans une fiche de travail, à comparer visuellement.",
+      "frenchTranslation": "Al-Burda vers 1–40 intégrés au dictionnaire français. Vers 41–50 traduits dans une fiche de travail non intégrée. Al-Mudariyya (41 vers) et Al-Muhammadiyya (16 vers) disposent de fiches françaises de travail non intégrées.",
+      "comparison": "Vers 1–40 confrontés à l'extraction DOCX; pour 41–50, OCR RTL dégradé et normalisation par recension usuelle, comparaison visuelle non effectuée.",
+      "validation": "Vers 1–40 précédemment intégrés; 41–50 non validés. Les deux autres qasidas non validées indépendamment.",
+      "applicationIntegration": "Dictionnaires arabe/français: Al-Burda 1–40 uniquement. Mudariyya et Muhammadiyya non intégrées.",
+      "tests": "TypeScript/RTL/navigation/sélecteur non exécutés sur le commit 574915f.",
       "sourceContents": "Library DOCX opened and read. It explicitly contains title/introduction, Al-Burda 161 verses plus additional verses, Al-Mudariyya 41 verses, Al-Muhammadiyya 16 verses, and commentary. Arabic extraction on pages 2 onward shows broken glyph order/diacritics; requires source-image comparison before clean transcription or translation.",
       "latestBatch": {
         "verses": [
@@ -368,18 +368,28 @@
       "src/asset/frenchTranslations.ts",
       "src/corpus.ts",
       "docs/corpus/target-books-status.json",
-      "docs/corpus/burda/segment-verses-031-040-work.md"
+      "docs/corpus/burda/segment-verses-031-040-work.md",
+      "docs/corpus/target-books-status.json",
+      "src/corpus.ts",
+      "src/asset/arabicTranscriptions.ts",
+      "src/asset/frenchTranslations.ts",
+      "docs/corpus/burda/segment-verses-041-050-work.md"
     ],
     "sourceLibrarySearch": [
-      "Al Bourda.docx XML natif examiné",
-      "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf retrouvé",
-      "recherche Ajnas/Toukhi/Livre Solution exécutée"
+      "Al Bourda.docx (retrieved; 541 extracted lines; pages 2–3 include Al-Burda verses 1–56, Mudariyya 41 verses and Muhammadiyya 16 verses; OCR/RTL defects remain)",
+      "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf (retrieved in Library search; prior reader coverage 21–30 and 33–68 remains partial)",
+      "کتاب_الاجناس__arbic.pdf (not independently retrieved in this run)",
+      "Toukhi PDF (not independently retrieved in this run)",
+      "Livre solution 18572.pdf (not independently retrieved in this run)"
     ],
     "findings": [
-      "Al-Burda vers 31–40 désormais intégrés aux deux dictionnaires depuis le XML natif du DOCX.",
-      "Al-Muḍariyya 41/41 et Al-Muhammadiyya 16/16 traduits dans des fiches éditoriales dédiées, pas encore intégrés au lecteur.",
-      "Le catalogue actuel regroupe les trois poèmes sous un seul identifiant burda ; ne pas utiliser les index de page pour indexer les vers.",
-      "Aucune modification Production ; branche de développement uniquement."
+      "Live GitHub API confirms development branch dev/corpus-integrity-2026-12-07 at head 5e65c5c9c8375b03d95736f87780d4b9e6d40d2e; main remains f5558c006394c759f2d22c28669b496ddb58dda5. No production writes made.",
+      "Current catalog lists all five requested corpus entries. CORPUS.available=false for Al-Burda group, Kitāb al-Ajnās, Jawshan, Toukhi and Livre Solution 18572; received source does not mean pages embedded.",
+      "Al-Burda reader dictionaries contain verses 1–40 only. A new cautious French work draft for verses 41–50 was committed as 574915f; Arabic normalization relies on the common recension because DOCX extracted glyphs are corrupted. Not validated and not integrated.",
+      "Library Al Bourda.docx full text was retrieved; it exposes 161 main Al-Burda verses plus additions, 41 Mudariyya verses and 16 Muhammadiyya verses. Mudariyya and Muhammadiyya French draft documents exist in repo but were not integrated into app dictionaries.",
+      "Library search returned the Jawshan PDF and Al Bourda.docx. Targeted search did not independently retrieve the Ajnas, Toukhi or Solution 18572 PDFs in this run.",
+      "Android Preview workflow run 48182939425 completed successfully on commit 2769c63 (not the latest work-draft commit 574915f); its build artifact is therefore stale relative to this run.",
+      "GitHub Actions workflow file .github/workflows/android-preview.yml exists on the development branch."
     ]
   }
 }
