@@ -71,7 +71,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     47: "Ô Détenteur du pardon et de l’agrément ! Ô Détenteur de la faveur et du don !",
     48: "Ô Détenteur du discernement et du jugement ! Ô Détenteur de la puissance et de l’éternité !",
     49: "Ô Détenteur de la générosité et de la libéralité ! Ô Détenteur des bienfaits et des faveurs !",
-    50: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur."
+    50: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.",
+    51: "Ô Allah, je T’implore par Ton nom : ô Celui qui empêche, ô Celui qui repousse les calamités.",
+    52: "Ô Celui qui élève, ô Celui qui façonne, ô Celui qui procure le bien, ô Celui qui entend."
   },
   idrisiyya: {}
 };

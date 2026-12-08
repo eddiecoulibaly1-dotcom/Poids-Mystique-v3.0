@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T07:55:00Z",
+  "updatedAt": "2026-12-08T09:03:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -130,6 +130,8 @@
         48,
         49,
         50,
+        51,
+        52,
         117,
         118,
         119,
@@ -139,17 +141,17 @@
         123,
         124
       ],
-      "arabicTranscription": "Pages 21–30, 33–50 présentes; pages 49–50 transcrites visuellement depuis les images originales et intégrées au dictionnaire principal.",
-      "frenchTranslation": "Pages 39–50 présentes dans les dictionnaires français du lecteur.",
-      "comparison": "Pages 47–50 comparées visuellement à l'arabe; anglais et translittération imprimés utilisés en contrôle secondaire.",
+      "arabicTranscription": "Pages 21–30, 33–50 et 51–52 présentes dans le dictionnaire principal; pages 51–52 transcrites depuis les images originales.",
+      "frenchTranslation": "Pages 39–52 présentes dans les dictionnaires français du lecteur; pages 51–52 ajoutées dans ce lot.",
+      "comparison": "Pages 47–52 comparées visuellement à l'arabe; anglais et translittération imprimés utilisés en contrôle secondaire.",
       "validation": "Relecture linguistique indépendante en attente.",
-      "applicationIntegration": "Entrées arabes et françaises 49–50 ajoutées aux dictionnaires principaux du lecteur; carte de corpus existante conserve l'accès par page.",
-      "tests": "Non exécutés pour ce lot; tests TypeScript, RTL, navigation et sélecteur à lancer.",
+      "applicationIntegration": "Entrées arabes et françaises 51–52 ajoutées aux dictionnaires du lecteur; sélecteur Original/Français activable pour ces pages.",
+      "tests": "Non exécutés dans ce lot; TypeScript, RTL, navigation, sélecteur et test appareil en attente.",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
-          49,
-          50
+          51,
+          52
         ],
         "arabicTranscription": "Transcrite depuis les images originales et intégrée",
         "frenchTranslation": "Traduite depuis l'arabe et intégrée",
@@ -197,8 +199,8 @@
   "nextVerifiedBatch": {
     "book": "jawshan",
     "pdfPages": [
-      51,
-      52
+      53,
+      54
     ],
     "sourceImageReviewed": false,
     "arabicTranscription": "pending",
@@ -209,12 +211,12 @@
     "automatedTests": "pending"
   },
   "latestChanges": {
-    "arabicCommit": "c620ee586e3c22f6dd07ef477fb8b24466660075",
+    "arabicCommit": "pending",
     "frenchCommit": "pending",
-    "editorialCommit": "475124772aaf78ff86773905f61286471e87abba",
+    "editorialCommit": "pending",
     "statusCommit": "pending",
     "scope": "development branch only; no Production changes; Preview not verified in this run",
-    "frenchBatchCommit": "38a763730594cfd39bb5cf29098f901bed2d942f"
+    "frenchBatchCommit": "pending"
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md"
 }
