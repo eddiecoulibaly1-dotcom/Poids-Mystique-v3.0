@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T04:59:00Z",
+  "updatedAt": "2026-12-08T06:04:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -120,6 +120,10 @@
         38,
         39,
         40,
+        41,
+        42,
+        43,
+        44,
         117,
         118,
         119,
@@ -129,12 +133,12 @@
         123,
         124
       ],
-      "arabicTranscription": "Pages 21–30, 33–40 enregistrées dans le dictionnaire arabe; pages 39–40 transcrites après examen visuel des images.",
-      "frenchTranslation": "Pages 21–30 et 33–38 dans le dictionnaire principal; pages 39–40 dans un module de lot séparé, en attente de raccordement.",
-      "comparison": "Pages 39–40 comparées aux images originales; anglais imprimé et translittération utilisés comme contrôles secondaires.",
-      "validation": "Relecture indépendante en attente.",
-      "applicationIntegration": "Pages 39–40 transcription ajoutée; traduction en module séparé non encore raccordée au dictionnaire principal.",
-      "tests": "Non exécutés.",
+      "arabicTranscription": "Pages 21–30, 33–44 enregistrées; pages 39–44 comparées aux images originales du PDF.",
+      "frenchTranslation": "Pages PDF 39–44 ajoutées au dictionnaire français; traduction du refrain p.44.",
+      "comparison": "Pages PDF 39–44 comparées visuellement aux scans et contrôlées par translittération/anglais imprimés.",
+      "validation": "Validation linguistique indépendante encore en attente.",
+      "applicationIntegration": "Entrées arabes et françaises 39–44 présentes dans les dictionnaires du lecteur; tests non exécutés.",
+      "tests": "not run",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
