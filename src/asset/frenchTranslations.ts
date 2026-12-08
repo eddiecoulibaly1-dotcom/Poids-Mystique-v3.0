@@ -43,6 +43,18 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     35: "Ô Celui dont la crainte fait se fendre les montagnes.",
     36: "Ô Celui par l’ordre duquel les cieux se dressent ! Ô Celui par la permission duquel les terres se stabilisent."
   },
+  burda: {
+    1: "Est-ce le souvenir de voisins à Dhū Salam qui mêle à tes larmes un sang coulant de tes yeux ?",
+    2: "Ou bien le vent a-t-il soufflé du côté de Kāẓima, et l’éclair a-t-il brillé dans l’obscurité depuis Iḍam ?",
+    3: "Qu’ont donc tes yeux : lorsque tu leur dis « cessez », ils débordent ? Et qu’a ton cœur : lorsque tu lui dis « reprends tes esprits », il s’égare ?",
+    4: "Le passionné croit-il que l’amour peut rester caché, alors que ses larmes coulent et que son cœur brûle ?",
+    5: "Sans l’amour, tu n’aurais pas versé de larmes sur les vestiges, ni veillé au souvenir du ban et du repère visible à l’horizon.",
+    6: "Et le souvenir des tentes et de ceux qui les habitent ne t’aurait pas donné les deux teintes des larmes et de l’amaigrissement.",
+    7: "Comment peux-tu nier un amour, alors que les témoins impartiaux que sont les larmes et la maladie en témoignent contre toi ?",
+    8: "Le désir a tracé sur tes joues deux lignes, celles des larmes et de l’amaigrissement, semblables au bahār et à l’ʿanam (termes botaniques conservés dans leur forme arabe translittérée).",
+    9: "Oui, l’apparition nocturne de celle que j’aime est passée et m’a privé de sommeil ; l’amour se dresse devant les plaisirs et les accompagne de douleur.",
+    10: "Ô vous qui me blâmez pour cet amour courtois et chaste, excusez-moi ; si vous aviez été équitables, vous ne m’auriez pas blâmé."
+  },
   jawshan: {
     23: "Ô Celui à qui appartiennent la royauté et la majesté ! Ô Celui qui est le Très-Grand, le Sublime !",
     24: "Ô Créateur des lourds nuages ! Ô Celui dont la puissance est redoutable !",
