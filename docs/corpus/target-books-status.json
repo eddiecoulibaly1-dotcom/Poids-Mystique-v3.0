@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T11:57:00Z",
+  "updatedAt": "2026-12-08T12:00:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -31,7 +31,7 @@
         "barhout",
         "idrisiyya"
       ],
-      "frenchReader": "Jawshan pages PDF 21–30 and 33–34 now have Arabic/French dictionary entries. Pages 31–32 remain editorial-only. Coverage is partial, not the complete 566-page corpus.",
+      "frenchReader": "Jawshan pages PDF 21–30 and 33–58 have Arabic/French dictionary entries. Pages 31–32 remain editorial-only. Coverage is partial, not the complete 566-page corpus.",
       "translationFile": "src/asset/frenchTranslations.ts",
       "pageImageMap": "src/asset/corpusPages.ts",
       "catalogueNote": "src/corpus.ts explicitly includes all five requested target works; available=false means no complete page corpus is embedded yet.",
@@ -52,7 +52,27 @@
         35,
         36,
         37,
-        38
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
       ],
       "readerNavigation": "Corpus page navigation is enabled for catalogued works with a known page count; missing pages continue to show an explicit not-integrated state."
     }
