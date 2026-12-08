@@ -75,7 +75,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     51: "Ô Allah, je T’implore par Ton nom : ô Celui qui empêche, ô Celui qui repousse les calamités.",
     52: "Ô Celui qui élève, ô Celui qui façonne, ô Celui qui procure le bien, ô Celui qui entend.",
     53: "Ô Celui qui rassemble, ô Celui qui intercède, ô Celui dont l’étendue est sans limite, ô Celui qui accroît et accorde l’abondance.",
-    54: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur."
+    54: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.",
+    55: "Ô Façonneur de toute chose façonnée ! Ô Créateur de toute chose créée !",
+    56: "Ô Celui qui pourvoit toute chose pourvue de subsistance ! Ô Souverain de tout ce qui est possédé !"
   },
   idrisiyya: {}
 };

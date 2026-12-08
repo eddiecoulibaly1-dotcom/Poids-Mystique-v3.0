@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T09:59:00Z",
+  "updatedAt": "2026-12-08T11:01:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -134,6 +134,8 @@
         52,
         53,
         54,
+        55,
+        56,
         117,
         118,
         119,
@@ -143,22 +145,22 @@
         123,
         124
       ],
-      "arabicTranscription": "Pages 21–30, 33–54 présentes dans le dictionnaire principal; pages 53–54 transcrites depuis les images originales.",
-      "frenchTranslation": "Pages 39–54 présentes dans les dictionnaires français du lecteur; pages 53–54 ajoutées dans ce lot.",
-      "comparison": "Pages 47–54 comparées visuellement à l'arabe; anglais et translittération imprimés utilisés en contrôle secondaire.",
-      "validation": "Relecture linguistique indépendante en attente.",
-      "applicationIntegration": "Entrées arabes et françaises 53–54 ajoutées aux dictionnaires du lecteur; sélecteur Original/Français activable pour ces pages.",
-      "tests": "Non exécutés dans ce lot; TypeScript, RTL, navigation, sélecteur et test appareil en attente.",
+      "arabicTranscription": "Pages 21–30, 33–56 présentes dans le dictionnaire principal; pages 55–56 transcrites à partir des images PDF originales.",
+      "frenchTranslation": "Pages 39–56 présentes dans les dictionnaires français du lecteur; pages 55–56 ajoutées dans ce lot.",
+      "comparison": "Images PDF p.55–56 examinées directement; arabe comparé aux formes anglaises et translittérées imprimées.",
+      "validation": "Contrôle visuel de transcription effectué; relecture linguistique indépendante en attente.",
+      "applicationIntegration": "Entrées arabes et françaises 55–56 ajoutées aux dictionnaires principaux du lecteur.",
+      "tests": "Tests TypeScript, RTL, navigation, sélecteur et appareil non exécutés dans ce lot.",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
-          53,
-          54
+          55,
+          56
         ],
-        "arabicTranscription": "Transcrite depuis les images originales.",
-        "frenchTranslation": "Traduite depuis l'arabe.",
-        "comparison": "Images PDF p.53–54 comparées à la translittération et à l'anglais imprimés.",
-        "validation": "Relecture indépendante en attente.",
+        "arabicTranscription": "Transcrites sur images originales : يَا صَانِعَ كُلِّ مَصْنُوعٍ يَا خَالِقَ كُلِّ مَخْلُوقٍ / يَا رَازِقَ كُلِّ مَرْزُوقٍ يَا مَالِكَ كُلِّ مَمْلُوكٍ",
+        "frenchTranslation": "Ô Façonneur de toute chose façonnée ! Ô Créateur de toute chose créée. / Ô Celui qui pourvoit toute chose pourvue de subsistance ! Ô Souverain de tout ce qui est possédé.",
+        "comparison": "Images originales p.55–56 comparées à l'anglais et à la translittération imprimés.",
+        "validation": "Contrôle visuel effectué; relecture indépendante en attente.",
         "applicationIntegration": "Dictionnaires principaux mis à jour.",
         "tests": "Non exécutés."
       },
@@ -201,8 +203,8 @@
   "nextVerifiedBatch": {
     "book": "jawshan",
     "pdfPages": [
-      55,
-      56
+      57,
+      58
     ],
     "sourceImageReviewed": false,
     "arabicTranscription": "pending",
@@ -213,12 +215,12 @@
     "automatedTests": "pending"
   },
   "latestChanges": {
-    "arabicCommit": "pending",
-    "frenchCommit": "pending",
-    "editorialCommit": "pending",
-    "statusCommit": "pending",
+    "arabicCommit": "same batch",
+    "frenchCommit": "same batch",
+    "editorialCommit": "same batch",
+    "statusCommit": "same batch",
     "scope": "development branch only; no Production changes; Preview not verified in this run",
-    "frenchBatchCommit": "pending"
+    "frenchBatchCommit": "same batch"
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md"
 }
