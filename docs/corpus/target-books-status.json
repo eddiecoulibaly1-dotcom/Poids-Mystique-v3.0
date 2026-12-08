@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T14:03:09Z",
+  "updatedAt": "2026-12-08T15:02:11Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -166,6 +166,8 @@
         62,
         63,
         64,
+        65,
+        66,
         117,
         118,
         119,
@@ -175,11 +177,11 @@
         123,
         124
       ],
-      "arabicTranscription": "Pages PDF 63–64 transcrites depuis les images originales et intégrées au dictionnaire arabe.",
-      "frenchTranslation": "Pages PDF 63–64 traduites depuis l’arabe et intégrées au dictionnaire français.",
-      "comparison": "Images 63–64 examinées; translittération et anglais imprimés utilisés comme contrôle secondaire.",
+      "arabicTranscription": "Pages PDF 65–66 transcrites depuis les images originales et intégrées au dictionnaire arabe.",
+      "frenchTranslation": "Pages PDF 65–66 traduites depuis l'arabe et intégrées au dictionnaire français.",
+      "comparison": "Images 65–66 examinées; anglais et translittération imprimés utilisés comme contrôle secondaire.",
       "validation": "Lecture visuelle effectuée; relecture indépendante en attente.",
-      "applicationIntegration": "Entrées arabe/français 63–64 ajoutées aux dictionnaires du lecteur.",
+      "applicationIntegration": "Dictionnaires arabes et français du lecteur mis à jour pour les pages 65–66.",
       "tests": "Tests TypeScript, RTL, navigation, sélecteur et appareil non exécutés.",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
@@ -233,13 +235,14 @@
     }
   ],
   "nextVerifiedBatch": {
-    "book": "jawshan",
-    "pdfPages": [
-      65,
-      66
+    "book": "burda",
+    "part": "Al-Burda",
+    "verses": [
+      1,
+      10
     ],
     "sourceImageReviewed": false,
-    "arabicTranscription": "pending",
+    "arabicTranscription": "source extraction available but glyph order damaged; image comparison required",
     "frenchTranslation": "pending",
     "comparison": "pending",
     "independentReview": "pending",
@@ -254,11 +257,12 @@
     "scope": "development branch only; no Production changes; Preview not verified in this run",
     "frenchBatchCommit": "same batch",
     "frenchBatchPages": [
-      59,
-      60
+      65,
+      66
     ],
     "solution18572Title": "Livre Solution 18572",
-    "solution18572Author": "Inconnu"
+    "solution18572Author": "Inconnu",
+    "nextPriority": "Al-Burda verses 1-10; source OCR is damaged and must be visually verified before translation"
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md"
 }
