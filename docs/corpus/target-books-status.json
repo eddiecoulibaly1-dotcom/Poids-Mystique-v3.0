@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T22:57:00Z",
+  "updatedAt": "2026-12-08T00:05:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -99,6 +99,8 @@
         24,
         27,
         28,
+        29,
+        30,
         117,
         118,
         119,
@@ -108,22 +110,22 @@
         123,
         124
       ],
-      "arabicTranscription": "pages 21-28 in Arabic transcription dictionary; pages 27-28 visually transcribed from source images this cycle",
-      "frenchTranslation": "draft French dictionary entries for PDF pages 21-28; pages 27-28 added this cycle",
-      "comparison": "pages 27-28 checked against source images, printed transliteration and English secondary rendering",
-      "validation": "linguistic review pending",
-      "applicationIntegration": "partial Arabic/French dictionary data through PDF page 28; no full page-image corpus or complete 566-page integration",
+      "arabicTranscription": "pages 21-30 in Arabic transcription dictionary; pages 29-30 visually transcribed this cycle",
+      "frenchTranslation": "draft French dictionary entries for PDF pages 21-30; pages 29-30 added this cycle",
+      "comparison": "pages 29-30 checked against source images, printed transliteration and English secondary rendering",
+      "validation": "independent linguistic review pending",
+      "applicationIntegration": "partial Arabic/French dictionary data through PDF page 30; full corpus and complete page-image coverage not integrated",
       "tests": "not run",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
-          23,
-          24
+          29,
+          30
         ],
-        "arabicTranscription": "transcribed from source page images",
-        "frenchTranslation": "draft French translated from Arabic",
-        "comparison": "image + transliteration + English cross-check",
-        "validation": "pending independent linguistic review",
+        "arabicTranscription": "transcribed from source images",
+        "frenchTranslation": "draft translated from Arabic",
+        "comparison": "image + printed transliteration + English secondary check",
+        "validation": "pending independent review",
         "applicationIntegration": "added to ARABIC_TRANSCRIPTIONS and FRENCH_TRANSLATIONS",
         "tests": "not run"
       }
@@ -157,8 +159,8 @@
   "nextVerifiedBatch": {
     "book": "jawshan",
     "pdfPages": [
-      29,
-      30
+      31,
+      32
     ],
     "sourceImageReviewed": false,
     "arabicTranscription": "pending",
@@ -169,11 +171,11 @@
     "automatedTests": "pending"
   },
   "latestChanges": {
-    "arabicCommit": "131b6754dd681516d43fa8bb6754f00f2c92ff34",
-    "frenchCommit": "fb81167e83a359789cdcc71707f1cdab3d69f212",
-    "editorialCommit": "d499c4dc3e72e178b69818d5fa152da226671586",
+    "arabicCommit": "2e4caf22057b7f8db32059b7aadde653bbc55349",
+    "frenchCommit": "4fbb127a283f386ed567c12c268fcd23f4cbd4d7",
+    "editorialCommit": "220aec1280d3d6f2b32d0d637829c2ad56d17c0c",
     "catalogueCommit": "67cf6a16e127e5d74387520f2ed151da9971779a",
-    "statusCommit": "pending",
+    "statusCommit": "recorded by this update response",
     "scope": "development branch only"
   }
 }
