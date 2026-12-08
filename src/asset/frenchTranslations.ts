@@ -65,7 +65,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     41: "Ô Celui qui prodigue les présents ! Ô Celui qui pourvoit les créatures en subsistance !",
     42: "Ô Celui qui décide des destinées ! Ô Celui qui entend les plaintes !",
     43: "Ô Celui qui ressuscite les créatures ! Ô Celui qui libère les captifs !",
-    44: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur. (Refrain)"
+    44: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur. (Refrain)",
+    45: "Ô Toi à qui reviennent la louange et les éloges ! Ô Toi qui détiens la gloire et la splendeur !",
+    46: "Ô Toi qui détiens la majesté et l'éclat ! Ô Toi qui tiens tes engagements et accordes la fidélité !"
   },
   idrisiyya: {}
 };
