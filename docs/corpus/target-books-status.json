@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T00:05:00Z",
+  "updatedAt": "2026-12-08T00:56:51Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -101,6 +101,8 @@
         28,
         29,
         30,
+        31,
+        32,
         117,
         118,
         119,
@@ -114,20 +116,20 @@
       "frenchTranslation": "draft French dictionary entries for PDF pages 21-30; pages 29-30 added this cycle",
       "comparison": "pages 29-30 checked against source images, printed transliteration and English secondary rendering",
       "validation": "independent linguistic review pending",
-      "applicationIntegration": "partial Arabic/French dictionary data through PDF page 30; full corpus and complete page-image coverage not integrated",
-      "tests": "not run",
+      "applicationIntegration": "Données dictionnaires existantes jusqu'à page 30; lot 31–32 documenté mais pas encore raccordé au lecteur.",
+      "tests": "non exécutés",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
-          29,
-          30
+          31,
+          32
         ],
-        "arabicTranscription": "transcribed from source images",
-        "frenchTranslation": "draft translated from Arabic",
-        "comparison": "image + printed transliteration + English secondary check",
-        "validation": "pending independent review",
-        "applicationIntegration": "added to ARABIC_TRANSCRIPTIONS and FRENCH_TRANSLATIONS",
-        "tests": "not run"
+        "arabicTranscription": "transcrite depuis les images des pages 31–32",
+        "frenchTranslation": "brouillon français enregistré dans segment-031-032.md",
+        "comparison": "image originale + anglais et translittération imprimés",
+        "validation": "relecture indépendante en attente",
+        "applicationIntegration": "fiche éditoriale GitHub créée; dictionnaires du lecteur non modifiés pour ce lot",
+        "tests": "non exécutés"
       }
     },
     {
@@ -159,8 +161,8 @@
   "nextVerifiedBatch": {
     "book": "jawshan",
     "pdfPages": [
-      31,
-      32
+      33,
+      34
     ],
     "sourceImageReviewed": false,
     "arabicTranscription": "pending",
