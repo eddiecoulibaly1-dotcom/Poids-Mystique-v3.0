@@ -78,6 +78,8 @@ jobs:
           cp "$APK_PATH" artifacts/poids-mystique-preview.apk
           test -s artifacts/poids-mystique-preview.apk
           file artifacts/poids-mystique-preview.apk
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
 
       - name: Publish APK as workflow artifact
         uses: actions/upload-artifact@v4
