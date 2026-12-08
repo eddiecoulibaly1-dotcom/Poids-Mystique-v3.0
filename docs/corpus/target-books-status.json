@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T04:04:08Z",
+  "updatedAt": "2026-12-08T04:59:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -116,6 +116,10 @@
         34,
         35,
         36,
+        37,
+        38,
+        39,
+        40,
         117,
         118,
         119,
@@ -123,16 +127,14 @@
         121,
         122,
         123,
-        124,
-        37,
-        38
+        124
       ],
-      "arabicTranscription": "Pages 21–30, 33–38 enregistrées dans le dictionnaire du lecteur; pages 37–38 transcrites depuis les images PDF originales.",
-      "frenchTranslation": "Brouillons français des pages 21–30 et 33–38 enregistrés dans le lecteur.",
-      "comparison": "Pages 37–38 comparées aux images originales; anglais imprimé utilisé uniquement comme contrôle secondaire.",
-      "validation": "Comparaison visuelle effectuée; relecture linguistique indépendante et tests automatisés en attente.",
-      "applicationIntegration": "Dictionnaires arabes/français raccordés pour les pages 21–30 et 33–38; pages 31–32 restent éditoriales seulement.",
-      "tests": "TypeScript, tests moteur, navigation et rendu RTL non exécutés.",
+      "arabicTranscription": "Pages 21–30, 33–40 enregistrées dans le dictionnaire arabe; pages 39–40 transcrites après examen visuel des images.",
+      "frenchTranslation": "Pages 21–30 et 33–38 dans le dictionnaire principal; pages 39–40 dans un module de lot séparé, en attente de raccordement.",
+      "comparison": "Pages 39–40 comparées aux images originales; anglais imprimé et translittération utilisés comme contrôles secondaires.",
+      "validation": "Relecture indépendante en attente.",
+      "applicationIntegration": "Pages 39–40 transcription ajoutée; traduction en module séparé non encore raccordée au dictionnaire principal.",
+      "tests": "Non exécutés.",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
@@ -185,8 +187,8 @@
   "nextVerifiedBatch": {
     "book": "jawshan",
     "pdfPages": [
-      39,
-      40
+      41,
+      42
     ],
     "sourceImageReviewed": false,
     "arabicTranscription": "pending",
@@ -197,11 +199,12 @@
     "automatedTests": "pending"
   },
   "latestChanges": {
-    "arabicCommit": "48f9011585a7ee0e2768dc43ec3e224c23f16f83",
+    "arabicCommit": "08f8b0c67f4a5f16d82c97eebdbe7cc5e57953dc",
     "frenchCommit": "c11c81fe4b016394b3585830a612bdbd397e8894",
-    "editorialCommit": "c85b8bbff1d61812a3012e357388821d497dd2f2",
-    "statusCommit": "pending-this-commit",
-    "scope": "development branch only; Preview deployment not available because no Vercel project is linked to this repository"
+    "editorialCommit": "4e4f266c830c04875891a21176e37db9e04be7ad",
+    "statusCommit": "pending",
+    "scope": "development branch only; Preview deployment not available because no Vercel project is linked to this repository",
+    "frenchBatchCommit": "3ce60447a0b012c33dc135709f003a3dc725e0dd"
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md"
 }
