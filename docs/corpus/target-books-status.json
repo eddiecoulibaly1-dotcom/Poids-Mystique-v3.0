@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T06:05:00Z",
+  "updatedAt": "2026-12-08T06:06:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -124,6 +124,8 @@
         42,
         43,
         44,
+        45,
+        46,
         117,
         118,
         119,
@@ -133,11 +135,11 @@
         123,
         124
       ],
-      "arabicTranscription": "Pages 21–30 et 33–44 enregistrées dans le dictionnaire arabe; pages 39–44 comparées aux images originales.",
-      "frenchTranslation": "Pages PDF 39–44 ajoutées au dictionnaire français.",
-      "comparison": "Pages PDF 39–44 comparées visuellement aux scans et contrôlées par translittération/anglais imprimés.",
+      "arabicTranscription": "Pages 21–30 et 33–46 présentes; pages 39–46 comparées visuellement aux scans.",
+      "frenchTranslation": "Pages PDF 39–46 présentes dans le dictionnaire français.",
+      "comparison": "Pages PDF 39–46 comparées visuellement; pages 45–46 contrôlées par translittération et anglais imprimés.",
       "validation": "Relecture linguistique indépendante et tests techniques en attente.",
-      "applicationIntegration": "Entrées arabes et françaises 39–44 présentes dans les dictionnaires du lecteur; tests non exécutés.",
+      "applicationIntegration": "Entrées arabes et françaises 39–46 ajoutées aux dictionnaires du lecteur.",
       "tests": "not run",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
