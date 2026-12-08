@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T06:06:00Z",
+  "updatedAt": "2026-12-08T06:59:34Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -126,6 +126,8 @@
         44,
         45,
         46,
+        47,
+        48,
         117,
         118,
         119,
@@ -135,23 +137,23 @@
         123,
         124
       ],
-      "arabicTranscription": "Pages 21–30 et 33–46 présentes; pages 39–46 comparées visuellement aux scans.",
-      "frenchTranslation": "Pages PDF 39–46 présentes dans le dictionnaire français.",
-      "comparison": "Pages PDF 39–46 comparées visuellement; pages 45–46 contrôlées par translittération et anglais imprimés.",
+      "arabicTranscription": "Pages 21–30, 33–48 présentes; pages 47–48 lues sur les images originales.",
+      "frenchTranslation": "Pages 39–48 présentes dans FRENCH_TRANSLATIONS.",
+      "comparison": "Pages 47–48 comparées visuellement aux scans; anglais et translittération utilisés comme contrôle secondaire.",
       "validation": "Relecture linguistique indépendante et tests techniques en attente.",
-      "applicationIntegration": "Entrées arabes et françaises 39–46 ajoutées aux dictionnaires du lecteur.",
+      "applicationIntegration": "Entrées arabes et françaises 47–48 ajoutées aux dictionnaires du lecteur.",
       "tests": "not run",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
-          37,
-          38
+          47,
+          48
         ],
-        "arabicTranscription": "Transcrite depuis les images PDF",
-        "frenchTranslation": "Brouillon français ajouté au dictionnaire du lecteur",
-        "comparison": "Arabe original + anglais imprimé en contrôle secondaire",
-        "validation": "Relecture linguistique indépendante en attente",
-        "applicationIntegration": "Dictionnaires arabes/français mis à jour",
+        "arabicTranscription": "Transcrite depuis les images originales",
+        "frenchTranslation": "Ajoutée au dictionnaire français principal",
+        "comparison": "Arabe visuel + anglais et translittération imprimés",
+        "validation": "Relecture indépendante en attente",
+        "applicationIntegration": "Dictionnaires principaux mis à jour",
         "tests": "Non exécutés"
       },
       "latestChanges": {
@@ -193,8 +195,8 @@
   "nextVerifiedBatch": {
     "book": "jawshan",
     "pdfPages": [
-      41,
-      42
+      49,
+      50
     ],
     "sourceImageReviewed": false,
     "arabicTranscription": "pending",
@@ -205,11 +207,11 @@
     "automatedTests": "pending"
   },
   "latestChanges": {
-    "arabicCommit": "08f8b0c67f4a5f16d82c97eebdbe7cc5e57953dc",
-    "frenchCommit": "c11c81fe4b016394b3585830a612bdbd397e8894",
-    "editorialCommit": "4e4f266c830c04875891a21176e37db9e04be7ad",
+    "arabicCommit": "pending",
+    "frenchCommit": "pending",
+    "editorialCommit": "pending",
     "statusCommit": "pending",
-    "scope": "development branch only; Preview deployment not available because no Vercel project is linked to this repository",
+    "scope": "development branch only; no Production changes; Preview not verified in this run",
     "frenchBatchCommit": "3ce60447a0b012c33dc135709f003a3dc725e0dd"
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md"
