@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T06:59:34Z",
+  "updatedAt": "2026-12-08T07:55:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -128,6 +128,8 @@
         46,
         47,
         48,
+        49,
+        50,
         117,
         118,
         119,
@@ -137,31 +139,31 @@
         123,
         124
       ],
-      "arabicTranscription": "Pages 21–30, 33–48 présentes; pages 47–48 lues sur les images originales.",
-      "frenchTranslation": "Pages 39–48 présentes dans FRENCH_TRANSLATIONS.",
-      "comparison": "Pages 47–48 comparées visuellement aux scans; anglais et translittération utilisés comme contrôle secondaire.",
-      "validation": "Relecture linguistique indépendante et tests techniques en attente.",
-      "applicationIntegration": "Entrées arabes et françaises 47–48 ajoutées aux dictionnaires du lecteur.",
-      "tests": "not run",
+      "arabicTranscription": "Pages 21–30, 33–50 présentes; pages 49–50 transcrites visuellement depuis les images originales et intégrées au dictionnaire principal.",
+      "frenchTranslation": "Pages 39–50 présentes dans les dictionnaires français du lecteur.",
+      "comparison": "Pages 47–50 comparées visuellement à l'arabe; anglais et translittération imprimés utilisés en contrôle secondaire.",
+      "validation": "Relecture linguistique indépendante en attente.",
+      "applicationIntegration": "Entrées arabes et françaises 49–50 ajoutées aux dictionnaires principaux du lecteur; carte de corpus existante conserve l'accès par page.",
+      "tests": "Non exécutés pour ce lot; tests TypeScript, RTL, navigation et sélecteur à lancer.",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
-          47,
-          48
+          49,
+          50
         ],
-        "arabicTranscription": "Transcrite depuis les images originales",
-        "frenchTranslation": "Ajoutée au dictionnaire français principal",
+        "arabicTranscription": "Transcrite depuis les images originales et intégrée",
+        "frenchTranslation": "Traduite depuis l'arabe et intégrée",
         "comparison": "Arabe visuel + anglais et translittération imprimés",
         "validation": "Relecture indépendante en attente",
         "applicationIntegration": "Dictionnaires principaux mis à jour",
         "tests": "Non exécutés"
       },
       "latestChanges": {
-        "arabicCommit": "c82d27a7f05ffcb009c2eeafe7d55dc7e22d4537",
-        "frenchCommit": "73aa9514348be47d9223cb1064d01bd93f8bb0f8",
+        "arabicCommit": "c620ee586e3c22f6dd07ef477fb8b24466660075",
+        "frenchCommit": "38a763730594cfd39bb5cf29098f901bed2d942f",
         "catalogueCommit": "161fcc6d4e6443a71c438cfd77a39bd197ca1070",
         "sourceAuditCommit": "ec9deda537ab140a30c439fd3f23b9d702de5ba3",
-        "editorialCommit": "ac6ded7c4fc87f67016e42d7231a6d0caae62fad"
+        "editorialCommit": "475124772aaf78ff86773905f61286471e87abba"
       }
     },
     {
@@ -195,8 +197,8 @@
   "nextVerifiedBatch": {
     "book": "jawshan",
     "pdfPages": [
-      49,
-      50
+      51,
+      52
     ],
     "sourceImageReviewed": false,
     "arabicTranscription": "pending",
@@ -207,12 +209,12 @@
     "automatedTests": "pending"
   },
   "latestChanges": {
-    "arabicCommit": "pending",
+    "arabicCommit": "c620ee586e3c22f6dd07ef477fb8b24466660075",
     "frenchCommit": "pending",
-    "editorialCommit": "pending",
+    "editorialCommit": "475124772aaf78ff86773905f61286471e87abba",
     "statusCommit": "pending",
     "scope": "development branch only; no Production changes; Preview not verified in this run",
-    "frenchBatchCommit": "3ce60447a0b012c33dc135709f003a3dc725e0dd"
+    "frenchBatchCommit": "38a763730594cfd39bb5cf29098f901bed2d942f"
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md"
 }
