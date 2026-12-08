@@ -55,7 +55,11 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     29: "Ô Juge, ô Preuve manifeste, ô Souverain, ô Agrément [divin].",
     30: "Ô Pardon, ô Pureté transcendante, ô Celui dont on implore le secours, ô Détenteur de la faveur et de l’expression claire.",
     33: "Ô Celui devant la puissance duquel toute chose s’abaisse ! Ô Celui devant la majesté duquel toute chose s’humilie !",
-    34: "Ô Celui devant la crainte duquel toute chose se soumet !"
+    34: "Ô Celui devant la crainte duquel toute chose se soumet !",
+    35: "Ô Celui dont la crainte fait se fendre les montagnes.",
+    36: "Ô Celui par l’ordre duquel les cieux se dressent ! Ô Celui par la permission duquel les terres se stabilisent.",
+    37: "Ô Celui que le tonnerre glorifie par Sa louange ! Ô Celui qui ne commet aucune injustice envers les habitants de Son royaume.",
+    38: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur. (Refrain)"
   },
   idrisiyya: {}
 };
