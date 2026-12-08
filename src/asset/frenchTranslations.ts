@@ -49,7 +49,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     25: "Ô Celui qui est prompt dans le compte ! Ô Celui dont le châtiment est redoutable !",
     26: "Ô Celui auprès de qui se trouve la belle récompense ! Ô Celui auprès de qui se trouve la Mère du Livre !",
     27: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur. (Refrain)",
-    28: "Ô Allah, je T’implore par Ton Nom : ô Très-Affectueux, ô Grand Donateur !"
+    28: "Ô Allah, je T’implore par Ton Nom : ô Très-Affectueux, ô Grand Donateur !",
+    29: "Ô Juge, ô Preuve manifeste, ô Souverain, ô Agrément [divin].",
+    30: "Ô Pardon, ô Pureté transcendante, ô Celui dont on implore le secours, ô Détenteur de la faveur et de l’expression claire."
   },
   idrisiyya: {}
 };
