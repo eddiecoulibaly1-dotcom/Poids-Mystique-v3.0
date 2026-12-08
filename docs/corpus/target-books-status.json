@@ -197,12 +197,11 @@
     "automatedTests": "pending"
   },
   "latestChanges": {
-    "arabicCommit": "2e4caf22057b7f8db32059b7aadde653bbc55349",
-    "frenchCommit": "4fbb127a283f386ed567c12c268fcd23f4cbd4d7",
-    "editorialCommit": "220aec1280d3d6f2b32d0d637829c2ad56d17c0c",
-    "catalogueCommit": "67cf6a16e127e5d74387520f2ed151da9971779a",
-    "statusCommit": "recorded by this update response",
-    "scope": "development branch only"
+    "arabicCommit": "48f9011585a7ee0e2768dc43ec3e224c23f16f83",
+    "frenchCommit": "c11c81fe4b016394b3585830a612bdbd397e8894",
+    "editorialCommit": "c85b8bbff1d61812a3012e357388821d497dd2f2",
+    "statusCommit": "pending-this-commit",
+    "scope": "development branch only; Preview deployment not available because no Vercel project is linked to this repository"
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md"
 }
