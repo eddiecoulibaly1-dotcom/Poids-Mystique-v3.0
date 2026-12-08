@@ -160,6 +160,15 @@
         "validation": "Relecture indépendante en attente.",
         "applicationIntegration": "Non intégrée aux dictionnaires ; structure actuelle du lecteur ne sépare pas encore les trois poèmes par identifiant.",
         "tests": "RTL, navigation, sélecteur Original/Français et régression non exécutés."
+      },
+      "alMudariyya": {
+        "source": "Al Bourda.docx, XML natif, section القصيدة المضرية في الصلاة على خير البرية, 41 vers (paragraphes Word 186–227).",
+        "arabicTranscription": "41/41 extraits du XML natif ; séparation typographique des hémistiches.",
+        "frenchTranslation": "41/41 traduits dans docs/corpus/burda/al-mudariyya-verses-001-041-fr.md.",
+        "comparison": "Comparaison à une seconde édition en attente.",
+        "validation": "Relecture indépendante en attente.",
+        "applicationIntegration": "Non intégrée au lecteur ; modèle actuel ne sépare pas les trois poèmes par identifiant/vers.",
+        "tests": "RTL, navigation, sélecteur Original/Français et régression non exécutés."
       }
     },
     {
@@ -304,18 +313,17 @@
     }
   ],
   "nextVerifiedBatch": {
-    "book": "burda",
-    "part": "Al-Mudariyya",
-    "verses": [
+    "book": "ajnas",
+    "pages": [
       1,
-      41
+      10
     ],
-    "source": "Paragraphes XML natifs du DOCX, section القصيدة المضرية في الصلاة على خير البرية.",
-    "arabicTranscription": "à structurer depuis le XML source",
+    "source": "Retrouver la source Library exacte et examiner les images originales page par page.",
+    "arabicTranscription": "à transcrire",
     "frenchTranslation": "à traduire",
     "comparison": "à faire",
     "independentReview": "en attente",
-    "readerIntegration": "en attente d'un modèle de données par poème/vers",
+    "readerIntegration": "en attente",
     "automatedTests": "en attente"
   },
   "latestChanges": {
