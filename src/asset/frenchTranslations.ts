@@ -73,7 +73,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     27: "Je demande pardon à Dieu pour une parole sans acte : par elle, j’ai attribué une descendance à celui qui est stérile.",
     28: "Je t’ai commandé le bien, mais je ne m’y suis pas moi-même conformé ; je n’ai pas été droit. Comment pourrais-je donc te dire : « Sois droit » ?",
     29: "Je n’ai pas accumulé d’œuvres surérogatoires avant la mort ; je n’ai accompli que les prières obligatoires et je n’ai pas jeûné davantage.",
-    30: "J’ai manqué au respect dû à la tradition de celui qui veillait dans la nuit jusqu’à ce que ses pieds souffrent d’un gonflement douloureux."
+    30: "J’ai manqué au respect dû à la tradition de celui qui veillait dans la nuit jusqu’à ce que ses pieds souffrent d’un gonflement douloureux.",
     31: "Le poids de la faim lui faisait serrer les entrailles ; il plaçait son flanc sous les pierres, lui qui avait la peau délicate.",
     32: "Les hautes montagnes, chargées d’or, le tentèrent au sujet de lui-même ; mais il leur montra une fermeté et une noblesse d’âme incomparables.",
     33: "Sa propre nécessité confirma son détachement à leur égard : la nécessité ne porte pas atteinte à la protection dont jouissent les êtres préservés.",
