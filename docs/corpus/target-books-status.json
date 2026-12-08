@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T12:00:00Z",
+  "updatedAt": "2026-12-08T13:00:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -31,7 +31,7 @@
         "barhout",
         "idrisiyya"
       ],
-      "frenchReader": "Jawshan pages PDF 21–30 and 33–58 have Arabic/French dictionary entries. Pages 31–32 remain editorial-only. Coverage is partial, not the complete 566-page corpus.",
+      "frenchReader": "Jawshan pages PDF 21–30 and 33–60 have Arabic/French dictionary entries; pages 31–32 remain editorial-only. Coverage is partial, not the complete 566-page corpus.",
       "translationFile": "src/asset/frenchTranslations.ts",
       "pageImageMap": "src/asset/corpusPages.ts",
       "catalogueNote": "src/corpus.ts explicitly includes all five requested target works; available=false means no complete page corpus is embedded yet.",
@@ -72,7 +72,9 @@
         55,
         56,
         57,
-        58
+        58,
+        59,
+        60
       ],
       "readerNavigation": "Corpus page navigation is enabled for catalogued works with a known page count; missing pages continue to show an explicit not-integrated state."
     }
@@ -156,6 +158,10 @@
         54,
         55,
         56,
+        57,
+        58,
+        59,
+        60,
         117,
         118,
         119,
@@ -163,25 +169,23 @@
         121,
         122,
         123,
-        124,
-        57,
-        58
+        124
       ],
-      "arabicTranscription": "Pages 21–30, 33–56 présentes dans le dictionnaire principal; pages 55–56 transcrites à partir des images PDF originales. Pages 57–58 transcrites depuis images originales.",
-      "frenchTranslation": "Pages 39–56 présentes dans les dictionnaires français du lecteur; pages 55–56 ajoutées dans ce lot. Pages 57–58 traduites depuis l'arabe.",
-      "comparison": "Images PDF p.55–56 examinées directement; arabe comparé aux formes anglaises et translittérées imprimées. Images PDF p.57–58 comparées à l'anglais et à la translittération imprimés.",
-      "validation": "Contrôle visuel de transcription effectué; relecture linguistique indépendante en attente. Relecture indépendante des p.57–58 en attente.",
-      "applicationIntegration": "Entrées arabes et françaises 55–56 ajoutées aux dictionnaires principaux du lecteur. Entrées 57–58 ajoutées aux dictionnaires principaux.",
+      "arabicTranscription": "Pages 21–30, 33–60 présentes dans le dictionnaire principal; pages PDF 59–60 examinées sur images originales dans ce cycle.",
+      "frenchTranslation": "Pages 39–60 présentes dans les dictionnaires français du lecteur; pages PDF 59–60 ajoutées dans ce lot.",
+      "comparison": "Images PDF 59–60 examinées directement; arabe comparé à l’anglais et à la translittération imprimés.",
+      "validation": "Contrôle visuel de transcription effectué pour p.59–60; relecture linguistique indépendante en attente.",
+      "applicationIntegration": "Entrées arabes et françaises p.59–60 ajoutées aux dictionnaires principaux du lecteur.",
       "tests": "Tests TypeScript, RTL, navigation, sélecteur et appareil non exécutés dans ce lot.",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
-          57,
-          58
+          59,
+          60
         ],
-        "arabicTranscription": "يَا كَاشِفَ كُلِّ مَكْرُوبٍ يَا فَارِجَ كُلِّ مَهْمُومٍ / يَا رَاحِمَ كُلِّ مَرْحُومٍ يَا نَاصِرَ كُلِّ مَخْذُولٍ",
-        "frenchTranslation": "Ô Celui qui dissipe toute affliction ! Ô Celui qui soulage toute personne accablée ! / Ô Celui qui fait miséricorde à tout être digne de compassion ! Ô Celui qui secourt tout être abandonné !",
-        "comparison": "Images PDF 57–58 examinées et comparées à l'anglais/translittération imprimés.",
+        "arabicTranscription": "يَا سَاتِرَ كُلِّ مَعْيُوبٍ يَا مَلْجَأَ كُلِّ مَطْرُودٍ / سُبْحَانَكَ يَا لَا إِلَهَ إِلَّا أَنْتَ الْغَوْثُ الْغَوْثُ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ",
+        "frenchTranslation": "Ô Celui qui voile les défauts de tout être imparfait ! Ô Refuge de tout être banni ! / Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.",
+        "comparison": "Images PDF 59–60 examinées et comparées à l’anglais/translittération imprimés.",
         "validation": "Contrôle visuel effectué; relecture indépendante en attente.",
         "applicationIntegration": "Dictionnaires arabes et français mis à jour.",
         "tests": "Non exécutés."
@@ -211,22 +215,23 @@
       "id": "solution-18572",
       "title": "Livre Solution 18572",
       "sourcePages": 150,
-      "sourceStatus": "Source Library retrouvée: Livre solution 18572.pdf (150 pages); images PDF p.1–3 examinées. Couverture p.1 visible mais titre/auteur restent à confirmer par lecture rapprochée.",
-      "titleAndAuthorIdentification": "En cours: page 1 examinée; lecture du titre et des lignes d'auteur trop incertaine pour attribution définitive.",
+      "sourceStatus": "Source Library reçue : Livre solution 18572.pdf, 150 pages. Titre officiel : Livre Solution 18572. Auteur : Inconnu, selon la désignation de l’utilisateur.",
+      "titleAndAuthorIdentification": "Titre officiel fixé : Livre Solution 18572. Auteur : Inconnu. Ne pas substituer de titre conjectural ni attribuer un auteur sans preuve documentaire.",
       "arabicTranscription": "pending visual examination",
       "frenchTranslation": "pending",
       "comparison": "pending",
       "validation": "pending",
       "applicationIntegration": "not present in current corpus catalogue",
       "tests": "not run",
-      "sourceFileLibrary": "Livre solution 18572.pdf"
+      "sourceFileLibrary": "Livre solution 18572.pdf",
+      "note": "Conserver le titre exact « Livre Solution 18572 » et le champ auteur « Inconnu »."
     }
   ],
   "nextVerifiedBatch": {
     "book": "jawshan",
     "pdfPages": [
-      59,
-      60
+      61,
+      62
     ],
     "sourceImageReviewed": false,
     "arabicTranscription": "pending",
@@ -242,7 +247,13 @@
     "editorialCommit": "same batch",
     "statusCommit": "same batch",
     "scope": "development branch only; no Production changes; Preview not verified in this run",
-    "frenchBatchCommit": "same batch"
+    "frenchBatchCommit": "same batch",
+    "frenchBatchPages": [
+      59,
+      60
+    ],
+    "solution18572Title": "Livre Solution 18572",
+    "solution18572Author": "Inconnu"
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md"
 }
