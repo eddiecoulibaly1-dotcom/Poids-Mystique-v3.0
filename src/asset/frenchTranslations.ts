@@ -51,7 +51,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     27: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur. (Refrain)",
     28: "Ô Allah, je T’implore par Ton Nom : ô Très-Affectueux, ô Grand Donateur !",
     29: "Ô Juge, ô Preuve manifeste, ô Souverain, ô Agrément [divin].",
-    30: "Ô Pardon, ô Pureté transcendante, ô Celui dont on implore le secours, ô Détenteur de la faveur et de l’expression claire."
+    30: "Ô Pardon, ô Pureté transcendante, ô Celui dont on implore le secours, ô Détenteur de la faveur et de l’expression claire.",
+    33: "Ô Celui devant la puissance duquel toute chose s’abaisse ! Ô Celui devant la majesté duquel toute chose s’humilie !",
+    34: "Ô Celui devant la crainte duquel toute chose se soumet !"
   },
   idrisiyya: {}
 };
