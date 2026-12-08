@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T01:59:41Z",
+  "updatedAt": "2026-12-08T02:05:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -31,7 +31,7 @@
         "barhout",
         "idrisiyya"
       ],
-      "frenchReader": "Jawshan PDF pages 21–30 and 33–34 have Arabic/French dictionary entries; pages 31–32 remain editorial-only. Partial coverage, not the complete 566-page corpus.",
+      "frenchReader": "Jawshan pages PDF 21–30 and 33–34 now have Arabic/French dictionary entries. Pages 31–32 remain editorial-only. Coverage is partial, not the complete 566-page corpus.",
       "translationFile": "src/asset/frenchTranslations.ts",
       "pageImageMap": "src/asset/corpusPages.ts",
       "catalogueNote": "src/corpus.ts explicitly includes all five requested target works; available=false means no complete page corpus is embedded yet.",
@@ -86,7 +86,8 @@
       "validation": "pending",
       "applicationIntegration": "catalogue placeholder only",
       "tests": "not run",
-      "note": "Do not mark source missing; preserve the 150-page user-specified edition separately from any other pagination."
+      "note": "Do not mark source missing; preserve the 150-page user-specified edition separately from any other pagination.",
+      "sourceFileLibrary": "کتاب_الاجناس__arbic(1).pdf"
     },
     {
       "id": "jawshan",
@@ -121,9 +122,9 @@
       "arabicTranscription": "Pages 21–30 et 33–34 enregistrées dans le dictionnaire; pages 33–34 transcrites depuis les images originales.",
       "frenchTranslation": "Brouillons français des pages 21–30 et 33–34 enregistrés; pages 33–34 ajoutées au lecteur.",
       "comparison": "Pages 33–34 comparées aux images, translittération et anglais imprimés.",
-      "validation": "independent linguistic review pending",
+      "validation": "Transcription comparée aux images originales; relecture linguistique indépendante en attente.",
       "applicationIntegration": "Dictionnaires du lecteur raccordés jusqu'à p.30 et p.33–34; pages 31–32 demeurent seulement dans la fiche éditoriale.",
-      "tests": "non exécutés",
+      "tests": "Typecheck, test:engine, export et rendu appareil non exécutés; workflow Android Preview manuel non déclenché.",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
@@ -136,6 +137,13 @@
         "validation": "Relecture linguistique indépendante en attente",
         "applicationIntegration": "Dictionnaires arabes/français mis à jour",
         "tests": "Non exécutés"
+      },
+      "latestChanges": {
+        "arabicCommit": "c82d27a7f05ffcb009c2eeafe7d55dc7e22d4537",
+        "frenchCommit": "73aa9514348be47d9223cb1064d01bd93f8bb0f8",
+        "catalogueCommit": "161fcc6d4e6443a71c438cfd77a39bd197ca1070",
+        "sourceAuditCommit": "ec9deda537ab140a30c439fd3f23b9d702de5ba3",
+        "editorialCommit": "ac6ded7c4fc87f67016e42d7231a6d0caae62fad"
       }
     },
     {
@@ -148,7 +156,8 @@
       "comparison": "pending",
       "validation": "pending",
       "applicationIntegration": "catalogue placeholder only",
-      "tests": "not run"
+      "tests": "not run",
+      "sourceFileLibrary": "Toukhi utilisation des lettres et guerisons .(1).pdf"
     },
     {
       "id": "solution-18572",
@@ -161,7 +170,8 @@
       "comparison": "pending",
       "validation": "pending",
       "applicationIntegration": "not present in current corpus catalogue",
-      "tests": "not run"
+      "tests": "not run",
+      "sourceFileLibrary": "Livre solution 18572.pdf"
     }
   ],
   "nextVerifiedBatch": {
@@ -185,5 +195,6 @@
     "catalogueCommit": "67cf6a16e127e5d74387520f2ed151da9971779a",
     "statusCommit": "recorded by this update response",
     "scope": "development branch only"
-  }
+  },
+  "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md"
 }
