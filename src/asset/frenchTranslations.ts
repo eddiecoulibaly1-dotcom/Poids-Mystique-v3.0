@@ -83,7 +83,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     59: "Ô Celui qui voile les défauts de tout être imparfait ! Ô Refuge de tout être banni !",
     60: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.",
     61: "Ô Mon soutien lorsque survient l’épreuve ! Ô Mon espoir lorsque m’atteint le malheur !",
-    62: "Ô Celui qui me tient compagnie dans ma solitude ! Ô Mon compagnon dans mon exil !"
+    62: "Ô Celui qui me tient compagnie dans ma solitude ! Ô Mon compagnon dans mon exil !",
+    63: "Ô mon Protecteur lorsque je jouis de Tes bienfaits ! Ô mon Secours lorsque je suis dans la détresse !",
+    64: "Ô mon Guide lorsque je suis dans la perplexité ! Ô ma richesse lorsque je suis dans le dénuement !"
   },
   idrisiyya: {}
 };
