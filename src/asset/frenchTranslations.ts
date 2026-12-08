@@ -53,7 +53,17 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     7: "Comment peux-tu nier un amour, alors que les témoins impartiaux que sont les larmes et la maladie en témoignent contre toi ?",
     8: "Le désir a tracé sur tes joues deux lignes, celles des larmes et de l’amaigrissement, semblables au bahār et à l’ʿanam (termes botaniques conservés dans leur forme arabe translittérée).",
     9: "Oui, l’apparition nocturne de celle que j’aime est passée et m’a privé de sommeil ; l’amour se dresse devant les plaisirs et les accompagne de douleur.",
-    10: "Ô vous qui me blâmez pour cet amour courtois et chaste, excusez-moi ; si vous aviez été équitables, vous ne m’auriez pas blâmé."
+    10: "Ô vous qui me blâmez pour cet amour courtois et chaste, excusez-moi ; si vous aviez été équitables, vous ne m’auriez pas blâmé.",
+    11: "Mon état t’a révélé ce que je vis : mon secret n’est pas dissimulé aux délateurs, et mon mal n’est pas près de s’apaiser.",
+    12: "Tu m’as donné un conseil sincère, mais je ne l’écoute pas : l’amoureux est sourd aux reproches de ceux qui le blâment.",
+    13: "J’ai mis en doute, dans mon égarement, le conseil des cheveux blancs ; pourtant, les cheveux blancs sont bien moins suspects lorsqu’ils conseillent.",
+    14: "Car mon âme qui pousse au mal n’a tiré aucun enseignement, par ignorance, de l’avertissement des cheveux blancs et de la vieillesse.",
+    15: "Elle n’a pas préparé, par une belle conduite, l’hospitalité due à l’hôte qui s’est posé sur ma tête sans la moindre retenue [les cheveux blancs].",
+    16: "Si j’avais su que je ne lui témoignerais pas le respect qui lui est dû, j’aurais caché le secret qu’il m’a révélé sous la teinture [des cheveux].",
+    17: "Qui donc pourra retenir les élans débridés de mon âme et la détourner de ses égarements, comme on maîtrise l’impétuosité des chevaux au moyen des rênes ?",
+    18: "Ne cherche donc pas à briser son appétit par les péchés : la nourriture ne fait qu’accroître l’appétit du glouton.",
+    19: "L’âme est comme un enfant : si tu le laisses, il grandit attaché au lait maternel ; mais si tu le sevres, il finit par être sevré.",
+    20: "Détourne donc son désir et prends garde de lui en laisser la maîtrise : le désir, lorsqu’il prend le dessus, rend sourd ou aveugle."
   },
   jawshan: {
     23: "Ô Celui à qui appartiennent la royauté et la majesté ! Ô Celui qui est le Très-Grand, le Sublime !",
