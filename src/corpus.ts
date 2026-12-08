@@ -71,9 +71,9 @@ export const CORPUS: CorpusBook[] = [
   {
     id: 'solution-18572',
     title: 'Livre Solution 18572',
-    subtitle: 'Titre et auteur à identifier sur les pages originales',
+    subtitle: 'Auteur : Inconnu',
     pages: 150,
-    source: 'Source Library retrouvée: Livre solution 18572.pdf (150 pages). Couverture p.1 examinée; titre et auteur restent à confirmer par lecture rapprochée.',
+    source: 'Source Library reçue : Livre solution 18572.pdf (150 pages). Titre officiel conservé : Livre Solution 18572. Auteur : Inconnu, conformément à la désignation fournie par l’utilisateur.',
     file: 'Livre solution 18572.pdf',
     available: false
   }
