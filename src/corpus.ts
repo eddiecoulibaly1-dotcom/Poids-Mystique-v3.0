@@ -62,7 +62,7 @@ export const CORPUS: CorpusBook[] = [
   {
     id: 'toukhi',
     title: 'Toukhi — Utilisation des lettres et guérisons',
-    subtitle: 'Document arabe scanné — titre bibliographique à vérifier',
+    subtitle: 'السر المكشوف في طب الحروف — titre visible sur la couverture, lecture à confirmer',
     pages: 36,
     source: 'Source Library retrouvée: Toukhi utilisation des lettres et guerisons .(1).pdf (36 pages). Couverture p.1: السر المكشوف (في) طب الحروف; transcription/traduction à poursuivre.',
     file: 'Toukhi utilisation des lettres et guerisons .(1).pdf',
