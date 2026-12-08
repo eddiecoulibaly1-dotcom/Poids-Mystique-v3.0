@@ -46,7 +46,7 @@ export const CORPUS: CorpusBook[] = [
     title: 'Kitāb al-Ajnās',
     subtitle: 'كتاب الأجناس — attribution de couverture à confirmer',
     pages: 150,
-    source: 'Source signalée comme reçue : کتاب_الاجناس__arbic.pdf. Couverture annoncée page 2 ; lecture du nom لاصف بن برخيا à confirmer sur le scan. Ne pas confondre avec une autre édition ou pagination.',
+    source: 'Source Library retrouvée (150 pages). Couverture PDF p.2 examinée: كتاب الأجناس; nom imprimé لاصف بن برخيا; sous-titre يشتمل على استخدامات وعزائم وخواتم وغيرها. Attribution de couverture, authenticité non établie.',
     file: 'کتاب_الاجناس__arbic.pdf',
     available: false
   },
@@ -64,7 +64,8 @@ export const CORPUS: CorpusBook[] = [
     title: 'Toukhi — Utilisation des lettres et guérisons',
     subtitle: 'Document arabe scanné — titre bibliographique à vérifier',
     pages: 36,
-    source: 'Source signalée comme reçue : PDF arabe de 36 pages scannées. Transcription visuelle et traduction française à effectuer.',
+    source: 'Source Library retrouvée: Toukhi utilisation des lettres et guerisons .(1).pdf (36 pages). Couverture p.1: السر المكشوف (في) طب الحروف; transcription/traduction à poursuivre.',
+    file: 'Toukhi utilisation des lettres et guerisons .(1).pdf',
     available: false
   },
   {
@@ -72,7 +73,8 @@ export const CORPUS: CorpusBook[] = [
     title: 'Livre Solution 18572',
     subtitle: 'Titre et auteur à identifier sur les pages originales',
     pages: 150,
-    source: 'Source signalée comme reçue : PDF arabe scanné de 150 pages. Ne pas attribuer de titre ni d’auteur avant examen direct de la couverture et de la page de titre.',
+    source: 'Source Library retrouvée: Livre solution 18572.pdf (150 pages). Couverture p.1 examinée; titre et auteur restent à confirmer par lecture rapprochée.',
+    file: 'Livre solution 18572.pdf',
     available: false
   }
 ];
