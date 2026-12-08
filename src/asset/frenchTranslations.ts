@@ -73,17 +73,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     27: "Je demande pardon à Dieu pour une parole sans acte : par elle, j’ai attribué une descendance à celui qui est stérile.",
     28: "Je t’ai commandé le bien, mais je ne m’y suis pas moi-même conformé ; je n’ai pas été droit. Comment pourrais-je donc te dire : « Sois droit » ?",
     29: "Je n’ai pas accumulé d’œuvres surérogatoires avant la mort ; je n’ai accompli que les prières obligatoires et je n’ai pas jeûné davantage.",
-    30: "J’ai manqué au respect dû à la tradition de celui qui veillait dans la nuit jusqu’à ce que ses pieds souffrent d’un gonflement douloureux.",
-    31: "Le poids de la faim lui faisait serrer les entrailles ; il plaçait son flanc sous les pierres, lui qui avait la peau délicate.",
-    32: "Les hautes montagnes, chargées d’or, le tentèrent au sujet de lui-même ; mais il leur montra une fermeté et une noblesse d’âme incomparables.",
-    33: "Sa propre nécessité confirma son détachement à leur égard : la nécessité ne porte pas atteinte à la protection dont jouissent les êtres préservés.",
-    34: "Comment la nécessité pourrait-elle appeler vers les biens de ce monde celui sans lequel le monde ne serait pas sorti du néant ?",
-    35: "Muhammad est le maître des deux mondes, des deux catégories d’êtres et des deux peuples, arabes et non arabes.",
-    36: "Notre Prophète est celui qui ordonne et interdit ; nul n’est plus véridique que lui lorsqu’il dit « non » ou « oui ».",
-    37: "Il est le Bien-Aimé dont on espère l’intercession face à toute terreur parmi les épreuves redoutables.",
-    38: "Il a appelé à Dieu ; ceux qui s’attachent à lui tiennent fermement une corde qui ne se rompt pas.",
-    39: "Il a surpassé les prophètes par sa constitution et son caractère ; ils ne l’égalaient ni en science ni en générosité.",
-    40: "Tous puisent auprès du Messager de Dieu : les uns une poignée de la mer, les autres une gorgée des pluies abondantes."
+    30: "J’ai manqué au respect dû à la tradition de celui qui veillait dans la nuit jusqu’à ce que ses pieds souffrent d’un gonflement douloureux."
   },
   jawshan: {
     23: "Ô Celui à qui appartiennent la royauté et la majesté ! Ô Celui qui est le Très-Grand, le Sublime !",
@@ -134,6 +124,16 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     68: "Ô Celui qui voile les défauts ! Ô Celui qui dissipe les détresses !",
     69: "Ô Toi qui fais tourner les cœurs ! Ô Médecin des cœurs !",
     70: "Ô Toi qui illumines les cœurs ! Ô Compagnon intime des cœurs !"
+    31: "Le poids de la faim lui faisait serrer les entrailles ; il plaçait son flanc sous les pierres, lui qui avait la peau délicate.",
+    32: "Les hautes montagnes, chargées d’or, le tentèrent au sujet de lui-même ; mais il leur montra une fermeté et une noblesse d’âme incomparables.",
+    33: "Sa propre nécessité confirma son détachement à leur égard : la nécessité ne porte pas atteinte à la protection dont jouissent les êtres préservés.",
+    34: "Comment la nécessité pourrait-elle appeler vers les biens de ce monde celui sans lequel le monde ne serait pas sorti du néant ?",
+    35: "Muhammad est le maître des deux mondes, des deux catégories d’êtres et des deux peuples, arabes et non arabes.",
+    36: "Notre Prophète est celui qui ordonne et interdit ; nul n’est plus véridique que lui lorsqu’il dit « non » ou « oui ».",
+    37: "Il est le Bien-Aimé dont on espère l’intercession face à toute terreur parmi les épreuves redoutables.",
+    38: "Il a appelé à Dieu ; ceux qui s’attachent à lui tiennent fermement une corde qui ne se rompt pas.",
+    39: "Il a surpassé les prophètes par sa constitution et son caractère ; ils ne l’égalaient ni en science ni en générosité.",
+    40: "Tous puisent auprès du Messager de Dieu : les uns une poignée de la mer, les autres une gorgée des pluies abondantes."
   },
   idrisiyya: {}
 };
