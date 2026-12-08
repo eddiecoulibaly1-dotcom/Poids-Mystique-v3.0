@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T20:00:00Z",
+  "updatedAt": "2026-12-08T20:56:43Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -89,19 +89,22 @@
     "latestCycleAudit": {
       "branchRead": "dev/corpus-integrity-2026-12-07",
       "filesRead": [
-        "src/corpus.ts",
         "src/asset/arabicTranscriptions.ts",
         "src/asset/frenchTranslations.ts",
         "docs/corpus/target-books-status.json"
       ],
       "sourceLibrarySearch": [
         "Al Bourda.docx",
-        "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf"
+        "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+        "کتاب_الاجناس__arbic.pdf (not returned by targeted search in this run)",
+        "Toukhi PDF (not returned by targeted search in this run)",
+        "Livre solution 18572.pdf (not returned by targeted search in this run)"
       ],
       "findings": [
-        "The live Arabic dictionary contained a missing comma after Burda verse 20; corrected in commit 684b00de9d5981ab7787d0eda5488a99d234fc13.",
-        "The catalogue marks the five requested works as not fully embedded; this correctly reflects incomplete corpus coverage.",
-        "Library search reconfirmed Al Bourda.docx and the Jawshan PDF. This search did not return Kitab al-Ajnas, Toukhi, or Solution 18572 in this cycle; their previously recorded receipt status is retained, not reclassified as missing."
+        "Jawshan PDF pages 69–70 visually examined; Arabic transcription and French translation added to reader dictionaries.",
+        "Al-Burda source Library search confirms the full transcription document includes Al-Burda, Al-Mudariyya and Al-Muhammadiyya; source OCR remains imperfect.",
+        "Repository is public, default branch main; all writes in this run target development branch only.",
+        "Previously recorded Kitab al-Ajnas, Toukhi and Livre Solution 18572 receipt metadata retained; this run did not independently retrieve those files."
       ]
     }
   },
@@ -230,24 +233,26 @@
         121,
         122,
         123,
-        124
+        124,
+        69,
+        70
       ],
-      "arabicTranscription": "Pages PDF 67–68 transcrites visuellement depuis les images originales et intégrées au dictionnaire arabe.",
-      "frenchTranslation": "Pages PDF 67–68 traduites depuis l’arabe et intégrées au dictionnaire français.",
-      "comparison": "Images originales PDF 67–68 examinées; anglais et translittération imprimés utilisés uniquement comme contrôles secondaires.",
+      "arabicTranscription": "Pages PDF 67–70 transcrites visuellement depuis les images originales et intégrées au dictionnaire arabe.",
+      "frenchTranslation": "Pages PDF 67–70 traduites depuis l’arabe et intégrées au dictionnaire français.",
+      "comparison": "Images originales PDF 67–70 examinées; anglais et translittération imprimés utilisés uniquement comme contrôles secondaires.",
       "validation": "Lecture visuelle effectuée; relecture éditoriale indépendante en attente.",
-      "applicationIntegration": "Entrées arabes/françaises 67–68 ajoutées aux dictionnaires; fiche docs/corpus/jawshan/segment-067-068.md.",
+      "applicationIntegration": "Entrées arabes/françaises 67–70 ajoutées aux dictionnaires; fiche segment-069-070.md.",
       "tests": "TypeScript, RTL, navigation et sélecteur non exécutés.",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
-          67,
-          68
+          69,
+          70
         ],
         "section": "12 — For Protection from Calamities and for Good Fortune",
-        "arabicTranscription": "يَا عَلَّامَ الْغُيُوبِ يَا غَفَّارَ الذُّنُوبِ / يَا سَتَّارَ الْعُيُوبِ يَا كَاشِفَ الْكُرُوبِ",
-        "frenchTranslation": "Ô Connaisseur de l’invisible ! Ô Pardonneur des péchés ! / Ô Celui qui voile les défauts ! Ô Celui qui dissipe les détresses !",
-        "comparison": "Images originales comparées à l’anglais et à la translittération imprimés.",
+        "arabicTranscription": "يَا مُقَلِّبَ الْقُلُوبِ يَا طَبِيبَ الْقُلُوبِ / يَا مُنَوِّرَ الْقُلُوبِ يَا أَنِيسَ الْقُلُوبِ",
+        "frenchTranslation": "Ô Toi qui fais tourner les cœurs ! Ô Médecin des cœurs ! / Ô Toi qui illumines les cœurs ! Ô Compagnon intime des cœurs !",
+        "comparison": "Images PDF originales pages 69–70 examinées; anglais et translittération imprimés comme contrôle secondaire.",
         "validation": "Relecture indépendante en attente.",
         "readerIntegration": "Dictionnaires arabe/français mis à jour.",
         "tests": "Non exécutés."
