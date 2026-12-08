@@ -63,7 +63,17 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     17: "Qui donc pourra retenir les élans débridés de mon âme et la détourner de ses égarements, comme on maîtrise l’impétuosité des chevaux au moyen des rênes ?",
     18: "Ne cherche donc pas à briser son appétit par les péchés : la nourriture ne fait qu’accroître l’appétit du glouton.",
     19: "L’âme est comme un enfant : si tu le laisses, il grandit attaché au lait maternel ; mais si tu le sevres, il finit par être sevré.",
-    20: "Détourne donc son désir et prends garde de lui en laisser la maîtrise : le désir, lorsqu’il prend le dessus, rend sourd ou aveugle."
+    20: "Détourne donc son désir et prends garde de lui en laisser la maîtrise : le désir, lorsqu’il prend le dessus, rend sourd ou aveugle.",
+    21: "Prends garde à ton âme lorsqu’elle erre dans ses actes ; même si elle trouve le pâturage à son goût, ne la laisse pas s’y repaître.",
+    22: "Combien de plaisirs ont paru agréables à l’homme tout en étant mortels, sans qu’il se rende compte que le poison se cache dans la graisse.",
+    23: "Méfie-toi des pièges de la faim comme de ceux de la satiété : il arrive qu’une faim extrême soit moins nuisible que l’indigestion.",
+    24: "Fais couler les larmes d’un œil rempli de choses interdites, et impose-toi la discipline du repentir.",
+    25: "Contredis ton âme et Satan, désobéis-leur ; même s’ils te présentent un conseil parfaitement sincère, considère-les avec méfiance.",
+    26: "Ne prends ni l’un ni l’autre pour adversaire ou arbitre : tu connais la ruse de l’adversaire comme celle de l’arbitre.",
+    27: "Je demande pardon à Dieu pour une parole sans acte : par elle, j’ai attribué une descendance à celui qui est stérile.",
+    28: "Je t’ai commandé le bien, mais je ne m’y suis pas moi-même conformé ; je n’ai pas été droit. Comment pourrais-je donc te dire : « Sois droit » ?",
+    29: "Je n’ai pas accumulé d’œuvres surérogatoires avant la mort ; je n’ai accompli que les prières obligatoires et je n’ai pas jeûné davantage.",
+    30: "J’ai manqué au respect dû à la tradition de celui qui veillait dans la nuit jusqu’à ce que ses pieds souffrent d’un gonflement douloureux."
   },
   jawshan: {
     23: "Ô Celui à qui appartiennent la royauté et la majesté ! Ô Celui qui est le Très-Grand, le Sublime !",
