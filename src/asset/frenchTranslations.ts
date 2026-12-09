@@ -317,7 +317,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     69: "Ô Toi qui fais tourner les cœurs ! Ô Médecin des cœurs !",
     70: "Ô Toi qui illumines les cœurs ! Ô Compagnon intime des cœurs !",
     71: "Ô Toi qui dissipes les soucis ! Ô Toi qui soulages les afflictions !",
-    72: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur."
+    72: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.",
     73: "Ô Allah, je T’implore par Ton Nom : ô Majestueux, ô Beau.",
     74: "Ô Garant, ô Protecteur, ô Guide, ô Toi qui accueilles [les demandes] (lecture du dernier nom à confirmer sur une source arabe de référence).",
     75: "Ô Toi qui accordes [la victoire], ô Toi qui prodigues les dons, ô Toi qui absous, ô Toi qui transformes (sens précis des quatre noms à confirmer).",
