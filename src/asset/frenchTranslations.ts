@@ -321,6 +321,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     73: "Ô Allah, je T’implore par Ton Nom : ô Majestueux, ô Beau.",
     74: "Ô Garant, ô Protecteur, ô Guide, ô Toi qui accueilles [les demandes] (lecture du dernier nom à confirmer sur une source arabe de référence).",
     75: "Ô Toi qui accordes [la victoire], ô Toi qui prodigues les dons, ô Toi qui absous, ô Toi qui transformes (sens précis des quatre noms à confirmer).",
+    76: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.",
+    77: "Ô Guide de ceux qui sont désemparés ! Ô Secours de ceux qui implorent le secours !",
+    78: "Ô Celui qu’appellent au secours ceux qui crient à l’aide ! Ô Protecteur de ceux qui cherchent protection !",
   },
   idrisiyya: {}
 };
