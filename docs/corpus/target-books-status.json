@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T16:02:00Z",
+  "updatedAt": "2026-12-09T19:01:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -297,14 +297,16 @@
         121,
         122,
         123,
-        124
+        124,
+        125,
+        126
       ],
-      "arabicTranscription": "Audit du code courant : 60 clés présentes — PDF 21–30, 33–78 et 121–124; trous : 31–32, 79–120 et 125–566.",
-      "frenchTranslation": "60 traductions françaises présentes pour les mêmes pages, dont le lot 121–124 ajouté pendant ce cycle.",
-      "comparison": "Pages 121–124 comparées visuellement au scan; anglais/translittération imprimés utilisés uniquement comme contrôle secondaire.",
-      "validation": "Pages 121–124 en attente de relecture indépendante; non déclarées terminées.",
-      "applicationIntegration": "60 paires de clés arabe/français dans les dictionnaires; couverture discontinue, corpus de 566 pages non complet.",
-      "tests": "Tests RTL, navigation, sélecteur, régression et CI non exécutés dans ce lot.",
+      "arabicTranscription": "62 clés arabe/français confirmées dans les dictionnaires de la branche : pages PDF 21–30, 33–78, 121–126. Pages 125–126 rapprochées de la source PDF : p.125 translittération « ya sahiba kulli najwa, muntaha kulli shakwa » confirme يَا صَاحِبَ كُلِّ نَجْوَى يَا مُنْتَهَى كُلِّ شَكْوَى; p.126 refrain confirmé.",
+      "frenchTranslation": "62 traductions françaises présentes pour les pages listées; pages 125–126 : « Ô Toi qui connais tous les secrets ! Ô Toi vers qui aboutissent toutes les plaintes ! » et refrain « Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur. »",
+      "comparison": "Pages PDF 125–126 : extraction OCR arabe défectueuse; contrôle par image/page source, translittération et anglais imprimés. La p.125 est confirmée par la translittération; p.126 par le refrain arabe/translittération. Une seconde édition et relecture humaine indépendante restent requises.",
+      "validation": "En attente de relecture éditoriale indépendante; ne pas compter comme validation finale.",
+      "applicationIntegration": "62 paires de clés arabe/français présentes dans les dictionnaires; couverture discontinue. Les clés 125–126 sont effectivement présentes dans les fichiers actuels.",
+      "tests": "Typecheck, tests moteur, RTL, navigation, sélecteur, régression, CI et Preview non exécutés/confirmés pendant ce cycle.",
       "sourceReview121to124": "Résolu par inspection directe des images PDF 121–124 : l’OCR arabe est corrompu mais les quatre lignes ont été transcrites depuis les scans, traduites en français et intégrées aux dictionnaires. Relecture indépendante et tests applicatifs encore requis.",
       "latestEditorialLot": {
         "pages": [
@@ -340,9 +342,22 @@
         "arabicTranscription": "4/4 lignes transcrites depuis les images originales; OCR écarté.",
         "frenchTranslation": "4/4 traductions réalisées depuis l'arabe visible.",
         "comparison": "Contrôle visuel de chaque page; anglais et translittération utilisés uniquement comme repères secondaires.",
-        "validation": "En attente de relecture indépendante.",
+        "validation": "En attente de relecture indépendante; 121–124 seulement, non revalidées dans ce cycle.",
         "applicationIntegration": "Clés 121–124 présentes dans ARABIC_TRANSCRIPTIONS.jawshan et FRENCH_TRANSLATIONS.jawshan.",
         "tests": "Non exécutés."
+      },
+      "latestVerifiedLot125to126": {
+        "pages": [
+          125,
+          126
+        ],
+        "source": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf, pages PDF 125–126 sur 566; source Library turn5file1.",
+        "arabicTranscription": "P.125 يَا صَاحِبَ كُلِّ نَجْوَى يَا مُنْتَهَى كُلِّ شَكْوَى; p.126 سُبْحَانَكَ يَا لَا إِلَهَ إِلَّا أَنْتَ الْغَوْثُ الْغَوْثُ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ.",
+        "frenchTranslation": "P.125 Ô Toi qui connais tous les secrets ! Ô Toi vers qui aboutissent toutes les plaintes ! P.126 Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.",
+        "comparison": "P.125 : translittération et traduction anglaise imprimées concordent avec l'arabe du dictionnaire; OCR arabe source défectueux. P.126 : refrain contrôlé sur le contenu source. Image-source consultée; validation humaine indépendante en attente.",
+        "validation": "Non validé définitivement.",
+        "applicationIntegration": "Les deux clés 125 et 126 sont déjà présentes dans arabicTranscriptions.ts et frenchTranslations.ts au SHA des blobs audités.",
+        "tests": "Non exécutés dans ce cycle."
       }
     },
     {
@@ -456,55 +471,37 @@
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
-    "date": "2026-12-09T15:45:00Z",
-    "branch": "dev/corpus-integrity-2026-12-07",
-    "work": "Jawshan pages 73-78 transcribed from the source PDF page images and translated into French from Arabic; dictionary separators repaired; catalogue updated.",
-    "source": {
-      "file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
-      "pdfPages": [
-        73,
-        74,
-        75,
-        76,
-        77,
-        78
-      ],
-      "imagesInspected": true
+    "branchRead": "dev/corpus-integrity-2026-12-07",
+    "filesRead": [
+      "src/asset/arabicTranscriptions.ts",
+      "src/asset/frenchTranslations.ts",
+      "docs/corpus/target-books-status.json",
+      "package.json"
+    ],
+    "sourceLibrarySearch": [
+      "Al Bourda.docx retrouvé (turn5file0)",
+      "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf retrouvé (turn5file1); pages 125–126 lues avec texte et images."
+    ],
+    "findings": [
+      "SHA des blobs courants : frenchTranslations.ts 10649ef4e297adf0f875e918dbd1d4ae0eb607ae; arabicTranscriptions.ts a1e1c4d07c0733d84044907838f706240217c6ef.",
+      "Les pages Jawshan 125 et 126 sont effectivement présentes dans les deux dictionnaires de la branche; le précédent audit qui affirmait leur absence était erroné.",
+      "Le PDF source de 566 pages confirme le texte de la page 125 via la translittération/anglais imprimés malgré un OCR arabe défectueux; page 126 correspond au refrain.",
+      "Aucune nouvelle traduction n'a été créée pendant ce cycle; registre corrigé pour tracer les pages source 125–126 et leur état de validation.",
+      "Al-Burda DOCX retrouvé dans Library. Recherche Library n'a pas retourné dans ce cycle le PDF exact Kitāb al-Ajnās, Toukhi ou Livre Solution 18572; ne pas les déclarer absents de la Library sur cette seule recherche.",
+      "Aucun test, workflow CI, déploiement Preview ou APK n'a été exécuté/vérifié pendant ce cycle."
+    ],
+    "sourceAudit": {
+      "jawshan": "turn5file1",
+      "qasidas": "turn5file0"
     },
-    "transcription": "6/6 pages added to Arabic dictionary; page 74 final divine epithet and page 75 rare epithets flagged for lexical review.",
-    "translation": "6/6 French entries added; uncertain lexical nuances explicitly marked on pages 74-75.",
-    "comparison": "Original page images inspected for pages 73-78; OCR corruption on pages 77-78 resolved by visual reading.",
-    "validation": "Independent scholarly/lexical review pending, especially epithets on pages 74-75.",
-    "integration": "Arabic and French dictionary entries committed; catalogue range updated through page 78.",
-    "tests": "No TypeScript, RTL, navigation, language-selector or regression tests executed; CI pending.",
-    "preview": "No Preview deployment verified.",
-    "apk": "No APK built or verified.",
-    "production": "untouched; no signed Release APK.",
     "commits": {
-      "arabic": "8957a89d085cbfdbdae5ff05ac643cfca1f75d37",
-      "french": "5aa0235932537d3c115aff516bb6f97f1d857556",
-      "arabic76to78": "27354438011d7f9a7613c96bbbd5607818d65248",
-      "french76to78": "292acfebdce024c54ec12e5392447b55bee85211",
-      "catalogue": "d9ccd541e237d65086f3b31b41cb79968523175b",
-      "dictionarySyntaxFix": "bec78117e62c06f030c13667c7bdb43a3ae684f1",
-      "dictionaryFrenchSyntaxFix": "877987bd208885745403d6632de5c03b7b5a7e33"
+      "frenchBlobSha": "10649ef4e297adf0f875e918dbd1d4ae0eb607ae",
+      "arabicBlobSha": "a1e1c4d07c0733d84044907838f706240217c6ef"
     },
-    "latestJawshanBatch": {
-      "pdfPages": [
-        73,
-        74,
-        75,
-        76,
-        77,
-        78
-      ],
-      "arabicTranscription": "6/6 pages 73-78 intégrées",
-      "frenchTranslation": "6/6 pages 73-78 traduites et intégrées; ambiguïtés lexicales signalées pages 74-75",
-      "comparison": "images PDF consultées",
-      "validation": "revue indépendante en attente",
-      "tests": "non exécutés"
-    },
-    "branchHead": "877987bd208885745403d6632de5c03b7b5a7e33"
+    "ci": "Non vérifiée dans ce cycle.",
+    "preview": "Aucun déploiement Preview vérifié.",
+    "apk": "Indisponible; aucune compilation et vérification de fichier effectuées.",
+    "production": "Intacte; aucun Release signé ou publié."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
