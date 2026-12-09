@@ -173,7 +173,17 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     127: "Ils la prirent éternellement sous leur protection, tels un père excellent et un époux excellent ; elle ne fut ni orpheline ni veuve.",
     128: "Ils sont des montagnes : interroge ceux qui les affrontèrent sur ce qu’ils virent d’eux dans chaque rencontre.",
     129: "Interroge Ḥunayn, Badr et Uḥud : ces épisodes furent pour eux des épreuves mortelles plus terribles que la maladie.",
-    130: "Ils revenaient avec les lames rougies, après avoir pénétré parmi les ennemis aux chevelures noires."
+    130: "Ils revenaient avec les lames rougies, après avoir pénétré parmi les ennemis aux chevelures noires.",
+    131: "Ils écrivaient avec leurs lances brunes, telles des calames : leurs traits ne laissaient aucune partie du corps sans une marque nettement inscrite.",
+    132: "Leur armure et leurs armes portaient des signes qui les distinguaient ; de même, la rose se reconnaît à son signe, distinct de celui du *salam* (plante ainsi nommée dans le vers).",
+    133: "Les vents de la victoire t’apportent leur parfum ; tant leur éclat est grand, tu pourrais prendre chaque guerrier pour une fleur encore enfermée dans son bouton.",
+    134: "Sur le dos de leurs chevaux, ils semblaient être des pousses sur les collines : cette fermeté venait de leur résolution, non de la solidité de leurs sangles.",
+    135: "Les cœurs des ennemis s’envolaient d’effroi devant leur vaillance ; on ne distinguait plus les jeunes guerriers des troupeaux serrés.",
+    136: "Celui que soutient le Messager de Dieu, même les lions, s’il les rencontre dans leurs tanières, tremblent devant lui.",
+    137: "Tu ne verras aucun allié qui ne soit victorieux grâce à lui, ni aucun ennemi qui ne soit brisé.",
+    138: "Il a placé sa communauté dans la protection de sa religion, comme le lion demeure dans sa tanière avec ses petits.",
+    139: "Combien de querelleurs les paroles de Dieu ont-elles confondus en cette matière ! Combien de contradicteurs la preuve décisive a-t-elle vaincus !",
+    140: "Le savoir d’un homme illettré te suffit comme miracle, au sein de l’ignorance ; et son éducation, malgré son orphelinat, est elle aussi un signe."
   },
   jawshan: {
     23: "Ô Celui à qui appartiennent la royauté et la majesté ! Ô Celui qui est le Très-Grand, le Sublime !",
