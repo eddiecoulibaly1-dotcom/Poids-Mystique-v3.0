@@ -1,5 +1,5 @@
 export type CorpusBook = {
-  id: 'barhout' | 'idrisiyya' | 'burda' | 'ajnas' | 'jawshan' | 'toukhi' | 'solution-18572';
+  id: 'barhout' | 'idrisiyya' | 'burda' | 'mudariyya' | 'muhammadiyya' | 'ajnas' | 'jawshan' | 'toukhi' | 'solution-18572';
   title: string;
   subtitle: string;
   pages: number | null;
@@ -34,12 +34,30 @@ export const CORPUS: CorpusBook[] = [
   },
   {
     id: 'burda',
-    title: 'Al-Burda, Al-Mudariyya et Al-Muhammadiyya',
-    subtitle: 'الكواكب الدرية في مدح خير البرية المعروفة بـ : البردة',
+    title: 'Al-Burda',
+    subtitle: 'الكواكب الدرية في مدح خير البرية — القصيدة البردة',
     pages: 73,
-    source: 'Source Library reçue : Al Bourda.docx. Elle contient Al-Burda (161 vers et vers additionnels), Al-Mudariyya (41 vers), Al-Muhammadiyya (16 vers), introduction et commentaire. Transcription arabe disponible dans le document ; comparaison et intégration au lecteur à effectuer.',
+    source: 'Al Bourda.docx — Al-Burda, 161 vers principaux et vers additionnels. Dictionnaires arabe/français partiels ; validation éditoriale et intégration complète en attente.',
     file: 'Al Bourda.docx',
     available: false
+  },
+  {
+    id: 'mudariyya',
+    title: 'Al-Mudariyya',
+    subtitle: 'القصيدة المضرية في الصلاة على خير البرية',
+    pages: 41,
+    source: 'Al Bourda.docx, paragraphes Word 186–227. 41 vers arabes et français intégrés aux dictionnaires ; comparaison indépendante et validation éditoriale en attente.',
+    file: 'Al Bourda.docx',
+    available: true
+  },
+  {
+    id: 'muhammadiyya',
+    title: 'Al-Muhammadiyya',
+    subtitle: 'القصيدة المحمدية للإمام البوصيري',
+    pages: 16,
+    source: 'Al Bourda.docx, paragraphes Word 229–244. 16 vers arabes et français intégrés aux dictionnaires ; comparaison indépendante et validation éditoriale en attente.',
+    file: 'Al Bourda.docx',
+    available: true
   },
   {
     id: 'ajnas',
