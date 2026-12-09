@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T20:00:00Z",
+  "updatedAt": "2026-12-09T22:02:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -547,6 +547,61 @@
       "alMudariyya": "41/41 clés arabes et 41/41 traductions françaises.",
       "alMuhammadiyya": "16/16 clés arabes et 16/16 traductions françaises.",
       "jawshan": "60 paires de clés : pages PDF 21–30, 33–78 et 121–124; couverture discontinue."
+    }
+  },
+  "lastAutomationAudit": {
+    "at": "2026-12-09T22:02:00Z",
+    "branch": "dev/corpus-integrity-2026-12-07",
+    "branchHeadAudited": "f151746c1969af1e7242142c50838c8c4fee4b5c",
+    "qasidaPriority": {
+      "source": "Al Bourda.docx, Library file turn5file0; full extracted text read through page 10.",
+      "burda": "161 principal verses and 7 appended verses are reported by source transcription; 161 Arabic/French dictionary pairs are recorded in current registry. Seven appended verses remain to be transcribed/compared and integrated.",
+      "mudariyya": "41 Arabic/French pairs present; source XML paragraphs 186–227; independent editorial validation pending.",
+      "muhammadiyya": "16 Arabic/French pairs present; source XML paragraphs 229–244; independent editorial validation pending.",
+      "comparison": "No second edition comparison or independent editorial validation completed in this cycle."
+    },
+    "sourceLibrary": {
+      "ajnas": {
+        "file": "کتاب_الاجناس__arbic(1).pdf",
+        "libraryFileId": "libfile_9a12ad4240b481919fceaa3a975d5611",
+        "pages": 150,
+        "inspectedPdfPages": [
+          4,
+          5
+        ],
+        "translationProduced": false,
+        "note": "Interior scan pages located and read request returned page images; not transcribed because qasida validation remains the first priority."
+      },
+      "jawshan": {
+        "file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+        "libraryFileId": "libfile_6c387a1110fc8191ada2a5eb9fa2ea10",
+        "pages": 566
+      },
+      "toukhi": {
+        "file": "Toukhi utilisation des lettres et guerisons .(1).pdf",
+        "libraryFileId": "libfile_687c1d325c848191acef0c3089bef95e"
+      },
+      "solution18572": {
+        "file": "Livre solution 18572.pdf",
+        "libraryFileId": "libfile_d355faa7396c8191b87c6eb96507d2d6",
+        "title": "Livre Solution 18572",
+        "author": "Inconnu"
+      }
+    },
+    "previewBuild": {
+      "workflowRun": 48297768898,
+      "runNumber": 60,
+      "conclusion": "success",
+      "branch": "dev/corpus-integrity-2026-12-07",
+      "commit": "f151746c1969af1e7242142c50838c8c4fee4b5c",
+      "artifactId": 16282162022,
+      "artifact": "poids-mystique-preview-apk",
+      "apk": "poids-mystique-preview.apk",
+      "apkBytes": 62832648,
+      "apkSha256": "99b97306ae00598e10143218f880c409262e05467976b2778156cdaa901af784",
+      "archiveIntegrity": "APK extracted from workflow artifact; ZIP integrity check passed with no errors.",
+      "visualDeviceTests": "not performed",
+      "production": "untouched; no Release signing or publication"
     }
   }
 }
