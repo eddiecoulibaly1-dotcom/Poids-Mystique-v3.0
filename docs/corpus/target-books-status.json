@@ -436,37 +436,40 @@
     "burdaVerses121to130Documentation": "263773bb9694301bce70057a9d525358af1f5144",
     "alBurdaVerses141to150ArabicCommit": "9616a4a722805105e5cd87436fb88256f0ad70ee",
     "alBurdaVerses141to150FrenchCommit": "bbb794b1d871b703dca923761945080ab1df2576",
-    "alBurdaVerses141to150DocumentationCommit": "83c8bb58cc2ae427d53d245e753d95b365ee31c8"
+    "alBurdaVerses141to150DocumentationCommit": "83c8bb58cc2ae427d53d245e753d95b365ee31c8",
+    "alBurdaVerses151to161ArabicCommit": "5a6557034d0491e7e98cd8d004e20babd1a35f13",
+    "alBurdaVerses151to161FrenchCommit": "dbd3369c1dffc47f876a3f7ae66d144d58cf256b",
+    "alBurdaVerses151to161DocumentationCommit": "6726a3f7f2974d07aa3f400522d287188febb414"
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
-    "date": "2026-12-09T12:58:18Z",
+    "date": "2026-12-09T13:57:48Z",
     "branch": "dev/corpus-integrity-2026-12-07",
-    "work": "Al-Burda verses 141-150 transcribed from the source DOCX and translated into French; both language dictionaries updated.",
+    "work": "Al-Burda verses 151-161 transcribed from the native DOCX and translated into French from Arabic; dictionary updates committed.",
     "source": {
       "file": "Al Bourda.docx",
       "paragraphs": [
-        157,
-        166
+        167,
+        177
       ],
       "printedVerses": [
-        141,
-        150
+        151,
+        161
       ]
     },
-    "arabicCommit": "9616a4a722805105e5cd87436fb88256f0ad70ee",
-    "frenchCommit": "bbb794b1d871b703dca923761945080ab1df2576",
-    "documentationCommit": "83c8bb58cc2ae427d53d245e753d95b365ee31c8",
-    "transcription": "10/10 source verses inserted in ARABIC_TRANSCRIPTIONS.burda",
-    "translation": "10/10 French working translations inserted in FRENCH_TRANSLATIONS.burda",
-    "comparison": "Compared against native DOCX paragraph text; second-edition comparison pending.",
-    "validation": "Not independently validated; lexical/contextual review required, especially verses 142, 145, 147 and 148.",
-    "integration": "Keys 141-150 added to both burda dictionaries; runtime rendering not verified.",
-    "tests": "No fresh TypeScript, unit, RTL, navigation, language-selector or regression test executed for this batch.",
-    "preview": "No new Preview deployment confirmed.",
-    "apk": "No APK built and verified in this cycle.",
+    "arabicCommit": "5a6557034d0491e7e98cd8d004e20babd1a35f13",
+    "frenchCommit": "dbd3369c1dffc47f876a3f7ae66d144d58cf256b",
+    "documentationCommit": "6726a3f7f2974d07aa3f400522d287188febb414",
+    "transcription": "11/11 added to ARABIC_TRANSCRIPTIONS.burda",
+    "translation": "11/11 working French translations added to FRENCH_TRANSLATIONS.burda from Arabic",
+    "comparison": "Compared against primary DOCX Arabic; independent second-edition comparison pending.",
+    "validation": "Editorial review pending; lexical/theological review required for verses 151,154,155,157,159,161.",
+    "integration": "Dictionary commits completed; post-write reread and runtime rendering check pending.",
+    "tests": "No fresh TypeScript, unit, RTL, navigation, language-selector or regression tests executed.",
+    "preview": "No new Preview deployment verified.",
+    "apk": "No APK built or verified in this cycle.",
     "production": "Untouched; no signed Release.",
-    "nextAction": "Run TypeScript and regression CI for this dictionary batch; verify reader rendering, then complete Al-Burda verses 151-161 and appended verses before starting Kitab al-Ajnas."
+    "nextAction": "Verify the two dictionaries after writes, run development CI, integrate the seven appended Burda verses as a distinct supplement, then begin Kitab al-Ajnas."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
