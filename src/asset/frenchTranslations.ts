@@ -164,6 +164,16 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     118: "Lorsque Dieu appela notre appelant à Lui obéir par l'intermédiaire du plus noble des messagers, nous devînmes la plus noble des communautés.",
     119: "Les nouvelles de sa mission effrayèrent les cœurs des ennemis, comme une alerte qui fait fuir un troupeau de brebis insouciantes.",
     120: "Il continua de les rencontrer dans chaque champ de bataille, jusqu'à ce qu'ils ressemblent à de la chair posée sur un billot, transpercés par les lances.",
+    121: "Ils souhaitaient prendre la fuite ; ils en vinrent presque à envier les membres dispersés, emportés avec les aigles et les vautours.",
+    122: "Les nuits s’écoulaient sans qu’ils en connussent le nombre, sauf lorsqu’elles appartenaient aux mois sacrés.",
+    123: "On aurait dit que la religion était un hôte venu s’établir dans leur camp, accueilli par chaque noble guerrier avide de combattre les ennemis.",
+    124: "Il entraîne une mer d’armée sur des montures rapides, lançant une vague de héros qui s’entrechoquent.",
+    125: "Chacun d’eux s’était porté volontaire pour Dieu, espérant Sa récompense, frappant l’ennemi d’un coup qui extirpait et abattait l’incroyance.",
+    126: "Ainsi la communauté de l’islam, grâce à eux, après son éloignement, retrouva des liens de parenté et de proximité.",
+    127: "Ils la prirent éternellement sous leur protection, tels un père excellent et un époux excellent ; elle ne fut ni orpheline ni veuve.",
+    128: "Ils sont des montagnes : interroge ceux qui les affrontèrent sur ce qu’ils virent d’eux dans chaque rencontre.",
+    129: "Interroge Ḥunayn, Badr et Uḥud : ces épisodes furent pour eux des épreuves mortelles plus terribles que la maladie.",
+    130: "Ils revenaient avec les lames rougies, après avoir pénétré parmi les ennemis aux chevelures noires."
   },
   jawshan: {
     23: "Ô Celui à qui appartiennent la royauté et la majesté ! Ô Celui qui est le Très-Grand, le Sublime !",
