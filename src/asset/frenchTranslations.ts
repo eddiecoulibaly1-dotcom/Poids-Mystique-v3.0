@@ -134,7 +134,16 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     88: "Par un nuage chargé de pluie, ou bien tu aurais cru que les vallées recevaient une libéralité de la mer ou un torrent déferlant.",
     89: "Laisse-moi décrire les signes qui se sont manifestés en lui, éclatants comme le feu d’hospitalité aperçu la nuit au sommet d’une hauteur.",
     90: "La perle gagne en beauté lorsqu’elle est enfilée ; sa valeur ne diminue pas lorsqu’elle demeure isolée.",
-
+    91: "Les aspirations des poètes qui cherchent à le louer peuvent-elles atteindre les trésors de noblesse morale et de qualités généreuses qu’il possède ?",
+    92: "Ce sont des signes de vérité venant du Tout-Miséricordieux : révélés dans le temps, tandis que l’attribut de Celui qu’ils décrivent est éternel.",
+    93: "Ils ne sont pas liés à une époque, alors qu’ils nous renseignent sur la Résurrection, sur le peuple de ʿĀd et sur Iram.",
+    94: "Ils demeurent parmi nous et surpassent ainsi tous les miracles des prophètes : ceux-ci se sont manifestés, puis ont cessé, tandis que ces signes perdurent.",
+    95: "Ce sont des paroles décisives qui ne laissent subsister aucun doute chez celui qui conteste ; elles n’ont besoin d’aucun arbitre.",
+    96: "Jamais elles n’ont été combattues sans que l’ennemi le plus acharné ne revienne de ce combat en déposant les armes.",
+    97: "Leur éloquence a réfuté la prétention de celui qui les conteste, comme une personne jalouse repousse la main d’un agresseur loin de ce qui lui est sacré.",
+    98: "Leurs significations sont comme les vagues de la mer, abondantes et inépuisables ; leur beauté et leur valeur dépassent même celles de ses perles.",
+    99: "Leurs merveilles ne se comptent ni ne se dénombrent, et leur abondance ne saurait lasser celui qui les fréquente.",
+    100: "Le regard de celui qui les récite en est réjoui. Je lui dis alors : « Tu as assurément saisi la corde de Dieu ; attache-toi fermement à elle. »",
   },
   jawshan: {
     23: "Ô Celui à qui appartiennent la royauté et la majesté ! Ô Celui qui est le Très-Grand, le Sublime !",
