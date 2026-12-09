@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T23:56:30Z",
+  "updatedAt": "2026-12-09T00:55:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -88,23 +88,29 @@
     },
     "latestCycleAudit": {
       "branchRead": "dev/corpus-integrity-2026-12-07",
+      "branchExistence": "confirmed by GitHub branch search",
       "filesRead": [
         "src/asset/arabicTranscriptions.ts",
         "src/asset/frenchTranslations.ts",
+        "src/corpus.ts",
         "docs/corpus/target-books-status.json"
       ],
       "sourceLibrarySearch": [
-        "Al Bourda.docx",
-        "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
-        "کتاب_الاجناس__arbic.pdf (not returned by targeted search in this run)",
-        "Toukhi PDF (not returned by targeted search in this run)",
-        "Livre solution 18572.pdf (not returned by targeted search in this run)"
+        "Al Bourda.docx — exact Library item found; full transcription text available in 541 extracted lines.",
+        "کتاب_الاجناس__arbic.pdf — exact Library item found at /کتاب_الاجناس__arbic.pdf; PDF images 1–3 inspected.",
+        "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf — exact Library item found; PDF images 71–72 inspected.",
+        "Toukhi utilisation des lettres et guerisons .(1).pdf — exact Library item found; PDF images 1–3 inspected; 36 pages.",
+        "Livre solution 18572.pdf — exact Library item found; PDF images 1–3 inspected; 150 pages."
       ],
       "findings": [
-        "Jawshan PDF pages 69–70 visually examined; Arabic transcription and French translation added to reader dictionaries.",
-        "Al-Burda source Library search confirms the full transcription document includes Al-Burda, Al-Mudariyya and Al-Muhammadiyya; source OCR remains imperfect.",
-        "Repository is public, default branch main; all writes in this run target development branch only.",
-        "Previously recorded Kitab al-Ajnas, Toukhi and Livre Solution 18572 receipt metadata retained; this run did not independently retrieve those files."
+        "Branch dev/corpus-integrity-2026-12-07 exists. GitHub combined-status query for the registry-referenced SHA 5e65c5c9c8375b03d95736f87780d4b9e6d40d2e returned no status records; push workflow-run query for that SHA returned no runs. No new CI or Preview success is asserted.",
+        "Library recursive PDF listing confirms the exact Kitab al-Ajnas, Toukhi, Livre solution 18572 and Jawshan files are present. The earlier statement that the latter three files could not be retrieved is superseded.",
+        "Kitab al-Ajnas pages 1–3 were visually inspected. PDF page 2 visibly reads كتاب الأجناس and لا صف بن برخيا (author-line reading remains provisional); subtitle reads يشتمل على استخدامات وعزائم وخواتم وغيرها. No interior translation was produced this cycle.",
+        "Toukhi pages 1–3 were visually inspected. Page 1 title reads السر المكشوف (في) طب الحروف; pages 2–3 show the sections كشف الرجال, حرف الألف and حرف الباء. No page translation was produced this cycle.",
+        "Livre solution 18572 pages 1–3 were visually inspected. The scan contains a printed Arabic title and author-like lines, but user-mandated catalog identity remains exactly Livre Solution 18572 / Inconnu; no metadata inferred from the scan.",
+        "Jawshan PDF pages 71–72 were visually inspected. Page 71 Arabic reads يا مفرج الهموم يا منفس الغموم; page 72 is the refrain سبحانك يا لا إله إلا أنت الغوث الغوث خلصنا من النار يا رب. These pages are not yet integrated or counted as translated.",
+        "Priority-one corpus remains incomplete: Al-Burda 1–40 integrated; 41–50 remain an unvalidated work draft; Al-Mudariyya 41-verse and Al-Muhammadiyya 16-verse French drafts remain unvalidated and not integrated. No new verse batch was promoted to complete.",
+        "No source-image comparison, reader integration or tests were completed for the draft verses 41–50 in this cycle. Production untouched; no Release APK authorized or published."
       ]
     }
   },
@@ -178,7 +184,7 @@
       "coverPage": 2,
       "coverReading": "كتاب الأجناس",
       "authorReadingCandidate": "لاصف بن برخيا",
-      "sourceStatus": "Source Library retrouvée et pages 1–3 examinées visuellement; couverture PDF p.2 lit كتاب الأجناس, لاصف بن برخيا; sous-titre visible: يشتمل على استخدامات وعزائم وخواتم وغيرها. Attribution lue sur le scan, authenticité historique non établie.",
+      "sourceStatus": "Exact Library file /کتاب_الاجناس__arbic.pdf found; PDF images 1–3 inspected. Cover page 2 visually reads كتاب الأجناس; author line is provisional; user-reported edition count remains 150 pages pending metadata reconciliation.",
       "arabicTranscription": "Couverture PDF p.2 transcrite visuellement; pages intérieures à traiter.",
       "frenchTranslation": "pending",
       "comparison": "pending",
@@ -186,7 +192,12 @@
       "applicationIntegration": "catalogue placeholder only",
       "tests": "not run",
       "note": "Do not mark source missing; preserve the 150-page user-specified edition separately from any other pagination.",
-      "sourceFileLibrary": "کتاب_الاجناس__arbic(1).pdf"
+      "sourceFileLibrary": "کتاب_الاجناس__arbic(1).pdf",
+      "lastInspectedPdfPages": [
+        1,
+        2,
+        3
+      ]
     },
     {
       "id": "jawshan",
@@ -243,6 +254,10 @@
         66,
         67,
         68,
+        69,
+        70,
+        71,
+        72,
         117,
         118,
         119,
@@ -250,9 +265,7 @@
         121,
         122,
         123,
-        124,
-        69,
-        70
+        124
       ],
       "arabicTranscription": "Pages PDF 67–70 transcrites visuellement depuis les images originales et intégrées au dictionnaire arabe.",
       "frenchTranslation": "Pages PDF 67–70 traduites depuis l’arabe et intégrées au dictionnaire français.",
@@ -280,26 +293,36 @@
         "catalogueCommit": "161fcc6d4e6443a71c438cfd77a39bd197ca1070",
         "sourceAuditCommit": "ec9deda537ab140a30c439fd3f23b9d702de5ba3",
         "editorialCommit": "475124772aaf78ff86773905f61286471e87abba"
-      }
+      },
+      "lastInspectedPages": [
+        71,
+        72
+      ],
+      "lastInspection": "PDF page 71 Arabic image: يا مفرج الهموم يا منفس الغموم; PDF page 72 Arabic refrain image inspected. Not translated or integrated."
     },
     {
       "id": "toukhi",
       "title": "Utilisation des lettres et guérisons",
       "sourcePages": 36,
-      "sourceStatus": "Source Library retrouvée: Toukhi utilisation des lettres et guerisons .(1).pdf (36 pages); images PDF p.1–3 examinées. Page 1 porte السر المكشوف (في) طب الحروف; transcription intérieure commencée, traduction à faire.",
+      "sourceStatus": "Exact Library file Toukhi utilisation des lettres et guerisons .(1).pdf found; 36 pages; images 1–3 visually inspected. Page 1 title: السر المكشوف (في) طب الحروف; pages 2–3 include كشف الرجال / حرف الألف / حرف الباء.",
       "arabicTranscription": "Page PDF 1: titre visible السر المكشوف (في) طب الحروف; pages 2–3 contiennent كشف الرجال / حرف الألف puis حرف الباء; transcription complète non faite.",
       "frenchTranslation": "pending",
       "comparison": "pending",
       "validation": "pending",
       "applicationIntegration": "catalogue placeholder only",
       "tests": "not run",
-      "sourceFileLibrary": "Toukhi utilisation des lettres et guerisons .(1).pdf"
+      "sourceFileLibrary": "Toukhi utilisation des lettres et guerisons .(1).pdf",
+      "lastInspectedPdfPages": [
+        1,
+        2,
+        3
+      ]
     },
     {
       "id": "solution-18572",
       "title": "Livre Solution 18572",
       "sourcePages": 150,
-      "sourceStatus": "Source Library reçue : Livre solution 18572.pdf, 150 pages. Titre officiel : Livre Solution 18572. Auteur : Inconnu, selon la désignation de l’utilisateur.",
+      "sourceStatus": "Exact Library file Livre solution 18572.pdf found; 150 pages; images 1–3 visually inspected. Preserve user-specified catalog title Livre Solution 18572 and author Inconnu; scan metadata is not substituted.",
       "titleAndAuthorIdentification": "Titre officiel fixé par l’utilisateur : Livre Solution 18572. Auteur : Inconnu. Ne pas inférer ni substituer un titre ou un auteur.",
       "arabicTranscription": "pending visual examination",
       "frenchTranslation": "pending",
@@ -308,19 +331,23 @@
       "applicationIntegration": "not present in current corpus catalogue",
       "tests": "not run",
       "sourceFileLibrary": "Livre solution 18572.pdf",
-      "note": "Conserver le titre exact « Livre Solution 18572 » et le champ auteur « Inconnu »."
+      "note": "Conserver le titre exact « Livre Solution 18572 » et le champ auteur « Inconnu ».",
+      "lastInspectedPdfPages": [
+        1,
+        2,
+        3
+      ]
     }
   ],
   "nextVerifiedBatch": {
     "book": "burda",
-    "part": "lecteur multipoèmes",
-    "source": "DOCX XML native already extracted for Al-Mudariyya (41 verses) and Al-Muhammadiyya (16 verses).",
-    "task": "Add explicit poem identifiers and verse-level rendering so both completed editorial translations can be integrated without colliding with Al-Burda verse indexes.",
-    "arabicTranscription": "Al-Mudariyya 41/41 and Al-Muhammadiyya 16/16 extracted",
-    "frenchTranslation": "both editorial drafts completed",
-    "comparison": "second-edition comparison pending",
+    "part": "Al-Burda verses 41–50 source-image comparison, then integrate Mudariyya and Muhammadiyya only after Arabic/French alignment is independently checked.",
+    "source": "Al Bourda.docx Library source; OCR lines 159 onward identify verses 51–56, but OCR glyph order remains defective.",
+    "arabicTranscription": "Verses 41–50 remain a provisional draft; no new transcription approved.",
+    "frenchTranslation": "Al-Mudariyya 41 and Al-Muhammadiyya 16 French drafts exist in repository documents.",
+    "comparison": "Second edition and source image comparison pending.",
     "independentReview": "pending",
-    "readerIntegration": "pending",
+    "readerIntegration": "pending for the two separate qasidas",
     "automatedTests": "pending"
   },
   "latestChanges": {
@@ -363,33 +390,29 @@
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
     "branchRead": "dev/corpus-integrity-2026-12-07",
+    "branchExistence": "confirmed by GitHub branch search",
     "filesRead": [
       "src/asset/arabicTranscriptions.ts",
       "src/asset/frenchTranslations.ts",
       "src/corpus.ts",
-      "docs/corpus/target-books-status.json",
-      "docs/corpus/burda/segment-verses-031-040-work.md",
-      "docs/corpus/target-books-status.json",
-      "src/corpus.ts",
-      "src/asset/arabicTranscriptions.ts",
-      "src/asset/frenchTranslations.ts",
-      "docs/corpus/burda/segment-verses-041-050-work.md"
+      "docs/corpus/target-books-status.json"
     ],
     "sourceLibrarySearch": [
-      "Al Bourda.docx (retrieved; 541 extracted lines; pages 2–3 include Al-Burda verses 1–56, Mudariyya 41 verses and Muhammadiyya 16 verses; OCR/RTL defects remain)",
-      "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf (retrieved in Library search; prior reader coverage 21–30 and 33–68 remains partial)",
-      "کتاب_الاجناس__arbic.pdf (not independently retrieved in this run)",
-      "Toukhi PDF (not independently retrieved in this run)",
-      "Livre solution 18572.pdf (not independently retrieved in this run)"
+      "Al Bourda.docx — exact Library item found; full transcription text available in 541 extracted lines.",
+      "کتاب_الاجناس__arbic.pdf — exact Library item found at /کتاب_الاجناس__arbic.pdf; PDF images 1–3 inspected.",
+      "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf — exact Library item found; PDF images 71–72 inspected.",
+      "Toukhi utilisation des lettres et guerisons .(1).pdf — exact Library item found; PDF images 1–3 inspected; 36 pages.",
+      "Livre solution 18572.pdf — exact Library item found; PDF images 1–3 inspected; 150 pages."
     ],
     "findings": [
-      "Live GitHub API confirms development branch dev/corpus-integrity-2026-12-07 at head 5e65c5c9c8375b03d95736f87780d4b9e6d40d2e; main remains f5558c006394c759f2d22c28669b496ddb58dda5. No production writes made.",
-      "Current catalog lists all five requested corpus entries. CORPUS.available=false for Al-Burda group, Kitāb al-Ajnās, Jawshan, Toukhi and Livre Solution 18572; received source does not mean pages embedded.",
-      "Al-Burda reader dictionaries contain verses 1–40 only. A new cautious French work draft for verses 41–50 was committed as 574915f; Arabic normalization relies on the common recension because DOCX extracted glyphs are corrupted. Not validated and not integrated.",
-      "Library Al Bourda.docx full text was retrieved; it exposes 161 main Al-Burda verses plus additions, 41 Mudariyya verses and 16 Muhammadiyya verses. Mudariyya and Muhammadiyya French draft documents exist in repo but were not integrated into app dictionaries.",
-      "Library search returned the Jawshan PDF and Al Bourda.docx. Targeted search did not independently retrieve the Ajnas, Toukhi or Solution 18572 PDFs in this run.",
-      "Android Preview workflow run 48182939425 completed successfully on commit 2769c63 (not the latest work-draft commit 574915f); its build artifact is therefore stale relative to this run.",
-      "GitHub Actions workflow file .github/workflows/android-preview.yml exists on the development branch."
+      "Branch dev/corpus-integrity-2026-12-07 exists. GitHub combined-status query for the registry-referenced SHA 5e65c5c9c8375b03d95736f87780d4b9e6d40d2e returned no status records; push workflow-run query for that SHA returned no runs. No new CI or Preview success is asserted.",
+      "Library recursive PDF listing confirms the exact Kitab al-Ajnas, Toukhi, Livre solution 18572 and Jawshan files are present. The earlier statement that the latter three files could not be retrieved is superseded.",
+      "Kitab al-Ajnas pages 1–3 were visually inspected. PDF page 2 visibly reads كتاب الأجناس and لا صف بن برخيا (author-line reading remains provisional); subtitle reads يشتمل على استخدامات وعزائم وخواتم وغيرها. No interior translation was produced this cycle.",
+      "Toukhi pages 1–3 were visually inspected. Page 1 title reads السر المكشوف (في) طب الحروف; pages 2–3 show the sections كشف الرجال, حرف الألف and حرف الباء. No page translation was produced this cycle.",
+      "Livre solution 18572 pages 1–3 were visually inspected. The scan contains a printed Arabic title and author-like lines, but user-mandated catalog identity remains exactly Livre Solution 18572 / Inconnu; no metadata inferred from the scan.",
+      "Jawshan PDF pages 71–72 were visually inspected. Page 71 Arabic reads يا مفرج الهموم يا منفس الغموم; page 72 is the refrain سبحانك يا لا إله إلا أنت الغوث الغوث خلصنا من النار يا رب. These pages are not yet integrated or counted as translated.",
+      "Priority-one corpus remains incomplete: Al-Burda 1–40 integrated; 41–50 remain an unvalidated work draft; Al-Mudariyya 41-verse and Al-Muhammadiyya 16-verse French drafts remain unvalidated and not integrated. No new verse batch was promoted to complete.",
+      "No source-image comparison, reader integration or tests were completed for the draft verses 41–50 in this cycle. Production untouched; no Release APK authorized or published."
     ]
   }
 }
