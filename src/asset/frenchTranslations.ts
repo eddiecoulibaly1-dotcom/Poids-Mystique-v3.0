@@ -85,6 +85,17 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     39: "Il a surpassé les prophètes par sa constitution et son caractère ; ils ne l’égalaient ni en science ni en générosité.",
     40: "Tous puisent auprès du Messager de Dieu : les uns une poignée de la mer, les autres une gorgée des pluies abondantes."
   },
+    41: "Les autres se tiennent devant lui à la mesure de leur propre limite : ils n’atteignent du savoir qu’un point, et de la sagesse qu’un signe diacritique.",
+    42: "C’est lui dont le sens et la forme furent parachevés ; puis le Créateur des êtres l’a choisi comme bien-aimé.",
+    43: "Il est exempt de tout associé dans ses qualités : l’essence de la beauté en lui est indivisible.",
+    44: "Laisse ce que les chrétiens ont prétendu au sujet de leur prophète ; puis prononce à son sujet les éloges que tu voudras et fais-en l’objet de ton jugement.",
+    45: "Attribue à sa personne toute noblesse que tu voudras, et à son rang toute grandeur que tu voudras.",
+    46: "Car la faveur du Messager de Dieu n’a pas de limite qu’une bouche puisse exprimer.",
+    47: "Si ses signes étaient proportionnés à son rang en grandeur, son nom ferait revivre les ossements réduits en poussière lorsqu’il est invoqué.",
+    48: "Par sollicitude envers nous, il ne nous a pas éprouvés par ce dont les intelligences sont incapables ; ainsi nous n’avons ni douté ni erré.",
+    49: "La compréhension de sa réalité a épuisé les créatures ; de près comme de loin, nul ne parvient à en saisir pleinement la portée. [Traduction prudente : l’expression « غير منفحم » demande une vérification dans le commentaire.]",
+    50: "Il est comme le soleil : vu de loin, il paraît petit aux yeux, tandis que le regard s’épuise à le fixer. [La leçon finale « من أمم » est conservée ; nuance à vérifier dans le commentaire.]",
+  },
   jawshan: {
     23: "Ô Celui à qui appartiennent la royauté et la majesté ! Ô Celui qui est le Très-Grand, le Sublime !",
     24: "Ô Créateur des lourds nuages ! Ô Celui dont la puissance est redoutable !",
