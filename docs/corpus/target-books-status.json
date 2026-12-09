@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T09:57:00Z",
+  "updatedAt": "2026-12-09T12:03:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -97,34 +97,38 @@
     },
     "latestCycleAudit": {
       "branchRead": "dev/corpus-integrity-2026-12-07",
-      "branchHead": "10ae7f5a64270027987a996ddf4977b0a4df2ed1",
+      "branchHead": "f151746c1969af1e7242142c50838c8c4fee4b5c",
       "filesRead": [
         "src/asset/arabicTranscriptions.ts",
         "src/asset/frenchTranslations.ts",
         "src/corpus.ts",
-        "docs/corpus/target-books-status.json",
         "docs/corpus/burda/al-mudariyya-verses-001-041-fr.md",
-        "docs/corpus/burda/al-muhammadiyya-verses-001-016-fr.md"
+        "docs/corpus/burda/al-muhammadiyya-verses-001-016-fr.md",
+        "docs/corpus/target-books-status.json"
       ],
       "sourceLibrarySearch": [
-        "Al Bourda.docx — Library file file_0000000046fc8210abec17c5acd51bc3; extracted content includes all three qasidas.",
-        "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf — Library file file_00000000a2708210b8bfcbf4b3860df6."
+        "Al Bourda.docx — source retrouvée dans Library; sections Al-Mudariyya et Al-Muhammadiyya extraites du XML natif et reprises depuis les documents bilingues."
       ],
       "findings": [
-        "GitHub branches API confirms development branch head 10ae7f5a64270027987a996ddf4977b0a4df2ed1; main head f5558c006394c759f2d22c28669b496ddb58dda5. No Production changes made.",
-        "Current dictionary source audit counts 168 Arabic and 120 French keys under burda, continuous range 1–120. These counts supersede earlier reports claiming 121–130 batches; no such entries are present in the fetched source files.",
-        "Al-Mudariyya document exists with 41 Arabic/French pairs; Al-Muhammadiyya document exists with 16 pairs. Both remain editorially unvalidated and are not integrated into the reader.",
-        "src/corpus.ts has one combined burda catalog entry; it does not provide separate reader identities for Mudariyya and Muhammadiyya. No unsafe page-index substitution performed.",
-        "Jawshan dictionary contains page keys 21–30 and 33–70 in French according to source inspection; page 31–32 gaps remain. Arabic transcription dictionary contains corresponding partial entries, with exact coverage to be reconciled page-by-page.",
-        "Kitab al-Ajnas, Toukhi and Livre solution 18572 remain catalog placeholders; no new interior pages were translated or validated this run.",
-        "Library search reconfirmed exact Al Bourda and Jawshan source files. No new source-image comparison or independent editorial review performed in this cycle.",
-        "No code or translation dictionary changes were made in this audit. This registry-only correction records current source-of-truth and supersedes unsupported claims in prior progress messages.",
-        "Corrected parser boundary: exact burda object contains 120 Arabic and 120 French entries, keys 1–120; earlier broad count included following dictionary objects and was invalid."
+        "Relecture des dictionnaires sur la branche : Al-Burda contient 140 clés arabes et 140 clés françaises (1–140). Cette mesure actuelle remplace le précédent audit à 120.",
+        "Al-Mudariyya : 41 clés arabes et 41 traductions françaises ajoutées sous l'identifiant distinct mudariyya.",
+        "Al-Muhammadiyya : 16 clés arabes et 16 traductions françaises ajoutées sous l'identifiant distinct muhammadiyya.",
+        "Le catalogue src/corpus.ts possède désormais deux entrées distinctes pour Mudariyya et Muhammadiyya; le sélecteur de corpus peut les adresser séparément.",
+        "Les textes intégrés proviennent des documents de travail extraits du DOCX. Comparaison à une seconde édition et validation éditoriale indépendante restent en attente.",
+        "Le lot précédent Al-Burda 121–140 est présent dans les fichiers actuellement relus; aucune nouvelle traduction d'Al-Burda n'a été effectuée pendant ce cycle.",
+        "Aucun changement sur Kitāb al-Ajnās, Jawshan, Toukhi ou Livre Solution 18572 pendant ce cycle.",
+        "CI Android Preview déclenchée par push sur le commit catalogue; workflow 48297768898 en état queued au moment de l'audit.",
+        "Aucun contrôle visuel RTL/navigation/sélecteur, Preview Vercel ni APK vérifié pendant ce cycle."
       ],
-      "ci": "GitHub Actions run 48248725442 completed successfully for application head 9e3b481f9bf4d41e8dea24269d5a4df3905a75d3 (before registry-only commits). This confirms CI for that application source snapshot, not a new build after registry-only commits.",
+      "commits": {
+        "arabic": "9d0cec0895305263d7f36aa8642f1d79380eea95",
+        "french": "3d120dbc4b0ba587dc84c1067477792672d0059b",
+        "catalog": "f151746c1969af1e7242142c50838c8c4fee4b5c"
+      },
+      "ci": "Android preview workflow 48297768898 queued for catalog commit f151746c1969af1e7242142c50838c8c4fee4b5c.",
       "preview": "No Vercel Preview deployment verified.",
-      "apk": "Successful Android preview workflow exists for 9e3b481; artifact availability/file hash not checked in this run, so no APK download link asserted.",
-      "production": "untouched; Release APK not authorized."
+      "apk": "Not available/verified for this commit at audit time.",
+      "production": "untouched; no signed Release APK."
     }
   },
   "works": [
@@ -141,7 +145,7 @@
       "frenchTranslation": "Current source audit: Al-Burda keys 1–120 present in French dictionary; later verses absent from current fetched file.",
       "comparison": "Vers 101–120 confrontés au texte natif word/document.xml; seconde édition et contrôle visuel en attente.",
       "validation": "Vers 101–120 non validés indépendamment; relecture lexicale et théologique à effectuer.",
-      "applicationIntegration": "Al-Burda 1–120 present in both dictionaries; Mudariyya and Muhammadiyya remain separate work documents, not reader-integrated.",
+      "applicationIntegration": "Al-Burda : 140 clés arabes et françaises présentes sous burda. Al-Mudariyya : 41 paires sous mudariyya. Al-Muhammadiyya : 16 paires sous muhammadiyya. Validation indépendante et tests UI encore requis.",
       "tests": "Premier workflow 48210481446 échoué au TypeScript après une insertion mal structurée; correction syntaxique enregistrée dans 630f6ce et 154c8c8. Workflow de contrôle 48210670532 en cours; tests visuels RTL/navigation/sélecteur non exécutés.",
       "sourceContents": "Library DOCX opened and read. It explicitly contains title/introduction, Al-Burda 161 verses plus additional verses, Al-Mudariyya 41 verses, Al-Muhammadiyya 16 verses, and commentary. Arabic extraction on pages 2 onward shows broken glyph order/diacritics; requires source-image comparison before clean transcription or translation.",
       "latestBatch": {
@@ -173,21 +177,21 @@
       },
       "alMuhammadiyya": {
         "source": "Al Bourda.docx, XML natif, paragraphes 229–244.",
-        "arabicTranscription": "16/16 extraits du XML.",
-        "frenchTranslation": "16/16 traduits dans docs/corpus/burda/al-muhammadiyya-verses-001-016-fr.md.",
+        "arabicTranscription": "16/16 intégrés sous ARABIC_TRANSCRIPTIONS.muhammadiyya.",
+        "frenchTranslation": "16/16 intégrés sous FRENCH_TRANSLATIONS.muhammadiyya.",
         "comparison": "Comparaison à une seconde édition en attente.",
         "validation": "Relecture indépendante en attente.",
-        "applicationIntegration": "Non intégrée au lecteur ; modèle actuel ne sépare pas les poèmes par identifiant/vers.",
-        "tests": "RTL, navigation, sélecteur Original/Français et régression non exécutés."
+        "applicationIntegration": "Identifiant catalogue distinct muhammadiyya ajouté; available=true.",
+        "tests": "CI Android Preview en attente; RTL/navigation/sélecteur/régression non encore testés."
       },
       "alMudariyya": {
         "source": "Al Bourda.docx, XML natif, paragraphes 186–227.",
-        "arabicTranscription": "41/41 extraits du XML.",
-        "frenchTranslation": "41/41 traduits dans docs/corpus/burda/al-mudariyya-verses-001-041-fr.md.",
+        "arabicTranscription": "41/41 intégrés sous ARABIC_TRANSCRIPTIONS.mudariyya.",
+        "frenchTranslation": "41/41 intégrés sous FRENCH_TRANSLATIONS.mudariyya.",
         "comparison": "Comparaison à une seconde édition en attente.",
         "validation": "Relecture indépendante en attente.",
-        "applicationIntegration": "Non intégrée au lecteur ; modèle actuel ne sépare pas les poèmes par identifiant/vers.",
-        "tests": "RTL, navigation, sélecteur Original/Français et régression non exécutés."
+        "applicationIntegration": "Identifiant catalogue distinct mudariyya ajouté; available=true.",
+        "tests": "CI Android Preview en attente; RTL/navigation/sélecteur/régression non encore testés."
       },
       "previousIntegratedBatch": {
         "verses": [
