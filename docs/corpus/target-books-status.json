@@ -433,45 +433,40 @@
     "auditHead": "10ae7f5a64270027987a996ddf4977b0a4df2ed1",
     "burdaVerses121to130Arabic": "7d4617098b7f85d415987a9df721eced39ee2d44",
     "burdaVerses121to130French": "ee4391c5f47b085e4212b5c3303592f83d7a4498",
-    "burdaVerses121to130Documentation": "263773bb9694301bce70057a9d525358af1f5144"
+    "burdaVerses121to130Documentation": "263773bb9694301bce70057a9d525358af1f5144",
+    "alBurdaVerses141to150ArabicCommit": "9616a4a722805105e5cd87436fb88256f0ad70ee",
+    "alBurdaVerses141to150FrenchCommit": "bbb794b1d871b703dca923761945080ab1df2576",
+    "alBurdaVerses141to150DocumentationCommit": "83c8bb58cc2ae427d53d245e753d95b365ee31c8"
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
-    "branchRead": "dev/corpus-integrity-2026-12-07",
-    "branchHead": "129ee9850400dc98b1e24fab58d7d99a95a9b795",
-    "filesRead": [
-      "src/asset/arabicTranscriptions.ts",
-      "src/asset/frenchTranslations.ts",
-      "docs/corpus/target-books-status.json",
-      "docs/corpus/burda/segment-verses-131-140-source-xml.md"
-    ],
-    "sourceLibrarySearch": [
-      "Al Bourda.docx retrouvé dans Library et matérialisé ; les paragraphes Word numérotés 131–140 ont été lus depuis le document original.",
-      "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf retrouvé dans Library ; ses extraits indexés contiennent l'arabe, la translittération et l'anglais, mais la traduction française doit rester fondée sur l'arabe.",
-      "Sources Kitāb al-Ajnās, Toukhi et Livre Solution 18572 conservées au registre ; aucune nouvelle page intérieure transcrite pendant ce cycle."
-    ],
-    "findings": [
-      "Lecture GitHub des deux dictionnaires : 130 clés Al-Burda continues avant le lot.",
-      "Source DOCX : vers 131–140 extraits des paragraphes portant ces numéros ; transcription arabe comparée au texte natif.",
-      "Dix clés 131–140 ajoutées aux deux dictionnaires sous l'identifiant burda.",
-      "Vers 132 (السلم), 134 (image des pousses et des sangles) et 135 (البهم/البهم) signalés pour relecture lexicale ; traduction française provisoire.",
-      "Les 41 vers Al-Mudariyya et 16 vers Al-Muhammadiyya restent documentés mais non intégrés sous des identifiants séparés."
-    ],
-    "work": "Al-Burda verses 131-140 transcribed from the original DOCX and translated from Arabic; both language dictionaries updated.",
-    "source": "Library file Al Bourda.docx; native Word paragraphs 131-140.",
-    "arabicDictionaryKeys": 140,
-    "frenchDictionaryKeys": 140,
-    "editorialValidation": "pending independent Arabic review; lexical notes at verses 132, 134, 135",
-    "comparison": "source DOCX text compared against extracted Arabic; printed-page/second-edition comparison pending",
-    "integration": "keys 131-140 present in both burda dictionary blocks",
-    "tests": "not run for this lot",
-    "ci": "Android preview run 48287792727 for Arabic dictionary commit 3902698 was cancelled; run 48287800116 for French dictionary commit 206c3df is in progress. No run returned for documentation commit.",
-    "preview": "No Vercel Preview deployment confirmed.",
-    "apk": "No APK artifact downloaded or verified; unavailable pending successful workflow and artifact inspection.",
-    "production": "untouched; no signed Release published.",
-    "nextAction": "Integrate the separately documented 41 Al-Mudariyya and 16 Al-Muhammadiyya pairs using independent poem IDs, then continue Al-Burda verses 141-151 and its appended verses.",
-    "registryCommit": "to be confirmed by this registry update",
-    "auditCommit": "129ee9850400dc98b1e24fab58d7d99a95a9b795"
+    "date": "2026-12-09T12:58:18Z",
+    "branch": "dev/corpus-integrity-2026-12-07",
+    "work": "Al-Burda verses 141-150 transcribed from the source DOCX and translated into French; both language dictionaries updated.",
+    "source": {
+      "file": "Al Bourda.docx",
+      "paragraphs": [
+        157,
+        166
+      ],
+      "printedVerses": [
+        141,
+        150
+      ]
+    },
+    "arabicCommit": "9616a4a722805105e5cd87436fb88256f0ad70ee",
+    "frenchCommit": "bbb794b1d871b703dca923761945080ab1df2576",
+    "documentationCommit": "83c8bb58cc2ae427d53d245e753d95b365ee31c8",
+    "transcription": "10/10 source verses inserted in ARABIC_TRANSCRIPTIONS.burda",
+    "translation": "10/10 French working translations inserted in FRENCH_TRANSLATIONS.burda",
+    "comparison": "Compared against native DOCX paragraph text; second-edition comparison pending.",
+    "validation": "Not independently validated; lexical/contextual review required, especially verses 142, 145, 147 and 148.",
+    "integration": "Keys 141-150 added to both burda dictionaries; runtime rendering not verified.",
+    "tests": "No fresh TypeScript, unit, RTL, navigation, language-selector or regression test executed for this batch.",
+    "preview": "No new Preview deployment confirmed.",
+    "apk": "No APK built and verified in this cycle.",
+    "production": "Untouched; no signed Release.",
+    "nextAction": "Run TypeScript and regression CI for this dictionary batch; verify reader rendering, then complete Al-Burda verses 151-161 and appended verses before starting Kitab al-Ajnas."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
