@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T02:04:53Z",
+  "updatedAt": "2026-12-09T03:55:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -417,7 +417,7 @@
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
     "branchRead": "dev/corpus-integrity-2026-12-07",
-    "branchExistence": "confirmed by GitHub branch search",
+    "branchExistence": "confirmed by successful reads of current branch files",
     "filesRead": [
       "src/asset/arabicTranscriptions.ts",
       "src/asset/frenchTranslations.ts",
@@ -425,21 +425,21 @@
       "docs/corpus/target-books-status.json"
     ],
     "sourceLibrarySearch": [
-      "Al Bourda.docx — exact Library item found; full transcription text available in 541 extracted lines.",
-      "کتاب_الاجناس__arbic.pdf — exact Library item found at /کتاب_الاجناس__arbic.pdf; PDF images 1–3 inspected.",
-      "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf — exact Library item found; PDF images 71–72 inspected.",
-      "Toukhi utilisation des lettres et guerisons .(1).pdf — exact Library item found; PDF images 1–3 inspected; 36 pages.",
-      "Livre solution 18572.pdf — exact Library item found; PDF images 1–3 inspected; 150 pages."
+      "Al Bourda.docx — exact Library item found; extracted source contains 541 lines and the complete three-qasida transcription section.",
+      "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf — exact Library item found; search extraction confirms later supplication sections, but no new page was integrated this cycle."
     ],
     "findings": [
-      "Branch dev/corpus-integrity-2026-12-07 exists. GitHub combined-status query for the registry-referenced SHA 5e65c5c9c8375b03d95736f87780d4b9e6d40d2e returned no status records; push workflow-run query for that SHA returned no runs. No new CI or Preview success is asserted.",
-      "Library recursive PDF listing confirms the exact Kitab al-Ajnas, Toukhi, Livre solution 18572 and Jawshan files are present. The earlier statement that the latter three files could not be retrieved is superseded.",
-      "Kitab al-Ajnas pages 1–3 were visually inspected. PDF page 2 visibly reads كتاب الأجناس and لا صف بن برخيا (author-line reading remains provisional); subtitle reads يشتمل على استخدامات وعزائم وخواتم وغيرها. No interior translation was produced this cycle.",
-      "Toukhi pages 1–3 were visually inspected. Page 1 title reads السر المكشوف (في) طب الحروف; pages 2–3 show the sections كشف الرجال, حرف الألف and حرف الباء. No page translation was produced this cycle.",
-      "Livre solution 18572 pages 1–3 were visually inspected. The scan contains a printed Arabic title and author-like lines, but user-mandated catalog identity remains exactly Livre Solution 18572 / Inconnu; no metadata inferred from the scan.",
-      "Jawshan PDF pages 71–72 were visually inspected. Page 71 Arabic reads يا مفرج الهموم يا منفس الغموم; page 72 is the refrain سبحانك يا لا إله إلا أنت الغوث الغوث خلصنا من النار يا رب. These pages are not yet integrated or counted as translated.",
-      "Priority-one corpus remains incomplete: Al-Burda 1–40 integrated; 41–50 remain an unvalidated work draft; Al-Mudariyya 41-verse and Al-Muhammadiyya 16-verse French drafts remain unvalidated and not integrated. No new verse batch was promoted to complete.",
-      "No source-image comparison, reader integration or tests were completed for the draft verses 41–50 in this cycle. Production untouched; no Release APK authorized or published."
-    ]
+      "Live dictionaries on the development branch contain Al-Burda keys 1–80 in both src/asset/arabicTranscriptions.ts and src/asset/frenchTranslations.ts. This supersedes the stale prior registry statement that only 1–40 were integrated. Presence in dictionaries is confirmed; source-image comparison and independent editorial validation for the newly added ranges are not established by this audit.",
+      "Al-Burda keys 81–161 and the additional verses are not present in the live burda dictionary object. The next priority segment is verse 81 onward, but it must be checked against the DOCX source before promotion.",
+      "The DOCX source transcription explicitly includes Al-Burda (161 verses plus additional verses), Al-Mudariyya (41 verses), and Al-Muhammadiyya (16 verses). Current catalogue groups the three under id burda and marks the source as not fully embedded. Separate dictionary identities for the latter two poems were not confirmed in the live dictionaries.",
+      "The current French dictionary's burda object contains keys 1–80; the current Arabic dictionary's burda object also contains keys 1–80. No claim is made here about visual validation or test coverage for these entries.",
+      "Jawshan source PDF is present in Library. The current registry baseline lists integrated page entries 21–30 and 33–68 only; pages 31–32 are absent. The previously discussed pages 69–72 are not confirmed in the live reader dictionaries by this audit and remain uncounted.",
+      "Kitāb al-Ajnās source file is present in Library. Earlier visual inspection covered PDF pages 1–3 only; the 150-versus-200-page discrepancy remains unresolved. No interior pages are counted as translated or integrated.",
+      "Toukhi source PDF is present in Library and has 36 pages. Earlier visual inspection covered pages 1–3 only; no interior pages are counted as translated or integrated.",
+      "Livre solution 18572 source PDF is present in Library and has 150 pages. Earlier visual inspection covered pages 1–3 only. Catalog identity remains exactly Livre Solution 18572 / author Inconnu.",
+      "Current catalogue src/corpus.ts lists all five target works and marks them available=false; this means complete page corpora are not embedded.",
+      "No successful CI run, Preview deployment, or APK artifact for the current audited branch head was verified in this cycle. Production remains untouched; no signed Release is authorized."
+    ],
+    "nextAction": "Verify Al-Burda verses 81–90 against the original DOCX, then add Arabic and French entries only after source comparison; separately create stable ids for Al-Mudariyya and Al-Muhammadiyya before their reader integration."
   }
 }
