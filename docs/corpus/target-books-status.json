@@ -486,19 +486,38 @@
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
-    "branchRead": "dev/corpus-integrity-2026-12-07",
-    "sourceRead": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf — Library ref turn3file0; PDF pages 127–128 images inspected.",
-    "workCompleted": "Jawshan PDF pages 127–128: Arabic transcription and French translation added to the two application dictionaries.",
-    "commits": {
-      "arabic": "48393c5c5ac4c38bd38583619da8c510238a5163",
-      "french": "8bebee6f7c3ca78a78de818eb421c8d791b00f16"
-    },
-    "comparison": "Compared to Arabic scan and printed transliteration; no independent Arabic edition.",
-    "validation": "Pending independent review.",
-    "tests": "Not run.",
-    "preview": "Not checked.",
-    "apk": "Not available or verified.",
-    "production": "Untouched; no Release APK signed or published."
+    "date": "2026-12-09T20:55:30Z",
+    "branch": "dev/corpus-integrity-2026-12-07",
+    "sourceAudit": "Library search reconfirmed Al Bourda.docx (73 pages; source text includes complete Al-Burda, Al-Mudariyya and Al-Muhammadiyya). Source ranges recorded in the existing registry: Al-Mudariyya paragraphs 186–227; Al-Muhammadiyya paragraphs 229–244.",
+    "workCompleted": "Read both application dictionaries from the development branch and counted exact sequential keys. Al-Mudariyya: Arabic 1–41 and French 1–41. Al-Muhammadiyya: Arabic 1–16 and French 1–16. Both are structurally integrated under distinct IDs.",
+    "comparison": "Structural/source coverage checked against Al Bourda.docx. No claim of independent line-by-line philological validation; variant spellings and semantic choices remain for editorial review.",
+    "validation": "Structural completeness confirmed for both poems; independent Arabic/French verse-by-verse validation pending. Al-Burda main sequence 1–161 already recorded in prior registry entries; seven additional verses still require inventory.",
+    "integration": "No dictionary changes in this run; existing distinct poem IDs retained. Registry updated only.",
+    "tests": "Latest inspected Android Preview workflow run 41349177734: TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS preview build SUCCESS; APK download FAILED; artifact publishing skipped. Thus no verified APK.",
+    "preview": "No Vercel Preview deployment verified in this run.",
+    "apk": "Unavailable: build step succeeded but download step failed; no artifact to verify.",
+    "production": "Untouched; no Release APK signed or published.",
+    "qasidaCoverage": {
+      "alMudariyya": {
+        "source": "Al Bourda.docx paragraphs 186–227",
+        "arabicKeys": "1–41",
+        "frenchKeys": "1–41",
+        "structuralStatus": "complete",
+        "independentComparison": "pending"
+      },
+      "alMuhammadiyya": {
+        "source": "Al Bourda.docx paragraphs 229–244",
+        "arabicKeys": "1–16",
+        "frenchKeys": "1–16",
+        "structuralStatus": "complete",
+        "independentComparison": "pending"
+      },
+      "alBurda": {
+        "arabicKeys": "1–161",
+        "frenchKeys": "1–161",
+        "additionalVerses": "7 reported; inventory pending"
+      }
+    }
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
