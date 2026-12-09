@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T22:58:51Z",
+  "updatedAt": "2026-12-09T23:03:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -526,7 +526,8 @@
       "Jawshan source file is present in Library. Existing app dictionary coverage is partial; no new Jawshan pages were translated in this cycle.",
       "The user-supplied APK path was checked in the active runtime: 62,832,648 bytes; SHA-256 99b97306ae00598e10143218f880c409262e05467976b2778156cdaa901af784; ZIP integrity test passed. This APK belongs to earlier Preview commit f151746, not any newer documentation commit.",
       "No translation content was modified in this cycle; no new translation can be claimed.",
-      "No combined CI status checks were returned for f151746; Vercel Preview and on-device RTL/navigation/switcher regression remain unverified."
+      "No combined CI status checks were returned for f151746; Vercel Preview and on-device RTL/navigation/switcher regression remain unverified.",
+      "A documentation-only translation batch was added: the seven supplementary Al-Burda verses identified by the source as additions in some copies. Arabic transcription and first French draft are complete; independent validation and reader integration are explicitly pending."
     ],
     "sourceAudit": {
       "libraryFile": "Al Bourda.docx",
@@ -537,7 +538,19 @@
       "toukhiLibraryFile": "Toukhi utilisation des lettres et guerisons .(1).pdf",
       "solutionLibraryFile": "Livre solution 18572.pdf"
     },
-    "nextAction": "Continue source-image/XML transcription of Al-Burda verses 141–161 only after resolving garbled extracted Arabic; keep the seven additional verses as a separately labelled variant section. Then perform second-edition comparison and independent review for the 41 Al-Mudariyya and 16 Al-Muhammadiyya verses."
+    "nextAction": "Review the seven supplementary translations against an independent edition before adding a separately labelled variant section to the reader; then perform second-edition comparison and independent review for Al-Mudariyya (41) and Al-Muhammadiyya (16).",
+    "latestTranslationBatch": {
+      "work": "Al-Burda — seven supplementary verses in certain copies",
+      "source": "Al Bourda.docx, native DOCX XML paragraphs 179–185",
+      "document": "docs/corpus/burda/additional-verses-variant-fr.md",
+      "commit": "90ab4ed32766f1602773a22d86ff5f37d2634811",
+      "arabicTranscription": "7/7 transcribed from native XML; preserved as a separate variant appendix, not merged into the 161 principal verses.",
+      "frenchTranslation": "7/7 first French translations drafted.",
+      "comparison": "Source XML checked; second-edition comparison pending.",
+      "validation": "Independent editorial review pending.",
+      "applicationIntegration": "Not yet integrated into the app reader; intentionally kept out of the canonical 161-verse sequence.",
+      "tests": "No new application tests required for this documentation-only commit; reader integration and RTL/navigation tests remain pending."
+    }
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
