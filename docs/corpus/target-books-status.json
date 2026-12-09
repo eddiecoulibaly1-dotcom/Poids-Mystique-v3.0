@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T08:57:45Z",
+  "updatedAt": "2026-12-09T09:57:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -369,13 +369,13 @@
   ],
   "nextVerifiedBatch": {
     "book": "burda",
-    "part": "Séparer Al-Mudariyya et Al-Muhammadiyya en identifiants propres puis intégrer leurs 57 vers à partir du DOCX source.",
-    "source": "Al Bourda.docx, paragraphes 186–244",
-    "arabicTranscription": "source native identifiée",
-    "frenchTranslation": "documents de travail antérieurs à contrôler avant intégration",
+    "part": "Al-Burda verses 131-140 from DOCX XML; then integrate Al-Mudariyya and Al-Muhammadiyya under distinct book IDs.",
+    "source": "Al Bourda.docx paragraphs 147-156 for verses 131-140; paragraphs 186-227 for Al-Mudariyya; 229-244 for Al-Muhammadiyya.",
+    "arabicTranscription": "source identified",
+    "frenchTranslation": "continue from Arabic source",
     "comparison": "pending",
     "independentReview": "pending",
-    "readerIntegration": "pending",
+    "readerIntegration": "121-130 added to existing burda dictionaries",
     "automatedTests": "pending"
   },
   "latestChanges": {
@@ -426,7 +426,10 @@
     ],
     "arabicDictionaryCommit": "f2b32f831fc287ca1434b4b33b69f45d2508c0b8",
     "frenchDictionaryCommit": "af6fa3e1c850e7346e9f37d90ec88215e02a41a9",
-    "auditHead": "10ae7f5a64270027987a996ddf4977b0a4df2ed1"
+    "auditHead": "10ae7f5a64270027987a996ddf4977b0a4df2ed1",
+    "burdaVerses121to130Arabic": "7d4617098b7f85d415987a9df721eced39ee2d44",
+    "burdaVerses121to130French": "ee4391c5f47b085e4212b5c3303592f83d7a4498",
+    "burdaVerses121to130Documentation": "263773bb9694301bce70057a9d525358af1f5144"
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
@@ -456,6 +459,12 @@
     "apk": "Aucun APK téléchargé et contrôlé pour le HEAD actuel; non disponible dans cette livraison.",
     "production": "intacte; aucune Release signée publiée.",
     "nextAction": "Priorité immédiate : créer les identifiants de corpus indépendants Mudariyya/Muhammadiyya en respectant le contrat du lecteur, puis intégrer leurs 57 paires après relecture des sources. Ensuite reprendre Al-Burda au vers 121.",
-    "auditCommit": "587660df7e510c726719fa64c499cf69745ccdb7"
+    "auditCommit": "587660df7e510c726719fa64c499cf69745ccdb7",
+    "work": "Al-Burda verses 121-130 extracted from DOCX XML paragraphs 137-146; Arabic and French dictionary keys added.",
+    "source": "Library file Al Bourda.docx; materialized and XML word/document.xml read directly.",
+    "arabicDictionaryKeys": 130,
+    "frenchDictionaryKeys": 130,
+    "editorialValidation": "pending independent review and printed-page comparison",
+    "tests": "not run"
   }
 }
