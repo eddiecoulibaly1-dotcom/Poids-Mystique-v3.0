@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T12:03:00Z",
+  "updatedAt": "2026-12-09T15:04:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -299,8 +299,8 @@
         123,
         124
       ],
-      "arabicTranscription": "Pages PDF 67–70 transcrites visuellement depuis les images originales et intégrées au dictionnaire arabe.",
-      "frenchTranslation": "Pages PDF 67–70 traduites depuis l’arabe et intégrées au dictionnaire français.",
+      "arabicTranscription": "Pages PDF 21–30, 33–70, 71–72 intégrées (50 entrées au dictionnaire; couverture discontinue).",
+      "frenchTranslation": "Pages PDF 21–30, 33–70, 71–72 traduites depuis l'arabe et intégrées (50 entrées).",
       "comparison": "Images originales PDF 67–70 examinées; anglais et translittération imprimés utilisés uniquement comme contrôles secondaires.",
       "validation": "Lecture visuelle effectuée; relecture éditoriale indépendante en attente.",
       "applicationIntegration": "Entrées arabes/françaises 67–70 ajoutées aux dictionnaires; fiche segment-069-070.md.",
@@ -308,16 +308,15 @@
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
-          69,
-          70
+          71,
+          72
         ],
-        "section": "12 — For Protection from Calamities and for Good Fortune",
-        "arabicTranscription": "يَا مُقَلِّبَ الْقُلُوبِ يَا طَبِيبَ الْقُلُوبِ / يَا مُنَوِّرَ الْقُلُوبِ يَا أَنِيسَ الْقُلُوبِ",
-        "frenchTranslation": "Ô Toi qui fais tourner les cœurs ! Ô Médecin des cœurs ! / Ô Toi qui illumines les cœurs ! Ô Compagnon intime des cœurs !",
-        "comparison": "Images PDF originales pages 69–70 examinées; anglais et translittération imprimés comme contrôle secondaire.",
-        "validation": "Relecture indépendante en attente.",
-        "readerIntegration": "Dictionnaires arabe/français mis à jour.",
-        "tests": "Non exécutés."
+        "arabicTranscription": "يَا مُفَرِّجَ الْهُمُومِ يَا مُنَفِّسَ الْغُمُومِ / سُبْحَانَكَ يَا لَا إِلَهَ إِلَّا أَنْتَ الْغَوْثُ الْغَوْثُ خَلِّصْنَا مِنَ النَّارِ يَا رَبِّ",
+        "frenchTranslation": "Ô Toi qui dissipes les soucis ! Ô Toi qui soulages les afflictions ! / Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.",
+        "comparison": "Images PDF originales pages 71–72 examinées.",
+        "validation": "relecture éditoriale indépendante en attente.",
+        "applicationIntegration": "Clés 71–72 présentes dans les dictionnaires arabe et français.",
+        "tests": "non exécutés."
       },
       "latestChanges": {
         "arabicCommit": "c620ee586e3c22f6dd07ef477fb8b24466660075",
@@ -466,10 +465,31 @@
     "validation": "Editorial review pending; lexical/theological review required for verses 151,154,155,157,159,161.",
     "integration": "Dictionary commits completed; post-write reread and runtime rendering check pending.",
     "tests": "No fresh TypeScript, unit, RTL, navigation, language-selector or regression tests executed.",
-    "preview": "No new Preview deployment verified.",
-    "apk": "No APK built or verified in this cycle.",
-    "production": "Untouched; no signed Release.",
-    "nextAction": "Verify the two dictionaries after writes, run development CI, integrate the seven appended Burda verses as a distinct supplement, then begin Kitab al-Ajnas."
+    "preview": "Non vérifiée pendant ce cycle.",
+    "apk": "Non compilé/non vérifié pendant ce cycle.",
+    "production": "untouched; no signed Release APK.",
+    "nextAction": "Verify the two dictionaries after writes, run development CI, integrate the seven appended Burda verses as a distinct supplement, then begin Kitab al-Ajnas.",
+    "branchRead": "dev/corpus-integrity-2026-12-07",
+    "findings": [
+      "Lot Jawshan PDF pages 71–72 ajouté après inspection des images originales : transcription arabe et traduction française intégrées aux dictionnaires (clés 71–72).",
+      "Les deux pages ont été comparées visuellement aux images PDF ; une seconde relecture éditoriale indépendante reste à effectuer.",
+      "Les autres ouvrages n'ont pas reçu de nouveau lot traduit durant ce cycle. Production reste intacte."
+    ],
+    "latestJawshanBatch": {
+      "pdfPages": [
+        71,
+        72
+      ],
+      "arabicTranscription": "2/2 intégrées après lecture visuelle des scans originaux.",
+      "frenchTranslation": "2/2 traduites depuis l'arabe et intégrées.",
+      "comparison": "images originales PDF pages 71–72 examinées.",
+      "validation": "relecture indépendante en attente.",
+      "tests": "non exécutés dans ce cycle."
+    },
+    "commits": {
+      "arabic": "b6f6c0182707172de38829cb6ac5d1e5b52970eb",
+      "french": "c033ee5f6bd57f4f9eb4f8f746125ac38735a4c9"
+    }
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
