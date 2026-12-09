@@ -329,7 +329,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     123: "Ô Immense en pardon ! Ô Toi dont le pardon est généreux !",
     124: "Ô Toi dont le pardon est vaste ! Ô Toi qui tends les mains avec miséricorde !",
     125: "Ô Toi qui connais tous les secrets ! Ô Toi vers qui aboutissent toutes les plaintes !",
-    126: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur."
+    126: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.",
+    127: "Ô Détenteur des bienfaits abondants ! Ô Détenteur de l’immense miséricorde !",
+    128: "Ô Détenteur de la faveur première ! Ô Détenteur de la sagesse accomplie !"
   },
   idrisiyya: {}
 };
