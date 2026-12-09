@@ -193,7 +193,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     147: "Car j’ai auprès de lui un pacte, du fait que je porte le nom de Muhammad ; or il est le plus fidèle de toutes les créatures à ses engagements.",
     148: "S’il ne me prend pas par la main, par pure grâce, au Jour du retour, alors dis : quelle chute, quelle faute irréparable !",
     149: "Loin de lui l’idée de priver de ses bienfaits celui qui espère en lui, ou de laisser repartir son protégé sans honneur.",
-    150: "Depuis que j’ai consacré mes pensées à célébrer ses louanges, je l’ai trouvé le meilleur garant de mon salut."
+    150: "Depuis que j’ai consacré mes pensées à célébrer ses louanges, je l’ai trouvé le meilleur garant de mon salut.",
     151: "La richesse provenant de lui ne manquera jamais à la main appauvrie : la pluie fait pousser les fleurs sur les hauteurs.",
     152: "Je ne recherche pas la fleur de ce monde que les mains de Zuhayr ont cueillie par les louanges adressées à Haram.",
     153: "Ô le plus généreux des messagers, je n’ai personne d’autre que toi auprès de qui chercher refuge lorsque survient la calamité universelle.",
