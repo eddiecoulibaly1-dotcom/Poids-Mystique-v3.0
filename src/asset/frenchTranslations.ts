@@ -315,7 +315,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     67: "Ô Connaisseur de l’invisible ! Ô Pardonneur des péchés !",
     68: "Ô Celui qui voile les défauts ! Ô Celui qui dissipe les détresses !",
     69: "Ô Toi qui fais tourner les cœurs ! Ô Médecin des cœurs !",
-    70: "Ô Toi qui illumines les cœurs ! Ô Compagnon intime des cœurs !"
+    70: "Ô Toi qui illumines les cœurs ! Ô Compagnon intime des cœurs !",
+    71: "Ô Toi qui dissipes les soucis ! Ô Toi qui soulages les afflictions !",
+    72: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur."
   },
   idrisiyya: {}
 };
