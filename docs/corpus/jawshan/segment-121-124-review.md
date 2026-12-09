@@ -1,17 +1,56 @@
-# Jawshan al-Kabir — revue des pages PDF 121–124
+# Jawshan al-Kabir — segment PDF 121–124
 
-- Source: `Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf`
-- Physical pages inspected: 121, 122, 123, 124 (1-indexed).
-- Printed section heading: (22) For Increase of Sustenance.
-- The PDF text layer exposes English and transliteration, but Arabic extraction is visibly corrupted by encoding/OCR. The Arabic line on page 121 is not reliably recoverable from extracted text; page 122 has the same problem.
-- Pages 123–124 also contain corrupted Arabic extraction. English/transliteration are useful cross-checks, not a substitute for the requested Arabic-first translation.
-- Editorial decision: **do not publish a French translation for these pages yet**. Do not reconstruct Arabic from transliteration or English. Obtain clear page images, transcribe each Arabic invocation, compare against the scan, then translate.
-- Status: source received; pages examined; Arabic transcription pending; French translation pending; comparison pending; validation pending; reader integration pending; tests pending.
+Source : `Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf`, 566 pages, Library file `libfile_6c387a1110fc8191ada2a5eb9fa2ea10`.
+Images des pages PDF 121 à 124 (numérotation physique, base 1) examinées directement. Section imprimée (22) « For Increase of Sustenance » — « Pour l’accroissement de la subsistance ».
 
-## Cross-reference available in the PDF text layer
-- p.121: “O He, Who reveals virtue / O He, Who conceals vice”.
-- p.122: “O He Who does not call to severe account for sins / O He, Who does not disclose the disgrace of his servants”.
-- p.123: “O He, Who is the best forgiver / O He, Who overlooks errancy”.
-- p.124: “O He, Whose forgiveness extends over all / O He, Whose Hands are stretched forth in mercy”.
+## Page PDF 121
 
-These English lines are only locators for manual comparison. They are not adopted as French source text.
+**Arabe transcrit depuis l’image**
+
+يَا مَنْ أَظْهَرَ الْجَمِيلَ يَا مَنْ سَتَرَ الْقَبِيحَ
+
+**Français — traduction de travail**
+
+Ô Toi qui fais apparaître le beau ! Ô Toi qui voiles le laid !
+
+## Page PDF 122
+
+**Arabe transcrit depuis l’image**
+
+يَا مَنْ لَمْ يُؤَاخِذْ بِالْجَرِيرَةِ يَا مَنْ لَمْ يَهْتِكِ السِّتْرَ
+
+**Français — traduction de travail**
+
+Ô Toi qui ne tiens pas rigueur de la faute ! Ô Toi qui ne déchires pas le voile protecteur !
+
+## Page PDF 123
+
+**Arabe transcrit depuis l’image**
+
+يَا عَظِيمَ الْعَفْوِ يَا حَسَنَ التَّجَاوُزِ
+
+**Français — traduction de travail**
+
+Ô Immense en pardon ! Ô Toi dont le pardon est généreux !
+
+## Page PDF 124
+
+**Arabe transcrit depuis l’image**
+
+يَا وَاسِعَ الْمَغْفِرَةِ يَا بَاسِطَ الْيَدَيْنِ بِالرَّحْمَةِ
+
+**Français — traduction de travail**
+
+Ô Toi dont le pardon est vaste ! Ô Toi qui tends les mains avec miséricorde !
+
+## Traçabilité et statut
+
+- Source : PDF Library identifié, 566 pages.
+- Source visuelle : quatre images originales inspectées ; la couche OCR arabe était corrompue et n’a pas été utilisée pour reconstituer le texte.
+- Transcription arabe : 4/4 pages relevées depuis les images ; vocalisation conservée selon le scan.
+- Traduction française : 4/4 pages traduites directement depuis l’arabe visible.
+- Comparaison : contrôle croisé avec la translittération et l’anglais imprimés effectué comme contrôle secondaire ; aucune substitution de l’anglais à l’arabe.
+- Validation indépendante : en attente.
+- Intégration : dictionnaires `ARABIC_TRANSCRIPTIONS.jawshan` et `FRENCH_TRANSLATIONS.jawshan`, clés 121–124 ajoutées.
+- Tests RTL, navigation, sélecteur et régression : non exécutés dans ce lot.
+- Statut : lot transcrit, traduit et intégré au code ; non déclaré validé ni terminé tant que les tests et la relecture indépendante ne sont pas passés.
