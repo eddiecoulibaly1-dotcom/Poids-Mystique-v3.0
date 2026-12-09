@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T15:57:00Z",
+  "updatedAt": "2026-12-09T16:00:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -305,7 +305,7 @@
       "validation": "Pages 121–124 en attente de relecture indépendante; non déclarées terminées.",
       "applicationIntegration": "Dictionnaires Arabic/French jawshan : clés 121–124 ajoutées; le lecteur récupère les entrées par numéro de page.",
       "tests": "Tests RTL, navigation, sélecteur, régression et CI non exécutés dans ce lot.",
-      "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
+      "sourceReview121to124": "Résolu par inspection directe des images PDF 121–124 : l’OCR arabe est corrompu mais les quatre lignes ont été transcrites depuis les scans, traduites en français et intégrées aux dictionnaires. Relecture indépendante et tests applicatifs encore requis.",
       "latestEditorialLot": {
         "pages": [
           71,
@@ -329,7 +329,21 @@
         71,
         72
       ],
-      "lastInspection": "PDF page 71 Arabic image: يا مفرج الهموم يا منفس الغموم; PDF page 72 Arabic refrain image inspected. Not translated or integrated."
+      "lastInspection": "PDF page 71 Arabic image: يا مفرج الهموم يا منفس الغموم; PDF page 72 Arabic refrain image inspected. Not translated or integrated.",
+      "latestImageVerifiedLot121to124": {
+        "pages": [
+          121,
+          122,
+          123,
+          124
+        ],
+        "arabicTranscription": "4/4 lignes transcrites depuis les images originales; OCR écarté.",
+        "frenchTranslation": "4/4 traductions réalisées depuis l'arabe visible.",
+        "comparison": "Contrôle visuel de chaque page; anglais et translittération utilisés uniquement comme repères secondaires.",
+        "validation": "En attente de relecture indépendante.",
+        "applicationIntegration": "Clés 121–124 présentes dans ARABIC_TRANSCRIPTIONS.jawshan et FRENCH_TRANSLATIONS.jawshan.",
+        "tests": "Non exécutés."
+      }
     },
     {
       "id": "toukhi",
