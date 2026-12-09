@@ -124,6 +124,17 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     78: "La vérité était dans la grotte, avec le Véridique qui ne l’avait pas quittée, tandis qu’ils disaient : « Il n’y a personne dans la grotte. » [La formule finale « من أرم » est à contrôler.]",
     79: "Ils crurent que la colombe et l’araignée n’avaient ni tissé leur toile ni tourné autour du meilleur des êtres.",
     80: "La protection de Dieu rendit inutiles les armures multipliées et les hautes forteresses.",
+    81: "Chaque fois que les vicissitudes du temps m’ont menacé et que j’ai cherché refuge auprès de lui, j’ai obtenu de sa part une protection qui ne fut jamais violée.",
+    82: "Chaque fois que j’ai recherché auprès de sa main la richesse des deux demeures, j’ai reçu une générosité provenant de la meilleure des sources.",
+    83: "Ne nie pas que la Révélation lui soit venue en songe : il possède un cœur qui, lorsque ses deux yeux dorment, ne dort pas.",
+    84: "Cela se produisit au moment où sa prophétie atteignait sa pleine maturité ; son état ne saurait donc être assimilé à celui d’un homme qui rêve.",
+    85: "Béni soit Dieu ! La Révélation ne s’acquiert pas par apprentissage, et un prophète n’est pas suspect lorsqu’il parle de l’invisible.",
+    86: "Combien de malades sa paume a-t-elle guéris par son toucher, et combien d’êtres accablés a-t-il libérés de leurs liens et de leurs fautes !",
+    87: "Son invocation fit revivre l’année frappée de sécheresse, jusqu’à ce qu’elle devînt comme une blancheur lumineuse au milieu des âges obscurs.",
+    88: "Par un nuage chargé de pluie, ou bien tu aurais cru que les vallées recevaient une libéralité de la mer ou un torrent déferlant.",
+    89: "Laisse-moi décrire les signes qui se sont manifestés en lui, éclatants comme le feu d’hospitalité aperçu la nuit au sommet d’une hauteur.",
+    90: "La perle gagne en beauté lorsqu’elle est enfilée ; sa valeur ne diminue pas lorsqu’elle demeure isolée.",
+
   },
   jawshan: {
     23: "Ô Celui à qui appartiennent la royauté et la majesté ! Ô Celui qui est le Très-Grand, le Sublime !",
