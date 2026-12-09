@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T15:04:00Z",
+  "updatedAt": "2026-12-09T15:06:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -465,15 +465,16 @@
     "validation": "Editorial review pending; lexical/theological review required for verses 151,154,155,157,159,161.",
     "integration": "Dictionary commits completed; post-write reread and runtime rendering check pending.",
     "tests": "No fresh TypeScript, unit, RTL, navigation, language-selector or regression tests executed.",
-    "preview": "Non vérifiée pendant ce cycle.",
-    "apk": "Non compilé/non vérifié pendant ce cycle.",
+    "preview": "Aucun déploiement Vercel Preview vérifié.",
+    "apk": "Aucun APK compilé ou vérifié dans ce cycle.",
     "production": "untouched; no signed Release APK.",
     "nextAction": "Verify the two dictionaries after writes, run development CI, integrate the seven appended Burda verses as a distinct supplement, then begin Kitab al-Ajnas.",
     "branchRead": "dev/corpus-integrity-2026-12-07",
     "findings": [
       "Lot Jawshan PDF pages 71–72 ajouté après inspection des images originales : transcription arabe et traduction française intégrées aux dictionnaires (clés 71–72).",
       "Les deux pages ont été comparées visuellement aux images PDF ; une seconde relecture éditoriale indépendante reste à effectuer.",
-      "Les autres ouvrages n'ont pas reçu de nouveau lot traduit durant ce cycle. Production reste intacte."
+      "Les autres ouvrages n'ont pas reçu de nouveau lot traduit durant ce cycle. Production reste intacte.",
+      "Catalogue src/corpus.ts corrigé pour refléter la couverture Jawshan jusqu'aux pages PDF 71–72; available reste false car le corpus 566 pages est incomplet."
     ],
     "latestJawshanBatch": {
       "pdfPages": [
@@ -489,7 +490,12 @@
     "commits": {
       "arabic": "b6f6c0182707172de38829cb6ac5d1e5b52970eb",
       "french": "c033ee5f6bd57f4f9eb4f8f746125ac38735a4c9"
-    }
+    },
+    "branchHead": "e05fe6a127f27eab8d8a0e1b105a24122d2c0984",
+    "filesRead": [
+      "src/corpus.ts"
+    ],
+    "ci": "Aucun workflow push trouvé pour le commit de registre; aucun résultat CI vérifiable dans ce cycle."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
