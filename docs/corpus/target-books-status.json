@@ -471,7 +471,9 @@
       "french": "5aa0235932537d3c115aff516bb6f97f1d857556",
       "arabic76to78": "27354438011d7f9a7613c96bbbd5607818d65248",
       "french76to78": "292acfebdce024c54ec12e5392447b55bee85211",
-      "catalogue": "d9ccd541e237d65086f3b31b41cb79968523175b"
+      "catalogue": "d9ccd541e237d65086f3b31b41cb79968523175b",
+      "dictionarySyntaxFix": "bec78117e62c06f030c13667c7bdb43a3ae684f1",
+      "dictionaryFrenchSyntaxFix": "877987bd208885745403d6632de5c03b7b5a7e33"
     },
     "latestJawshanBatch": {
       "pdfPages": [
@@ -482,13 +484,13 @@
         77,
         78
       ],
-      "arabicTranscription": "6/6 intégrées",
-      "frenchTranslation": "6/6 intégrées; incertitudes lexicales signalées",
+      "arabicTranscription": "6/6 pages 73-78 intégrées",
+      "frenchTranslation": "6/6 pages 73-78 traduites et intégrées; ambiguïtés lexicales signalées pages 74-75",
       "comparison": "images PDF consultées",
       "validation": "revue indépendante en attente",
       "tests": "non exécutés"
     },
-    "branchHead": "d9ccd541e237d65086f3b31b41cb79968523175b"
+    "branchHead": "877987bd208885745403d6632de5c03b7b5a7e33"
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
