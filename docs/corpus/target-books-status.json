@@ -442,60 +442,53 @@
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
-    "date": "2026-12-09T13:57:48Z",
+    "date": "2026-12-09T15:45:00Z",
     "branch": "dev/corpus-integrity-2026-12-07",
-    "work": "Al-Burda verses 151-161 transcribed from the native DOCX and translated into French from Arabic; dictionary updates committed.",
+    "work": "Jawshan pages 73-78 transcribed from the source PDF page images and translated into French from Arabic; dictionary separators repaired; catalogue updated.",
     "source": {
-      "file": "Al Bourda.docx",
-      "paragraphs": [
-        167,
-        177
+      "file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+      "pdfPages": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
       ],
-      "printedVerses": [
-        151,
-        161
-      ]
+      "imagesInspected": true
     },
-    "arabicCommit": "5a6557034d0491e7e98cd8d004e20babd1a35f13",
-    "frenchCommit": "dbd3369c1dffc47f876a3f7ae66d144d58cf256b",
-    "documentationCommit": "6726a3f7f2974d07aa3f400522d287188febb414",
-    "transcription": "11/11 added to ARABIC_TRANSCRIPTIONS.burda",
-    "translation": "11/11 working French translations added to FRENCH_TRANSLATIONS.burda from Arabic",
-    "comparison": "Compared against primary DOCX Arabic; independent second-edition comparison pending.",
-    "validation": "Editorial review pending; lexical/theological review required for verses 151,154,155,157,159,161.",
-    "integration": "Dictionary commits completed; post-write reread and runtime rendering check pending.",
-    "tests": "No fresh TypeScript, unit, RTL, navigation, language-selector or regression tests executed.",
-    "preview": "Aucun déploiement Vercel Preview vérifié.",
-    "apk": "Aucun APK compilé ou vérifié dans ce cycle.",
+    "transcription": "6/6 pages added to Arabic dictionary; page 74 final divine epithet and page 75 rare epithets flagged for lexical review.",
+    "translation": "6/6 French entries added; uncertain lexical nuances explicitly marked on pages 74-75.",
+    "comparison": "Original page images inspected for pages 73-78; OCR corruption on pages 77-78 resolved by visual reading.",
+    "validation": "Independent scholarly/lexical review pending, especially epithets on pages 74-75.",
+    "integration": "Arabic and French dictionary entries committed; catalogue range updated through page 78.",
+    "tests": "No TypeScript, RTL, navigation, language-selector or regression tests executed; CI pending.",
+    "preview": "No Preview deployment verified.",
+    "apk": "No APK built or verified.",
     "production": "untouched; no signed Release APK.",
-    "nextAction": "Verify the two dictionaries after writes, run development CI, integrate the seven appended Burda verses as a distinct supplement, then begin Kitab al-Ajnas.",
-    "branchRead": "dev/corpus-integrity-2026-12-07",
-    "findings": [
-      "Lot Jawshan PDF pages 71–72 ajouté après inspection des images originales : transcription arabe et traduction française intégrées aux dictionnaires (clés 71–72).",
-      "Les deux pages ont été comparées visuellement aux images PDF ; une seconde relecture éditoriale indépendante reste à effectuer.",
-      "Les autres ouvrages n'ont pas reçu de nouveau lot traduit durant ce cycle. Production reste intacte.",
-      "Catalogue src/corpus.ts corrigé pour refléter la couverture Jawshan jusqu'aux pages PDF 71–72; available reste false car le corpus 566 pages est incomplet."
-    ],
+    "commits": {
+      "arabic": "8957a89d085cbfdbdae5ff05ac643cfca1f75d37",
+      "french": "5aa0235932537d3c115aff516bb6f97f1d857556",
+      "arabic76to78": "27354438011d7f9a7613c96bbbd5607818d65248",
+      "french76to78": "292acfebdce024c54ec12e5392447b55bee85211",
+      "catalogue": "d9ccd541e237d65086f3b31b41cb79968523175b"
+    },
     "latestJawshanBatch": {
       "pdfPages": [
-        71,
-        72
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
       ],
-      "arabicTranscription": "2/2 intégrées après lecture visuelle des scans originaux.",
-      "frenchTranslation": "2/2 traduites depuis l'arabe et intégrées.",
-      "comparison": "images originales PDF pages 71–72 examinées.",
-      "validation": "relecture indépendante en attente.",
-      "tests": "non exécutés dans ce cycle."
+      "arabicTranscription": "6/6 intégrées",
+      "frenchTranslation": "6/6 intégrées; incertitudes lexicales signalées",
+      "comparison": "images PDF consultées",
+      "validation": "revue indépendante en attente",
+      "tests": "non exécutés"
     },
-    "commits": {
-      "arabic": "b6f6c0182707172de38829cb6ac5d1e5b52970eb",
-      "french": "c033ee5f6bd57f4f9eb4f8f746125ac38735a4c9"
-    },
-    "branchHead": "e05fe6a127f27eab8d8a0e1b105a24122d2c0984",
-    "filesRead": [
-      "src/corpus.ts"
-    ],
-    "ci": "Aucun workflow push trouvé pour le commit de registre; aucun résultat CI vérifiable dans ce cycle."
+    "branchHead": "d9ccd541e237d65086f3b31b41cb79968523175b"
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
