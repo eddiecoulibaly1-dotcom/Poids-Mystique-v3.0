@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T19:01:00Z",
+  "updatedAt": "2026-12-09T20:00:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -299,7 +299,9 @@
         123,
         124,
         125,
-        126
+        126,
+        127,
+        128
       ],
       "arabicTranscription": "62 clés arabe/français confirmées dans les dictionnaires de la branche : pages PDF 21–30, 33–78, 121–126. Pages 125–126 rapprochées de la source PDF : p.125 translittération « ya sahiba kulli najwa, muntaha kulli shakwa » confirme يَا صَاحِبَ كُلِّ نَجْوَى يَا مُنْتَهَى كُلِّ شَكْوَى; p.126 refrain confirmé.",
       "frenchTranslation": "62 traductions françaises présentes pour les pages listées; pages 125–126 : « Ô Toi qui connais tous les secrets ! Ô Toi vers qui aboutissent toutes les plaintes ! » et refrain « Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur. »",
@@ -358,6 +360,19 @@
         "validation": "Non validé définitivement.",
         "applicationIntegration": "Les deux clés 125 et 126 sont déjà présentes dans arabicTranscriptions.ts et frenchTranslations.ts au SHA des blobs audités.",
         "tests": "Non exécutés dans ce cycle."
+      },
+      "latestBatch": {
+        "pdfPages": [
+          127,
+          128
+        ],
+        "source": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf, images PDF 127–128 inspected directly; Arabic OCR imperfect, visual reading used.",
+        "arabicTranscription": "2/2 transcrites depuis les images : يا ذا النعم السابغة يا ذا الرحمة الواسعة ; يا ذا المنة السابقة يا ذا الحكمة البالغة.",
+        "frenchTranslation": "2/2 intégrées : « Ô Détenteur des bienfaits abondants ! Ô Détenteur de l’immense miséricorde ! » ; « Ô Détenteur de la faveur première ! Ô Détenteur de la sagesse accomplie ! »",
+        "comparison": "Lecture comparée à la translittération anglaise imprimée et à l’image arabe; comparaison à une édition arabe indépendante non effectuée.",
+        "validation": "Relecture éditoriale indépendante en attente.",
+        "applicationIntegration": "Entrées 127–128 ajoutées dans ARABIC_TRANSCRIPTIONS.jawshan et FRENCH_TRANSLATIONS.jawshan.",
+        "tests": "Typecheck, RTL, navigation, sélecteur et régression non exécutés dans ce cycle."
       }
     },
     {
@@ -472,36 +487,18 @@
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
     "branchRead": "dev/corpus-integrity-2026-12-07",
-    "filesRead": [
-      "src/asset/arabicTranscriptions.ts",
-      "src/asset/frenchTranslations.ts",
-      "docs/corpus/target-books-status.json",
-      "package.json"
-    ],
-    "sourceLibrarySearch": [
-      "Al Bourda.docx retrouvé (turn5file0)",
-      "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf retrouvé (turn5file1); pages 125–126 lues avec texte et images."
-    ],
-    "findings": [
-      "SHA des blobs courants : frenchTranslations.ts 10649ef4e297adf0f875e918dbd1d4ae0eb607ae; arabicTranscriptions.ts a1e1c4d07c0733d84044907838f706240217c6ef.",
-      "Les pages Jawshan 125 et 126 sont effectivement présentes dans les deux dictionnaires de la branche; le précédent audit qui affirmait leur absence était erroné.",
-      "Le PDF source de 566 pages confirme le texte de la page 125 via la translittération/anglais imprimés malgré un OCR arabe défectueux; page 126 correspond au refrain.",
-      "Aucune nouvelle traduction n'a été créée pendant ce cycle; registre corrigé pour tracer les pages source 125–126 et leur état de validation.",
-      "Al-Burda DOCX retrouvé dans Library. Recherche Library n'a pas retourné dans ce cycle le PDF exact Kitāb al-Ajnās, Toukhi ou Livre Solution 18572; ne pas les déclarer absents de la Library sur cette seule recherche.",
-      "Aucun test, workflow CI, déploiement Preview ou APK n'a été exécuté/vérifié pendant ce cycle."
-    ],
-    "sourceAudit": {
-      "jawshan": "turn5file1",
-      "qasidas": "turn5file0"
-    },
+    "sourceRead": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf — Library ref turn3file0; PDF pages 127–128 images inspected.",
+    "workCompleted": "Jawshan PDF pages 127–128: Arabic transcription and French translation added to the two application dictionaries.",
     "commits": {
-      "frenchBlobSha": "10649ef4e297adf0f875e918dbd1d4ae0eb607ae",
-      "arabicBlobSha": "a1e1c4d07c0733d84044907838f706240217c6ef"
+      "arabic": "48393c5c5ac4c38bd38583619da8c510238a5163",
+      "french": "8bebee6f7c3ca78a78de818eb421c8d791b00f16"
     },
-    "ci": "Non vérifiée dans ce cycle.",
-    "preview": "Aucun déploiement Preview vérifié.",
-    "apk": "Indisponible; aucune compilation et vérification de fichier effectuées.",
-    "production": "Intacte; aucun Release signé ou publié."
+    "comparison": "Compared to Arabic scan and printed transliteration; no independent Arabic edition.",
+    "validation": "Pending independent review.",
+    "tests": "Not run.",
+    "preview": "Not checked.",
+    "apk": "Not available or verified.",
+    "production": "Untouched; no Release APK signed or published."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
