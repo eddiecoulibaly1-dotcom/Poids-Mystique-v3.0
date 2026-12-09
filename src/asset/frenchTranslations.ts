@@ -194,6 +194,17 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     148: "S’il ne me prend pas par la main, par pure grâce, au Jour du retour, alors dis : quelle chute, quelle faute irréparable !",
     149: "Loin de lui l’idée de priver de ses bienfaits celui qui espère en lui, ou de laisser repartir son protégé sans honneur.",
     150: "Depuis que j’ai consacré mes pensées à célébrer ses louanges, je l’ai trouvé le meilleur garant de mon salut."
+    151: "La richesse provenant de lui ne manquera jamais à la main appauvrie : la pluie fait pousser les fleurs sur les hauteurs.",
+    152: "Je ne recherche pas la fleur de ce monde que les mains de Zuhayr ont cueillie par les louanges adressées à Haram.",
+    153: "Ô le plus généreux des messagers, je n’ai personne d’autre que toi auprès de qui chercher refuge lorsque survient la calamité universelle.",
+    154: "La haute considération dont tu jouis, ô Messager de Dieu, ne saurait être trop étroite pour m’accueillir, lorsque le Généreux se pare du nom de Celui qui rétribue.",
+    155: "Car ce monde et son au-delà relèvent de ta générosité, et la connaissance de la Table et du Calame relève de tes connaissances.",
+    156: "Ô mon âme, ne désespère pas à cause d’une faute, même grave : les grands péchés, au regard du pardon, sont comme les manquements mineurs.",
+    157: "Peut-être la miséricorde de mon Seigneur, lorsqu’Il la répartit, me sera-t-elle accordée selon la part de faute considérée dans cette répartition.",
+    158: "Seigneur, fais que mon espérance auprès de Toi ne soit pas déçue, et que mon compte ne soit pas déficient.",
+    159: "Sois bienveillant envers Ton serviteur dans les deux demeures : il possède une patience que les terreurs font vaciller lorsqu’elles l’appellent.",
+    160: "Et accorde que se déversent sans cesse sur le Prophète des flots de bénédictions venant de Toi, continus et abondants.",
+    161: "Aussi longtemps que le vent du levant fera onduler les rameaux du saule, et que le conducteur des chameaux charmera les montures par son chant.",
   },
   mudariyya: {
     1: "Seigneur, répands Tes bénédictions sur l’Élu issu de Muḍar, ainsi que sur les prophètes et tous les messagers, aussi longtemps qu’ils seront évoqués.",
