@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T15:06:00Z",
+  "updatedAt": "2026-12-09T15:57:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -236,7 +236,7 @@
       "title": "Dua Jawshan al-Kabir",
       "sourceFilename": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
       "sourcePages": 566,
-      "sourceStatus": "Library source found: libfile_6c387a1110fc8191ada2a5eb9fa2ea10",
+      "sourceStatus": "PDF Library retrouvé (566 pages); images PDF 121–124 examinées directement.",
       "examinedPdfPages": [
         19,
         20,
@@ -299,12 +299,12 @@
         123,
         124
       ],
-      "arabicTranscription": "Pages PDF 21–30, 33–70, 71–72 intégrées (50 entrées au dictionnaire; couverture discontinue).",
-      "frenchTranslation": "Pages PDF 21–30, 33–70, 71–72 traduites depuis l'arabe et intégrées (50 entrées).",
-      "comparison": "Images originales PDF 67–70 examinées; anglais et translittération imprimés utilisés uniquement comme contrôles secondaires.",
-      "validation": "Lecture visuelle effectuée; relecture éditoriale indépendante en attente.",
-      "applicationIntegration": "Entrées arabes/françaises 67–70 ajoutées aux dictionnaires; fiche segment-069-070.md.",
-      "tests": "TypeScript, RTL, navigation et sélecteur non exécutés.",
+      "arabicTranscription": "Pages PDF 21–30, 33–78 et 121–124 présentes dans les dictionnaires; couverture discontinue; pages 121–124 transcrites depuis les images originales.",
+      "frenchTranslation": "Pages PDF 21–30, 33–78 et 121–124 traduites depuis l'arabe et intégrées; couverture discontinue.",
+      "comparison": "Pages 121–124 comparées visuellement au scan; anglais/translittération imprimés utilisés uniquement comme contrôle secondaire.",
+      "validation": "Pages 121–124 en attente de relecture indépendante; non déclarées terminées.",
+      "applicationIntegration": "Dictionnaires Arabic/French jawshan : clés 121–124 ajoutées; le lecteur récupère les entrées par numéro de page.",
+      "tests": "Tests RTL, navigation, sélecteur, régression et CI non exécutés dans ce lot.",
       "sourceReview121to124": "PDF pages 121-124 read in page mode. Extracted Arabic text has severe OCR/encoding corruption; page headings identify section 22 (Increase of Sustenance). English/transliteration cross-reference available, but Arabic line-by-line transcription is not reliable enough to authorize French translation. No translation or completion claim made for these pages.",
       "latestEditorialLot": {
         "pages": [
@@ -494,5 +494,26 @@
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
-  "burdaVerses131to140DocumentationCommit": "129ee9850400dc98b1e24fab58d7d99a95a9b795"
+  "burdaVerses131to140DocumentationCommit": "129ee9850400dc98b1e24fab58d7d99a95a9b795",
+  "latestCycle": {
+    "date": "2026-12-09T15:57:00Z",
+    "branch": "dev/corpus-integrity-2026-12-07",
+    "work": "Jawshan al-Kabir — pages PDF 121–124",
+    "sourceLibraryFile": "libfile_6c387a1110fc8191ada2a5eb9fa2ea10",
+    "sourceImagesInspected": [
+      121,
+      122,
+      123,
+      124
+    ],
+    "arabicTranscription": "4/4 pages transcrites depuis les images, OCR défectueux écarté.",
+    "frenchTranslation": "4/4 pages traduites directement depuis l'arabe.",
+    "comparison": "Contrôle visuel du scan; anglais/translittération utilisés en contrôle secondaire.",
+    "validation": "Relecture indépendante en attente.",
+    "integration": "Clés 121–124 ajoutées aux dictionnaires jawshan du lecteur.",
+    "tests": "Non exécutés : RTL, navigation, sélecteur, régression, typecheck.",
+    "preview": "Non vérifiée.",
+    "apk": "Non disponible/vérifié.",
+    "production": "Intouchée; aucun APK Release signé."
+  }
 }
