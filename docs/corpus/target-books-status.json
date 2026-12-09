@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T16:01:00Z",
+  "updatedAt": "2026-12-09T16:02:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -141,12 +141,12 @@
         "Al-Muhammadiyya"
       ],
       "sourceStatus": "Library source found: Al Bourda.docx (libfile_fc1ba2e8df8c81919875a3a4a3aa5d95)",
-      "arabicTranscription": "Current source audit: Al-Burda keys 1–120 present in Arabic dictionary; later verses absent from current fetched file.",
-      "frenchTranslation": "Current source audit: Al-Burda keys 1–120 present in French dictionary; later verses absent from current fetched file.",
-      "comparison": "Vers 101–120 confrontés au texte natif word/document.xml; seconde édition et contrôle visuel en attente.",
-      "validation": "Vers 101–120 non validés indépendamment; relecture lexicale et théologique à effectuer.",
-      "applicationIntegration": "Al-Burda : 140 clés arabes et françaises présentes sous burda. Al-Mudariyya : 41 paires sous mudariyya. Al-Muhammadiyya : 16 paires sous muhammadiyya. Validation indépendante et tests UI encore requis.",
-      "tests": "Premier workflow 48210481446 échoué au TypeScript après une insertion mal structurée; correction syntaxique enregistrée dans 630f6ce et 154c8c8. Workflow de contrôle 48210670532 en cours; tests visuels RTL/navigation/sélecteur non exécutés.",
+      "arabicTranscription": "Audit du code courant : 161/161 vers principaux présents dans ARABIC_TRANSCRIPTIONS.burda. Sept vers additionnels signalés dans la source restent à inventorier et ne sont pas comptés.",
+      "frenchTranslation": "Audit du code courant : 161/161 traductions françaises présentes dans FRENCH_TRANSLATIONS.burda. Sept vers additionnels signalés dans la source restent à inventorier et ne sont pas comptés.",
+      "comparison": "Extraction depuis le DOCX/XML natif effectuée pour les segments antérieurs; comparaison indépendante à une seconde édition encore requise.",
+      "validation": "Validation éditoriale indépendante des 161 vers en attente; ne pas confondre intégration dictionnaire et validation finale.",
+      "applicationIntegration": "161 paires de clés arabe/français présentes dans les dictionnaires burda; pages-scan complètes non embarquées dans le lecteur; catalogue disponible=false.",
+      "tests": "Typecheck/CI à confirmer sur le run Android Preview #79; RTL, navigation, sélecteur et régression non vérifiés.",
       "sourceContents": "Library DOCX opened and read. It explicitly contains title/introduction, Al-Burda 161 verses plus additional verses, Al-Mudariyya 41 verses, Al-Muhammadiyya 16 verses, and commentary. Arabic extraction on pages 2 onward shows broken glyph order/diacritics; requires source-image comparison before clean transcription or translation.",
       "latestBatch": {
         "verses": [
@@ -299,11 +299,11 @@
         123,
         124
       ],
-      "arabicTranscription": "Pages PDF 21–30, 33–78 et 121–124 présentes dans les dictionnaires; couverture discontinue; pages 121–124 transcrites depuis les images originales.",
-      "frenchTranslation": "Pages PDF 21–30, 33–78 et 121–124 traduites depuis l'arabe et intégrées; couverture discontinue.",
+      "arabicTranscription": "Audit du code courant : 60 clés présentes — PDF 21–30, 33–78 et 121–124; trous : 31–32, 79–120 et 125–566.",
+      "frenchTranslation": "60 traductions françaises présentes pour les mêmes pages, dont le lot 121–124 ajouté pendant ce cycle.",
       "comparison": "Pages 121–124 comparées visuellement au scan; anglais/translittération imprimés utilisés uniquement comme contrôle secondaire.",
       "validation": "Pages 121–124 en attente de relecture indépendante; non déclarées terminées.",
-      "applicationIntegration": "Dictionnaires Arabic/French jawshan : clés 121–124 ajoutées; le lecteur récupère les entrées par numéro de page.",
+      "applicationIntegration": "60 paires de clés arabe/français dans les dictionnaires; couverture discontinue, corpus de 566 pages non complet.",
       "tests": "Tests RTL, navigation, sélecteur, régression et CI non exécutés dans ce lot.",
       "sourceReview121to124": "Résolu par inspection directe des images PDF 121–124 : l’OCR arabe est corrompu mais les quatre lignes ont été transcrites depuis les scans, traduites en français et intégrées aux dictionnaires. Relecture indépendante et tests applicatifs encore requis.",
       "latestEditorialLot": {
@@ -528,6 +528,12 @@
     "tests": "CI Android Preview run #79 (48343244331) en cours après correction d'une virgule manquante préexistante dans ARABIC_TRANSCRIPTIONS.burda au vers 150; typecheck et tests Abjad attendus. Le run précédent #78 avait échoué au typecheck sur cette erreur.",
     "preview": "Aucun déploiement Vercel Preview vérifié; aucun projet Vercel relié trouvé pour ce dépôt.",
     "apk": "Non disponible tant que le workflow #79 n'a pas terminé et que l'artefact n'a pas été téléchargé/vérifié.",
-    "production": "Intouchée; aucun APK Release signé."
+    "production": "Intouchée; aucun APK Release signé.",
+    "dictionaryCoverageAudit": {
+      "alBurda": "161 vers principaux en arabe et français; 7 vers additionnels signalés à inventorier.",
+      "alMudariyya": "41/41 clés arabes et 41/41 traductions françaises.",
+      "alMuhammadiyya": "16/16 clés arabes et 16/16 traductions françaises.",
+      "jawshan": "60 paires de clés : pages PDF 21–30, 33–78 et 121–124; couverture discontinue."
+    }
   }
 }
