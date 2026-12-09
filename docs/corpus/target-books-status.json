@@ -124,12 +124,12 @@
         "Al-Muhammadiyya"
       ],
       "sourceStatus": "Library source found: Al Bourda.docx (libfile_fc1ba2e8df8c81919875a3a4a3aa5d95)",
-      "arabicTranscription": "Al-Burda vers 1–70 extraits de la source DOCX et intégrés au dictionnaire arabe. Vérification visuelle du rendu et comparaison indépendante encore en attente.",
-      "frenchTranslation": "Al-Burda vers 1–70 traduits et intégrés au dictionnaire français. Vers 49–50 comportent des réserves lexicales explicites. Al-Mudariyya (41 vers) et Al-Muhammadiyya (16 vers) restent en fiches de travail non intégrées.",
-      "comparison": "Vers 1–70 comparés au flux XML natif du DOCX. Comparaison visuelle de la mise en page et seconde édition non effectuées; réserves lexicales 49–50 maintenues.",
-      "validation": "Vers 1–70 intégrés mais validation éditoriale indépendante en attente; vers 49–50 à contrôler dans le commentaire.",
-      "applicationIntegration": "Dictionnaires ARABIC_TRANSCRIPTIONS.burda et FRENCH_TRANSLATIONS.burda : vers 1–70 intégrés.",
-      "tests": "TypeScript, RTL, navigation, sélecteur Original/Français et régression non exécutés sur les nouveaux commits.",
+      "arabicTranscription": "Al-Burda vers 1–70 extraits du XML natif du DOCX et présents dans le dictionnaire arabe. Comparaison visuelle du rendu et comparaison indépendante encore en attente.",
+      "frenchTranslation": "Al-Burda vers 1–70 traduits et présents dans le dictionnaire français. Réserves lexicales maintenues aux vers 49–50. Al-Mudariyya (41 vers) et Al-Muhammadiyya (16 vers) restent en fiches de travail non intégrées.",
+      "comparison": "Vers 41–70 comparés au flux XML natif du DOCX. Comparaison visuelle de la mise en page et seconde édition non effectuées; réserves lexicales 49–50.",
+      "validation": "Validation éditoriale indépendante en attente; vers 49–50 à contrôler dans le commentaire.",
+      "applicationIntegration": "Dictionnaires arabe/français: Al-Burda 1–70 intégrés.",
+      "tests": "Premier workflow 48210481446 échoué au TypeScript après une insertion mal structurée; correction syntaxique enregistrée dans 630f6ce et 154c8c8. Workflow de contrôle 48210670532 en cours; tests visuels RTL/navigation/sélecteur non exécutés.",
       "sourceContents": "Library DOCX opened and read. It explicitly contains title/introduction, Al-Burda 161 verses plus additional verses, Al-Mudariyya 41 verses, Al-Muhammadiyya 16 verses, and commentary. Arabic extraction on pages 2 onward shows broken glyph order/diacritics; requires source-image comparison before clean transcription or translation.",
       "latestBatch": {
         "verses": [
@@ -139,10 +139,10 @@
         "source": "Al Bourda.docx, XML natif word/document.xml, paragraphes 77–86",
         "arabicTranscription": "10/10 extraits et intégrés",
         "frenchTranslation": "10/10 traduits et intégrés",
-        "comparison": "Comparaison au flux XML natif effectuée; vérification visuelle et seconde édition en attente",
+        "comparison": "Comparaison au flux XML natif effectuée; rendu visuel et seconde édition en attente",
         "validation": "En attente",
-        "readerIntegration": "Intégrées aux dictionnaires arabe et français",
-        "tests": "Non exécutés",
+        "readerIntegration": "Dictionnaires arabe/français mis à jour",
+        "tests": "Workflow 48210670532 en cours; tests visuels non exécutés",
         "documentation": "docs/corpus/burda/segment-verses-061-070-xml-integrated.md"
       },
       "latestWorkingDraft": {
@@ -366,11 +366,11 @@
     "automatedTests": "pending"
   },
   "latestChanges": {
-    "arabicCommit": "060fddf18b9e9398f052263cd1d37780ff57cdce",
-    "frenchCommit": "c73616c61fab4f0e0ff45b13c11b720b4b4c8b9f",
+    "arabicCommit": "630f6ce739a56376e0ad45acca3a5dad4a3654ca",
+    "frenchCommit": "154c8c8a9036956ed1472f3beaec7b232a06fb4b",
     "editorialCommit": "d9aafd0d3e3c18f6a8f8ed694f4c9f6a6f6ce9da",
     "statusCommit": "pending",
-    "scope": "development branch only; Production untouched; no new Preview verified",
+    "scope": "development branch only; Production untouched; no Preview deployment linked",
     "frenchBatchCommit": "same batch",
     "frenchBatchPages": [
       67,
@@ -404,7 +404,9 @@
     "lastCompletedAlBurdaVerses": [
       1,
       70
-    ]
+    ],
+    "syntaxCorrection": "The first TS run caught a malformed object insertion; both dictionaries were reconstructed with keys 41–70 inside the burda object and re-fetched to confirm contiguous 1–70 keys.",
+    "androidPreviewWorkflow": "48210670532"
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
