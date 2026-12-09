@@ -461,12 +461,13 @@
     "comparison": "source DOCX text compared against extracted Arabic; printed-page/second-edition comparison pending",
     "integration": "keys 131-140 present in both burda dictionary blocks",
     "tests": "not run for this lot",
-    "ci": "No workflow run fetched yet for the new commits.",
-    "preview": "No new Vercel Preview verified.",
-    "apk": "No APK built or artifact verified for this lot; unavailable.",
+    "ci": "Android preview run 48287792727 for Arabic dictionary commit 3902698 was cancelled; run 48287800116 for French dictionary commit 206c3df is in progress. No run returned for documentation commit.",
+    "preview": "No Vercel Preview deployment confirmed.",
+    "apk": "No APK artifact downloaded or verified; unavailable pending successful workflow and artifact inspection.",
     "production": "untouched; no signed Release published.",
     "nextAction": "Integrate the separately documented 41 Al-Mudariyya and 16 Al-Muhammadiyya pairs using independent poem IDs, then continue Al-Burda verses 141-151 and its appended verses.",
-    "registryCommit": "pending"
+    "registryCommit": "to be confirmed by this registry update",
+    "auditCommit": "129ee9850400dc98b1e24fab58d7d99a95a9b795"
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
