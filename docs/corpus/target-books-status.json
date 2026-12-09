@@ -89,7 +89,7 @@
         "auditCommit": "10ae7f5a64270027987a996ddf4977b0a4df2ed1",
         "arabicFileBlob": "34f8405d817d7dff8d1715600bab40666baaad52",
         "frenchFileBlob": "5aed906c1814dacbe9336a0bf2b4eb371c6fd242",
-        "arabicBurdaKeys": 168,
+        "arabicBurdaKeys": 120,
         "frenchBurdaKeys": 120,
         "verifiedRange": "1–120",
         "note": "Counts are source-code dictionary keys, not independent editorial validation or complete poem coverage."
@@ -118,11 +118,12 @@
         "Jawshan dictionary contains page keys 21–30 and 33–70 in French according to source inspection; page 31–32 gaps remain. Arabic transcription dictionary contains corresponding partial entries, with exact coverage to be reconciled page-by-page.",
         "Kitab al-Ajnas, Toukhi and Livre solution 18572 remain catalog placeholders; no new interior pages were translated or validated this run.",
         "Library search reconfirmed exact Al Bourda and Jawshan source files. No new source-image comparison or independent editorial review performed in this cycle.",
-        "No code or translation dictionary changes were made in this audit. This registry-only correction records current source-of-truth and supersedes unsupported claims in prior progress messages."
+        "No code or translation dictionary changes were made in this audit. This registry-only correction records current source-of-truth and supersedes unsupported claims in prior progress messages.",
+        "Corrected parser boundary: exact burda object contains 120 Arabic and 120 French entries, keys 1–120; earlier broad count included following dictionary objects and was invalid."
       ],
-      "ci": "Latest branch workflow status not yet independently matched to this branch head; do not claim CI success.",
-      "preview": "No Preview deployment confirmed.",
-      "apk": "No APK built or verified for current branch head.",
+      "ci": "GitHub Actions run 48248725442 completed successfully for application head 9e3b481f9bf4d41e8dea24269d5a4df3905a75d3 (before registry-only commits). This confirms CI for that application source snapshot, not a new build after registry-only commits.",
+      "preview": "No Vercel Preview deployment verified.",
+      "apk": "Successful Android preview workflow exists for 9e3b481; artifact availability/file hash not checked in this run, so no APK download link asserted.",
       "production": "untouched; Release APK not authorized."
     }
   },
@@ -381,7 +382,7 @@
     "arabicCommit": "ed80a2eb32b27ab91015b28ce94a553807c7c620",
     "frenchCommit": "9e3b481f9bf4d41e8dea24269d5a4df3905a75d3",
     "editorialCommit": "ea52678436db8a35fd4146912108affdbdb7ec98",
-    "statusCommit": "to be assigned",
+    "statusCommit": "524474d9832f725e72bd0b7710857ef81a952629",
     "scope": "development branch only; Production untouched",
     "frenchBatchCommit": "same batch",
     "frenchBatchPages": [
