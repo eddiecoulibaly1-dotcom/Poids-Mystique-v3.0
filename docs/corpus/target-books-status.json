@@ -431,7 +431,7 @@
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
     "branchRead": "dev/corpus-integrity-2026-12-07",
-    "branchHead": "87241af34b02f059607fdf1f3487cf7c494b123a",
+    "branchHead": "587660df7e510c726719fa64c499cf69745ccdb7",
     "filesRead": [
       "src/asset/arabicTranscriptions.ts",
       "src/asset/frenchTranslations.ts",
@@ -455,6 +455,7 @@
     "preview": "Aucune Preview Vercel vérifiée.",
     "apk": "Aucun APK téléchargé et contrôlé pour le HEAD actuel; non disponible dans cette livraison.",
     "production": "intacte; aucune Release signée publiée.",
-    "nextAction": "Priorité immédiate : créer les identifiants de corpus indépendants Mudariyya/Muhammadiyya en respectant le contrat du lecteur, puis intégrer leurs 57 paires après relecture des sources. Ensuite reprendre Al-Burda au vers 121."
+    "nextAction": "Priorité immédiate : créer les identifiants de corpus indépendants Mudariyya/Muhammadiyya en respectant le contrat du lecteur, puis intégrer leurs 57 paires après relecture des sources. Ensuite reprendre Al-Burda au vers 121.",
+    "auditCommit": "587660df7e510c726719fa64c499cf69745ccdb7"
   }
 }
