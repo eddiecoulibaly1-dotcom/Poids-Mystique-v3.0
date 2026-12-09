@@ -124,26 +124,26 @@
         "Al-Muhammadiyya"
       ],
       "sourceStatus": "Library source found: Al Bourda.docx (libfile_fc1ba2e8df8c81919875a3a4a3aa5d95)",
-      "arabicTranscription": "Al-Burda vers 1–110 présents dans le dictionnaire arabe; vers 101–110 extraits des paragraphes XML natifs 117–126 du DOCX.",
-      "frenchTranslation": "Al-Burda vers 1–110 présents dans le dictionnaire français; vers 101–110 traduits et ajoutés comme traduction de travail.",
-      "comparison": "Vers 101–110 confrontés au texte natif word/document.xml; comparaison seconde édition et vérification visuelle de mise en page en attente.",
-      "validation": "Vers 101–110 non validés indépendamment; aucune incertitude OCR signalée dans le texte XML extrait.",
-      "applicationIntegration": "Dictionnaires arabe et français mis à jour jusqu'au vers 110 sur branche de développement; CI et tests lecteur à exécuter.",
+      "arabicTranscription": "Al-Burda vers 1–120 présents dans le dictionnaire arabe; vers 101–120 extraits des paragraphes XML natifs 117–136 du DOCX.",
+      "frenchTranslation": "Al-Burda vers 1–120 présents dans le dictionnaire français; vers 101–120 ajoutés comme traductions de travail.",
+      "comparison": "Vers 101–120 confrontés au texte natif word/document.xml; seconde édition et contrôle visuel en attente.",
+      "validation": "Vers 101–120 non validés indépendamment; relecture lexicale et théologique à effectuer.",
+      "applicationIntegration": "Dictionnaires arabe/français mis à jour jusqu'au vers 120 sur branche de développement; CI/tests lecteur non confirmés.",
       "tests": "Premier workflow 48210481446 échoué au TypeScript après une insertion mal structurée; correction syntaxique enregistrée dans 630f6ce et 154c8c8. Workflow de contrôle 48210670532 en cours; tests visuels RTL/navigation/sélecteur non exécutés.",
       "sourceContents": "Library DOCX opened and read. It explicitly contains title/introduction, Al-Burda 161 verses plus additional verses, Al-Mudariyya 41 verses, Al-Muhammadiyya 16 verses, and commentary. Arabic extraction on pages 2 onward shows broken glyph order/diacritics; requires source-image comparison before clean transcription or translation.",
       "latestBatch": {
         "verses": [
-          101,
-          110
+          111,
+          120
         ],
-        "source": "Al Bourda.docx, word/document.xml, paragraphes XML 117–126",
-        "arabicTranscription": "10/10 extraits du XML natif et intégrés au dictionnaire arabe",
-        "frenchTranslation": "10/10 traduits et intégrés au dictionnaire français comme traduction de travail",
-        "comparison": "Comparaison au XML natif effectuée; seconde édition et contrôle visuel en attente",
+        "source": "Al Bourda.docx, word/document.xml, paragraphes XML 127–136",
+        "arabicTranscription": "10/10 extraits du XML natif et intégrés",
+        "frenchTranslation": "10/10 traduits depuis l'arabe et intégrés comme traduction de travail",
+        "comparison": "Confrontation au XML natif effectuée; seconde édition et contrôle visuel en attente",
         "validation": "Relecture indépendante en attente",
         "readerIntegration": "Dictionnaires AR/FR mis à jour",
         "tests": "CI, RTL, navigation, sélecteur et régression en attente",
-        "documentation": "docs/corpus/burda/segment-verses-101-110-source-xml.md"
+        "documentation": "docs/corpus/burda/segment-verses-111-120-source-xml.md"
       },
       "latestWorkingDraft": {
         "verses": [
@@ -366,9 +366,9 @@
     "automatedTests": "pending"
   },
   "latestChanges": {
-    "arabicCommit": "a899ce7067118b8ffc8a5d5288e7b8ceb7047e77",
-    "frenchCommit": "998f5b19b03cb074dad638041cd99efb4e2145f2",
-    "editorialCommit": "fa8ca1f95c2b7db97343ba3637270811dab941b3",
+    "arabicCommit": "ed80a2eb32b27ab91015b28ce94a553807c7c620",
+    "frenchCommit": "9e3b481f9bf4d41e8dea24269d5a4df3905a75d3",
+    "editorialCommit": "ea52678436db8a35fd4146912108affdbdb7ec98",
     "statusCommit": "pending",
     "scope": "development branch only; Production untouched",
     "frenchBatchCommit": "same batch",
@@ -403,13 +403,13 @@
     "registryNote": "Al-Burda verses 31–40 have since been integrated; the earlier working-draft record is retained only as provenance and marked superseded.",
     "lastCompletedAlBurdaVerses": [
       1,
-      100
+      120
     ],
     "syntaxCorrection": "The first TS run caught a malformed object insertion; both dictionaries were reconstructed with keys 41–70 inside the burda object and re-fetched to confirm contiguous 1–70 keys.",
     "androidPreviewWorkflow": "48210670532",
     "latestAlBurdaVerses": [
-      91,
-      100
+      111,
+      120
     ],
     "arabicDictionaryCommit": "f2b32f831fc287ca1434b4b33b69f45d2508c0b8",
     "frenchDictionaryCommit": "af6fa3e1c850e7346e9f37d90ec88215e02a41a9"
@@ -423,16 +423,16 @@
       "docs/corpus/target-books-status.json"
     ],
     "sourceLibrarySearch": [
-      "Al Bourda.docx — fichier exact matérialisé; paragraphes XML 117–126 extraits directement pour les vers 101–110.",
-      "Les fichiers Library Kitāb al-Ajnās, Jawshan, Toukhi et Livre Solution 18572 sont identifiés dans l'audit précédent; aucun nouveau lot intérieur de ces ouvrages n'a été traité dans ce cycle."
+      "Al Bourda.docx matérialisé; paragraphes XML 117–136 extraits pour les vers 101–120.",
+      "Les sources Library Kitāb al-Ajnās, Jawshan, Toukhi et Livre Solution 18572 restent identifiées; aucun lot intérieur supplémentaire traité dans ce cycle."
     ],
     "findings": [
-      "Relecture des dictionnaires avant écriture : Al-Burda 1–100 présents; dix entrées supplémentaires 101–110 ajoutées aux deux dictionnaires.",
-      "Transcription arabe 101–110 copiée du texte natif DOCX; traduction française rédigée depuis l'arabe.",
-      "Fiche documentaire bilingue 101–110 créée.",
-      "Validation éditoriale indépendante, comparaison seconde édition, contrôle visuel RTL et tests d'application non exécutés.",
-      "Aucune modification de Production; aucune Release APK publiée."
+      "Dictionnaires relus avant écriture; Al-Burda 1–100 présents, puis lots 101–110 et 111–120 ajoutés aux deux dictionnaires.",
+      "Transcriptions arabes 101–120 extraites du XML natif; traductions françaises rédigées depuis l'arabe.",
+      "Deux fiches documentaires bilingues créées pour 101–110 et 111–120.",
+      "Comparaison seconde édition, validation indépendante, tests RTL/navigation/sélecteur et régression non effectués.",
+      "Aucun changement Production; aucune Release signée publiée."
     ],
-    "nextAction": "Lancer CI sur les commits du lot 101–110, puis poursuivre Al-Burda 111–120 depuis les paragraphes XML natifs; ensuite intégrer séparément Al-Mudariyya et Al-Muhammadiyya."
+    "nextAction": "Lancer les contrôles CI sur les derniers commits, puis traiter Al-Burda 121–130 depuis le DOCX; poursuivre ensuite l'intégration distincte des deux autres qasîdas."
   }
 }
