@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T07:59:23Z",
+  "updatedAt": "2026-12-09T08:57:45Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -431,22 +431,30 @@
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
     "branchRead": "dev/corpus-integrity-2026-12-07",
+    "branchHead": "87241af34b02f059607fdf1f3487cf7c494b123a",
     "filesRead": [
       "src/asset/arabicTranscriptions.ts",
       "src/asset/frenchTranslations.ts",
       "docs/corpus/target-books-status.json"
     ],
     "sourceLibrarySearch": [
-      "Al Bourda.docx matérialisé; paragraphes XML 117–136 extraits pour les vers 101–120.",
-      "Les sources Library Kitāb al-Ajnās, Jawshan, Toukhi et Livre Solution 18572 restent identifiées; aucun lot intérieur supplémentaire traité dans ce cycle."
+      "Al Bourda.docx retrouvé dans Library (file_0000000046fc8210abec17c5acd51bc3); le contenu indexé confirme Al-Burda 161 vers + additionnels, Al-Mudariyya 41 vers et Al-Muhammadiyya 16 vers.",
+      "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf retrouvé dans Library (file_00000000a2708210b8bfcbf4b3860df6); extraits OCR et images indexées disponibles.",
+      "Sources Kitāb al-Ajnās, Toukhi et Livre Solution 18572 : statut antérieur conservé; aucune nouvelle page intérieure transcrite dans ce cycle."
     ],
     "findings": [
-      "Dictionnaires relus avant écriture; Al-Burda 1–100 présents, puis lots 101–110 et 111–120 ajoutés aux deux dictionnaires.",
-      "Transcriptions arabes 101–120 extraites du XML natif; traductions françaises rédigées depuis l'arabe.",
-      "Deux fiches documentaires bilingues créées pour 101–110 et 111–120.",
-      "Comparaison seconde édition, validation indépendante, tests RTL/navigation/sélecteur et régression non effectués.",
-      "Aucun changement Production; aucune Release signée publiée."
+      "Branche relue via GitHub API : HEAD 87241af34b02f059607fdf1f3487cf7c494b123a; branche non protégée; aucun changement main/Production.",
+      "Comptage exact par parsing de l'objet burda : 120 clés arabes et 120 clés françaises, numéros continus 1–120. Aucun vers 121–130 présent.",
+      "Al-Mudariyya : 41 paires arabe/français en document de travail; Al-Muhammadiyya : 16 paires en document de travail; aucune des deux n'est intégrée au lecteur.",
+      "Le catalogue actuel conserve un identifiant combiné burda; intégration des deux poèmes séparément requiert modification contrôlée du modèle et du lecteur.",
+      "Jawshan : traductions partielles seulement; pages 31–32 manquantes entre les lots documentés 21–30 et 33–70; les pages PDF 71–72 précédemment examinées ne sont pas comptées comme intégrées.",
+      "Kitāb al-Ajnās, Toukhi et Livre Solution 18572 : aucune nouvelle transcription/traduction intérieure pendant ce cycle.",
+      "Aucun nouveau texte traduit ni modifié dans les dictionnaires pendant ce cycle; audit et correction de provenance uniquement."
     ],
-    "nextAction": "Lancer les contrôles CI sur les derniers commits, puis traiter Al-Burda 121–130 depuis le DOCX; poursuivre ensuite l'intégration distincte des deux autres qasîdas."
+    "ci": "Dernier workflow identifié dans la liste Actions : 48248725442, succès, commit applicatif 9e3b481f9bf4d41e8dea24269d5a4df3905a75d3. Il précède le HEAD documentaire 87241af; aucun nouveau workflow de ce HEAD n'est confirmé.",
+    "preview": "Aucune Preview Vercel vérifiée.",
+    "apk": "Aucun APK téléchargé et contrôlé pour le HEAD actuel; non disponible dans cette livraison.",
+    "production": "intacte; aucune Release signée publiée.",
+    "nextAction": "Priorité immédiate : créer les identifiants de corpus indépendants Mudariyya/Muhammadiyya en respectant le contrat du lecteur, puis intégrer leurs 57 paires après relecture des sources. Ensuite reprendre Al-Burda au vers 121."
   }
 }
