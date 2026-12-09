@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T16:00:00Z",
+  "updatedAt": "2026-12-09T16:01:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -525,9 +525,9 @@
     "comparison": "Contrôle visuel du scan; anglais/translittération utilisés en contrôle secondaire.",
     "validation": "Relecture indépendante en attente.",
     "integration": "Clés 121–124 ajoutées aux dictionnaires jawshan du lecteur.",
-    "tests": "Non exécutés : RTL, navigation, sélecteur, régression, typecheck.",
-    "preview": "Non vérifiée.",
-    "apk": "Non disponible/vérifié.",
+    "tests": "CI Android Preview run #79 (48343244331) en cours après correction d'une virgule manquante préexistante dans ARABIC_TRANSCRIPTIONS.burda au vers 150; typecheck et tests Abjad attendus. Le run précédent #78 avait échoué au typecheck sur cette erreur.",
+    "preview": "Aucun déploiement Vercel Preview vérifié; aucun projet Vercel relié trouvé pour ce dépôt.",
+    "apk": "Non disponible tant que le workflow #79 n'a pas terminé et que l'artefact n'a pas été téléchargé/vérifié.",
     "production": "Intouchée; aucun APK Release signé."
   }
 }
