@@ -333,6 +333,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     127: "Ô Détenteur des bienfaits abondants ! Ô Détenteur de l’immense miséricorde !",
     128: "Ô Détenteur de la faveur première ! Ô Détenteur de la sagesse accomplie !",
     129: "Ô Détenteur de la puissance parfaite ! Ô Détenteur de la preuve décisive !",
+    130: "Ô Détenteur de la noblesse manifeste ! Ô Détenteur de la puissance durable !",
+    131: "Ô Détenteur de la force inébranlable ! Ô Détenteur de la grandeur inaccessible !",
+    132: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.",
+    133: "Ô Créateur des cieux ! Ô Celui qui fait surgir les ténèbres !",
   },
   idrisiyya: {}
 };
