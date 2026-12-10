@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T13:59:33Z",
+  "updatedAt": "2026-12-10T15:01:40Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -129,7 +129,7 @@
     },
     "latestCycleAudit": {
       "branchRead": "dev/corpus-integrity-2026-12-07",
-      "branchHead": "974661941e79965657de3232f5e0f5a118fbbb85",
+      "branchHead": "00b3964064dec38818f16b812db1b3330c29f13e",
       "filesRead": [
         "src/asset/arabicTranscriptions.ts",
         "src/asset/frenchTranslations.ts",
@@ -142,20 +142,19 @@
         "Al Bourda.docx — fichier Library matérialisé et XML natif extrait ; Al-Mudariyya vers 1–41 aux paragraphes Word 188–228."
       ],
       "findings": [
-        "Al-Mudariyya vers 1–10 : source arabe extraite directement des nœuds XML du DOCX et comparée à la traduction française.",
-        "Neuf traductions françaises (vers 1–9) révisées puis intégrées au dictionnaire applicatif ; le vers 10 a été comparé et conservé.",
-        "Deux réserves lexicales demeurent : vers 2, لِطَيِّ الدِّينِ ; vers 4, اعْتَصَبُوا. Elles sont signalées, non résolues par conjecture.",
-        "Al-Mudariyya conserve 41 paires arabe/français ; cette opération ne change pas le nombre de vers présents.",
-        "Al-Burda et Al-Muhammadiyya n'ont pas été modifiés dans ce cycle.",
-        "Les sources des autres ouvrages restent cataloguées ; aucun nouveau lot intérieur n'a été transcrit pour Kitāb al-Ajnās, Jawshan, Toukhi ou Livre Solution 18572."
+        "Audit du HEAD réel de la branche : 0ce6406af345906514cedd991b580f57d1dc0c96 avant ce lot.",
+        "Images PDF 138–141 consultées; quatre entrées arabes et françaises ajoutées.",
+        "Correction d'une virgule manquante après la clé arabe 133 et suppression du bloc dupliqué 134–137.",
+        "Clés 138–141 intégrées aux deux dictionnaires; validation indépendante et tests applicatifs en attente."
       ],
       "commits": {
-        "review": "b88d774c9321a5bb61d402080a1b4fba26bfff42",
-        "french": "974661941e79965657de3232f5e0f5a118fbbb85"
+        "arabic": "135e75f2611538504e62974d737b3ee8678bb6d4",
+        "french": "01cfb95d776476fbca5b87a07f43f3418f58e7f3",
+        "documentation": "00b3964064dec38818f16b812db1b3330c29f13e"
       },
-      "ci": "No CI run verified for the documentation/content commits in this cycle.",
-      "preview": "No Vercel Preview deployment verified.",
-      "apk": "No APK built or verified for this head.",
+      "ci": "Non exécutée/confirmée après le lot.",
+      "preview": "Non vérifiée; aucune URL Preview établie.",
+      "apk": "Aucun APK compilé ni vérifié.",
       "production": "untouched; no signed Release APK."
     }
   },
@@ -441,14 +440,18 @@
         134,
         135,
         136,
-        137
+        137,
+        138,
+        139,
+        140,
+        141
       ],
-      "arabicTranscription": "68 entrées antérieures intégrées; pages PDF 134–137 nouvellement transcrites depuis les images et intégrées; couverture discontinue.",
-      "frenchTranslation": "68 entrées antérieures intégrées; pages PDF 134–137 nouvellement traduites depuis l'arabe et intégrées; couverture discontinue.",
-      "comparison": "Pages PDF 125–126 : extraction OCR arabe défectueuse; contrôle par image/page source, translittération et anglais imprimés. La p.125 est confirmée par la translittération; p.126 par le refrain arabe/translittération. Une seconde édition et relecture humaine indépendante restent requises.",
-      "validation": "En attente de relecture éditoriale indépendante; ne pas compter comme validation finale.",
-      "applicationIntegration": "62 paires de clés arabe/français présentes dans les dictionnaires; couverture discontinue. Les clés 125–126 sont effectivement présentes dans les fichiers actuels.",
-      "tests": "Typecheck, tests moteur, RTL, navigation, sélecteur, régression, CI et Preview non exécutés/confirmés pendant ce cycle.",
+      "arabicTranscription": "72 clés de pages/segments présentes après intégration des pages PDF 138–141; couverture discontinue.",
+      "frenchTranslation": "72 clés de pages/segments présentes après intégration des pages PDF 138–141; couverture discontinue.",
+      "comparison": "Pages PDF 138–141 examinées par images; p.138 refrain, pp.139–141 section 25. Translittération/anglais imprimés utilisés uniquement comme contrôle secondaire. Relecture indépendante requise.",
+      "validation": "En attente de validation philologique indépendante.",
+      "applicationIntegration": "Clés 138–141 ajoutées aux deux dictionnaires. Le dictionnaire arabe a également été réparé : virgule manquante après la clé 133 et doublon des clés 134–137 supprimé.",
+      "tests": "Tests TypeScript, RTL, navigation, sélecteur Original/Français et régression non exécutés après ces modifications.",
       "sourceReview121to124": "Résolu par inspection directe des images PDF 121–124 : l’OCR arabe est corrompu mais les quatre lignes ont été transcrites depuis les scans, traduites en français et intégrées aux dictionnaires. Relecture indépendante et tests applicatifs encore requis.",
       "latestEditorialLot": {
         "pages": [
@@ -533,6 +536,27 @@
           "french": "fda29ba2f493879b425b82972b2ba0392d91b98a",
           "documentation": "ab26deade3b8ba684535f624cfebe9d78d52c3e9"
         }
+      },
+      "latestBatch138to141": {
+        "pdfPages": [
+          138,
+          139,
+          140,
+          141
+        ],
+        "source": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf, pages PDF 138–141 sur 566; images lues.",
+        "arabicTranscription": "4/4 transcrites depuis les images; OCR défectueux écarté.",
+        "frenchTranslation": "4/4 traduites directement depuis l'arabe et intégrées.",
+        "comparison": "Page 138 refrain; pages 139–141 section 25; translittération et anglais imprimés comme contrôles secondaires.",
+        "validation": "Relecture indépendante en attente.",
+        "applicationIntegration": "Clés 138–141 présentes dans arabicTranscriptions.ts et frenchTranslations.ts.",
+        "tests": "Non exécutés.",
+        "documentation": "docs/corpus/jawshan/jawshan-pages-138-141-fr.md",
+        "commits": {
+          "arabic": "135e75f2611538504e62974d737b3ee8678bb6d4",
+          "french": "01cfb95d776476fbca5b87a07f43f3418f58e7f3",
+          "documentation": "00b3964064dec38818f16b812db1b3330c29f13e"
+        }
       }
     },
     {
@@ -558,7 +582,7 @@
       "title": "Livre Solution 18572",
       "sourcePages": 150,
       "sourceStatus": "Exact Library file Livre solution 18572.pdf found; 150 pages; images 1–3 visually inspected. Preserve user-specified catalog title Livre Solution 18572 and author Inconnu; scan metadata is not substituted.",
-      "titleAndAuthorIdentification": "Titre officiel fixé par l’utilisateur : Livre Solution 18572. Auteur : Inconnu. Ne pas inférer ni substituer un titre ou un auteur.",
+      "titleAndAuthorIdentification": "Titre exact conservé : Livre Solution 18572; auteur : Inconnu.",
       "arabicTranscription": "pending visual examination",
       "frenchTranslation": "pending",
       "comparison": "pending",
