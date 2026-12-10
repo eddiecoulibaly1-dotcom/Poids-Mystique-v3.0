@@ -318,10 +318,11 @@
         125,
         126,
         127,
-        128
+        128,
+        129
       ],
-      "arabicTranscription": "62 clés arabe/français confirmées dans les dictionnaires de la branche : pages PDF 21–30, 33–78, 121–126. Pages 125–126 rapprochées de la source PDF : p.125 translittération « ya sahiba kulli najwa, muntaha kulli shakwa » confirme يَا صَاحِبَ كُلِّ نَجْوَى يَا مُنْتَهَى كُلِّ شَكْوَى; p.126 refrain confirmé.",
-      "frenchTranslation": "62 traductions françaises présentes pour les pages listées; pages 125–126 : « Ô Toi qui connais tous les secrets ! Ô Toi vers qui aboutissent toutes les plaintes ! » et refrain « Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur. »",
+      "arabicTranscription": "64 entrées antérieures + page PDF 129 transcrite et intégrée; couverture discontinue.",
+      "frenchTranslation": "64 entrées antérieures + page PDF 129 traduite et intégrée; couverture discontinue.",
       "comparison": "Pages PDF 125–126 : extraction OCR arabe défectueuse; contrôle par image/page source, translittération et anglais imprimés. La p.125 est confirmée par la translittération; p.126 par le refrain arabe/translittération. Une seconde édition et relecture humaine indépendante restent requises.",
       "validation": "En attente de relecture éditoriale indépendante; ne pas compter comme validation finale.",
       "applicationIntegration": "62 paires de clés arabe/français présentes dans les dictionnaires; couverture discontinue. Les clés 125–126 sont effectivement présentes dans les fichiers actuels.",
@@ -380,16 +381,15 @@
       },
       "latestBatch": {
         "pdfPages": [
-          127,
-          128
+          129
         ],
-        "source": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf, images PDF 127–128 inspected directly; Arabic OCR imperfect, visual reading used.",
-        "arabicTranscription": "2/2 transcrites depuis les images : يا ذا النعم السابغة يا ذا الرحمة الواسعة ; يا ذا المنة السابقة يا ذا الحكمة البالغة.",
-        "frenchTranslation": "2/2 intégrées : « Ô Détenteur des bienfaits abondants ! Ô Détenteur de l’immense miséricorde ! » ; « Ô Détenteur de la faveur première ! Ô Détenteur de la sagesse accomplie ! »",
-        "comparison": "Lecture comparée à la translittération anglaise imprimée et à l’image arabe; comparaison à une édition arabe indépendante non effectuée.",
+        "source": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf, PDF page 129 image visually inspected.",
+        "arabicTranscription": "1/1 transcrite depuis l'image : يَا ذَا الْقُدْرَةِ الْكَامِلَةِ يَا ذَا الْحُجَّةِ الْقَاطِعَةِ.",
+        "frenchTranslation": "1/1 intégrée : « Ô Détenteur de la puissance parfaite ! Ô Détenteur de la preuve décisive ! ».",
+        "comparison": "Arabe comparé à la translittération imprimée « ya dhal-qud-ratil-kamilah ya dhal-huj-jatil-qatia'h » et au sens anglais imprimé. Seconde édition indépendante non consultée.",
         "validation": "Relecture éditoriale indépendante en attente.",
-        "applicationIntegration": "Entrées 127–128 ajoutées dans ARABIC_TRANSCRIPTIONS.jawshan et FRENCH_TRANSLATIONS.jawshan.",
-        "tests": "Typecheck, RTL, navigation, sélecteur et régression non exécutés dans ce cycle."
+        "applicationIntegration": "Clé 129 ajoutée aux dictionnaires ARABIC_TRANSCRIPTIONS.jawshan et FRENCH_TRANSLATIONS.jawshan.",
+        "tests": "Typecheck, test:engine, RTL, navigation, sélecteur et régression non exécutés."
       }
     },
     {
@@ -829,5 +829,16 @@
       "apk": "No new APK built or verified for this head; previously attached APK is from an earlier commit and must not be represented as current."
     },
     "production": "untouched; no Release APK signed or published."
+  },
+  "lastRun": {
+    "date": "2026-12-10T02:59:28Z",
+    "branch": "dev/corpus-integrity-2026-12-07",
+    "work": "Jawshan al-Kabir page PDF 129",
+    "result": "One Arabic page transcribed visually and French translation integrated; tests and Preview not verified.",
+    "commits": {
+      "french": "988a2eac388a3378090efffc846bfecb3997aa7f",
+      "arabic": "3f3751efadde4395f9ebda3ad7f6f4d3fe24db8a"
+    },
+    "production": "untouched"
   }
 }
