@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T16:07:00Z",
+  "updatedAt": "2026-12-10T16:08:30Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -988,9 +988,20 @@
       "frenchVerse28": "1353e859cbef38609e442d835e76d387da0520c7",
       "documentationWitnesses": "f4b69155c7598db4db70fcd4479dc556786a308d"
     },
-    "tests": "TypeScript, tests moteur, RTL/navigation/sélecteur/régression non exécutés dans ce cycle.",
-    "preview": "Non vérifiée.",
-    "apk": "Aucun APK compilé/vérifié pour ce HEAD.",
+    "tests": {
+      "workflow": "Android preview APK — run #100",
+      "runId": 48587682553,
+      "runUrl": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/48587682553",
+      "testedCommit": "1353e859cbef38609e442d835e76d387da0520c7",
+      "typecheck": "success",
+      "abjadEngineTests": "success",
+      "androidBundleExport": "success",
+      "easPreviewBuild": "failed: EAS free-plan Android build quota exhausted; reset 2027-01-01",
+      "apk": "not generated; no artifact",
+      "rtlNavigationSelectorRegression": "not covered by this workflow"
+    },
+    "preview": "Vercel project lookup for repo returned 0 projects; no Vercel Preview URL verified.",
+    "apk": "Unavailable; EAS Free Android build quota exhausted, reset 2027-01-01; no artifact generated.",
     "production": "untouched; no Release APK signed or published.",
     "secondaryWitnesses": [
       {
