@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T23:03:00Z",
+  "updatedAt": "2026-12-10T00:58:37Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -636,5 +636,126 @@
       "visualDeviceTests": "not performed",
       "production": "untouched; no Release signing or publication"
     }
+  },
+  "run10Audit": {
+    "timestamp": "2026-12-10T00:58:37Z",
+    "branchHead": "de145e09b286544ab5ca3ac58014703eb0629562",
+    "sourceBlobShas": {
+      "frenchTranslations": "80b8455e6a2b28deec855d6e27e384b073a9f7d7",
+      "arabicTranscriptions": "80c837c15ef1656005468c2fa074e0a763a3a05b",
+      "corpusCatalog": "e7d1a80f5ca1042843ca95092e0c909d06698c62"
+    },
+    "dictionaryAudit": {
+      "burda": {
+        "arabic": 161,
+        "french": 161,
+        "matchingKeys": true,
+        "range": "1–161"
+      },
+      "mudariyya": {
+        "arabic": 41,
+        "french": 41,
+        "matchingKeys": true,
+        "range": "1–41"
+      },
+      "muhammadiyya": {
+        "arabic": 16,
+        "french": 16,
+        "matchingKeys": true,
+        "range": "1–16"
+      },
+      "jawshan": {
+        "arabic": 64,
+        "french": 64,
+        "matchingKeys": true,
+        "pages": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128
+        ]
+      }
+    },
+    "sourceInspection": {
+      "burdaDocx": "Al Bourda.docx, extracted PDF/text pages 7–10 of 10. Page 7 shows Burda verses 144–161 and exactly seven appended variant verses; pages 8–9 show Al-Mudariyya verses 1–41 and Al-Muhammadiyya verses 1–16. Arabic extraction is visibly broken/reordered in places; this run did not silently normalize it.",
+      "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf, PDF pages 71–74 read with page images and text. Pages 71–72 are lines/refrain for section 12; pages 73–74 begin section 13. These pages are not present in current dictionaries.",
+      "ajnas": "Library registry identifies exact requested file and user edition length 150 pages; cover pages 1–3 previously inspected, interior translation remains pending.",
+      "toukhi": "Catalogue identifies 36-page scanned source; no new page-image transcription this run.",
+      "solution18572": "Catalogue identifies 150-page scan; preserve exact title Livre Solution 18572 and author Inconnu."
+    },
+    "workPerformed": {
+      "newTranslations": "None. No new text was added because the remaining seven Al-Burda appended lines are extracted from a DOCX rendition with damaged Arabic glyph order; no safe diplomatic transcription could be completed in this run.",
+      "integration": "No source or translation dictionary files changed.",
+      "register": "This audit is the only proposed file update."
+    },
+    "tests": {
+      "typecheck": "not run",
+      "engine": "not run",
+      "rtlNavigationSelector": "not run",
+      "ci": "not triggered by this audit",
+      "preview": "no deployment verified",
+      "apk": "No new APK built or verified for this head; previously attached APK is from an earlier commit and must not be represented as current."
+    },
+    "production": "untouched; no Release APK signed or published."
   }
 }
