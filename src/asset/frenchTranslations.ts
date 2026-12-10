@@ -346,7 +346,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     140: "Ô Celui qui administre toute chose ! Ô Celui qui purifie ! Ô Celui qui illumine ! Ô Celui qui facilite !",
     141: "Ô Celui qui annonce la bonne nouvelle ! Ô Celui qui avertit ! Ô Celui qui fait avancer ! Ô Celui qui fait reculer !",
   },
-  idrisiyya: {}
+  idrisiyya: {},
+  ajnas: {
+    2: "Kitāb al-Ajnās — attribution imprimée sur la couverture à Āṣif ibn Barkhiyā (attribution non vérifiée). L’ouvrage annonce des usages, des formules d’incantation, des sceaux et d’autres éléments."
+  }
 };
 
 export function getFrenchTranslation(bookId: string, page: number): string | undefined {
