@@ -234,7 +234,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     25: "Seigneur, pardonne à celui qui la récite, à celui qui l’écoute et à tous les musulmans, où qu’ils se trouvent.",
     26: "Pardonne aussi à nos parents, à nos familles, à nos voisins ; nous tous, mon Seigneur, avons besoin de Ton pardon.",
     27: "J’ai commis d’innombrables péchés, mais Ton pardon ne laisse subsister aucune faute.",
-    28: "Le souci m’a détourné de tout ce que je désirais ; me voici venu humblement, le cœur brisé.",
+    28: "Le souci m’a détourné de tout ce que je désirais ; et il est venu humblement, le cœur brisé. (Le sujet grammatical suit la leçon أتى de la copie consultée.)",
     29: "Je T’en prie, Seigneur, accorde-nous Ta miséricorde dans les deux demeures, par la considération de Celui entre les mains duquel la pierre a glorifié Dieu.",
     30: "Seigneur, accorde-nous une immense récompense et Ton pardon, car Ta générosité est un océan sans limites.",
     31: "Acquitte les dettes qui accablent ceux qui sont dans la gêne, et dissipe notre détresse : Tu en as le pouvoir.",
