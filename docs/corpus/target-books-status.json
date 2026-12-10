@@ -738,7 +738,7 @@
     },
     "sourceInspection": {
       "burdaDocx": "Al Bourda.docx, extracted PDF/text pages 7–10 of 10. Page 7 shows Burda verses 144–161 and exactly seven appended variant verses; pages 8–9 show Al-Mudariyya verses 1–41 and Al-Muhammadiyya verses 1–16. Arabic extraction is visibly broken/reordered in places; this run did not silently normalize it.",
-      "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf, PDF pages 71–74 read with page images and text. Pages 71–72 are lines/refrain for section 12; pages 73–74 begin section 13. These pages are not present in current dictionaries.",
+      "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf, PDF pages 71–74 read with page images and text. Pages 71–72 (section 12 lines/refrain) are present in both dictionaries; pages 73–74 begin section 13 and are absent from both dictionaries, so they remain untranslated/unintegrated.",
       "ajnas": "Library registry identifies exact requested file and user edition length 150 pages; cover pages 1–3 previously inspected, interior translation remains pending.",
       "toukhi": "Catalogue identifies 36-page scanned source; no new page-image transcription this run.",
       "solution18572": "Catalogue identifies 150-page scan; preserve exact title Livre Solution 18572 and author Inconnu."
