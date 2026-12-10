@@ -140,7 +140,7 @@
     },
     "latestCycleAudit": {
       "branchRead": "dev/corpus-integrity-2026-12-07",
-      "branchHeadAfterCycle": "updated by sequential content commits; final registry commit recorded separately",
+      "branchHeadAfterCycle": "f922ee9c854ccff92812e1e1a788b3a5e4551d6c",
       "filesRead": [
         "src/corpus.ts",
         "src/asset/arabicTranscriptions.ts",
@@ -173,7 +173,8 @@
       "preview": "Not verified in this cycle.",
       "apk": "Not built; no APK available.",
       "production": "untouched",
-      "solution18572": "Exact Library file Livre solution 18572.pdf verified; num_pages=150; requested title/author retained."
+      "solution18572": "Exact Library file Livre solution 18572.pdf verified; num_pages=150; requested title/author retained.",
+      "registryCommit": "f922ee9c854ccff92812e1e1a788b3a5e4551d6c"
     }
   },
   "works": [
