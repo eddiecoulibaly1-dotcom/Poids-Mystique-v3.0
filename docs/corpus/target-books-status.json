@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T00:58:37Z",
+  "updatedAt": "2026-12-10T02:03:31Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -31,7 +31,7 @@
         "barhout",
         "idrisiyya"
       ],
-      "frenchReader": "Jawshan pages PDF 21–30 and 33–68 have Arabic/French dictionary entries; pages 31–32 remain absent. Coverage is partial, not the complete 566-page corpus.",
+      "frenchReader": "Dictionnaire Jawshan : pages PDF 21–30, 33–78 et 121–128. Couverture discontinue; ces clés ne signifient pas validation de toutes les pages.",
       "translationFile": "src/asset/frenchTranslations.ts",
       "pageImageMap": "src/asset/corpusPages.ts",
       "catalogueNote": "src/corpus.ts explicitly includes all five requested target works; available=false means no complete page corpus is embedded yet.",
@@ -82,17 +82,34 @@
         65,
         66,
         67,
-        68
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128
       ],
       "readerNavigation": "Corpus page navigation is enabled for catalogued works with a known page count; missing pages continue to show an explicit not-integrated state.",
       "burdaDictionaryAudit": {
-        "auditCommit": "10ae7f5a64270027987a996ddf4977b0a4df2ed1",
-        "arabicFileBlob": "34f8405d817d7dff8d1715600bab40666baaad52",
-        "frenchFileBlob": "5aed906c1814dacbe9336a0bf2b4eb371c6fd242",
-        "arabicBurdaKeys": 120,
-        "frenchBurdaKeys": 120,
-        "verifiedRange": "1–120",
-        "note": "Counts are source-code dictionary keys, not independent editorial validation or complete poem coverage."
+        "arabicFileBlob": "80c837c15ef1656005468c2fa074e0a763a3a05b",
+        "frenchFileBlob": "80b8455e6a2b28deec855d6e27e384b073a9f7d7",
+        "arabicBurdaKeys": 161,
+        "frenchBurdaKeys": 161,
+        "verifiedRange": "1–161",
+        "note": "Audit direct du code le 10/12/2026 : clés 1–161 présentes dans les deux dictionnaires. Présence structurelle seulement, pas validation éditoriale indépendante. L'ancien relevé à 120 clés était périmé."
       }
     },
     "latestCycleAudit": {
@@ -487,70 +504,125 @@
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
     "branchRead": "dev/corpus-integrity-2026-12-07",
-    "branchHead": "f151746c1969af1e7242142c50838c8c4fee4b5c",
+    "checkedAt": "2026-12-10T02:03:31Z",
     "filesRead": [
       "src/asset/frenchTranslations.ts",
       "src/asset/arabicTranscriptions.ts",
       "src/corpus.ts",
-      "docs/corpus/burda/al-mudariyya-verses-001-041-fr.md",
-      "docs/corpus/burda/al-muhammadiyya-verses-001-016-fr.md",
-      "docs/corpus/target-books-status.json"
+      "docs/corpus/target-books-status.json",
+      "Al Bourda.docx"
     ],
-    "blobShas": {
-      "frenchTranslations": "80b8455e6a2b28deec855d6e27e384b073a9f7d7",
-      "arabicTranscriptions": "80c837c15ef1656005468c2fa074e0a763a3a05b",
-      "corpusCatalog": "e7d1a80f5ca1042843ca95092e0c909d06698c62",
-      "previousRegistry": "11776d22ad40367816f5b799f8248deced069324"
-    },
-    "dictionaryKeyCounts": {
-      "french": {
-        "burda": 161,
-        "mudariyya": 41,
-        "muhammadiyya": 16,
-        "jawshan": 64
+    "verifiedDictionaryCounts": {
+      "burda": {
+        "arabic": 161,
+        "french": 161,
+        "matchingKeys": 161,
+        "range": "1–161",
+        "status": "Présence des clés vérifiée; validation éditoriale indépendante en attente."
       },
-      "arabic": {
-        "burda": 161,
-        "mudariyya": 41,
-        "muhammadiyya": 16,
-        "jawshan": 64
+      "mudariyya": {
+        "arabic": 41,
+        "french": 41,
+        "matchingKeys": 41,
+        "range": "1–41",
+        "status": "Présence des clés vérifiée; validation éditoriale indépendante en attente."
+      },
+      "muhammadiyya": {
+        "arabic": 16,
+        "french": 16,
+        "matchingKeys": 16,
+        "range": "1–16",
+        "status": "Présence des clés vérifiée; validation éditoriale indépendante en attente."
+      },
+      "jawshan": {
+        "arabic": 64,
+        "french": 64,
+        "matchingKeys": 64,
+        "pages": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128
+        ],
+        "status": "Couverture discontinue; 64 clés communes, pas 64 pages validées."
       }
     },
-    "sourceLibrary": "Al Bourda.docx read: Arabic verses 1–161, seven additional verses explicitly labelled as present in some editions, Al-Mudariyya 41 verses, Al-Muhammadiyya 16 verses. Extracted text shows OCR/diacritic-order corruption on parts of the scan-derived text; do not promote unverified glyph sequences.",
-    "findings": [
-      "The current repository dictionary has been read directly. Counts below are code keys, not independent editorial validation.",
-      "The three poems are stored under separate IDs burda, mudariyya and muhammadiyya. Al-Mudariyya and Al-Muhammadiyya have dedicated documentation files with 41 and 16 paired Arabic/French verses; both explicitly retain second-edition comparison and independent review as pending.",
-      "The Library source Al Bourda.docx confirms Al-Burda 161 principal verses plus seven additional verses labelled as present in some copies. The additional seven are not silently merged into the canonical 161-verse sequence.",
-      "The catalogue marks Al-Mudariyya and Al-Muhammadiyya available=true, but these entries represent poem text availability, not page-image coverage; interpret carefully.",
-      "The catalogued requested works include ajnas, jawshan, toukhi and solution-18572. Their catalogue available=false means the complete reader corpus is not embedded.",
-      "Jawshan source file is present in Library. Existing app dictionary coverage is partial; no new Jawshan pages were translated in this cycle.",
-      "The user-supplied APK path was checked in the active runtime: 62,832,648 bytes; SHA-256 99b97306ae00598e10143218f880c409262e05467976b2778156cdaa901af784; ZIP integrity test passed. This APK belongs to earlier Preview commit f151746, not any newer documentation commit.",
-      "No translation content was modified in this cycle; no new translation can be claimed.",
-      "No combined CI status checks were returned for f151746; Vercel Preview and on-device RTL/navigation/switcher regression remain unverified.",
-      "A documentation-only translation batch was added: the seven supplementary Al-Burda verses identified by the source as additions in some copies. Arabic transcription and first French draft are complete; independent validation and reader integration are explicitly pending."
-    ],
-    "sourceAudit": {
-      "libraryFile": "Al Bourda.docx",
-      "libraryRef": "turn3file0",
-      "scope": "conversation and library",
-      "jawshanLibraryFile": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
-      "ajnasLibraryFile": "کتاب_الاجناس__arbic(1).pdf",
-      "toukhiLibraryFile": "Toukhi utilisation des lettres et guerisons .(1).pdf",
-      "solutionLibraryFile": "Livre solution 18572.pdf"
+    "sourceReview": {
+      "burda": "Al Bourda.docx pages 5–6 consultées. Extraction OCR/texte des vers 86–143 comporte des glyphes et diacritiques désordonnés. Aucun nouveau vers transcrit/traduit ce cycle.",
+      "ajnas": "Aucune transcription/traduction intérieure effectuée ce cycle.",
+      "jawshan": "Dictionnaires arabe/français ont 64 clés communes listées; couverture partielle.",
+      "toukhi": "Aucune transcription/traduction page par page effectuée ce cycle.",
+      "solution18572": "Aucune transcription/traduction page par page effectuée; titre exact et auteur Inconnu conservés."
     },
-    "nextAction": "Review the seven supplementary translations against an independent edition before adding a separately labelled variant section to the reader; then perform second-edition comparison and independent review for Al-Mudariyya (41) and Al-Muhammadiyya (16).",
-    "latestTranslationBatch": {
-      "work": "Al-Burda — seven supplementary verses in certain copies",
-      "source": "Al Bourda.docx, native DOCX XML paragraphs 179–185",
-      "document": "docs/corpus/burda/additional-verses-variant-fr.md",
-      "commit": "90ab4ed32766f1602773a22d86ff5f37d2634811",
-      "arabicTranscription": "7/7 transcribed from native XML; preserved as a separate variant appendix, not merged into the 161 principal verses.",
-      "frenchTranslation": "7/7 first French translations drafted.",
-      "comparison": "Source XML checked; second-edition comparison pending.",
-      "validation": "Independent editorial review pending.",
-      "applicationIntegration": "Not yet integrated into the app reader; intentionally kept out of the canonical 161-verse sequence.",
-      "tests": "No new application tests required for this documentation-only commit; reader integration and RTL/navigation tests remain pending."
-    }
+    "tests": {
+      "typecheck": "non exécuté",
+      "unit": "non exécuté",
+      "rtl": "non exécuté",
+      "navigation": "non exécuté",
+      "preview": "non vérifiée",
+      "apk": "aucun APK construit pour ce cycle"
+    },
+    "production": "intacte"
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
