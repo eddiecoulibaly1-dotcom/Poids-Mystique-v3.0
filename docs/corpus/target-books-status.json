@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T16:56:00Z",
+  "updatedAt": "2026-12-10T17:56:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -759,30 +759,35 @@
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
     "branchRead": "dev/corpus-integrity-2026-12-07",
-    "branchHead": "3b9528c96dff50a7a346e284f5462b6c649bf984",
-    "filesRead": [
-      "src/corpus.ts",
-      "src/asset/arabicTranscriptions.ts",
-      "src/asset/frenchTranslations.ts",
-      "docs/corpus/target-books-status.json"
-    ],
-    "sourceLibrarySearch": [
-      "Al Bourda.docx — XML natif extrait des paragraphes Word 230–245 pour Al-Muhammadiyya; recherche Library des sources Jawshan, Ajnas, Toukhi et Livre Solution 18572."
-    ],
-    "findings": [
-      "Le catalogue live confirme les identifiants distincts Al-Burda, Al-Mudariyya et Al-Muhammadiyya; available=true sur les deux derniers signifie pages/dictionnaires disponibles selon le catalogue, mais ne prouve pas validation éditoriale.",
-      "Al-Muhammadiyya : 16 vers arabes extraits directement de word/document.xml et comparés aux 16 traductions françaises déjà présentes. Vers 8 et 13 signalés incertains; aucune traduction inventée ni modification du dictionnaire.",
-      "Al-Mudariyya : 41 clés arabes et françaises présentes; les traductions des vers 21–41 existent déjà dans le dictionnaire. Les réserves précédemment enregistrées restent à résoudre.",
-      "Al-Burda : 161 paires principales présentes; sept vers additionnels restent séparés et à inventorier.",
-      "Kitāb al-Ajnās, Jawshan, Toukhi et Livre Solution 18572 sont des sources Library retrouvées; leurs couvertures ne signifient pas traduction intégrale."
-    ],
-    "commits": {
-      "muhammadiyyaSourceReview": "3b9528c96dff50a7a346e284f5462b6c649bf984"
+    "branchHeadBeforeCycle": "fa14aa1cac4e17e78d291412bfb8ea25109a1b34",
+    "sourceLibraryAudit": {
+      "burda": "Al Bourda.docx retrouvé; extraction complète de la partie poétique et des sept vers additionnels explicitement marqués « dans certaines versions ».",
+      "ajnas": "La recherche ciblée par nom exact dans Library n'a pas rendu le PDF Ajnas pendant ce cycle; ne pas prétendre avoir relu ses pages.",
+      "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf retrouvé en plusieurs copies; corpus dictionnaire actuel 77 clés discontinues.",
+      "toukhi": "Le registre précédent mentionne le PDF exact et 36 pages; pas de nouvelle lecture de pages dans ce cycle.",
+      "solution18572": "Le registre précédent mentionne Livre solution 18572.pdf et 150 pages; titre exact conservé, auteur Inconnu."
     },
-    "ci": "No CI run verified for this documentation commit.",
-    "preview": "No Vercel Preview deployment verified.",
-    "apk": "No APK built or verified for this head.",
-    "production": "untouched; no Release APK signed or published."
+    "work": {
+      "burdaAdditionalVerses": "A1–A7 transcrits en arabe de travail et traduits en français dans docs/corpus/burda/additional-verses-appendix-working-fr.md. Source les qualifie de vers additionnels dans certaines versions; non comptés parmi les 161 vers principaux.",
+      "uncertainties": [
+        "A5 : nuance de « Ṭayba » et du sanctuaire à confronter à un commentaire.",
+        "A7 : le texte dit littéralement 160; conserver cette leçon, ne pas harmoniser avec le compte de 161 vers principaux.",
+        "Diacritiques ajoutés éditorialement, comparaison à l'image du DOCX requise."
+      ],
+      "applicationIntegration": "Aucun ajout de ces sept unités aux dictionnaires du lecteur dans ce cycle afin de ne pas fusionner silencieusement une annexe variante avec le texte principal.",
+      "validation": "Aucune validation indépendante de A1–A7; traductions de travail uniquement."
+    },
+    "filesRead": [
+      "src/asset/frenchTranslations.ts",
+      "src/asset/arabicTranscriptions.ts",
+      "docs/corpus/target-books-status.json",
+      "Al Bourda.docx"
+    ],
+    "tests": "Aucun test TypeScript, RTL, navigation, sélecteur ou régression exécuté dans ce cycle.",
+    "preview": "Non vérifiée; aucun projet Preview Vercel confirmé.",
+    "apk": "Non construit; aucun APK vérifié disponible.",
+    "production": "untouched",
+    "commit": "d1cd6d357a89a3936348c2f43ab7529d7af35d7d"
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
