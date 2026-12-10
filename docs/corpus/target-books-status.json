@@ -182,17 +182,22 @@
       "sourceContents": "Source DOCX full text read; 161 principal verses plus 7 additional verses explicitly marked as variant copies. Current branch dictionaries contain 161/161 Arabic/French. Independent comparison and validation pending.",
       "latestBatch": {
         "verses": [
-          111,
-          120
+          121,
+          123
         ],
-        "source": "Existing source files on branch head 10ae7f5",
-        "arabicTranscription": "Present in current dictionary; source XML comparison/review not independently redone in this audit.",
-        "frenchTranslation": "Present in current dictionary; editorial validation pending.",
-        "comparison": "pending independent edition comparison",
-        "validation": "pending",
-        "readerIntegration": "dictionary keys present",
-        "tests": "not confirmed",
-        "documentation": "existing registry records prior work; no new translation created in this cycle."
+        "source": "Al Bourda.docx, XML natif, paragraphes Word 138–140; texte rendu PDF page 6.",
+        "arabicTranscription": "3/3 relues directement dans les nœuds w:t du DOCX; ponctuation/diacritiques source conservés.",
+        "frenchTranslation": "3/3 déjà présentes dans FRENCH_TRANSLATIONS.burda; aucune nouvelle traduction ajoutée.",
+        "comparison": "Comparaison directe source arabe ↔ traduction française effectuée pour les vers 121–123. Le texte OCR rendu est dégradé, mais l'XML natif du DOCX fournit les trois vers lisibles.",
+        "reviewNotes": [
+          "121 : أشلاء شالت مع العقبان والرخم — la traduction existante « membres dispersés, emportés avec les aigles et les vautours » suit le sens du texte.",
+          "122 : ما لم تكن من ليالي الأشهر الحرم — la traduction existante rend correctement l'exception des nuits des mois sacrés.",
+          "123 : بكل قرم إلى لحم العدا قرم — la traduction existante conserve l'image du guerrier noble avide d'affronter les ennemis."
+        ],
+        "validation": "Comparaison primaire effectuée pour 3/161; seconde édition et validation indépendante encore requises.",
+        "readerIntegration": "Clés 121–123 présentes dans les dictionnaires; intégration lecteur/page-image non confirmée.",
+        "tests": "Non exécutés.",
+        "countedAsValidated": "source-to-translation comparison only; not final editorial validation"
       },
       "latestWorkingDraft": {
         "verses": [
@@ -540,7 +545,10 @@
       "Aucune nouvelle traduction n'a été ajoutée pendant ce cycle; aucun passage incertain n'a été complété silencieusement.",
       "Les sources Kitab al-Ajnas, Toukhi et Livre Solution 18572 n'ont pas été relues page par page pendant ce cycle; leurs états antérieurs ne sont pas promus en validation.",
       "Aucun test TypeScript, RTL, navigation, sélecteur, régression, déploiement Preview ou compilation APK n'a été exécuté pendant ce cycle.",
-      "Production inchangée; aucune signature ni publication Release autorisée."
+      "Production inchangée; aucune signature ni publication Release autorisée.",
+      "Récupération programmatique du DOCX original et extraction des paragraphes Word 138–140 : les vers Al-Burda 121–123 sont lisibles dans les nœuds XML natifs malgré l'OCR rendu dégradé.",
+      "Comparaison source arabe ↔ traduction française existante effectuée pour Al-Burda 121–123; aucun changement de texte applicatif car les trois traductions existantes correspondent au sens du texte arabe.",
+      "La comparaison primaire est maintenant documentée pour 3/161 vers; validation indépendante et seconde édition restent en attente."
     ],
     "counts": {
       "burda": {
@@ -550,7 +558,13 @@
           1,
           161
         ],
-        "editorialValidation": "pending"
+        "editorialValidation": "pending",
+        "sourceComparedVers": [
+          121,
+          122,
+          123
+        ],
+        "sourceComparedCount": 3
       },
       "mudariyya": {
         "arabicVerses": 41,
@@ -574,7 +588,8 @@
     "translationDelta": {
       "newVerses": 0,
       "newPages": 0,
-      "reason": "Priorité maintenue aux trois qasidas; pages source examinées mais OCR arabe insuffisamment fiable pour produire un lot sûr."
+      "sourceComparedVers": 3,
+      "reason": "Les vers 121–123 ont été vérifiés directement dans le XML natif et comparés à leurs traductions existantes; aucune nouvelle formulation n'était nécessaire."
     },
     "ci": "not run",
     "preview": "not verified",
