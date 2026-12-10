@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T20:54:00Z",
+  "updatedAt": "2026-12-10T22:52:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -187,11 +187,11 @@
         "Al-Muhammadiyya"
       ],
       "sourceStatus": "Library source found: Al Bourda.docx (libfile_fc1ba2e8df8c81919875a3a4a3aa5d95)",
-      "arabicTranscription": "Audit du code courant : 161/161 vers principaux présents dans ARABIC_TRANSCRIPTIONS.burda. Sept vers additionnels signalés dans la source restent à inventorier et ne sont pas comptés.",
-      "frenchTranslation": "Audit du code courant : 161/161 traductions françaises présentes dans FRENCH_TRANSLATIONS.burda. Sept vers additionnels signalés dans la source restent à inventorier et ne sont pas comptés.",
-      "comparison": "Extraction depuis le DOCX/XML natif effectuée pour les segments antérieurs; comparaison indépendante à une seconde édition encore requise.",
+      "arabicTranscription": "161/161 principal verses plus 7 additional variant verses (keys 162–168) present in the Arabic dictionary; variants explicitly identified as appearing in some copies.",
+      "frenchTranslation": "161/161 principal French entries plus 7 French translations of additional variant verses (keys 162–168) present.",
+      "comparison": "Primary-source comparison for selected principal segments; seven additional variants transcribed and translated from DOCX paragraphs 179–185. Independent witness collation remains pending.",
       "validation": "Validation éditoriale indépendante des 161 vers en attente; ne pas confondre intégration dictionnaire et validation finale.",
-      "applicationIntegration": "161 paires de clés arabe/français présentes dans les dictionnaires burda; pages-scan complètes non embarquées dans le lecteur; catalogue disponible=false.",
+      "applicationIntegration": "168 Arabic/French key pairs present in dictionaries, of which 7 are variant additions; full page-image reader integration and tests remain pending.",
       "tests": "Typecheck/CI à confirmer sur le run Android Preview #79; RTL, navigation, sélecteur et régression non vérifiés.",
       "sourceContents": "Source DOCX full text read; 161 principal verses plus 7 additional verses explicitly marked as variant copies. Current branch dictionaries contain 161/161 Arabic/French. Independent comparison and validation pending.",
       "latestBatch": {
@@ -824,7 +824,24 @@
       ],
       "note": "81 clés communes après ajout des pages 142–145; présence dans les dictionnaires, pas validation éditoriale complète."
     },
-    "branchHeadAfterCycle": "7f8ffd1e23f336b0217995ddface85fd7a4b1def"
+    "branchHeadAfterCycle": "7f8ffd1e23f336b0217995ddface85fd7a4b1def",
+    "latestAdditionalVersesBatch": {
+      "work": "Al-Burda",
+      "source": "Al Bourda.docx, paragraphs 178–185; heading explicitly says verses appended in some copies.",
+      "range": "variant keys 162–168",
+      "arabicTranscription": "7/7 transcribed directly from DOCX source text.",
+      "frenchTranslation": "7/7 translated from Arabic and inserted into FRENCH_TRANSLATIONS.burda.",
+      "comparison": "Initial source-to-French comparison completed; independent edition collation pending.",
+      "editorialCaution": "Verse 168 says 160 verses, while the main integrated sequence has 161. Preserved as printed; not reconciled.",
+      "validation": "Pending independent editorial review.",
+      "integration": "Both dictionaries updated; these are source-specific variant entries, not part of the universally attested main sequence.",
+      "commits": {
+        "arabic": "e543d123b2ff84a8686645d0b99bcf7b0e272455",
+        "french": "caebb706d85b086ab087902c6a72065d67a779b2",
+        "documentation": "da66242e2377ea76635fde06ff9b2612a67f0bc7"
+      },
+      "tests": "Not run."
+    }
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
