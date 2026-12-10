@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T15:01:40Z",
+  "updatedAt": "2026-12-10T15:59:56Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -325,6 +325,32 @@
           "validation": "Independent validation pending; no claims of final validation.",
           "integration": "Verse 24 corrected in FRENCH_TRANSLATIONS.mudariyya; reader/UI integration not tested.",
           "reviewDocument": "docs/corpus/burda/al-mudariyya-verses-029-041-source-review-fr.md"
+        },
+        "latestSourceReview21to28": {
+          "source": "Al Bourda.docx, page rendue 8/10, section القصيدة المضرية; Library ref turn14file2.",
+          "versesReviewed": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ],
+          "comparison": "Comparaison primaire des huit vers avec les entrées françaises existantes.",
+          "frenchRevision": "Vers 24 révisé: conserve explicitement l'image des souffles (أنفاس).",
+          "uncertainties": [
+            21,
+            22,
+            23,
+            24,
+            27,
+            28
+          ],
+          "validation": "Seconde édition/commentaire et relecture indépendante en attente.",
+          "integration": "Vers 24 révisé dans FRENCH_TRANSLATIONS.mudariyya; pas d'intégration page-image.",
+          "documentation": "docs/corpus/burda/al-mudariyya-verses-021-028-source-review.md"
         }
       },
       "previousIntegratedBatch": {
@@ -918,19 +944,34 @@
     "production": "untouched; no Release APK signed or published"
   },
   "latestCycleExecution": {
-    "date": "2026-12-10T15:01:40Z",
+    "date": "2026-12-10T15:59:56Z",
     "branch": "dev/corpus-integrity-2026-12-07",
-    "branchHeadBefore": "0ce6406af345906514cedd991b580f57d1dc0c96",
-    "work": "Jawshan PDF pages 138-141; repaired malformed Arabic dictionary block and restored keys 134-137",
+    "branchHeadBefore": "6dea691968d4fd822c6e4442f306b9881501b813",
+    "work": "Al-Mudariyya — comparaison source et révision du vers 24, lot 21–28",
+    "source": "Al Bourda.docx, partie القصيدة المضرية, page rendue 8/10; Library ref turn14file2.",
+    "versesReviewed": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "arabicTranscription": "Huit vers relus dans la copie DOCX; formes altérées signalées aux vers 22, 27 et 28; transcription diplomatique à revérifier sur copie mieux lisible.",
+    "frenchTranslation": "Huit traductions existantes confrontées; vers 24 révisé pour conserver l'image de أنفاس (souffles).",
+    "comparison": "Comparaison primaire source arabe ↔ français documentée pour 21–28; aucune validation indépendante.",
+    "validation": "En attente d'une seconde édition/commentaire, notamment pour 21, 22, 24, 27 et 28.",
+    "integration": "Vers 24 mis à jour dans FRENCH_TRANSLATIONS.mudariyya; aucune page-image ajoutée au lecteur.",
+    "documentation": "docs/corpus/burda/al-mudariyya-verses-021-028-source-review.md",
     "commits": {
-      "arabicInitial": "135e75f2611538504e62974d737b3ee8678bb6d4",
-      "arabicRepair": "3f142828999e11bd6f897c43c4e04de0e6658af0",
-      "french": "01cfb95d776476fbca5b87a07f43f3418f58e7f3",
-      "documentation": "00b3964064dec38818f16b812db1b3330c29f13e"
+      "french": "4952fe8162de45238c4396190f1e0ccac311c9d9",
+      "documentation": "fdc5485674e7b7e05e6217f8a9435c163536e85c"
     },
-    "tests": "No workflow run found for the registry push; typecheck not run.",
-    "preview": "Not verified.",
-    "apk": "Not built or available.",
-    "production": "untouched"
+    "tests": "TypeScript, tests moteur, RTL/navigation/sélecteur/régression non exécutés dans ce cycle.",
+    "preview": "Non vérifiée.",
+    "apk": "Aucun APK compilé/vérifié pour ce HEAD.",
+    "production": "untouched; no Release APK signed or published."
   }
 }
