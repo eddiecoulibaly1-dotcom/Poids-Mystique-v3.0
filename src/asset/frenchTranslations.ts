@@ -345,6 +345,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     139: "Ô Allah, je T’implore par Ton Nom : ô Formateur, ô Celui qui détermine la mesure.",
     140: "Ô Celui qui administre toute chose ! Ô Celui qui purifie ! Ô Celui qui illumine ! Ô Celui qui facilite !",
     141: "Ô Celui qui annonce la bonne nouvelle ! Ô Celui qui avertit ! Ô Celui qui fait avancer ! Ô Celui qui fait reculer !",
+    142: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.",
+    143: "Ô Seigneur de la Maison sacrée ! Ô Seigneur du mois sacré !",
+    144: "Ô Seigneur de la cité sacrée ! Ô Seigneur du Pilier et de la Station [d’Abraham].",
+    145: "Ô Seigneur du lieu sacré des rites ! Ô Seigneur de la Mosquée sacrée !",
   },
   idrisiyya: {},
   ajnas: {
