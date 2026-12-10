@@ -63,8 +63,8 @@ export const CORPUS: CorpusBook[] = [
     id: 'ajnas',
     title: 'Kitāb al-Ajnās',
     subtitle: 'كتاب الأجناس — attribution de couverture à confirmer',
-    pages: 150,
-    source: 'Source Library retrouvée (150 pages). Couverture PDF p.2 examinée: كتاب الأجناس; nom imprimé لاصف بن برخيا; sous-titre يشتمل على استخدامات وعزائم وخواتم وغيرها. Attribution de couverture, authenticité non établie.',
+    pages: 200,
+    source: 'Source Library retrouvée: کتاب_الاجناس__arbic.pdf. Le lecteur Files confirme 200 pages (et non 150). Couverture PDF p.2 examinée: كتاب الأجناس; nom imprimé لآصف بن برخيا; sous-titre يشتمل على استخدامات وعزائم وخواتم وغيرها. Attribution de couverture, authenticité non établie. Seule la page 2 est intégrée; pages intérieures à traiter.',
     file: 'کتاب_الاجناس__arbic.pdf',
     available: false
   },
