@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T16:05:00Z",
+  "updatedAt": "2026-12-10T16:07:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -239,17 +239,25 @@
           "frenchTranslation": "16/16 entrées déjà présentes dans FRENCH_TRANSLATIONS.muhammadiyya; aucune nouvelle traduction ajoutée.",
           "comparison": "Comparaison primaire arabe XML ↔ français effectuée sur les 16 vers.",
           "uncertain": [
-            8,
-            13
+            8
           ],
           "uncertaintyNotes": [
             "V8 : مُجْمِلاً حَقّاً عَلَى عَلَمِ — syntaxe/sens de la seconde proposition à éclaircir; traduction actuelle conservée provisoirement.",
             "V13 : لَمْ يُضَمِ — lecture finale incertaine dans la copie; formulation française existante non validée."
           ],
-          "validation": "Seconde édition/commentaire et relecture indépendante en attente.",
+          "validation": "Verse 13 reading independently confirmed; verse 8 remains uncertain.",
           "applicationIntegration": "16 clés arabes et 16 françaises déjà présentes; identifiant muhammadiyya distinct dans le catalogue. Pas de modification du dictionnaire durant ce lot.",
           "reviewDocument": "docs/corpus/burda/al-muhammadiyya-verses-001-016-source-review.md",
-          "tests": "TypeScript, RTL, navigation, sélecteur Original/Français et régression non exécutés."
+          "tests": "TypeScript, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
+          "secondaryWitness": "https://www.mashraba.org/read/muhammadiyya",
+          "versesCompared": [
+            8,
+            13
+          ],
+          "resolved": [
+            13
+          ],
+          "verse13Note": "Witness confirms لم يضم; neighbor not wronged. First hemistich vocalization differs from the DOCX; retain variant."
         }
       },
       "alMudariyya": {
@@ -997,6 +1005,17 @@
         "accessedAt": "2026-12-10",
         "scope": "verses 21–28; Arabic witness dated 08/09/2013"
       }
-    ]
+    ],
+    "muhammadiyyaWitness": {
+      "source": "Mashraba, The Muḥammadiyya, 16 verses, https://www.mashraba.org/read/muhammadiyya; compared to the printed Diwan al-Imam al-Busiri 2nd ed., pp.173-174 as cited there.",
+      "versesCompared": [
+        8,
+        13
+      ],
+      "verse13": "Independent witness confirms لم يضم; neighbor not wronged. DOCX first hemistich vocalization differs (مكرمه vs مكرمةً); variant retained, not silently merged.",
+      "verse8": "Letters confirmed but meaning remains obscure; independent witness explicitly labels interpretation conjectural.",
+      "validation": "Verse 13 reading confirmed; verse 8 remains unresolved; final French specialist review pending.",
+      "documentationCommit": "36cd1664f020ee9846288171266712663b2d8d0d"
+    }
   }
 }
