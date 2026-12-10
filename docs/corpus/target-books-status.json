@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T07:56:00Z",
+  "updatedAt": "2026-12-10T08:58:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -545,77 +545,47 @@
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
     "branchRead": "dev/corpus-integrity-2026-12-07",
-    "auditTime": "2026-12-10T07:02:11Z",
+    "branchHeadAfterReviewDocument": "9d24c1bf4f927aa072168cae86cfdb5b0a7fda7e",
     "filesRead": [
-      "docs/corpus/target-books-status.json",
-      "docs/corpus/burda/al-mudariyya-verses-001-041-fr.md",
-      "docs/corpus/burda/al-muhammadiyya-verses-001-016-fr.md",
-      "src/asset/arabicTranscriptions.ts",
+      "src/corpus.ts",
       "src/asset/frenchTranslations.ts",
-      "src/corpus.ts"
-    ],
-    "sourceLibrarySearch": [
-      "Al Bourda.docx — source trouvée; extraction des pages rendues 5–6 consultée. Le flux arabe extrait sur ces pages présente des glyphes/diacritiques désordonnés; comparaison visuelle indispensable avant toute nouvelle transcription.",
-      "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf — source retrouvée dans Library; aucun nouveau segment Jawshan traduit pendant ce cycle."
+      "src/asset/arabicTranscriptions.ts",
+      "docs/corpus/target-books-status.json",
+      "docs/corpus/burda/al-mudariyya-verses-001-010-source-review-fr.md",
+      "Al Bourda.docx (Library source, XML paragraphs 197–206)"
     ],
     "findings": [
-      "La branche de développement demandée existe et a été lue directement.",
-      "Le dictionnaire arabe et le dictionnaire français actuellement lus contiennent chacun les clés 1–161 pour Al-Burda; le registre conserve encore une note historique contradictoire à 140 clés, qui ne doit pas être utilisée comme état courant.",
-      "Le document Al-Mudariyya contient 41 vers arabes et français; le document Al-Muhammadiyya contient 16 vers arabes et français. Les deux documents déclarent explicitement comparaison indépendante, validation éditoriale, intégration lecteur et tests encore en attente.",
-      "La source Al-Burda présente une extraction altérée sur les pages rendues consultées; aucun vers de ces pages n'a été retraduit ni validé sur cette base.",
-      "Aucune nouvelle traduction n'a été ajoutée pendant ce cycle; aucun passage incertain n'a été complété silencieusement.",
-      "Les sources Kitab al-Ajnas, Toukhi et Livre Solution 18572 n'ont pas été relues page par page pendant ce cycle; leurs états antérieurs ne sont pas promus en validation.",
-      "Aucun test TypeScript, RTL, navigation, sélecteur, régression, déploiement Preview ou compilation APK n'a été exécuté pendant ce cycle.",
-      "Production inchangée; aucune signature ni publication Release autorisée.",
-      "Récupération programmatique du DOCX original et extraction des paragraphes Word 138–140 : les vers Al-Burda 121–123 sont lisibles dans les nœuds XML natifs malgré l'OCR rendu dégradé.",
-      "Comparaison source arabe ↔ traduction française existante effectuée pour Al-Burda 121–123; aucun changement de texte applicatif car les trois traductions existantes correspondent au sens du texte arabe.",
-      "La comparaison primaire est maintenant documentée pour 3/161 vers; validation indépendante et seconde édition restent en attente."
+      "Al-Mudariyya verses 11–20: 10/10 Arabic source lines extracted from native DOCX XML and checked against the existing French dictionary entries.",
+      "No new French dictionary entries were necessary: translations 11–20 already existed; this cycle records source comparison and lexical reservations, not ten newly translated verses.",
+      "Verse 17 term الفَرْش retained as al-farsh pending reliable commentary; verse 14 pronoun referent, verse 16 ellipsis and verse 18 dense syntax also require independent review.",
+      "The 10-verse source review was committed as 9d24c1bf4f927aa072168cae86cfdb5b0a7fda7e.",
+      "GitHub Actions Android preview workflow run 89 for prior head 974661941e79965657de3232f5e0f5a118fbbb85 completed with failure; it is not a run for the new documentation commit.",
+      "No new Preview deployment or APK verified in this cycle."
     ],
-    "counts": {
-      "burda": {
-        "arabicKeys": 161,
-        "frenchKeys": 161,
-        "range": [
-          1,
-          161
-        ],
-        "editorialValidation": "pending",
-        "sourceComparedVers": [
-          121,
-          122,
-          123
-        ],
-        "sourceComparedCount": 3
-      },
-      "mudariyya": {
-        "arabicVerses": 41,
-        "frenchVerses": 41,
-        "sourceDocument": "docs/corpus/burda/al-mudariyya-verses-001-041-fr.md",
-        "comparison": "pending",
-        "validation": "pending",
-        "readerIntegration": "not confirmed",
-        "tests": "not run"
-      },
-      "muhammadiyya": {
-        "arabicVerses": 16,
-        "frenchVerses": 16,
-        "sourceDocument": "docs/corpus/burda/al-muhammadiyya-verses-001-016-fr.md",
-        "comparison": "pending",
-        "validation": "pending",
-        "readerIntegration": "not confirmed",
-        "tests": "not run"
-      }
+    "latestBatch": {
+      "work": "Al-Mudariyya",
+      "verses": [
+        11,
+        20
+      ],
+      "source": "Al Bourda.docx, native word/document.xml, Word paragraphs 197–206; rendered document pages 8–9 checked.",
+      "arabicTranscription": "10/10 extracted and compared against source XML.",
+      "frenchTranslation": "10/10 existing French dictionary entries compared; no new translation inserted.",
+      "comparison": "10/10 primary source-to-French comparisons recorded.",
+      "validation": "Independent scholarly validation and second-edition collation pending.",
+      "integration": "Existing dictionary entries retained; no new reader integration claimed.",
+      "tests": "RTL, navigation, Original/French selector and regression tests not run.",
+      "uncertainties": [
+        "v14 pronoun referent",
+        "v16 elliptical ending",
+        "v17 الفَرْش retained as al-farsh",
+        "v18 dense syntactic construction"
+      ]
     },
-    "translationDelta": {
-      "newVerses": 0,
-      "newPages": 0,
-      "sourceComparedVers": 3,
-      "reason": "Les vers 121–123 ont été vérifiés directement dans le XML natif et comparés à leurs traductions existantes; aucune nouvelle formulation n'était nécessaire."
-    },
-    "ci": "not run",
-    "preview": "not verified",
-    "apk": "not built or verified for this cycle",
-    "production": "untouched"
+    "ci": "Workflow run 89 for previous head failed; no CI run verified for this cycle's documentation commit.",
+    "preview": "No Vercel Preview deployment verified.",
+    "apk": "No APK built or verified for this cycle's head.",
+    "production": "untouched; no signed Release APK."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
