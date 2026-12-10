@@ -151,7 +151,7 @@
         "pdfFilesListed": 26,
         "ajnas": "کتاب_الاجناس__arbic.pdf found; 200 pages confirmed",
         "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf found; duplicate copies also present",
-        "toukhi": "Toukhi utilisation des lettres et guerisons .(1).pdf found; catalogue records 36 pages",
+        "toukhi": "Exact Library file Toukhi utilisation des lettres et guerisons .(1).pdf verified; num_pages=36.",
         "solution18572": "Livre solution 18572.pdf found; catalogue records 150 pages",
         "burda": "Al Bourda.docx found"
       },
@@ -160,7 +160,8 @@
         "Ajnas PDF page 2 cover translated and integrated; page 5 partial working reading; page 6 image inspected but not transcribed.",
         "Ajnas cover attribution to Asif ibn Barkhiya is printed on the cover but not authenticated.",
         "Jawshan pages 143–145 images inspected; not translated or integrated in this cycle because Ajnas precedes Jawshan in the user's priority order.",
-        "The three qasida dictionaries already contain the stated Arabic/French keys; outstanding work is source comparison, independent validation and reader integration/testing."
+        "The three qasida dictionaries already contain the stated Arabic/French keys; outstanding work is source comparison, independent validation and reader integration/testing.",
+        "Toukhi and Livre Solution 18572 exact source files have now been located and their page counts confirmed (36 and 150 respectively); no interior translation started in this cycle."
       ],
       "commits": {
         "french": "a967a0ddf773f33a24e7d86b9e7059998e8ff83a",
@@ -171,7 +172,8 @@
       "ci": "Not run in this cycle.",
       "preview": "Not verified in this cycle.",
       "apk": "Not built; no APK available.",
-      "production": "untouched"
+      "production": "untouched",
+      "solution18572": "Exact Library file Livre solution 18572.pdf verified; num_pages=150; requested title/author retained."
     }
   },
   "works": [
@@ -646,7 +648,7 @@
       "id": "toukhi",
       "title": "Utilisation des lettres et guérisons",
       "sourcePages": 36,
-      "sourceStatus": "Exact Library file Toukhi utilisation des lettres et guerisons .(1).pdf found; 36 pages; images 1–3 visually inspected. Page 1 title: السر المكشوف (في) طب الحروف; pages 2–3 include كشف الرجال / حرف الألف / حرف الباء.",
+      "sourceStatus": "Library source verified: Toukhi utilisation des lettres et guerisons .(1).pdf; Files confirms 36 pages. Source identified, interior pages not yet transcribed or translated.",
       "arabicTranscription": "Page PDF 1: titre visible السر المكشوف (في) طب الحروف; pages 2–3 contiennent كشف الرجال / حرف الألف puis حرف الباء; transcription complète non faite.",
       "frenchTranslation": "pending",
       "comparison": "pending",
@@ -658,13 +660,14 @@
         1,
         2,
         3
-      ]
+      ],
+      "file": "Toukhi utilisation des lettres et guerisons .(1).pdf"
     },
     {
       "id": "solution-18572",
       "title": "Livre Solution 18572",
       "sourcePages": 150,
-      "sourceStatus": "Exact Library file Livre solution 18572.pdf found; 150 pages; images 1–3 visually inspected. Preserve user-specified catalog title Livre Solution 18572 and author Inconnu; scan metadata is not substituted.",
+      "sourceStatus": "Library source verified: Livre solution 18572.pdf; Files confirms 150 pages. Exact requested display title remains Livre Solution 18572; author Inconnu. Interior pages not yet transcribed or translated.",
       "titleAndAuthorIdentification": "Titre exact conservé : Livre Solution 18572; auteur : Inconnu.",
       "arabicTranscription": "pending visual examination",
       "frenchTranslation": "pending",
@@ -678,7 +681,8 @@
         1,
         2,
         3
-      ]
+      ],
+      "file": "Livre solution 18572.pdf"
     }
   ],
   "nextVerifiedBatch": {
