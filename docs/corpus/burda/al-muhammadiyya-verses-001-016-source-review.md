@@ -18,7 +18,7 @@ Statut : comparaison primaire réalisée ; seconde édition, validation indépen
 | 10 | مُحَمَّدٌ زِينَةُ الدُّنْيَا وَبَهْجَتُهَا مُحَمَّدٌ كَاشِفُ الغُمَّاتِ وَالظُّلَمِ | Muhammad est l'ornement et la joie de ce monde ; Muhammad est celui par qui sont dissipées les détresses et les ténèbres. |
 | 11 | مُحَمَّدٌ سَيِّدٌ طَابَتْ مَنَاقِبُهُ مُحَمَّدٌ صَاغَهُ الرَّحْمَنُ بِالنِّعَمِ | Muhammad est un maître dont les mérites sont excellents ; le Tout-Miséricordieux a façonné Muhammad en le comblant de bienfaits. |
 | 12 | مُحَمَّدٌ صَفْوَةُ البَارِي وَخِيرَتُهُ مُحَمَّدٌ طَاهِرٌ مِنْ سَائِرِ التُّهَمِ | Muhammad est l'élu du Créateur et Son choix ; Muhammad est pur de toute accusation. |
-| 13 | مُحَمَّدٌ ضَاحِكٌ لِلضَّيْفِ مُكْرِمُهُ مُحَمَّدٌ جَارُهُ وَاللهِ لَمْ يُضَمِ | Muhammad accueille son hôte avec un visage souriant et l'honore ; la lecture finale `لَمْ يُضَمِ` est incertaine dans la copie et exige une autre édition avant validation de « son voisin n'est jamais lésé ». |
+| 13 | مُحَمَّدٌ ضَاحِكٌ لِلضَّيْفِ مُكْرِمُهُ مُحَمَّدٌ جَارُهُ وَاللهِ لَمْ يُضَمِ | Muhammad accueille son hôte avec un visage souriant et l'honore ; par Dieu, son voisin n'est jamais lésé. |
 | 14 | مُحَمَّدٌ طَابَتِ الدُّنْيَا بِبِعْثَتِهِ مُحَمَّدٌ جَاءَ بِالآيَاتِ وَالحِكَمِ | Le monde est devenu meilleur par la mission de Muhammad ; Muhammad est venu avec les signes et les sagesses. |
 | 15 | مُحَمَّدٌ يَوْمَ بَعْثِ النَّاسِ شَافِعُنَا مُحَمَّدٌ نُورُهُ الهَادِي مِنَ الظُّلَمِ | Au jour où les êtres seront ressuscités, Muhammad sera notre intercesseur ; la lumière de Muhammad guide hors des ténèbres. |
 | 16 | مُحَمَّدٌ قَائِمٌ لِلَّهِ ذُو هِمَمٍ مُحَمَّدٌ خَاتَمٌ لِلرُّسُلِ كُلِّهِمِ | Muhammad se tient au service de Dieu, animé d'une haute résolution ; Muhammad est le sceau de tous les messagers. |
@@ -32,3 +32,14 @@ Statut : comparaison primaire réalisée ; seconde édition, validation indépen
 - Validation indépendante : en attente.
 - Intégration : les clés 1–16 existent déjà dans `ARABIC_TRANSCRIPTIONS.muhammadiyya` et `FRENCH_TRANSLATIONS.muhammadiyya`; catalogue distinct existant.
 - Tests RTL, navigation, sélecteur Original/Français et régression : non exécutés.
+
+
+## Confrontation indépendante — 10 décembre 2026
+
+Témoin consulté : Mashraba, « The Muḥammadiyya », 16 vers, https://www.mashraba.org/read/muhammadiyya (notamment vers 8 et 13; comparaison avec les pages 173–174 du *Dīwān al-Imām al-Būṣīrī*, 2e éd., signalée par le site).
+
+- **Vers 13 :** le témoin imprimé/open text donne « مُحَمَّدٌ ضَاحِكٌ لِلضَّيْفِ مَكْرُمَةً / مُحَمَّدٌ جَارُهُ وَاللَّهِ لَمْ يُضَمِ ». La lecture « لَمْ يُضَمِ » est donc confirmée par un témoin indépendant ; le sens rendu est que son voisin n'a jamais été lésé. La copie DOCX semble vocaliser/segmenter différemment le mot du premier hémistiche (« مُكْرِمُهُ »); cette variante est conservée comme variante de source, non fusionnée silencieusement.
+- **Vers 8 :** le témoin indépendant confirme les mêmes lettres « مُجْمَلٌ حَقًّا عَلَى عَلَمِ », mais indique explicitement que les deux hémistiches sont obscurs et que son interprétation anglaise est conjecturale. La réserve du vers 8 demeure donc ouverte.
+- La page Mashraba indique que l'ordre et le nombre des vers peuvent varier selon les récitations; le présent corpus conserve les 16 vers et l'ordre du document fourni.
+
+Mise à jour du statut : 16/16 comparaisons primaires; vers 13 confirmé par un témoin indépendant; vers 8 toujours incertain; validation française spécialisée finale en attente.
