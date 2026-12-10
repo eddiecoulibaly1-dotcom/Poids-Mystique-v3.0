@@ -73,7 +73,7 @@ export const CORPUS: CorpusBook[] = [
     title: 'Duʿāʾ al-Jawshan al-Kabīr',
     subtitle: 'دعاء الجوشن الكبير',
     pages: 566,
-    source: 'PDF Library retrouvé : Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf. 77 clés arabes/françaises communes présentes (21–30, 33–78 et 121–141) ; couverture discontinue, sans corpus d'images de pages Jawshan embarqué ni validation intégrale des 566 pages.' ,
+    source: 'PDF Library retrouvé : Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf. 81 clés arabes/françaises communes présentes (21–30, 33–78 et 121–145) ; les pages PDF 142–145 viennent d’être transcrites depuis les images et traduites depuis l’arabe. Couverture discontinue, sans corpus d'images de pages Jawshan embarqué ni validation intégrale des 566 pages.' ,
     file: 'Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf',
     available: false
   },
