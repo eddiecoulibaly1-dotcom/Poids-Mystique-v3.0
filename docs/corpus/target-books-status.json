@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T17:56:00Z",
+  "updatedAt": "2026-12-10T18:59:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -759,35 +759,39 @@
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
     "branchRead": "dev/corpus-integrity-2026-12-07",
-    "branchHeadBeforeCycle": "fa14aa1cac4e17e78d291412bfb8ea25109a1b34",
-    "sourceLibraryAudit": {
-      "burda": "Al Bourda.docx retrouvé; extraction complète de la partie poétique et des sept vers additionnels explicitement marqués « dans certaines versions ».",
-      "ajnas": "La recherche ciblée par nom exact dans Library n'a pas rendu le PDF Ajnas pendant ce cycle; ne pas prétendre avoir relu ses pages.",
-      "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf retrouvé en plusieurs copies; corpus dictionnaire actuel 77 clés discontinues.",
-      "toukhi": "Le registre précédent mentionne le PDF exact et 36 pages; pas de nouvelle lecture de pages dans ce cycle.",
-      "solution18572": "Le registre précédent mentionne Livre solution 18572.pdf et 150 pages; titre exact conservé, auteur Inconnu."
+    "verifiedPriorHead": "f922ee9c854ccff92812e1e1a788b3a5e4551d6c",
+    "sourceAudit": {
+      "burda": "Al Bourda.docx retrouvé et relu; source complète contient 161 vers principaux et 7 vers additionnels explicitement marqués comme variantes.",
+      "ajnas": "Catalogue du dépôt indique fichier antérieurement retrouvé et 200 pages; recherche Library de ce cycle n'a pas remonté le fichier exact, aucune nouvelle page intérieure traitée.",
+      "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf retrouvé dans la Library; plusieurs copies identifiées.",
+      "toukhi": "Catalogue antérieur indique 36 pages; recherche Library de ce cycle n'a pas remonté le fichier exact.",
+      "solution18572": "Catalogue antérieur indique 150 pages; recherche Library de ce cycle n'a pas remonté le fichier exact."
     },
-    "work": {
-      "burdaAdditionalVerses": "A1–A7 transcrits en arabe de travail et traduits en français dans docs/corpus/burda/additional-verses-appendix-working-fr.md. Source les qualifie de vers additionnels dans certaines versions; non comptés parmi les 161 vers principaux.",
-      "uncertainties": [
-        "A5 : nuance de « Ṭayba » et du sanctuaire à confronter à un commentaire.",
-        "A7 : le texte dit littéralement 160; conserver cette leçon, ne pas harmoniser avec le compte de 161 vers principaux.",
-        "Diacritiques ajoutés éditorialement, comparaison à l'image du DOCX requise."
+    "burdaBatch": {
+      "dictionaryKeys": [
+        134,
+        135,
+        136,
+        137,
+        138,
+        139
       ],
-      "applicationIntegration": "Aucun ajout de ces sept unités aux dictionnaires du lecteur dans ce cycle afin de ne pas fusionner silencieusement une annexe variante avec le texte principal.",
-      "validation": "Aucune validation indépendante de A1–A7; traductions de travail uniquement."
+      "source": "ARABIC_TRANSCRIPTIONS.burda, clés 134–139; texte confronté au commentaire lexical al-ʿUmda fī iʿrāb al-Burda.",
+      "arabicTranscription": "6/6 clés présentes et relues.",
+      "frenchTranslation": "6/6 traductions relues; clé 135 corrigée: البهم (agneaux) / البهم (preux) selon la distinction lexicale du commentaire.",
+      "comparison": "Le commentaire précise aussi الحزم (fermeté/résolution) et الحزم (sangles) au vers 134; la traduction conserve le jeu de mots.",
+      "validation": "Contrôle lexical partiel; validation indépendante globale non acquise.",
+      "integration": "Clé 135 mise à jour dans FRENCH_TRANSLATIONS.burda.",
+      "tests": "TypeScript, RTL, navigation, sélecteur et régression non exécutés."
     },
-    "filesRead": [
-      "src/asset/frenchTranslations.ts",
-      "src/asset/arabicTranscriptions.ts",
-      "docs/corpus/target-books-status.json",
-      "Al Bourda.docx"
-    ],
-    "tests": "Aucun test TypeScript, RTL, navigation, sélecteur ou régression exécuté dans ce cycle.",
-    "preview": "Non vérifiée; aucun projet Preview Vercel confirmé.",
-    "apk": "Non construit; aucun APK vérifié disponible.",
+    "commits": {
+      "frenchTranslation": "f0477a34f08d4523fc62d7b4ef5696838c5ab8f7",
+      "reviewDocument": "cb3fc5dc10c45a423aa1d91cb97ab3243bf6fe32"
+    },
+    "preview": "Non vérifiée; aucun déploiement Preview confirmé.",
+    "apk": "Non compilé et non disponible.",
     "production": "untouched",
-    "commit": "d1cd6d357a89a3936348c2f43ab7529d7af35d7d"
+    "note": "Le présent audit ne confirme pas les rapports de commits antérieurs qui ne sont pas retrouvés dans l'historique principal; les deux commits ci-dessus ont été retournés par les écritures GitHub de ce cycle."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
