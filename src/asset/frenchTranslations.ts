@@ -337,6 +337,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     131: "Ô Détenteur de la force inébranlable ! Ô Détenteur de la grandeur inaccessible !",
     132: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.",
     133: "Ô Créateur des cieux ! Ô Celui qui fait surgir les ténèbres !",
+    134: "Ô Miséricordieux envers ceux qui versent des larmes ! Ô Toi qui relèves les faux pas !",
+    135: "Ô Toi qui couvres les défauts ! Ô Toi qui rends la vie aux morts !",
+    136: "Ô Toi qui fais descendre les signes ! Ô Toi qui multiplies les bonnes actions !",
+    137: "Ô Toi qui effaces les mauvaises actions ! Ô Toi dont la rétribution est redoutable !",
   },
   idrisiyya: {}
 };
