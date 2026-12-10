@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T08:58:00Z",
+  "updatedAt": "2026-12-10T10:01:54Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -813,5 +813,31 @@
       "french": "974661941e79965657de3232f5e0f5a118fbbb85"
     },
     "production": "untouched; no Release APK signed or published"
+  },
+  "latestCycleExecution": {
+    "branch": "dev/corpus-integrity-2026-12-07",
+    "auditedHeadBeforeBatch": "ab1dc8351486be316ba3eea1fce2b70934a5ee5d",
+    "librarySourcesAudited": [
+      "Al Bourda.docx",
+      "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf"
+    ],
+    "batch": {
+      "work": "Al-Mudariyya",
+      "verses": "21-28",
+      "source": "Al Bourda.docx; Library text extraction, visually imperfect",
+      "arabicTranscription": "8 working normalized lines; image comparison pending",
+      "frenchTranslation": "8 first-draft translations from Arabic; not independently reviewed",
+      "comparison": "Textual source read; no page-image confirmation",
+      "validation": "pending",
+      "readerIntegration": "not performed",
+      "tests": "not run",
+      "document": "docs/corpus/burda/al-mudariyya-verses-021-028-working-fr.md"
+    },
+    "blockers": [
+      "Exact Arabic scan/page image for Al-Mudariyya 21-28 not inspected in this run.",
+      "Kitāb al-Ajnās and Toukhi exact Library results not retrieved in this search batch.",
+      "No code dictionary integration or Preview build."
+    ],
+    "production": "untouched; no Release APK"
   }
 }
