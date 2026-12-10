@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T15:59:56Z",
+  "updatedAt": "2026-12-10T16:05:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -339,7 +339,7 @@
             28
           ],
           "comparison": "Comparaison primaire des huit vers avec les entrées françaises existantes.",
-          "frenchRevision": "Vers 24 révisé: conserve explicitement l'image des souffles (أنفاس).",
+          "frenchRevision": "Verse 24 preserves anfās (souffles); verse 28 follows the third-person witness reading.",
           "uncertainties": [
             21,
             22,
@@ -348,9 +348,18 @@
             27,
             28
           ],
-          "validation": "Seconde édition/commentaire et relecture indépendante en attente.",
+          "validation": "Two independent Arabic witnesses consulted; French specialist review pending.",
           "integration": "Vers 24 révisé dans FRENCH_TRANSLATIONS.mudariyya; pas d'intégration page-image.",
-          "documentation": "docs/corpus/burda/al-mudariyya-verses-021-028-source-review.md"
+          "documentation": "docs/corpus/burda/al-mudariyya-verses-021-028-source-review.md",
+          "secondaryWitnesses": [
+            "https://www.mashraba.org/read/mudariyya",
+            "https://naseemalsham.com/subjects/view/42201"
+          ],
+          "correctedReadings": {
+            "verse21": "وَعَدَّ أَضْعَافِ (confirmed witness spelling)",
+            "verse27": "وَقَدْ أَتَيْتُ ذُنُوبًا (first person, confirmed)",
+            "verse28": "وَقَدْ أَتَى خَاضِعًا (third person in both consulted witnesses)"
+          }
         }
       },
       "previousIntegratedBatch": {
@@ -947,7 +956,7 @@
     "date": "2026-12-10T15:59:56Z",
     "branch": "dev/corpus-integrity-2026-12-07",
     "branchHeadBefore": "6dea691968d4fd822c6e4442f306b9881501b813",
-    "work": "Al-Mudariyya — comparaison source et révision du vers 24, lot 21–28",
+    "work": "Al-Mudariyya — source comparison 21–28, revision verses 24 and 28, independent witness comparison",
     "source": "Al Bourda.docx, partie القصيدة المضرية, page rendue 8/10; Library ref turn14file2.",
     "versesReviewed": [
       21,
@@ -960,18 +969,34 @@
       28
     ],
     "arabicTranscription": "Huit vers relus dans la copie DOCX; formes altérées signalées aux vers 22, 27 et 28; transcription diplomatique à revérifier sur copie mieux lisible.",
-    "frenchTranslation": "Huit traductions existantes confrontées; vers 24 révisé pour conserver l'image de أنفاس (souffles).",
+    "frenchTranslation": "Verse 24 now explicitly preserves anfās (breaths); verse 28 follows the witness reading atā (3rd person), not ataytu (1st person).",
     "comparison": "Comparaison primaire source arabe ↔ français documentée pour 21–28; aucune validation indépendante.",
-    "validation": "En attente d'une seconde édition/commentaire, notamment pour 21, 22, 24, 27 et 28.",
+    "validation": "Primary source and two independent Arabic witnesses compared; French specialist review still pending.",
     "integration": "Vers 24 mis à jour dans FRENCH_TRANSLATIONS.mudariyya; aucune page-image ajoutée au lecteur.",
     "documentation": "docs/corpus/burda/al-mudariyya-verses-021-028-source-review.md",
     "commits": {
       "french": "4952fe8162de45238c4396190f1e0ccac311c9d9",
-      "documentation": "fdc5485674e7b7e05e6217f8a9435c163536e85c"
+      "documentation": "fdc5485674e7b7e05e6217f8a9435c163536e85c",
+      "frenchVerse28": "1353e859cbef38609e442d835e76d387da0520c7",
+      "documentationWitnesses": "f4b69155c7598db4db70fcd4479dc556786a308d"
     },
     "tests": "TypeScript, tests moteur, RTL/navigation/sélecteur/régression non exécutés dans ce cycle.",
     "preview": "Non vérifiée.",
     "apk": "Aucun APK compilé/vérifié pour ce HEAD.",
-    "production": "untouched; no Release APK signed or published."
+    "production": "untouched; no Release APK signed or published.",
+    "secondaryWitnesses": [
+      {
+        "title": "Mashraba — The Muḍariyya",
+        "url": "https://www.mashraba.org/read/mudariyya",
+        "accessedAt": "2026-12-10",
+        "scope": "verses 21–28; text, transliteration, English rendering, and printed-witness notes"
+      },
+      {
+        "title": "Naseem al-Sham — القصيدة المضرية للإمام البوصيري",
+        "url": "https://naseemalsham.com/subjects/view/42201",
+        "accessedAt": "2026-12-10",
+        "scope": "verses 21–28; Arabic witness dated 08/09/2013"
+      }
+    ]
   }
 }
