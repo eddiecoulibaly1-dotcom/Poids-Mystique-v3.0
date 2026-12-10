@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T18:59:00Z",
+  "updatedAt": "2026-12-10T20:52:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -784,14 +784,45 @@
       "integration": "Clé 135 mise à jour dans FRENCH_TRANSLATIONS.burda.",
       "tests": "TypeScript, RTL, navigation, sélecteur et régression non exécutés."
     },
-    "commits": {
-      "frenchTranslation": "f0477a34f08d4523fc62d7b4ef5696838c5ab8f7",
-      "reviewDocument": "cb3fc5dc10c45a423aa1d91cb97ab3243bf6fe32"
-    },
+    "commits": [
+      "b0cef2d9ec7a363b082fd9d42cc51010b1534e09",
+      "21bc12d613e9dda29bd00fa1f584e8a449f8163c"
+    ],
     "preview": "Non vérifiée; aucun déploiement Preview confirmé.",
     "apk": "Non compilé et non disponible.",
     "production": "untouched",
-    "note": "Le présent audit ne confirme pas les rapports de commits antérieurs qui ne sont pas retrouvés dans l'historique principal; les deux commits ci-dessus ont été retournés par les écritures GitHub de ce cycle."
+    "note": "Le présent audit ne confirme pas les rapports de commits antérieurs qui ne sont pas retrouvés dans l'historique principal; les deux commits ci-dessus ont été retournés par les écritures GitHub de ce cycle.",
+    "filesRead": [
+      "src/asset/arabicTranscriptions.ts",
+      "src/asset/frenchTranslations.ts",
+      "docs/corpus/target-books-status.json"
+    ],
+    "jawshanPages142to145": {
+      "source": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+      "inspectedPdfPages": [
+        142,
+        143,
+        144,
+        145
+      ],
+      "arabicTranscription": "integrated",
+      "frenchTranslation": "integrated",
+      "comparison": "visual Arabic page comparison performed; semantic review still pending",
+      "validation": "pending independent review",
+      "tests": "not run in this cycle",
+      "notes": "Page 142 is the repeated tasbih/refrain; pages 143-145 are section 26, For Cure of Fever. Translation made from Arabic text visible in page images, not English gloss."
+    },
+    "jawshanDictionaryAudit": {
+      "arabic": 81,
+      "french": 81,
+      "matchingKeys": true,
+      "ranges": [
+        "21–30",
+        "33–78",
+        "121–145"
+      ],
+      "note": "Dictionnaires relus au cycle du 10 décembre; 4 entrées nouvelles (142–145) ajoutées depuis les images de la source. Les clés ne valent pas validation éditoriale complète."
+    }
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
