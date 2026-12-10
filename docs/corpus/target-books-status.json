@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T16:08:30Z",
+  "updatedAt": "2026-12-10T16:10:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -33,7 +33,7 @@
         "barhout",
         "idrisiyya"
       ],
-      "frenchReader": "Dictionnaire Jawshan : pages PDF 21–30, 33–78 et 121–128. Couverture discontinue; ces clés ne signifient pas validation de toutes les pages.",
+      "frenchReader": "Dictionnaire Jawshan : 77 clés communes arabe/français, plages 21–30, 33–78 et 121–141. Couverture discontinue; ces clés ne signifient pas validation de toutes les pages ni présence de scans embarqués.",
       "translationFile": "src/asset/frenchTranslations.ts",
       "pageImageMap": "src/asset/corpusPages.ts",
       "catalogueNote": "src/corpus.ts explicitly includes all five requested target works; available=false means no complete page corpus is embedded yet.",
@@ -125,27 +125,38 @@
         },
         "verifiedAtBranchHead": "cecfe209760665e097e4f37205ebfbff5ae41d94",
         "note": "Comptage recalculé sur les deux fichiers de la branche pendant le cycle 11. Les clés présentes ne valent pas validation éditoriale."
+      },
+      "jawshanDictionaryAudit": {
+        "arabic": 77,
+        "french": 77,
+        "matchingKeys": true,
+        "ranges": [
+          "21–30",
+          "33–78",
+          "121–141"
+        ],
+        "note": "Comptage recalculé dans les deux fichiers de dictionnaire au HEAD 6dea691 et revérifié après révision; CORPUS_PAGES ne contient pas d'images Jawshan, donc available=false demeure."
       }
     },
     "latestCycleAudit": {
       "branchRead": "dev/corpus-integrity-2026-12-07",
-      "branchHead": "00b3964064dec38818f16b812db1b3330c29f13e",
+      "branchHead": "fe12f9c69efc21e479a79f23d9efe9a3bd263a0f",
       "filesRead": [
+        "src/corpus.ts",
         "src/asset/arabicTranscriptions.ts",
         "src/asset/frenchTranslations.ts",
-        "src/corpus.ts",
-        "docs/corpus/target-books-status.json",
-        "docs/corpus/burda/al-mudariyya-verses-001-041-fr.md",
-        "docs/corpus/burda/al-muhammadiyya-verses-001-016-fr.md"
+        "src/asset/corpusPages.ts",
+        "docs/corpus/target-books-status.json"
       ],
       "sourceLibrarySearch": [
         "Al Bourda.docx — fichier Library matérialisé et XML natif extrait ; Al-Mudariyya vers 1–41 aux paragraphes Word 188–228."
       ],
       "findings": [
-        "Audit du HEAD réel de la branche : 0ce6406af345906514cedd991b580f57d1dc0c96 avant ce lot.",
-        "Images PDF 138–141 consultées; quatre entrées arabes et françaises ajoutées.",
-        "Correction d'une virgule manquante après la clé arabe 133 et suppression du bloc dupliqué 134–137.",
-        "Clés 138–141 intégrées aux deux dictionnaires; validation indépendante et tests applicatifs en attente."
+        "Catalogue Jawshan corrigé: 77 clés communes arabe/français, plages 21–30, 33–78 et 121–141; aucun scan Jawshan n'est embarqué dans CORPUS_PAGES.",
+        "Al-Mudariyya vers 21–28 comparés à la source et à deux témoins indépendants; vers 24 et 28 révisés.",
+        "Al-Muhammadiyya vers 13 confirmé par Mashraba; vers 8 reste philologiquement incertain.",
+        "Al-Burda: 161 paires présentes; sept vers additionnels restent séparés.",
+        "Sources exactes Ajnas, Toukhi et Livre Solution 18572 non retrouvées par recherche Library/conversation de ce cycle."
       ],
       "commits": {
         "arabic": "135e75f2611538504e62974d737b3ee8678bb6d4",
@@ -153,9 +164,10 @@
         "documentation": "00b3964064dec38818f16b812db1b3330c29f13e"
       },
       "ci": "Non exécutée/confirmée après le lot.",
-      "preview": "Non vérifiée; aucune URL Preview établie.",
-      "apk": "Aucun APK compilé ni vérifié.",
-      "production": "untouched; no signed Release APK."
+      "preview": "Aucun projet Vercel relié à ce dépôt trouvé par filtre repo; pas de Preview.",
+      "apk": "Aucun APK produit; quota EAS Android Free épuisé jusqu'au 2027-01-01.",
+      "production": "untouched",
+      "tests": "Workflow #100: typecheck, Abjad engine tests et Android bundle export réussis; EAS APK échoué pour quota Free épuisé."
     }
   },
   "works": [
