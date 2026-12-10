@@ -249,6 +249,47 @@
           "validation": "Validation indépendante en attente ; réserves lexicales explicites aux vers 2 et 4.",
           "applicationIntegration": "Traductions françaises révisées des vers 1–9 intégrées à FRENCH_TRANSLATIONS.mudariyya au commit 974661941e79965657de3232f5e0f5a118fbbb85 ; vers 10 inchangé après comparaison. Les 41 paires restent présentes.",
           "tests": "TypeScript, tests moteur, RTL, navigation, sélecteur et régression non exécutés."
+        },
+        "latestSourceReview29to41": {
+          "source": "Al Bourda.docx, rendered page 9/10, section القصيدة المضرية.",
+          "versesReviewed": [
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41
+          ],
+          "comparisonPrimary": [
+            29,
+            30,
+            32,
+            34,
+            35,
+            36,
+            37,
+            38,
+            41
+          ],
+          "uncertain": [
+            31,
+            33,
+            40
+          ],
+          "properNameReview": [
+            39
+          ],
+          "verse24Correction": "French dictionary revised to a literal 'right over the beings of Your creation' rendering; lexical sense of أنفاس awaits reference confirmation.",
+          "validation": "Independent validation pending; no claims of final validation.",
+          "integration": "Verse 24 corrected in FRENCH_TRANSLATIONS.mudariyya; reader/UI integration not tested.",
+          "reviewDocument": "docs/corpus/burda/al-mudariyya-verses-029-041-source-review-fr.md"
         }
       },
       "previousIntegratedBatch": {
@@ -545,47 +586,31 @@
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
     "branchRead": "dev/corpus-integrity-2026-12-07",
-    "branchHeadAfterReviewDocument": "9d24c1bf4f927aa072168cae86cfdb5b0a7fda7e",
-    "filesRead": [
-      "src/corpus.ts",
+    "branchHeadBeforeCycle": "974661941e79965657de3232f5e0f5a118fbbb85",
+    "sourceFilesRead": [
+      "Al Bourda.docx (Library; rendered page 9; Arabic verses 29-41)",
       "src/asset/frenchTranslations.ts",
       "src/asset/arabicTranscriptions.ts",
-      "docs/corpus/target-books-status.json",
-      "docs/corpus/burda/al-mudariyya-verses-001-010-source-review-fr.md",
-      "Al Bourda.docx (Library source, XML paragraphs 197–206)"
+      "src/corpus.ts",
+      "docs/corpus/target-books-status.json"
     ],
     "findings": [
-      "Al-Mudariyya verses 11–20: 10/10 Arabic source lines extracted from native DOCX XML and checked against the existing French dictionary entries.",
-      "No new French dictionary entries were necessary: translations 11–20 already existed; this cycle records source comparison and lexical reservations, not ten newly translated verses.",
-      "Verse 17 term الفَرْش retained as al-farsh pending reliable commentary; verse 14 pronoun referent, verse 16 ellipsis and verse 18 dense syntax also require independent review.",
-      "The 10-verse source review was committed as 9d24c1bf4f927aa072168cae86cfdb5b0a7fda7e.",
-      "GitHub Actions Android preview workflow run 89 for prior head 974661941e79965657de3232f5e0f5a118fbbb85 completed with failure; it is not a run for the new documentation commit.",
-      "No new Preview deployment or APK verified in this cycle."
+      "Al-Mudariyya verses 29-41 compared against the Arabic transcription on rendered source page 9.",
+      "Primary comparison recorded for verses 29,30,32,34-38,41; verse 39 proper name needs another edition.",
+      "Verses 31,33,40 flagged as uncertain due to anomalous or corrupted source wording; no silent reconstruction.",
+      "Verse 24 French dictionary entry revised: previous rendering interpreted أنفاس as breaths; new wording follows the literal right/claim reading, with semantic confirmation still pending.",
+      "No new verse was counted as independently validated; comparison is primary-source review only.",
+      "No reader integration, RTL, navigation, selector, regression, CI, Preview or APK verification performed in this cycle."
     ],
-    "latestBatch": {
-      "work": "Al-Mudariyya",
-      "verses": [
-        11,
-        20
-      ],
-      "source": "Al Bourda.docx, native word/document.xml, Word paragraphs 197–206; rendered document pages 8–9 checked.",
-      "arabicTranscription": "10/10 extracted and compared against source XML.",
-      "frenchTranslation": "10/10 existing French dictionary entries compared; no new translation inserted.",
-      "comparison": "10/10 primary source-to-French comparisons recorded.",
-      "validation": "Independent scholarly validation and second-edition collation pending.",
-      "integration": "Existing dictionary entries retained; no new reader integration claimed.",
-      "tests": "RTL, navigation, Original/French selector and regression tests not run.",
-      "uncertainties": [
-        "v14 pronoun referent",
-        "v16 elliptical ending",
-        "v17 الفَرْش retained as al-farsh",
-        "v18 dense syntactic construction"
-      ]
+    "commits": {
+      "sourceReview": "9c00108fb461e0cb735e694c645f342af75560ba",
+      "dictionary": "444a38d5ea8ca29eedee6f266d8b5decb4bef6fb"
     },
-    "ci": "Workflow run 89 for previous head failed; no CI run verified for this cycle's documentation commit.",
+    "sourceReviewFile": "docs/corpus/burda/al-mudariyya-verses-029-041-source-review-fr.md",
+    "ci": "Not run/verified for this cycle.",
     "preview": "No Vercel Preview deployment verified.",
-    "apk": "No APK built or verified for this cycle's head.",
-    "production": "untouched; no signed Release APK."
+    "apk": "No APK built or verified for this head.",
+    "production": "Untouched; no signed Release APK."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
