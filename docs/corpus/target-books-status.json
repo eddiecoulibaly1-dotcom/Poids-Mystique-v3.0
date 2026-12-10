@@ -1097,5 +1097,20 @@
     "apk": "Unavailable; no current build verified.",
     "production": "untouched."
   },
-  "nextPriority": "Complete independent source collation and resolve Al-Mudariyya verses 31, 33 and 40; then verify remaining Al-Burda additional verses and complete qasida validation before proceeding to Kitab al-Ajnas."
+  "nextPriority": "Obtain the actual al-Bajuri commentary pages (printed pages 34–71) or a complete scan; keep secondary Al-Mudariyya 44-couplet witness separate until primary collation. Then finish independent qasida validation before progressing to Kitab al-Ajnas.",
+  "latestMudariyyaRecensionCollation": {
+    "timestamp": "2026-12-10T23:46:00Z",
+    "sourceFile": "Al Bourda.docx",
+    "sourcePagesIndexed": 10,
+    "sourceDescription": "The text claims a 73-page source including the al-Bajuri commentary, but the accessible indexed content has 10 pages and ends with a prompt to continue transcribing commentary pages 34–71; commentary pages themselves are absent.",
+    "suppliedCopyVerseCount": 41,
+    "secondaryWitness": "https://salawat.com/qasida-mudariyya/",
+    "secondaryWitnessCouplets": 44,
+    "comparisonFinding": "The secondary witness contains additional/differently ordered concluding passages (Khadija, the Prophet's wives/children, and an expanded closing supplication).",
+    "translatedForComparisonOnly": 3,
+    "canonicalDictionaryChanges": 0,
+    "decision": "Keep the supplied 41-verse copy canonical; do not insert secondary-witness material without primary-edition collation. Do not claim al-Bajuri commentary translation; source pages unavailable.",
+    "reviewDocument": "docs/corpus/burda/al-mudariyya-recension-collation-2026-12-10.md",
+    "validation": "Pending independent primary-edition collation."
+  }
 }
