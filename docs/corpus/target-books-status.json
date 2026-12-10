@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T20:52:00Z",
+  "updatedAt": "2026-12-10T20:54:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -786,7 +786,8 @@
     },
     "commits": [
       "b0cef2d9ec7a363b082fd9d42cc51010b1534e09",
-      "21bc12d613e9dda29bd00fa1f584e8a449f8163c"
+      "21bc12d613e9dda29bd00fa1f584e8a449f8163c",
+      "7f8ffd1e23f336b0217995ddface85fd7a4b1def"
     ],
     "preview": "Non vérifiée; aucun déploiement Preview confirmé.",
     "apk": "Non compilé et non disponible.",
@@ -807,10 +808,10 @@
       ],
       "arabicTranscription": "integrated",
       "frenchTranslation": "integrated",
-      "comparison": "visual Arabic page comparison performed; semantic review still pending",
-      "validation": "pending independent review",
-      "tests": "not run in this cycle",
-      "notes": "Page 142 is the repeated tasbih/refrain; pages 143-145 are section 26, For Cure of Fever. Translation made from Arabic text visible in page images, not English gloss."
+      "comparison": "Arabic text visually read from the source page images; French translated from Arabic",
+      "validation": "independent editorial review pending",
+      "tests": "not run",
+      "notes": "142 refrain; 143-145 section 26. Page 144 renders الركن والمقام; French uses Pilier et Station [d’Abraham]."
     },
     "jawshanDictionaryAudit": {
       "arabic": 81,
@@ -821,8 +822,9 @@
         "33–78",
         "121–145"
       ],
-      "note": "Dictionnaires relus au cycle du 10 décembre; 4 entrées nouvelles (142–145) ajoutées depuis les images de la source. Les clés ne valent pas validation éditoriale complète."
-    }
+      "note": "81 clés communes après ajout des pages 142–145; présence dans les dictionnaires, pas validation éditoriale complète."
+    },
+    "branchHeadAfterCycle": "7f8ffd1e23f336b0217995ddface85fd7a4b1def"
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
