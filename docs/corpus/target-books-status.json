@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T16:10:00Z",
+  "updatedAt": "2026-12-10T16:56:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -140,34 +140,38 @@
     },
     "latestCycleAudit": {
       "branchRead": "dev/corpus-integrity-2026-12-07",
-      "branchHead": "fe12f9c69efc21e479a79f23d9efe9a3bd263a0f",
+      "branchHeadAfterCycle": "updated by sequential content commits; final registry commit recorded separately",
       "filesRead": [
         "src/corpus.ts",
         "src/asset/arabicTranscriptions.ts",
         "src/asset/frenchTranslations.ts",
-        "src/asset/corpusPages.ts",
         "docs/corpus/target-books-status.json"
       ],
-      "sourceLibrarySearch": [
-        "Al Bourda.docx — fichier Library matérialisé et XML natif extrait ; Al-Mudariyya vers 1–41 aux paragraphes Word 188–228."
-      ],
+      "sourceLibraryAudit": {
+        "pdfFilesListed": 26,
+        "ajnas": "کتاب_الاجناس__arbic.pdf found; 200 pages confirmed",
+        "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf found; duplicate copies also present",
+        "toukhi": "Toukhi utilisation des lettres et guerisons .(1).pdf found; catalogue records 36 pages",
+        "solution18572": "Livre solution 18572.pdf found; catalogue records 150 pages",
+        "burda": "Al Bourda.docx found"
+      },
       "findings": [
-        "Catalogue Jawshan corrigé: 77 clés communes arabe/français, plages 21–30, 33–78 et 121–141; aucun scan Jawshan n'est embarqué dans CORPUS_PAGES.",
-        "Al-Mudariyya vers 21–28 comparés à la source et à deux témoins indépendants; vers 24 et 28 révisés.",
-        "Al-Muhammadiyya vers 13 confirmé par Mashraba; vers 8 reste philologiquement incertain.",
-        "Al-Burda: 161 paires présentes; sept vers additionnels restent séparés.",
-        "Sources exactes Ajnas, Toukhi et Livre Solution 18572 non retrouvées par recherche Library/conversation de ce cycle."
+        "The Ajnas PDF is 200 pages, not 150; catalog corrected to actual file length.",
+        "Ajnas PDF page 2 cover translated and integrated; page 5 partial working reading; page 6 image inspected but not transcribed.",
+        "Ajnas cover attribution to Asif ibn Barkhiya is printed on the cover but not authenticated.",
+        "Jawshan pages 143–145 images inspected; not translated or integrated in this cycle because Ajnas precedes Jawshan in the user's priority order.",
+        "The three qasida dictionaries already contain the stated Arabic/French keys; outstanding work is source comparison, independent validation and reader integration/testing."
       ],
       "commits": {
-        "arabic": "135e75f2611538504e62974d737b3ee8678bb6d4",
-        "french": "01cfb95d776476fbca5b87a07f43f3418f58e7f3",
-        "documentation": "00b3964064dec38818f16b812db1b3330c29f13e"
+        "french": "a967a0ddf773f33a24e7d86b9e7059998e8ff83a",
+        "arabic": "3fa65cfcba87dd785ea681a5de3fdb07ff5d69c5",
+        "catalog": "bb33b039e11b008e782361f5117ac5e3018ab748",
+        "documentation": "4694ca30c1b671a6fa0ee0eb55834c9ca87b29f7"
       },
-      "ci": "Non exécutée/confirmée après le lot.",
-      "preview": "Aucun projet Vercel relié à ce dépôt trouvé par filtre repo; pas de Preview.",
-      "apk": "Aucun APK produit; quota EAS Android Free épuisé jusqu'au 2027-01-01.",
-      "production": "untouched",
-      "tests": "Workflow #100: typecheck, Abjad engine tests et Android bundle export réussis; EAS APK échoué pour quota Free épuisé."
+      "ci": "Not run in this cycle.",
+      "preview": "Not verified in this cycle.",
+      "apk": "Not built; no APK available.",
+      "production": "untouched"
     }
   },
   "works": [
@@ -405,20 +409,44 @@
       "coverPage": 2,
       "coverReading": "كتاب الأجناس",
       "authorReadingCandidate": "لاصف بن برخيا",
-      "sourceStatus": "Exact Library file /کتاب_الاجناس__arbic.pdf found; PDF images 1–3 inspected. Cover page 2 visually reads كتاب الأجناس; author line is provisional; user-reported edition count remains 150 pages pending metadata reconciliation.",
-      "arabicTranscription": "Couverture PDF p.2 transcrite visuellement; pages intérieures à traiter.",
-      "frenchTranslation": "pending",
-      "comparison": "pending",
-      "validation": "pending",
-      "applicationIntegration": "catalogue placeholder only",
-      "tests": "not run",
+      "sourceStatus": "Library source verified: کتاب_الاجناس__arbic.pdf, 200 pages (contrary to the initially reported 150). PDF p.2 cover examined; printed attribution to Āṣif ibn Barkhiyā not authenticated.",
+      "arabicTranscription": "PDF p.2 cover transcription integrated; p.5 partial transcription only; p.6 image examined but not transcribed.",
+      "frenchTranslation": "PDF p.2 cover translation integrated; p.5 partial working translation not integrated; interior translation incomplete.",
+      "comparison": "Primary visual comparison performed for cover p.2; partial reading of p.5; no independent witness review.",
+      "validation": "Cover transcription checked against image; attribution unverified. Pages 5–6 not validated.",
+      "applicationIntegration": "Page 2 key added to ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas; catalog page count corrected to 200; available=false.",
+      "tests": "TypeScript, RTL, navigation, Original/French selector and regression tests not run.",
       "note": "Do not mark source missing; preserve the 150-page user-specified edition separately from any other pagination.",
       "sourceFileLibrary": "کتاب_الاجناس__arbic(1).pdf",
       "lastInspectedPdfPages": [
         1,
         2,
         3
-      ]
+      ],
+      "pages": 200,
+      "latestBatch": {
+        "pages": [
+          2,
+          5,
+          6
+        ],
+        "source": "Library file file_000000008090824384ce16fdb0227291; Files reports num_pages=200. Page images 2, 5 and 6 visually inspected.",
+        "arabicTranscription": {
+          "page2": "complete",
+          "page5": "partial",
+          "page6": "not transcribed"
+        },
+        "frenchTranslation": {
+          "page2": "complete and integrated",
+          "page5": "partial working draft, not integrated",
+          "page6": "not started"
+        },
+        "comparison": "Visual source comparison on cover p.2; partial visual reading p.5; p.6 image inspected only.",
+        "validation": "Page 2 transcription only; attribution unverified. Pages 5–6 pending.",
+        "integration": "Page 2 integrated into both dictionaries; catalog pages corrected from 150 to 200. available remains false.",
+        "tests": "Not run.",
+        "reviewDocument": "docs/corpus/ajnas/pages-002-006-source-review-fr.md"
+      }
     },
     {
       "id": "jawshan",
