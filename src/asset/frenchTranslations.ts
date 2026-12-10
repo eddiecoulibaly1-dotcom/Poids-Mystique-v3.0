@@ -341,6 +341,10 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     135: "Ô Toi qui couvres les défauts ! Ô Toi qui rends la vie aux morts !",
     136: "Ô Toi qui fais descendre les signes ! Ô Toi qui multiplies les bonnes actions !",
     137: "Ô Toi qui effaces les mauvaises actions ! Ô Toi dont la rétribution est redoutable !",
+    138: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.",
+    139: "Ô Allah, je T’implore par Ton Nom : ô Formateur, ô Celui qui détermine la mesure.",
+    140: "Ô Celui qui administre toute chose ! Ô Celui qui purifie ! Ô Celui qui illumine ! Ô Celui qui facilite !",
+    141: "Ô Celui qui annonce la bonne nouvelle ! Ô Celui qui avertit ! Ô Celui qui fait avancer ! Ô Celui qui fait reculer !",
   },
   idrisiyya: {}
 };
