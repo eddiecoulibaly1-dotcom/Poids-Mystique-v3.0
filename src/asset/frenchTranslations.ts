@@ -205,6 +205,13 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     159: "Sois bienveillant envers Ton serviteur dans les deux demeures : il possède une patience que les terreurs font vaciller lorsqu’elles l’appellent.",
     160: "Et accorde que se déversent sans cesse sur le Prophète des flots de bénédictions venant de Toi, continus et abondants.",
     161: "Aussi longtemps que le vent du levant fera onduler les rameaux du saule, et que le conducteur des chameaux charmera les montures par son chant.",
+    162: "Puis agrée Abū Bakr, ainsi que ʿUmar, ʿAlī et ʿUthmān, homme de générosité.",
+    163: "Ainsi que la famille, les compagnons puis les successeurs : tous gens de piété, de pureté, de longanimité et de générosité.",
+    164: "Ô Seigneur, par l'Élu, fais parvenir nos souhaits et pardonne-nous le passé, ô Toi dont la générosité est immense.",
+    165: "Et pardonne, mon Dieu, à tous les musulmans, pour ce qu'ils récitent dans la mosquée al-Aqṣā et dans le Sanctuaire.",
+    166: "Par le rang de celui dont la demeure à Ṭayba est un sanctuaire et dont le nom est un serment parmi les plus solennels.",
+    167: "Voici la Burda de l'Élu qui s'achève ; louange à Dieu au commencement comme à la fin.",
+    168: "Ses vers sont au nombre de cent soixante ; par elle, dissipe notre détresse, ô Toi dont la générosité est immense.",
   },
   mudariyya: {
     1: "Seigneur, répands Tes bénédictions sur l’Élu issu de Muḍar, ainsi que sur les prophètes et l’ensemble des messagers, aussi longtemps qu’ils seront évoqués.",
