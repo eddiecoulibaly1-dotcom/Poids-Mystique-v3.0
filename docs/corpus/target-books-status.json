@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T10:01:54Z",
+  "updatedAt": "2026-12-10T12:03:23Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -215,7 +215,43 @@
         "comparison": "Comparaison à une seconde édition en attente.",
         "validation": "Relecture indépendante en attente.",
         "applicationIntegration": "Identifiant catalogue distinct muhammadiyya ajouté; available=true.",
-        "tests": "CI Android Preview en attente; RTL/navigation/sélecteur/régression non encore testés."
+        "tests": "CI Android Preview en attente; RTL/navigation/sélecteur/régression non encore testés.",
+        "latestSourceReview": {
+          "source": "Al Bourda.docx, word/document.xml, paragraphes Word 230–245; extraction directe des nœuds w:t après matérialisation du DOCX.",
+          "versesReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "arabicTranscription": "16/16 extraites du XML natif; OCR dégradé écarté comme source de transcription.",
+          "frenchTranslation": "16/16 entrées déjà présentes dans FRENCH_TRANSLATIONS.muhammadiyya; aucune nouvelle traduction ajoutée.",
+          "comparison": "Comparaison primaire arabe XML ↔ français effectuée sur les 16 vers.",
+          "uncertain": [
+            8,
+            13
+          ],
+          "uncertaintyNotes": [
+            "V8 : مُجْمِلاً حَقّاً عَلَى عَلَمِ — syntaxe/sens de la seconde proposition à éclaircir; traduction actuelle conservée provisoirement.",
+            "V13 : لَمْ يُضَمِ — lecture finale incertaine dans la copie; formulation française existante non validée."
+          ],
+          "validation": "Seconde édition/commentaire et relecture indépendante en attente.",
+          "applicationIntegration": "16 clés arabes et 16 françaises déjà présentes; identifiant muhammadiyya distinct dans le catalogue. Pas de modification du dictionnaire durant ce lot.",
+          "reviewDocument": "docs/corpus/burda/al-muhammadiyya-verses-001-016-source-review.md",
+          "tests": "TypeScript, RTL, navigation, sélecteur Original/Français et régression non exécutés."
+        }
       },
       "alMudariyya": {
         "source": "Al Bourda.docx, XML natif, paragraphes 186–227.",
@@ -586,31 +622,30 @@
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
     "branchRead": "dev/corpus-integrity-2026-12-07",
-    "branchHeadBeforeCycle": "974661941e79965657de3232f5e0f5a118fbbb85",
-    "sourceFilesRead": [
-      "Al Bourda.docx (Library; rendered page 9; Arabic verses 29-41)",
-      "src/asset/frenchTranslations.ts",
-      "src/asset/arabicTranscriptions.ts",
+    "branchHead": "3b9528c96dff50a7a346e284f5462b6c649bf984",
+    "filesRead": [
       "src/corpus.ts",
+      "src/asset/arabicTranscriptions.ts",
+      "src/asset/frenchTranslations.ts",
       "docs/corpus/target-books-status.json"
     ],
+    "sourceLibrarySearch": [
+      "Al Bourda.docx — XML natif extrait des paragraphes Word 230–245 pour Al-Muhammadiyya; recherche Library des sources Jawshan, Ajnas, Toukhi et Livre Solution 18572."
+    ],
     "findings": [
-      "Al-Mudariyya verses 29-41 compared against the Arabic transcription on rendered source page 9.",
-      "Primary comparison recorded for verses 29,30,32,34-38,41; verse 39 proper name needs another edition.",
-      "Verses 31,33,40 flagged as uncertain due to anomalous or corrupted source wording; no silent reconstruction.",
-      "Verse 24 French dictionary entry revised: previous rendering interpreted أنفاس as breaths; new wording follows the literal right/claim reading, with semantic confirmation still pending.",
-      "No new verse was counted as independently validated; comparison is primary-source review only.",
-      "No reader integration, RTL, navigation, selector, regression, CI, Preview or APK verification performed in this cycle."
+      "Le catalogue live confirme les identifiants distincts Al-Burda, Al-Mudariyya et Al-Muhammadiyya; available=true sur les deux derniers signifie pages/dictionnaires disponibles selon le catalogue, mais ne prouve pas validation éditoriale.",
+      "Al-Muhammadiyya : 16 vers arabes extraits directement de word/document.xml et comparés aux 16 traductions françaises déjà présentes. Vers 8 et 13 signalés incertains; aucune traduction inventée ni modification du dictionnaire.",
+      "Al-Mudariyya : 41 clés arabes et françaises présentes; les traductions des vers 21–41 existent déjà dans le dictionnaire. Les réserves précédemment enregistrées restent à résoudre.",
+      "Al-Burda : 161 paires principales présentes; sept vers additionnels restent séparés et à inventorier.",
+      "Kitāb al-Ajnās, Jawshan, Toukhi et Livre Solution 18572 sont des sources Library retrouvées; leurs couvertures ne signifient pas traduction intégrale."
     ],
     "commits": {
-      "sourceReview": "9c00108fb461e0cb735e694c645f342af75560ba",
-      "dictionary": "444a38d5ea8ca29eedee6f266d8b5decb4bef6fb"
+      "muhammadiyyaSourceReview": "3b9528c96dff50a7a346e284f5462b6c649bf984"
     },
-    "sourceReviewFile": "docs/corpus/burda/al-mudariyya-verses-029-041-source-review-fr.md",
-    "ci": "Not run/verified for this cycle.",
+    "ci": "No CI run verified for this documentation commit.",
     "preview": "No Vercel Preview deployment verified.",
     "apk": "No APK built or verified for this head.",
-    "production": "Untouched; no signed Release APK."
+    "production": "untouched; no Release APK signed or published."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
