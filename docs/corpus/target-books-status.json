@@ -446,11 +446,11 @@
         140,
         141
       ],
-      "arabicTranscription": "72 clés de pages/segments présentes après intégration des pages PDF 138–141; couverture discontinue.",
-      "frenchTranslation": "72 clés de pages/segments présentes après intégration des pages PDF 138–141; couverture discontinue.",
+      "arabicTranscription": "77 entrées de pages/segments arabes présentes après restauration des clés 134–137 et intégration des pages PDF 138–141; couverture discontinue.",
+      "frenchTranslation": "77 entrées de pages/segments françaises présentes; couverture discontinue.",
       "comparison": "Pages PDF 138–141 examinées par images; p.138 refrain, pp.139–141 section 25. Translittération/anglais imprimés utilisés uniquement comme contrôle secondaire. Relecture indépendante requise.",
       "validation": "En attente de validation philologique indépendante.",
-      "applicationIntegration": "Clés 138–141 ajoutées aux deux dictionnaires. Le dictionnaire arabe a également été réparé : virgule manquante après la clé 133 et doublon des clés 134–137 supprimé.",
+      "applicationIntegration": "Clés 134–141 présentes dans les deux dictionnaires; défaut de virgule après 133 corrigé et doublons supprimés sans perte des clés 134–137.",
       "tests": "Tests TypeScript, RTL, navigation, sélecteur Original/Français et régression non exécutés après ces modifications.",
       "sourceReview121to124": "Résolu par inspection directe des images PDF 121–124 : l’OCR arabe est corrompu mais les quatre lignes ont été transcrites depuis les scans, traduites en français et intégrées aux dictionnaires. Relecture indépendante et tests applicatifs encore requis.",
       "latestEditorialLot": {
@@ -553,7 +553,7 @@
         "tests": "Non exécutés.",
         "documentation": "docs/corpus/jawshan/jawshan-pages-138-141-fr.md",
         "commits": {
-          "arabic": "135e75f2611538504e62974d737b3ee8678bb6d4",
+          "arabic": "3f142828999e11bd6f897c43c4e04de0e6658af0",
           "french": "01cfb95d776476fbca5b87a07f43f3418f58e7f3",
           "documentation": "00b3964064dec38818f16b812db1b3330c29f13e"
         }
@@ -918,31 +918,19 @@
     "production": "untouched; no Release APK signed or published"
   },
   "latestCycleExecution": {
+    "date": "2026-12-10T15:01:40Z",
     "branch": "dev/corpus-integrity-2026-12-07",
-    "sourceLibraryFile": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf (566 pages; Library file libfile_6c387a1110fc8191ada2a5eb9fa2ea10)",
-    "batch": {
-      "pdfPages": [
-        134,
-        135,
-        136,
-        137
-      ],
-      "arabicTranscription": "4/4 transcrites depuis les images originales; OCR défectueux écarté.",
-      "frenchTranslation": "4/4 traduites directement depuis l'arabe et intégrées.",
-      "comparison": "Section 24; huit invocations comparées aux images; anglais/translittération secondaires.",
-      "validation": "Relecture philologique indépendante en attente.",
-      "applicationIntegration": "Clés 134–137 ajoutées aux dictionnaires arabicTranscriptions.ts et frenchTranslations.ts.",
-      "tests": "TypeScript, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
-      "uncertainPassages": [],
-      "document": "docs/corpus/jawshan/jawshan-pages-134-137-fr.md",
-      "commits": {
-        "arabic": "10c83c2fc04b2b8a70dcd49e8b660b6494bafb87",
-        "french": "fda29ba2f493879b425b82972b2ba0392d91b98a",
-        "documentation": "ab26deade3b8ba684535f624cfebe9d78d52c3e9"
-      }
+    "branchHeadBefore": "0ce6406af345906514cedd991b580f57d1dc0c96",
+    "work": "Jawshan PDF pages 138-141; repaired malformed Arabic dictionary block and restored keys 134-137",
+    "commits": {
+      "arabicInitial": "135e75f2611538504e62974d737b3ee8678bb6d4",
+      "arabicRepair": "3f142828999e11bd6f897c43c4e04de0e6658af0",
+      "french": "01cfb95d776476fbca5b87a07f43f3418f58e7f3",
+      "documentation": "00b3964064dec38818f16b812db1b3330c29f13e"
     },
-    "preview": "Non vérifiée; aucun projet Preview associé n'a été confirmé.",
-    "apk": "Aucun APK construit ou vérifié pour ce HEAD.",
-    "production": "Intacte; aucune Release signée ou publiée."
+    "tests": "No workflow run found for the registry push; typecheck not run.",
+    "preview": "Not verified.",
+    "apk": "Not built or available.",
+    "production": "untouched"
   }
 }
