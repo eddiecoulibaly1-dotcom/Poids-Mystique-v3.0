@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T12:03:23Z",
+  "updatedAt": "2026-12-10T12:56:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -651,31 +651,25 @@
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
   "burdaVerses131to140DocumentationCommit": "129ee9850400dc98b1e24fab58d7d99a95a9b795",
   "latestCycle": {
-    "date": "2026-12-09T15:57:00Z",
+    "date": "2026-12-10T12:56:00Z",
     "branch": "dev/corpus-integrity-2026-12-07",
-    "work": "Jawshan al-Kabir — pages PDF 121–124",
+    "work": "Jawshan al-Kabīr — pages PDF 130–133",
     "sourceLibraryFile": "libfile_6c387a1110fc8191ada2a5eb9fa2ea10",
     "sourceImagesInspected": [
-      121,
-      122,
-      123,
-      124
+      130,
+      131,
+      132,
+      133
     ],
-    "arabicTranscription": "4/4 pages transcrites depuis les images, OCR défectueux écarté.",
-    "frenchTranslation": "4/4 pages traduites directement depuis l'arabe.",
-    "comparison": "Contrôle visuel du scan; anglais/translittération utilisés en contrôle secondaire.",
-    "validation": "Relecture indépendante en attente.",
-    "integration": "Clés 121–124 ajoutées aux dictionnaires jawshan du lecteur.",
-    "tests": "CI Android Preview run #79 (48343244331) en cours après correction d'une virgule manquante préexistante dans ARABIC_TRANSCRIPTIONS.burda au vers 150; typecheck et tests Abjad attendus. Le run précédent #78 avait échoué au typecheck sur cette erreur.",
-    "preview": "Aucun déploiement Vercel Preview vérifié; aucun projet Vercel relié trouvé pour ce dépôt.",
-    "apk": "Non disponible tant que le workflow #79 n'a pas terminé et que l'artefact n'a pas été téléchargé/vérifié.",
-    "production": "Intouchée; aucun APK Release signé.",
-    "dictionaryCoverageAudit": {
-      "alBurda": "161 vers principaux en arabe et français; 7 vers additionnels signalés à inventorier.",
-      "alMudariyya": "41/41 clés arabes et 41/41 traductions françaises.",
-      "alMuhammadiyya": "16/16 clés arabes et 16/16 traductions françaises.",
-      "jawshan": "60 paires de clés : pages PDF 21–30, 33–78 et 121–124; couverture discontinue."
-    }
+    "arabicTranscription": "4/4 depuis les images.",
+    "frenchTranslation": "4/4 depuis l'arabe.",
+    "comparison": "Source visuelle comparée ; anglais/translittération secondaires.",
+    "validation": "En attente de relecture indépendante.",
+    "integration": "Dictionnaires arabe et français mis à jour.",
+    "tests": "Non exécutés.",
+    "preview": "Non vérifiée.",
+    "apk": "Non disponible pour ce HEAD.",
+    "production": "Intacte."
   },
   "lastAutomationAudit": {
     "at": "2026-12-10T05:01:50Z",
@@ -876,28 +870,32 @@
   },
   "latestCycleExecution": {
     "branch": "dev/corpus-integrity-2026-12-07",
-    "auditedHeadBeforeBatch": "ab1dc8351486be316ba3eea1fce2b70934a5ee5d",
-    "librarySourcesAudited": [
-      "Al Bourda.docx",
-      "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf"
-    ],
+    "auditedHeadBeforeBatch": "72a535734522c7bda6a5b2ca3fc3339e2614101e",
+    "sourceLibraryFile": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf (libfile_6c387a1110fc8191ada2a5eb9fa2ea10)",
     "batch": {
-      "work": "Al-Mudariyya",
-      "verses": "21-28",
-      "source": "Al Bourda.docx; Library text extraction, visually imperfect",
-      "arabicTranscription": "8 working normalized lines; image comparison pending",
-      "frenchTranslation": "8 first-draft translations from Arabic; not independently reviewed",
-      "comparison": "Textual source read; no page-image confirmation",
-      "validation": "pending",
-      "readerIntegration": "not performed",
-      "tests": "not run",
-      "document": "docs/corpus/burda/al-mudariyya-verses-021-028-working-fr.md"
+      "work": "Jawshan al-Kabīr",
+      "pdfPages": [
+        130,
+        131,
+        132,
+        133
+      ],
+      "arabicTranscription": "4/4 transcrites depuis les images des pages PDF ; OCR arabe défectueux écarté.",
+      "frenchTranslation": "4/4 traduites directement depuis l'arabe.",
+      "comparison": "Images originales inspectées ; anglais et translittération utilisés uniquement comme contrôle secondaire.",
+      "validation": "Relecture indépendante en attente.",
+      "integration": "Clés 130–133 ajoutées à ARABIC_TRANSCRIPTIONS.jawshan et FRENCH_TRANSLATIONS.jawshan.",
+      "tests": "TypeScript, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
+      "uncertainPassages": [],
+      "document": "docs/corpus/jawshan/jawshan-pages-130-133-fr.md"
     },
-    "blockers": [
-      "Exact Arabic scan/page image for Al-Mudariyya 21-28 not inspected in this run.",
-      "Kitāb al-Ajnās and Toukhi exact Library results not retrieved in this search batch.",
-      "No code dictionary integration or Preview build."
-    ],
-    "production": "untouched; no Release APK"
+    "commits": {
+      "arabic": "6d88658ce5c9b210ab70f83a00237b1f5067b37b",
+      "french": "bae900f664ced330d2a4d5e82fb9870e0bef1a13",
+      "documentation": "3b53c5de9ea1d4b1673e62aca6aa170c6a26dcc9"
+    },
+    "preview": "Aucun déploiement Vercel Preview vérifié.",
+    "apk": "Aucun APK compilé ou vérifié pour ce HEAD.",
+    "production": "Intacte ; aucune Release signée ou publiée."
   }
 }
