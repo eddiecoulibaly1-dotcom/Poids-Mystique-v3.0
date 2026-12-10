@@ -230,7 +230,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     21: "Et autant que plusieurs fois le nombre déjà mentionné, multiplié encore par ses multiples, ô Toi qui détiens la puissance.",
     22: "Selon ce que Tu aimes et agrées, mon Seigneur, et conformément à l’ordre que Tu nous as donné de prier ; Tu en as le pouvoir.",
     23: "Ajoute-y les salutations, selon le nombre déjà évoqué, mon Seigneur ; multiplie ces deux dons, car Ta grâce est immense.",
-    24: "Et tout cela est multiplié par le droit que Tu as sur les êtres de Ta création, qu’ils soient peu nombreux ou nombreux. (Sens de « أنفاس » à confirmer sur une édition ou un commentaire de référence.)",
+    24: "Et tout cela est multiplié selon le nombre des souffles de Tes créatures, qu’ils soient peu nombreux ou nombreux. (La nuance de أنفاس et le lien syntaxique avec بحقك restent à confirmer par une édition ou un commentaire.)",
     25: "Seigneur, pardonne à celui qui la récite, à celui qui l’écoute et à tous les musulmans, où qu’ils se trouvent.",
     26: "Pardonne aussi à nos parents, à nos familles, à nos voisins ; nous tous, mon Seigneur, avons besoin de Ton pardon.",
     27: "J’ai commis d’innombrables péchés, mais Ton pardon ne laisse subsister aucune faute.",
