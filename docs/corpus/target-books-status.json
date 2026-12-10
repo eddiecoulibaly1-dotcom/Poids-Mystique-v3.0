@@ -1048,72 +1048,37 @@
     "production": "untouched; no Release APK signed or published"
   },
   "latestCycleExecution": {
-    "date": "2026-12-10T15:59:56Z",
+    "date": "2026-12-10T21:46:08Z",
     "branch": "dev/corpus-integrity-2026-12-07",
-    "branchHeadBefore": "6dea691968d4fd822c6e4442f306b9881501b813",
-    "work": "Al-Mudariyya — source comparison 21–28, revision verses 24 and 28, independent witness comparison",
-    "source": "Al Bourda.docx, partie القصيدة المضرية, page rendue 8/10; Library ref turn14file2.",
+    "branchHeadBefore": "7f8ffd1e23f336b0217995ddface85fd7a4b1def",
+    "work": "Al-Mudariyya — revue source/traduction des vers 29–41",
+    "source": "Library Al Bourda.docx, section القصيدة المضرية; source text matched to Arabic transcription dictionary.",
     "versesReviewed": [
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
     ],
-    "arabicTranscription": "Huit vers relus dans la copie DOCX; formes altérées signalées aux vers 22, 27 et 28; transcription diplomatique à revérifier sur copie mieux lisible.",
-    "frenchTranslation": "Verse 24 now explicitly preserves anfās (breaths); verse 28 follows the witness reading atā (3rd person), not ataytu (1st person).",
-    "comparison": "Comparaison primaire source arabe ↔ français documentée pour 21–28; aucune validation indépendante.",
-    "validation": "Primary source and two independent Arabic witnesses compared; French specialist review still pending.",
-    "integration": "Vers 24 mis à jour dans FRENCH_TRANSLATIONS.mudariyya; aucune page-image ajoutée au lecteur.",
-    "documentation": "docs/corpus/burda/al-mudariyya-verses-021-028-source-review.md",
-    "commits": {
-      "french": "4952fe8162de45238c4396190f1e0ccac311c9d9",
-      "documentation": "fdc5485674e7b7e05e6217f8a9435c163536e85c",
-      "frenchVerse28": "1353e859cbef38609e442d835e76d387da0520c7",
-      "documentationWitnesses": "f4b69155c7598db4db70fcd4479dc556786a308d"
-    },
-    "tests": {
-      "workflow": "Android preview APK — run #100",
-      "runId": 48587682553,
-      "runUrl": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/48587682553",
-      "testedCommit": "1353e859cbef38609e442d835e76d387da0520c7",
-      "typecheck": "success",
-      "abjadEngineTests": "success",
-      "androidBundleExport": "success",
-      "easPreviewBuild": "failed: EAS free-plan Android build quota exhausted; reset 2027-01-01",
-      "apk": "not generated; no artifact",
-      "rtlNavigationSelectorRegression": "not covered by this workflow"
-    },
-    "preview": "Vercel project lookup for repo returned 0 projects; no Vercel Preview URL verified.",
-    "apk": "Unavailable; EAS Free Android build quota exhausted, reset 2027-01-01; no artifact generated.",
-    "production": "untouched; no Release APK signed or published.",
-    "secondaryWitnesses": [
-      {
-        "title": "Mashraba — The Muḍariyya",
-        "url": "https://www.mashraba.org/read/mudariyya",
-        "accessedAt": "2026-12-10",
-        "scope": "verses 21–28; text, transliteration, English rendering, and printed-witness notes"
-      },
-      {
-        "title": "Naseem al-Sham — القصيدة المضرية للإمام البوصيري",
-        "url": "https://naseemalsham.com/subjects/view/42201",
-        "accessedAt": "2026-12-10",
-        "scope": "verses 21–28; Arabic witness dated 08/09/2013"
-      }
-    ],
-    "muhammadiyyaWitness": {
-      "source": "Mashraba, The Muḥammadiyya, 16 verses, https://www.mashraba.org/read/muhammadiyya; compared to the printed Diwan al-Imam al-Busiri 2nd ed., pp.173-174 as cited there.",
-      "versesCompared": [
-        8,
-        13
-      ],
-      "verse13": "Independent witness confirms لم يضم; neighbor not wronged. DOCX first hemistich vocalization differs (مكرمه vs مكرمةً); variant retained, not silently merged.",
-      "verse8": "Letters confirmed but meaning remains obscure; independent witness explicitly labels interpretation conjectural.",
-      "validation": "Verse 13 reading confirmed; verse 8 remains unresolved; final French specialist review pending.",
-      "documentationCommit": "36cd1664f020ee9846288171266712663b2d8d0d"
-    }
-  }
+    "arabicTranscription": "13/13 keys already present and compared to the source passage; no new Arabic strings inserted.",
+    "frenchTranslation": "13/13 existing translations reread from Arabic; no English intermediary used and no new translation keys inserted.",
+    "comparison": "Primary Arabic-to-French comparison completed for verses 29–41.",
+    "validation": "Independent editorial review pending. Source/OCR ambiguities noted for verses 31, 33 and 40.",
+    "integration": "No dictionary changes. Source-review document committed separately.",
+    "documentation": "docs/corpus/burda/al-mudariyya-verses-029-041-source-review.md",
+    "documentationCommit": "e57580918713cb3dfced79f2b512ff01f5e5b415",
+    "tests": "TypeScript, engine, RTL, navigation, selector and regression tests not run.",
+    "preview": "Not verified.",
+    "apk": "Unavailable; no current build verified.",
+    "production": "untouched."
+  },
+  "nextPriority": "Complete independent source collation and resolve Al-Mudariyya verses 31, 33 and 40; then verify remaining Al-Burda additional verses and complete qasida validation before proceeding to Kitab al-Ajnas."
 }
