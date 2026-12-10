@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T12:56:00Z",
+  "updatedAt": "2026-12-10T13:59:33Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -437,10 +437,14 @@
         126,
         127,
         128,
-        129
+        129,
+        134,
+        135,
+        136,
+        137
       ],
-      "arabicTranscription": "64 entrées antérieures + page PDF 129 transcrite et intégrée; couverture discontinue.",
-      "frenchTranslation": "64 entrées antérieures + page PDF 129 traduite et intégrée; couverture discontinue.",
+      "arabicTranscription": "68 entrées antérieures intégrées; pages PDF 134–137 nouvellement transcrites depuis les images et intégrées; couverture discontinue.",
+      "frenchTranslation": "68 entrées antérieures intégrées; pages PDF 134–137 nouvellement traduites depuis l'arabe et intégrées; couverture discontinue.",
       "comparison": "Pages PDF 125–126 : extraction OCR arabe défectueuse; contrôle par image/page source, translittération et anglais imprimés. La p.125 est confirmée par la translittération; p.126 par le refrain arabe/translittération. Une seconde édition et relecture humaine indépendante restent requises.",
       "validation": "En attente de relecture éditoriale indépendante; ne pas compter comme validation finale.",
       "applicationIntegration": "62 paires de clés arabe/français présentes dans les dictionnaires; couverture discontinue. Les clés 125–126 sont effectivement présentes dans les fichiers actuels.",
@@ -508,6 +512,27 @@
         "validation": "Relecture éditoriale indépendante en attente.",
         "applicationIntegration": "Clé 129 ajoutée aux dictionnaires ARABIC_TRANSCRIPTIONS.jawshan et FRENCH_TRANSLATIONS.jawshan.",
         "tests": "Typecheck, test:engine, RTL, navigation, sélecteur et régression non exécutés."
+      },
+      "latestBatch134to137": {
+        "pdfPages": [
+          134,
+          135,
+          136,
+          137
+        ],
+        "arabicTranscription": "4/4 transcrites depuis les images originales; OCR défectueux écarté.",
+        "frenchTranslation": "4/4 traduites directement depuis l'arabe et intégrées.",
+        "comparison": "Section 24; huit invocations comparées aux images; anglais/translittération secondaires.",
+        "validation": "Relecture philologique indépendante en attente.",
+        "applicationIntegration": "Clés 134–137 ajoutées aux dictionnaires arabicTranscriptions.ts et frenchTranslations.ts.",
+        "tests": "TypeScript, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
+        "uncertainPassages": [],
+        "document": "docs/corpus/jawshan/jawshan-pages-134-137-fr.md",
+        "commits": {
+          "arabic": "10c83c2fc04b2b8a70dcd49e8b660b6494bafb87",
+          "french": "fda29ba2f493879b425b82972b2ba0392d91b98a",
+          "documentation": "ab26deade3b8ba684535f624cfebe9d78d52c3e9"
+        }
       }
     },
     {
@@ -870,32 +895,30 @@
   },
   "latestCycleExecution": {
     "branch": "dev/corpus-integrity-2026-12-07",
-    "auditedHeadBeforeBatch": "72a535734522c7bda6a5b2ca3fc3339e2614101e",
-    "sourceLibraryFile": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf (libfile_6c387a1110fc8191ada2a5eb9fa2ea10)",
+    "sourceLibraryFile": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf (566 pages; Library file libfile_6c387a1110fc8191ada2a5eb9fa2ea10)",
     "batch": {
-      "work": "Jawshan al-Kabīr",
       "pdfPages": [
-        130,
-        131,
-        132,
-        133
+        134,
+        135,
+        136,
+        137
       ],
-      "arabicTranscription": "4/4 transcrites depuis les images des pages PDF ; OCR arabe défectueux écarté.",
-      "frenchTranslation": "4/4 traduites directement depuis l'arabe.",
-      "comparison": "Images originales inspectées ; anglais et translittération utilisés uniquement comme contrôle secondaire.",
-      "validation": "Relecture indépendante en attente.",
-      "integration": "Clés 130–133 ajoutées à ARABIC_TRANSCRIPTIONS.jawshan et FRENCH_TRANSLATIONS.jawshan.",
+      "arabicTranscription": "4/4 transcrites depuis les images originales; OCR défectueux écarté.",
+      "frenchTranslation": "4/4 traduites directement depuis l'arabe et intégrées.",
+      "comparison": "Section 24; huit invocations comparées aux images; anglais/translittération secondaires.",
+      "validation": "Relecture philologique indépendante en attente.",
+      "applicationIntegration": "Clés 134–137 ajoutées aux dictionnaires arabicTranscriptions.ts et frenchTranslations.ts.",
       "tests": "TypeScript, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
       "uncertainPassages": [],
-      "document": "docs/corpus/jawshan/jawshan-pages-130-133-fr.md"
+      "document": "docs/corpus/jawshan/jawshan-pages-134-137-fr.md",
+      "commits": {
+        "arabic": "10c83c2fc04b2b8a70dcd49e8b660b6494bafb87",
+        "french": "fda29ba2f493879b425b82972b2ba0392d91b98a",
+        "documentation": "ab26deade3b8ba684535f624cfebe9d78d52c3e9"
+      }
     },
-    "commits": {
-      "arabic": "6d88658ce5c9b210ab70f83a00237b1f5067b37b",
-      "french": "bae900f664ced330d2a4d5e82fb9870e0bef1a13",
-      "documentation": "3b53c5de9ea1d4b1673e62aca6aa170c6a26dcc9"
-    },
-    "preview": "Aucun déploiement Vercel Preview vérifié.",
-    "apk": "Aucun APK compilé ou vérifié pour ce HEAD.",
-    "production": "Intacte ; aucune Release signée ou publiée."
+    "preview": "Non vérifiée; aucun projet Preview associé n'a été confirmé.",
+    "apk": "Aucun APK construit ou vérifié pour ce HEAD.",
+    "production": "Intacte; aucune Release signée ou publiée."
   }
 }
