@@ -332,6 +332,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     126: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Préserve-nous du Feu, Seigneur.",
     127: "Ô Détenteur des bienfaits abondants ! Ô Détenteur de l’immense miséricorde !",
     128: "Ô Détenteur de la faveur première ! Ô Détenteur de la sagesse accomplie !"
+    129: "Ô Détenteur de la puissance parfaite ! Ô Détenteur de la preuve décisive !",
   },
   idrisiyya: {}
 };
