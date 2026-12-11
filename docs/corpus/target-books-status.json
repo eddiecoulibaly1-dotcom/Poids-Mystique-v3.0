@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T08:44:31Z",
+  "updatedAt": "2026-12-11T09:49:03Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -144,7 +144,7 @@
     },
     "latestCycleAudit": {
       "branchRead": "dev/corpus-integrity-2026-12-07",
-      "branchHeadAfterCycle": "7740c01525b2394bacaf025ac1598b337fbe7b03",
+      "branchHeadAfterCycle": "c332a43c5e5fbe68ac5cdfafd3617e4898aa65af",
       "filesRead": [
         "src/corpus.ts",
         "src/asset/arabicTranscriptions.ts",
@@ -184,7 +184,7 @@
       "apk": "Indisponible; aucun APK compilé et vérifié.",
       "production": "intacte",
       "solution18572": "Exact Library file Livre solution 18572.pdf verified; num_pages=150; requested title/author retained.",
-      "registryCommit": "f922ee9c854ccff92812e1e1a788b3a5e4551d6c",
+      "registryCommit": "c332a43c5e5fbe68ac5cdfafd3617e4898aa65af",
       "branchHeadAfterContentChanges": "16651660f77435353327a57912ab4d7cec927995"
     }
   },
