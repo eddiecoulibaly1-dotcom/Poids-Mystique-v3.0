@@ -110,21 +110,25 @@
         "arabicFileBlob": "529e5b5d5ef7b39e8385297900bafe4d82e2bd5a",
         "frenchFileBlob": "3bb8ab7cd1f20b2400e0dd1da41aeb329550ef92",
         "counts": {
-          "arabic": 161,
-          "french": 161,
+          "arabic": 168,
+          "french": 168,
+          "principalArabic": 161,
+          "principalFrench": 161,
+          "additionalVariantArabic": 7,
+          "additionalVariantFrench": 7,
           "arabicRange": [
             1,
-            161
+            168
           ],
           "frenchRange": [
             1,
-            161
+            168
           ],
           "missingArabic": [],
           "missingFrench": []
         },
-        "verifiedAtBranchHead": "cecfe209760665e097e4f37205ebfbff5ae41d94",
-        "note": "Comptage recalculé sur les deux fichiers de la branche pendant le cycle 11. Les clés présentes ne valent pas validation éditoriale."
+        "verifiedAtBranchHead": "16651660f77435353327a57912ab4d7cec927995",
+        "note": "Recomptage direct des dictionnaires au HEAD après collation des vers additionnels : 168 clés dans chaque langue, soit 161 vers principaux et 7 vers additionnels (clés 162–168). La précédente valeur 161 décrivait le corps principal et non le total des clés. Présence des clés ne vaut pas validation éditoriale."
       },
       "jawshanDictionaryAudit": {
         "arabic": 77,
@@ -163,20 +167,25 @@
         "The three qasida dictionaries already contain the stated Arabic/French keys; outstanding work is source comparison, independent validation and reader integration/testing.",
         "Toukhi and Livre Solution 18572 exact source files have now been located and their page counts confirmed (36 and 150 respectively); no interior translation started in this cycle.",
         "Al-Burda editorial foreword paragraphs 10–14 translated from the native DOCX text and committed separately; not counted as verse-dictionary entries.",
-        "The available DOCX contains the editorial description of al-Bajuri's abridged commentary but not the actual commentary pages; previous assertion that this file exposes all 73 pages is not supported by its extracted content."
+        "The available DOCX contains the editorial description of al-Bajuri's abridged commentary but not the actual commentary pages; previous assertion that this file exposes all 73 pages is not supported by its extracted content.",
+        "Audit corrigé : les dictionnaires Al-Burda contiennent 168 clés chacun (161 vers principaux + 7 vers additionnels), et non 161 clés au total. Les clés 162–168 ont été recomptées directement dans les fichiers de la branche.",
+        "Les sept vers additionnels ont été collationnés à la section source dédiée; la clé 164 a reçu une révision française. Le vers 168 annonce textuellement 160 vers; divergence avec le décompte de 161 vers principaux conservée comme réserve."
       ],
       "commits": {
         "french": "a967a0ddf773f33a24e7d86b9e7059998e8ff83a",
         "arabic": "3fa65cfcba87dd785ea681a5de3fdb07ff5d69c5",
         "catalog": "bb33b039e11b008e782361f5117ac5e3018ab748",
-        "documentation": "4694ca30c1b671a6fa0ee0eb55834c9ca87b29f7"
+        "documentation": "4694ca30c1b671a6fa0ee0eb55834c9ca87b29f7",
+        "additionalFrench": "8f3bbc35719f226c693d188404ecb474fc6f6b5d",
+        "additionalCollation": "16651660f77435353327a57912ab4d7cec927995"
       },
-      "ci": "Not run in this cycle.",
-      "preview": "Not verified in this cycle.",
-      "apk": "Not built; no APK available.",
-      "production": "untouched",
+      "ci": "Non exécutée dans ce cycle.",
+      "preview": "Non vérifiée; aucun déploiement déclenché.",
+      "apk": "Indisponible; aucun APK compilé et vérifié.",
+      "production": "intacte",
       "solution18572": "Exact Library file Livre solution 18572.pdf verified; num_pages=150; requested title/author retained.",
-      "registryCommit": "f922ee9c854ccff92812e1e1a788b3a5e4551d6c"
+      "registryCommit": "f922ee9c854ccff92812e1e1a788b3a5e4551d6c",
+      "branchHeadAfterContentChanges": "16651660f77435353327a57912ab4d7cec927995"
     }
   },
   "works": [
@@ -189,11 +198,11 @@
         "Al-Muhammadiyya"
       ],
       "sourceStatus": "Library source found: Al Bourda.docx (libfile_fc1ba2e8df8c81919875a3a4a3aa5d95)",
-      "arabicTranscription": "161/161 principal verses plus 7 additional variant verses (keys 162–168) present in the Arabic dictionary; variants explicitly identified as appearing in some copies.",
-      "frenchTranslation": "161/161 principal French entries plus 7 French translations of additional variant verses (keys 162–168) present.",
-      "comparison": "Primary-source comparison for selected principal segments; seven additional variants transcribed and translated from DOCX paragraphs 179–185. Independent witness collation remains pending.",
+      "arabicTranscription": "161/161 vers principaux et 7/7 vers additionnels présents (168 clés au total) dans le dictionnaire arabe.",
+      "frenchTranslation": "161/161 vers principaux et 7/7 vers additionnels présents (168 clés au total) dans le dictionnaire français.",
+      "comparison": "Vers additionnels 162–168 collationnés avec la section الأبيات الملحقة في بعض النسخ du DOCX; clé 164 révisée. Validation indépendante des variantes encore en attente.",
       "validation": "Validation éditoriale indépendante des 161 vers en attente; ne pas confondre intégration dictionnaire et validation finale.",
-      "applicationIntegration": "168 Arabic/French key pairs present in dictionaries, of which 7 are variant additions; full page-image reader integration and tests remain pending.",
+      "applicationIntegration": "168 paires de clés arabes/françaises présentes dans les dictionnaires; 7 variantes restent distinctes du corps principal. Rendu Original/Français et tests restent à vérifier.",
       "tests": "Typecheck/CI à confirmer sur le run Android Preview #79; RTL, navigation, sélecteur et régression non vérifiés.",
       "sourceContents": "Source DOCX full text read; 161 principal verses plus 7 additional verses explicitly marked as variant copies. Current branch dictionaries contain 161/161 Arabic/French. Independent comparison and validation pending.",
       "latestBatch": {
@@ -418,6 +427,28 @@
         "readerIntegration": "Intégrées aux dictionnaires arabe et français",
         "tests": "Non exécutés",
         "documentation": "docs/corpus/burda/segment-verses-041-060-xml-integrated.md"
+      },
+      "latestAdditionalVariants": {
+        "verses": [
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168
+        ],
+        "source": "Al Bourda.docx, section الأبيات الملحقة في بعض النسخ, paragraphes Word 179–185; source native text.",
+        "arabicTranscription": "7/7 confrontées aux entrées arabes existantes; aucune nouvelle clé ajoutée.",
+        "frenchTranslation": "7/7 comparées; clé 164 révisée et intégrée au dictionnaire français.",
+        "comparison": "Comparaison vers par vers effectuée; le vers 168 dit littéralement 160 vers (ستين مع مائة), tandis que le corps principal est recensé à 161. Divergence signalée sans harmonisation conjecturale.",
+        "validation": "Validation éditoriale indépendante en attente.",
+        "integration": "168 clés arabes et 168 clés françaises confirmées; 161 principales + 7 variantes.",
+        "documentation": "docs/corpus/burda/al-burda-additional-verses-162-168-collation-2026-12-11.md",
+        "frenchCommit": "8f3bbc35719f226c693d188404ecb474fc6f6b5d",
+        "documentationCommit": "16651660f77435353327a57912ab4d7cec927995",
+        "tests": "TypeScript, tests moteur, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
+        "countedAsValidated": false
       }
     },
     {
