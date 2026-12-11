@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T22:54:20Z",
+  "updatedAt": "2026-12-11T22:54:45Z",
   "branch": "dev/burda-verses-031-040-2026-12-11",
   "policy": {
     "production": "untouched",
@@ -844,7 +844,7 @@
       "burda31to40French": "f0e23d79c7c1bf9bde402b91e63d4f97ea45e138",
       "burda31to40Collation": "2711d2f3b2060e1526fdc26800e26a288afe7ae4"
     },
-    "ci": "Android Preview workflow #135 (run 48893093157) déclenché sur le commit de traduction f0e23d79c7c1bf9bde402b91e63d4f97ea45e138; installation des dépendances en cours au dernier contrôle.",
+    "ci": "Workflow #135 : checkout, setup Node, npm install, npm run typecheck et npm run test:engine réussis; export Android en cours; EAS build/download non démarrés.",
     "preview": "Non vérifiée; aucun déploiement déclenché.",
     "apk": "Indisponible; aucun APK compilé et vérifié.",
     "production": "intacte"
@@ -1075,14 +1075,14 @@
       "documentation": "2711d2f3b2060e1526fdc26800e26a288afe7ae4"
     },
     "tests": {
-      "typescript": "not run",
-      "engine": "not run",
+      "typescript": "success — workflow Android Preview #135",
+      "engine": "success — workflow Android Preview #135",
       "rtl": "not run",
       "navigation": "not run",
       "selector": "not run",
       "regression": "not run"
     },
-    "ci": "Android Preview workflow #135 (run 48893093157), déclenché par le commit de traduction f0e23d79c7c1bf9bde402b91e63d4f97ea45e138. À la dernière lecture : checkout et setup Node réussis; installation des dépendances en cours; typecheck, moteur, export Android, EAS et APK en attente.",
+    "ci": "Workflow #135 : checkout, setup Node, npm install, npm run typecheck et npm run test:engine réussis; export Android en cours; EAS build/download non démarrés.",
     "preview": "not deployed or verified",
     "apk": "unavailable; no build, download or integrity verification",
     "production": "untouched"
