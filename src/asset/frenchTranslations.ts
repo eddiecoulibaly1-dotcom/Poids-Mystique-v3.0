@@ -249,7 +249,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     33: "Par l’Élu, le Choisi, le meilleur des êtres ; et [par] la majesté à laquelle renvoient les sourates descendues en son éloge. [La construction « ومن جلالة نزلت في مدحه السور » demeure syntaxiquement incertaine dans cette copie.]",
     34: "Puis que les bénédictions soient sur l’Élu aussi longtemps que le soleil du jour se lève et que la lune répand sa clarté.",
     35: "Et que l’agrément divin repose sur Abū Bakr, son successeur, qui se leva après lui pour défendre la religion.",
-    36: "Et sur Abū Ḥafṣ, al-Fārūq, son compagnon : ʿUmar, dont la parole tranchait avec équité dans ses jugements.",
+    36: "Et sur Abū Ḥafṣ, al-Fārūq, son compagnon : ʿUmar, dont la parole faisait autorité dans ses jugements.",
     37: "Et accorde Ta faveur à ʿUthmān, détenteur des deux lumières, dont les mérites furent accomplis dans les deux demeures et couronnés de réussite.",
     38: "De même, ʿAlī, ses deux fils et leur mère, les Gens du Manteau, comme le rapporte la tradition qui nous est parvenue.",
     39: "Saʿd, Saʿīd ibn ʿAwf, Ṭalḥa, Abū ʿUbayda et al-Zubayr : des maîtres éminents et illustres.",
