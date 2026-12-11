@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T00:47:00Z",
+  "updatedAt": "2026-12-11T01:53:15Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -784,13 +784,15 @@
       "integration": "Clé 135 mise à jour dans FRENCH_TRANSLATIONS.burda.",
       "tests": "TypeScript, RTL, navigation, sélecteur et régression non exécutés."
     },
-    "commits": [
-      "b0cef2d9ec7a363b082fd9d42cc51010b1534e09",
-      "21bc12d613e9dda29bd00fa1f584e8a449f8163c",
-      "7f8ffd1e23f336b0217995ddface85fd7a4b1def"
-    ],
-    "preview": "Non vérifiée; aucun déploiement Preview confirmé.",
-    "apk": "Non compilé et non disponible.",
+    "commits": {
+      "0": "b0cef2d9ec7a363b082fd9d42cc51010b1534e09",
+      "1": "21bc12d613e9dda29bd00fa1f584e8a449f8163c",
+      "2": "7f8ffd1e23f336b0217995ddface85fd7a4b1def",
+      "mudariyyaVerse24": "pending read-back",
+      "mudariyyaXmlReview": "a7419e92221ba63e4894ef4bb86439e3aec70616"
+    },
+    "preview": "Not verified in this cycle.",
+    "apk": "Not built; unavailable.",
     "production": "untouched",
     "note": "Le présent audit ne confirme pas les rapports de commits antérieurs qui ne sont pas retrouvés dans l'historique principal; les deux commits ci-dessus ont été retournés par les écritures GitHub de ce cycle.",
     "filesRead": [
@@ -841,7 +843,13 @@
         "documentation": "da66242e2377ea76635fde06ff9b2612a67f0bc7"
       },
       "tests": "Not run."
-    }
+    },
+    "findings": [
+      "Cycle 10: Al-Mudariyya verses 16,17,18,24,28 verified against native WordprocessingML text nodes from Al Bourda.docx (paragraphs 203–205, 211, 215), not OCR.",
+      "Verse 24 French rendering refined and integrated literally: 'Tout cela est multiplié par le droit qui T’est dû, selon les souffles de Tes créatures, qu’ils soient peu nombreux ou nombreux.' The nuance of بحقك remains flagged for commentary review.",
+      "Verses 16,17,18,28 remain explicitly unvalidated due unresolved ellipsis, lexeme/technical reading, syntax, or implicit subject."
+    ],
+    "ci": "Not run in this cycle."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
