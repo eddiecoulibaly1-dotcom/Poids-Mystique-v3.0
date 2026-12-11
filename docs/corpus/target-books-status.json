@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T17:51:00Z",
+  "updatedAt": "2026-12-11T17:52:20Z",
   "branch": "dev/poids-mystique-muhammadiyya-01-07-09-16-2026-12-11",
   "policy": {
     "production": "untouched",
@@ -854,6 +854,24 @@
       "fix": "Changed the source description to a double-quoted string and normalized the embedded apostrophe.",
       "commit": "a513154d715b5d94685c5243e0cbe381b6378bdf",
       "verification": "Updated source line fetched back from the development branch. A subsequent workflow run/status had not yet appeared at the time of this registry update."
+    },
+    "workflowRun": {
+      "id": 48840746323,
+      "runNumber": 129,
+      "name": "Android preview APK",
+      "status": "in_progress",
+      "observedSteps": {
+        "checkout": "success",
+        "setupNode": "in_progress",
+        "installDependencies": "pending",
+        "typecheck": "pending",
+        "engineTests": "pending",
+        "androidExport": "pending",
+        "easBuild": "pending",
+        "apkDownload": "pending",
+        "artifactPublish": "pending"
+      },
+      "note": "Workflow triggered by development-branch update src/corpus.ts; no APK available until build, download and integrity checks complete."
     }
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
@@ -1281,9 +1299,9 @@
       "documentation": "60db0778ac0e05708d32efe8378deb75013f6395"
     },
     "tests": "GitHub Actions Android preview workflow #128 ran on translation commit c8f65f0 and failed at TypeScript check due to the pre-existing apostrophe defect in src/corpus.ts; engine, export and EAS build skipped. Defect corrected in a513154d715b5d94685c5243e0cbe381b6378bdf; follow-up workflow not yet returned at registry update time.",
-    "ci": "Not checked for final branch head.",
+    "ci": "Android preview workflow #129 in progress; TypeScript and later steps pending at last observation.",
     "preview": "Not deployed or verified.",
-    "apk": "Indisponible; workflow #128 stopped at TypeScript check before EAS build.",
+    "apk": "Indisponible pending completion of workflow #129.",
     "production": "untouched",
     "catalogSyntaxFixCommit": "a513154d715b5d94685c5243e0cbe381b6378bdf"
   }
