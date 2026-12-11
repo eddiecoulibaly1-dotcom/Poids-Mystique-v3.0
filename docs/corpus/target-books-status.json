@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T17:52:20Z",
-  "branch": "dev/poids-mystique-muhammadiyya-01-07-09-16-2026-12-11",
+  "updatedAt": "2026-12-11T18:44:00Z",
+  "branch": "dev/muhammadiyya-verse-13-collation-2026-12-11",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -815,64 +815,29 @@
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
     "branchRead": "dev/poids-mystique-muhammadiyya-01-07-09-16-2026-12-11",
-    "baseCommit": "95fd92910ceae35cb3ef662fc036d39a5a26a8a0",
-    "sourceLibraryAudit": {
-      "file": "Al Bourda.docx",
-      "libraryRef": "turn11file0",
-      "materializedPath": "/mnt/data/files/Al Bourda.docx",
-      "extraction": "python-docx native paragraphs; 248 total paragraphs",
-      "relevantParagraphs": "229–244 (zero-based)",
-      "renderedPage": "9/10",
-      "note": "No rendered page image was returned in the page read; native DOCX paragraph text was available and used. No OCR reconstruction."
-    },
-    "filesRead": [
-      "src/corpus.ts",
-      "src/asset/arabicTranscriptions.ts",
-      "src/asset/frenchTranslations.ts",
-      "docs/corpus/target-books-status.json",
-      "package.json",
-      "Al Bourda.docx"
-    ],
-    "work": "Al-Muhammadiyya verses 1–7 and 9–16",
-    "arabicTranscription": "15/15 compared; no changes",
-    "frenchTranslation": "15/15 reviewed; 5 keys revised",
-    "comparison": "Native DOCX source comparison complete; verse 13 unresolved and verse 8 excluded",
-    "validation": "Independent validation pending",
-    "integration": "French dictionary and collation document committed; reader rendering not verified",
+    "branchHeadBeforeCycle": "6f7281ddaeb3aa1e5315870d93a7f5d4b51cdbd5",
+    "sourceLibrary": "Al Bourda.docx matérialisé; 248 paragraphes natifs. Al-Muhammadiyya vers 1–16 aux paragraphes 229–244 (zéro-index); vers 13 au paragraphe 241.",
+    "sourceTextVerse13": "مُحَمَّدٌ ضَاحِكٌ لِلضَّيْفِ مُكْرِمُهُ مُحَمَّدٌ جَارُهُ وَاللهِ لَمْ يُضَمِ",
+    "work": "Vers 13 recollationné à partir du DOCX natif et de trois témoins externes indépendants (Markaz al-Fuhum, Dhikr Hub, PDF Misbahul Quran). Sens « le voisin n'est jamais lésé » corroboré; transcription arabe conservée sans correction. Traduction française 13 affinée et intégrée.",
+    "verse8": "Non traité dans ce lot; arbitrage toujours ouvert.",
     "commits": {
-      "french": "c8f65f0a437d174984ae7b9521c5ae4b254e5d39",
-      "documentation": "60db0778ac0e05708d32efe8378deb75013f6395"
+      "french": "bdfbd810fd941bb264c50891c74698f855339316",
+      "collation": "52fb06679096bed4e44b6bfc0f317d95548d0c88"
     },
-    "tests": "Not run; no local checkout/dependencies available.",
-    "ci": "Not checked.",
-    "preview": "Not deployed.",
-    "apk": "Indisponible.",
-    "production": "untouched",
-    "catalogSyntaxFix": {
-      "file": "src/corpus.ts",
-      "issue": "TypeScript CI run #128 failed at line 76 due to an ASCII apostrophe inside a single-quoted source string for the Jawshan catalogue entry.",
-      "fix": "Changed the source description to a double-quoted string and normalized the embedded apostrophe.",
-      "commit": "a513154d715b5d94685c5243e0cbe381b6378bdf",
-      "verification": "Updated source line fetched back from the development branch. A subsequent workflow run/status had not yet appeared at the time of this registry update."
+    "status": {
+      "source": "consultée",
+      "arabicTranscription": "comparée et inchangée",
+      "frenchTranslation": "révisée et intégrée",
+      "comparison": "3 témoins concordants",
+      "validation": "sens général corroboré; vocalisation à conserver selon source",
+      "applicationIntegration": "dictionnaire intégré; rendu visuel non vérifié",
+      "tests": "typecheck, engine, RTL et navigation non exécutés"
     },
-    "workflowRun": {
-      "id": 48840746323,
-      "runNumber": 129,
-      "name": "Android preview APK",
-      "status": "in_progress",
-      "observedSteps": {
-        "checkout": "success",
-        "setupNode": "in_progress",
-        "installDependencies": "pending",
-        "typecheck": "pending",
-        "engineTests": "pending",
-        "androidExport": "pending",
-        "easBuild": "pending",
-        "apkDownload": "pending",
-        "artifactPublish": "pending"
-      },
-      "note": "Workflow triggered by development-branch update src/corpus.ts; no APK available until build, download and integrity checks complete."
-    }
+    "ci": "Le workflow Android Preview #129 a échoué; correction de syntaxe du catalogue dans commit a513154 n'a pas suffi. Consulter les logs du run 48840746323 avant une nouvelle tentative.",
+    "preview": "non déployée",
+    "apk": "indisponible",
+    "production": "intacte",
+    "next": "Reprendre l'arbitrage du vers 8; ensuite reprendre les réserves Al-Mudariyya et Al-Burda selon priorité. Le commentaire complet d'al-Bâjûrî reste absent du DOCX."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
