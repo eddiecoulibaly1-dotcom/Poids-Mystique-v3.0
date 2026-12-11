@@ -184,9 +184,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     138: "Il a placé sa communauté dans la protection de sa religion, comme le lion demeure dans sa tanière avec ses petits.",
     139: "Combien de querelleurs les paroles de Dieu ont-elles confondus en cette matière ! Combien de contradicteurs la preuve décisive a-t-elle vaincus !",
     140: "Le savoir d’un homme illettré te suffit comme miracle, au sein de l’ignorance ; et son éducation, malgré son orphelinat, est elle aussi un signe.",
-    141: "Je l’ai servi par des louanges, espérant ainsi obtenir l’absolution des péchés d’une vie passée dans la poésie et le service.",
-    142: "Lorsque ces deux choses me furent confiées, leurs conséquences m’inspirèrent de la crainte ; j’étais comme une offrande de bétail conduite au sacrifice.",
-    143: "Dans les deux états, j’ai suivi l’égarement de ma jeunesse ; je n’en ai recueilli que péchés et regrets.",
+    141: "Je l’ai servi par un éloge, espérant obtenir par lui la rémission des péchés d’une vie passée dans la poésie et les services.",
+    142: "Car la poésie et les services m’ont passé au cou une charge dont je redoute les conséquences ; par eux, je suis comme une bête destinée au sacrifice parmi les troupeaux.",
+    143: "J’ai suivi l’égarement de la jeunesse dans ces deux occupations ; je n’en ai recueilli que des péchés et du regret."
     144: "Quel malheur pour une âme dans son commerce ! Elle n’a pas acheté la religion au prix de ce monde et ne l’a pas même mise en vente.",
     145: "Celui qui échange son bien futur contre son avantage immédiat verra clairement la perte de cette transaction, qu’elle soit comptant ou à terme.",
     146: "Si je commets un péché, mon engagement envers le Prophète ne sera pas rompu, et mon lien avec lui ne sera pas tranché.",
