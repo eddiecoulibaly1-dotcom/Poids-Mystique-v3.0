@@ -8,7 +8,7 @@ Témoins secondaires : [Salawat — Qasida Burda, PDF, p. 40](https://salawat.co
 
 `الْمُصْدِرِي الْبِيضَ حُمْرًا بَعْدَ مَا وَرَدَتْ مِنَ الْعِدَا كُلَّ مُسْوَدٍّ مِنَ اللِّمَمِ`
 
-Le DOCX fourni rend le groupe initial de manière dégradée (« المصدري البيض حمر »). Les témoins secondaires consultés concordent sur `المصدري البيض حمرا` et sur le reste du vers. La vocalisation `البيضَ` est retenue selon la construction syntaxique du vers; le texte sans voyelles reste la base graphique des témoins. La numérotation de l'application conserve sa clé 130.
+Le DOCX fourni rend le groupe initial de manière dégradée (« المصدري البيض حمر »). Les témoins secondaires consultés concordent sur la leçon consonantique `المصدري البيض حمرا` et sur le reste du vers. Les vocalisations divergent légèrement selon les éditions (notamment kasra/fatha sur `البيض`); la transcription de l'application retient la lecture vocalisée du PDF Salawat, sans prétendre clore la variante. Le repérage Salawat numérote ce vers 129, tandis que le dictionnaire de l'application le porte sous la clé 130 en raison de sa convention de comptage. La numérotation de l'application conserve sa clé 130.
 
 ## Traduction française révisée
 
