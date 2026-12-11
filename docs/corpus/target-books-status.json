@@ -180,7 +180,9 @@
         "Source Library search reconfirmed Al Bourda.docx; it includes poem sections and an editorial description of al-Bajuri commentary, but actual commentary body pages remain unavailable in the extracted file.",
         "Automation turn 11: audited live branch list and registry; the prior 34–38 batch was already recorded. Resumed at Al-Mudariyya 39–41 using native DOCX rendered page 9/10. Existing Arabic keys 39–41 compared with the source; no Arabic changes. French 40 and 41 refined, with the uncertain phrase الغير explicitly left unresolved.",
         "Automation follow-up 23:50 UTC: Al-Burda keys 41–60 were already transcribed and translated in the reader dictionaries and documented in segment-verses-041-060-xml-integrated.md; no duplicate batch was created.",
-        "Independent witness al-Umda fi I'rab al-Burda, p.41, footnotes 2–3: المنفحم means one rendered silent by inability in disputation; أمم means proximity. Existing translations for dictionary keys 49–50 were refined. Witness numbering at this section is one lower than the DOCX/dictionary keys; keys preserved."
+        "Independent witness al-Umda fi I'rab al-Burda, p.41, footnotes 2–3: المنفحم means one rendered silent by inability in disputation; أمم means proximity. Existing translations for dictionary keys 49–50 were refined. Witness numbering at this section is one lower than the DOCX/dictionary keys; keys preserved.",
+        "Register history preserved: the previous 31–40 batch was moved into burda.batchHistory before setting the latest batch to the 49–50 lexical review; no prior work was discarded.",
+        "Library search for al-Bajuri commentary returned only Al Bourda.docx and its editorial introduction/description; no separate commentary pages or full source PDF were found in Library. Do not claim the commentary body is translated."
       ],
       "commits": {
         "french": "a967a0ddf773f33a24e7d86b9e7059998e8ff83a",
@@ -201,7 +203,8 @@
       "solution18572": "Exact Library file Livre solution 18572.pdf verified; num_pages=150; requested title/author retained.",
       "registryCommit": "c332a43c5e5fbe68ac5cdfafd3617e4898aa65af",
       "branchHeadAfterContentChanges": "16651660f77435353327a57912ab4d7cec927995",
-      "branchHeadAfterCorpusChanges": "5662f04d8e1eb7e672270c73a44c63900294fcb5"
+      "branchHeadAfterCorpusChanges": "5662f04d8e1eb7e672270c73a44c63900294fcb5",
+      "branchHeadBeforeRegistryUpdate": "cd28cb51733da695186bfb574b7a144c8c020c6f"
     }
   },
   "works": [
@@ -460,7 +463,35 @@
         "documentationCommit": "16651660f77435353327a57912ab4d7cec927995",
         "tests": "TypeScript, tests moteur, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
         "countedAsValidated": false
-      }
+      },
+      "batchHistory": [
+        {
+          "verses": [
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "source": "Al Bourda.docx, native Word paragraphs 47–56.",
+          "arabicTranscription": "10/10 existing Arabic keys compared; no transcription edits.",
+          "frenchTranslation": "10/10 reviewed; verses 31,32,33,36,40 revised and integrated; verses 34,35,37,38,39 retained after review.",
+          "comparison": "Native Arabic source, Arabic dictionary and French entries compared verse by verse.",
+          "validation": "Independent philological review pending; notes retained for أيما شمم, العصم, أبر and الديم.",
+          "readerIntegration": "French dictionary updated; Original/French visual rendering not tested.",
+          "tests": "TypeScript, test:engine, RTL, navigation, selector and regression not executed.",
+          "documentation": "docs/corpus/burda/al-burda-verses-031-040-collation-2026-12-11.md",
+          "commits": {
+            "translation": "f0e23d79c7c1bf9bde402b91e63d4f97ea45e138",
+            "collation": "2711d2f3b2060e1526fdc26800e26a288afe7ae4"
+          }
+        }
+      ]
     },
     {
       "id": "ajnas",
