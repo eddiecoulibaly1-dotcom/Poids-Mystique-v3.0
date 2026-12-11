@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T21:46:00Z",
-  "branch": "dev/burda-verses-021-030-2026-12-11",
+  "updatedAt": "2026-12-11T23:50:10Z",
+  "branch": "dev/burda-verses-049-050-lexical-review-2026-12-11",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -143,7 +143,7 @@
       }
     },
     "latestCycleAudit": {
-      "branchRead": "dev/poids-mystique-mudariyya-39-41-2026-12-11",
+      "branchRead": "dev/burda-verses-049-050-lexical-review-2026-12-11",
       "branchHeadAfterCycle": "5c28c34d81862cc4c0fcf59452fa78af8c8e4b2b",
       "filesRead": [
         "src/corpus.ts",
@@ -178,7 +178,9 @@
         "Automation run 11: audited the dedicated development branch and resumed immediately after the documented Al-Mudariyya 19–23 batch. Materialized Al Bourda.docx and extracted native DOCX paragraphs 210–214 (zero-based) for verses 24–28.",
         "Al-Mudariyya verses 24–28: five existing Arabic transcription keys compared directly with native source text; no Arabic changes. Five French entries revised and integrated. Verse 24 phrase بحقك remains a literal rendering pending commentary; verse 28 implicit subject of أتى is explicitly marked uncertain.",
         "Source Library search reconfirmed Al Bourda.docx; it includes poem sections and an editorial description of al-Bajuri commentary, but actual commentary body pages remain unavailable in the extracted file.",
-        "Automation turn 11: audited live branch list and registry; the prior 34–38 batch was already recorded. Resumed at Al-Mudariyya 39–41 using native DOCX rendered page 9/10. Existing Arabic keys 39–41 compared with the source; no Arabic changes. French 40 and 41 refined, with the uncertain phrase الغير explicitly left unresolved."
+        "Automation turn 11: audited live branch list and registry; the prior 34–38 batch was already recorded. Resumed at Al-Mudariyya 39–41 using native DOCX rendered page 9/10. Existing Arabic keys 39–41 compared with the source; no Arabic changes. French 40 and 41 refined, with the uncertain phrase الغير explicitly left unresolved.",
+        "Automation follow-up 23:50 UTC: Al-Burda keys 41–60 were already transcribed and translated in the reader dictionaries and documented in segment-verses-041-060-xml-integrated.md; no duplicate batch was created.",
+        "Independent witness al-Umda fi I'rab al-Burda, p.41, footnotes 2–3: المنفحم means one rendered silent by inability in disputation; أمم means proximity. Existing translations for dictionary keys 49–50 were refined. Witness numbering at this section is one lower than the DOCX/dictionary keys; keys preserved."
       ],
       "commits": {
         "french": "a967a0ddf773f33a24e7d86b9e7059998e8ff83a",
@@ -221,28 +223,21 @@
       "sourceContents": "Source DOCX full text read; 161 principal verses plus 7 additional verses explicitly marked as variant copies. Current branch dictionaries contain 161/161 Arabic/French. Independent comparison and validation pending.",
       "latestBatch": {
         "verses": [
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
+          49,
+          50
         ],
-        "source": "Al Bourda.docx, rendered page 2/10; OCR imperfect. Cross-check by Arabic incipit against Salawat and Khzanah witnesses.",
-        "arabicTranscription": "10/10 existing Arabic keys compared by incipit; no Arabic dictionary changes. Printed page-image validation pending.",
-        "frenchTranslation": "10/10 reviewed; keys 11,16,18,20 revised and integrated; six retained after review.",
-        "comparison": "Two independent Arabic witnesses consulted; numbering normalized by incipit. DOCX OCR imperfections and printed image comparison remain noted.",
-        "validation": "Independent editorial validation pending.",
-        "readerIntegration": "French dictionary updated; Original/French visual rendering not tested.",
-        "tests": "TypeScript, test:engine, RTL, navigation, selector and regression not executed.",
+        "source": "Al Bourda.docx native XML (already integrated in segment-verses-041-060-xml-integrated.md), checked against al-Umda fi I'rab al-Burda, p.41, footnotes 2–3.",
+        "arabicTranscription": "Existing Arabic keys 49–50 compared; no changes. Independent witness numbering is one lower; application keys preserved.",
+        "frenchTranslation": "Keys 49 and 50 refined and integrated: explicit sense of being struck silent/incapable of replying for المنفحم, and close range for أمم.",
+        "comparison": "Native source XML, Arabic/French dictionaries and independent Arabic grammatical commentary compared.",
+        "validation": "Lexical meanings of both difficult expressions corroborated; full poem review still pending.",
+        "readerIntegration": "French dictionary updated; Arabic dictionary unchanged; visual Original/French reader check pending.",
+        "tests": "No typecheck, engine, RTL, navigation, selector or regression tests executed in this run.",
         "commits": {
-          "translation": "e12b5f2b983662985f9bd0d3df19a2e991fe84cb",
-          "collation": "b43c2f33c60fe8858b3bf0def969feb2ab7613e7"
-        }
+          "translation": "9d4ad968fe054d3a858cbb19a343283578d4b956",
+          "collation": "ea14e7bc9e306dce4a0fd866cb41e4817bee6e19"
+        },
+        "documentation": "docs/corpus/burda/al-burda-verses-049-050-lexical-review-2026-12-11.md"
       },
       "latestWorkingDraft": {
         "verses": [
