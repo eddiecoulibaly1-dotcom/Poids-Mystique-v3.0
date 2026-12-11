@@ -207,7 +207,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     161: "Aussi longtemps que le vent du levant fera onduler les rameaux du saule, et que le conducteur des chameaux charmera les montures par son chant.",
     162: "Puis agrée Abū Bakr, ainsi que ʿUmar, ʿAlī et ʿUthmān, homme de générosité.",
     163: "Ainsi que la famille, les compagnons puis les successeurs : tous gens de piété, de pureté, de longanimité et de générosité.",
-    164: "Ô Seigneur, par l'Élu, fais parvenir nos souhaits et pardonne-nous le passé, ô Toi dont la générosité est immense.",
+    164: "Ô Seigneur, par l'Élu, fais aboutir nos desseins et pardonne-nous ce qui a précédé, ô Toi dont la générosité est sans limite.",
     165: "Et pardonne, mon Dieu, à tous les musulmans, pour ce qu'ils récitent dans la mosquée al-Aqṣā et dans le Sanctuaire.",
     166: "Par le rang de celui dont la demeure à Ṭayba est un sanctuaire et dont le nom est un serment parmi les plus solennels.",
     167: "Voici la Burda de l'Élu qui s'achève ; louange à Dieu au commencement comme à la fin.",
