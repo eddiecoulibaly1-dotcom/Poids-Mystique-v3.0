@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T19:50:00Z",
+  "updatedAt": "2026-12-11T19:52:00Z",
   "branch": "dev/burda-verses-001-010-review-2026-12-11",
   "policy": {
     "production": "untouched",
@@ -1291,12 +1291,12 @@
       "translation": "be15794f1aa297679855b13644591c086aa52118",
       "collation": "451e239775555363947808525352faeec8ac53bb"
     },
-    "tests": "TypeScript, test:engine, RTL, navigation, sélecteur Original/Français et régression non exécutés dans ce cycle; workflow push déclenché sur le commit intermédiaire d78dbef, résultat à vérifier et ne constitue pas une validation du HEAD corrigé.",
-    "ci": "Aucun run associé au commit de traduction confirmé.",
+    "tests": "Aucun test local exécuté. Workflow #132 : checkout/setup Node réussis; dépendances en cours; typecheck et test:engine non encore exécutés.",
+    "ci": "GitHub Actions Android preview APK workflow #132 (run 48862003859), déclenché sur le commit correctif be15794 : checkout et setup Node réussis; installation des dépendances en cours; typecheck, moteur, export, EAS et vérification APK en attente.",
     "preview": "Non déployée; aucun déploiement déclenché.",
     "apk": "Indisponible; aucun APK compilé, téléchargé et vérifié.",
     "production": "intacte",
     "countedAsValidated": false,
-    "findingCorrection": "Une première édition a ciblé par erreur les clés 1–10 du bloc Barhout; celles-ci ont été immédiatement restaurées depuis la branche de base. Les dix révisions sont désormais appliquées au bloc burda uniquement. Le commit correctif est be15794."
+    "findingCorrection": "Une première édition intermédiaire a ciblé par erreur les clés 1–10 du bloc Barhout. Elles ont été restaurées à l’identique depuis la branche de base, puis les dix traductions ont été appliquées au bloc burda. Le commit correctif vérifié est be15794; la comparaison des blocs montre que Barhout est restauré."
   }
 }
