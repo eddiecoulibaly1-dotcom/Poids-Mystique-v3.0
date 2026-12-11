@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T10:45:20Z",
+  "updatedAt": "2026-12-11T11:52:55Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -849,7 +849,12 @@
     "filesRead": [
       "src/asset/arabicTranscriptions.ts",
       "src/asset/frenchTranslations.ts",
-      "docs/corpus/target-books-status.json"
+      "docs/corpus/target-books-status.json",
+      "src/corpus.ts",
+      "src/asset/arabicTranscriptions.ts",
+      "src/asset/frenchTranslations.ts",
+      "docs/corpus/target-books-status.json",
+      "Al Bourda.docx"
     ],
     "jawshanPages142to145": {
       "source": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
@@ -877,7 +882,7 @@
       ],
       "note": "81 clés communes après ajout des pages 142–145; présence dans les dictionnaires, pas validation éditoriale complète."
     },
-    "branchHeadAfterCycle": "7f8ffd1e23f336b0217995ddface85fd7a4b1def",
+    "branchHeadAfterCycle": "pending registry commit",
     "latestAdditionalVersesBatch": {
       "work": "Al-Burda",
       "source": "Al Bourda.docx, paragraphs 178–185; heading explicitly says verses appended in some copies.",
@@ -1163,7 +1168,7 @@
     "production": "intacte",
     "branchAuditNote": "La branche de travail dev/corpus-integrity-2026-12-07 est lisible et utilisée. mainHead reste f5558c006394c759f2d22c28669b496ddb58dda5. Le nom content/four-books-integration-cycle11 apparaît dans la recherche des branches, mais la lecture du registre à cette référence échoue en 404; son contenu n’est donc pas validé."
   },
-  "nextPriority": "Continue first-priority qasidas: resolve remaining Al-Mudariyya and Al-Muhammadiyya collation items, reconcile Al-Burda verses 124–161 and additional verses against the actual source, and obtain a complete source for al-Bajuri's commentary. Then resume Kitab al-Ajnas interior pages.",
+  "nextPriority": "Continue first-priority qasidas: independently resolve Al-Mudariyya verses 16–18 and remaining flagged verses, then reconcile Al-Burda 124–161 and additional lines, and validate Al-Muhammadiyya verse 8. Obtain the actual al-Bajuri commentary pages before claiming any commentary translation. Only then resume Kitab al-Ajnas interior pages.",
   "latestMudariyyaRecensionCollation": {
     "timestamp": "2026-12-10T23:46:00Z",
     "sourceFile": "Al Bourda.docx",
@@ -1268,5 +1273,29 @@
     "testsStatus": "not run",
     "commit": "7740c01525b2394bacaf025ac1598b337fbe7b03",
     "importantLimit": "The supplied DOCX has 248 paragraphs and ends by asking to continue transcribing al-Bajuri's commentary. The actual commentary pages 34–71 are not present in the available extracted file; the foreword is not the commentary itself."
+  },
+  "latestMudariyyaVerses016to018Revision": {
+    "timestamp": "2026-12-11T11:52:55Z",
+    "source": "Al Bourda.docx, section القصيدة المضرية, native DOCX paragraphs 202–204 (python-docx zero-indexed paragraph indices). 248 paragraphs in source file; indexed Library page count reports 10 rendered pages.",
+    "sourceFile": "Al Bourda.docx",
+    "verses": [
+      16,
+      17,
+      18
+    ],
+    "arabicTranscription": "3/3 existing Arabic keys directly compared with native DOCX paragraph text; no transcription keys added or altered.",
+    "frenchTranslation": "3/3 French entries revised from Arabic and integrated into src/asset/frenchTranslations.ts.",
+    "comparison": "Verse 16 preserves unresolved coordination around أو يذروا; verse 17 keeps الفرش in transliteration pending lexical identification; verse 18 retains a literal rendering with unresolved syntax of ما and صلاة دواما ليس تنحصر.",
+    "validation": "Independent grammatical/philological validation pending for all three.",
+    "integration": "French dictionary updated; Arabic dictionary unchanged. Original/French reader rendering not verified.",
+    "documentation": "docs/corpus/burda/al-mudariyya-verses-016-018-revision-2026-12-11.md",
+    "commits": {
+      "french": "b3e7b211bdc37b65e96968fbc28aba1418e0930a",
+      "documentation": "c0a8d0bbd8c5c5c4ead2d1d4a6ead78e2ffbc63a"
+    },
+    "tests": "TypeScript, test:engine, RTL, navigation, Original/French selector and regression not executed; no local repository checkout available in this run.",
+    "preview": "Not verified; no deployment triggered.",
+    "apk": "Indisponible; no build/download/integrity verification.",
+    "production": "untouched"
   }
 }
