@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T14:52:32Z",
+  "updatedAt": "2026-12-11T15:50:00Z",
   "branch": "dev/poids-mystique-mudariyya-19-23-2026-12-11",
   "policy": {
     "production": "untouched",
@@ -211,29 +211,29 @@
       "sourceStatus": "Library source found: Al Bourda.docx (libfile_fc1ba2e8df8c81919875a3a4a3aa5d95)",
       "arabicTranscription": "161/161 vers principaux et 7/7 vers additionnels présents (168 clés au total) dans le dictionnaire arabe.",
       "frenchTranslation": "161/161 vers principaux et 7/7 vers additionnels présents (168 clés au total) dans le dictionnaire français.",
-      "comparison": "Al-Mudariyya 19–23 and 24–28 compared against native DOCX text; independent validation still pending.",
+      "comparison": "Al-Mudariyya verses 19–33 compared against the native/rendered DOCX source in batches; independent validation remains pending.",
       "validation": "Validation éditoriale indépendante des 161 vers en attente; ne pas confondre intégration dictionnaire et validation finale.",
       "applicationIntegration": "168 paires de clés arabes/françaises présentes dans les dictionnaires; 7 variantes restent distinctes du corps principal. Rendu Original/Français et tests restent à vérifier.",
       "tests": "Typecheck/CI à confirmer sur le run Android Preview #79; RTL, navigation, sélecteur et régression non vérifiés.",
       "sourceContents": "Source DOCX full text read; 161 principal verses plus 7 additional verses explicitly marked as variant copies. Current branch dictionaries contain 161/161 Arabic/French. Independent comparison and validation pending.",
       "latestBatch": {
         "verses": [
-          24,
-          25,
-          26,
-          27,
-          28
+          29,
+          30,
+          31,
+          32,
+          33
         ],
-        "source": "Al Bourda.docx, native DOCX paragraphs 210–214 (zero-based), section القصيدة المضرية في الصلاة على خير البرية.",
-        "arabicTranscription": "5/5 existing keys compared with native source; no Arabic dictionary changes.",
+        "source": "Al Bourda.docx, rendered pages 8–9, section القصيدة المضرية في الصلاة على خير البرية.",
+        "arabicTranscription": "5/5 existing Arabic keys compared; no transcription changes.",
         "frenchTranslation": "5/5 French entries revised and integrated into src/asset/frenchTranslations.ts.",
-        "comparison": "Verse 24 literal phrase بحقك retained with commentary caveat; verse 28 implicit subject of أتى explicitly marked uncertain.",
-        "validation": "Independent philological review pending, especially verses 24 and 28.",
-        "readerIntegration": "French dictionary updated; Original/French visual rendering not tested.",
-        "tests": "TypeScript, test:engine, RTL, navigation, selector and regression tests not executed.",
+        "comparison": "Verse 31 phrase لها الأخلاق ضائقة and verse 33 construction ومن جلالة نزلت في مدحه السور retained with explicit uncertainty notes.",
+        "validation": "Independent philological validation pending; verses 31 and 33 require a clearer witness/commentary.",
+        "readerIntegration": "French dictionary updated; visual Original/French rendering not verified.",
+        "tests": "TypeScript, test:engine, RTL, navigation, selector and regression not executed.",
         "commits": {
-          "translation": "0896d1c3b7cd6eaa2b20eae1b0c672b4aed75897",
-          "collation": "66fda90e5aa886ca2c570bb70e0ee9617e554154"
+          "translation": "6c861a1d7befca4cb72a19609cec820e9c08c4ae",
+          "collation": "4314b49ff4405d7dc0d3bdc867e75510ea710bea"
         }
       },
       "latestWorkingDraft": {
@@ -845,10 +845,12 @@
       "2": "7f8ffd1e23f336b0217995ddface85fd7a4b1def",
       "mudariyyaVerse24": "pending read-back",
       "mudariyyaXmlReview": "a7419e92221ba63e4894ef4bb86439e3aec70616",
-      "muhammadiyyaVerse8Collation": "b6426cb3d71dd8a0a67837d0dcd30f65657b370e"
+      "muhammadiyyaVerse8Collation": "b6426cb3d71dd8a0a67837d0dcd30f65657b370e",
+      "mudariyya29_33": "6c861a1d7befca4cb72a19609cec820e9c08c4ae",
+      "mudariyya29_33Collation": "4314b49ff4405d7dc0d3bdc867e75510ea710bea"
     },
-    "preview": "Not verified in this cycle.",
-    "apk": "Not built; unavailable.",
+    "preview": "Not deployed or verified.",
+    "apk": "Indisponible; no test APK built, downloaded and integrity-checked.",
     "production": "untouched",
     "note": "Le présent audit ne confirme pas les rapports de commits antérieurs qui ne sont pas retrouvés dans l'historique principal; les deux commits ci-dessus ont été retournés par les écritures GitHub de ce cycle.",
     "filesRead": [
@@ -908,9 +910,11 @@
     "findings": [
       "Cycle 10: Al-Mudariyya verses 16,17,18,24,28 verified against native WordprocessingML text nodes from Al Bourda.docx (paragraphs 203–205, 211, 215), not OCR.",
       "Verse 24 French rendering refined and integrated literally: 'Tout cela est multiplié par le droit qui T’est dû, selon les souffles de Tes créatures, qu’ils soient peu nombreux ou nombreux.' The nuance of بحقك remains flagged for commentary review.",
-      "Verses 16,17,18,28 remain explicitly unvalidated due unresolved ellipsis, lexeme/technical reading, syntax, or implicit subject."
+      "Verses 16,17,18,28 remain explicitly unvalidated due unresolved ellipsis, lexeme/technical reading, syntax, or implicit subject.",
+      "Automation turn 11: resumed from the confirmed Al-Mudariyya 24–28 batch. Read the Library DOCX rendered pages 8–9 directly; compared existing Arabic keys 29–33 with the printed Arabic source.",
+      "Al-Mudariyya 29–33: five existing Arabic entries compared; no transcription change. French translations 29–33 revised from Arabic. Verse 31 sequence لها الأخلاق ضائقة and verse 33 construction ومن جلالة نزلت في مدحه السور explicitly retained as unresolved philological uncertainties."
     ],
-    "ci": "Not run in this cycle.",
+    "ci": "No CI run verified for this batch.",
     "branchHeadBeforeRegistryCommit": "dde72025758a0a2adaa401684d727132edf3e484",
     "sourceLibraryAudit": {
       "alBourdaDocx": "Library file file_0000000046fc8210abec17c5acd51bc3 materialized; python-docx read 248 paragraphs. Indexed rendered-page metadata reports 10 pages; no rendered page images were returned for this DOCX. Al-Bajuri commentary body not found in extracted paragraphs; the file ends with an invitation to continue its transcription."
