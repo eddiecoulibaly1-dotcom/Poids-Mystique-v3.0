@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T22:52:00Z",
+  "updatedAt": "2026-12-11T00:47:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -1097,7 +1097,7 @@
     "apk": "Unavailable; no current build verified.",
     "production": "untouched."
   },
-  "nextPriority": "Obtain the actual al-Bajuri commentary pages (printed pages 34–71) or a complete scan; keep secondary Al-Mudariyya 44-couplet witness separate until primary collation. Then finish independent qasida validation before progressing to Kitab al-Ajnas.",
+  "nextPriority": "Resolve Al-Mudariyya source uncertainties at verses 16,17,18,24,28 using readable primary source; then finish independent validation of the three qasidas before Kitab al-Ajnas interior transcription.",
   "latestMudariyyaRecensionCollation": {
     "timestamp": "2026-12-10T23:46:00Z",
     "sourceFile": "Al Bourda.docx",
@@ -1112,5 +1112,38 @@
     "decision": "Keep the supplied 41-verse copy canonical; do not insert secondary-witness material without primary-edition collation. Do not claim al-Bajuri commentary translation; source pages unavailable.",
     "reviewDocument": "docs/corpus/burda/al-mudariyya-recension-collation-2026-12-10.md",
     "validation": "Pending independent primary-edition collation."
+  },
+  "latestMudariyyaVerses011to028Review": {
+    "timestamp": "2026-12-11T00:47:00Z",
+    "source": "Al Bourda.docx, section al-Mudariyya, extracted source page 9/10",
+    "versesReviewed": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "arabicTranscription": "18/18 existing keys compared against available source extraction; no new transcription inserted",
+    "frenchTranslation": "18/18 existing translations reviewed from Arabic; no new translation counted",
+    "comparison": "13 generally coherent; verses 16,17,18,24,28 retain explicit lexical/syntactic reservations",
+    "validation": "Independent validation pending; five reservations unresolved",
+    "integration": "Dictionaries unchanged; review document committed",
+    "documentation": "docs/corpus/burda/al-mudariyya-verses-011-028-collation-2026-12-11.md",
+    "documentationCommit": "a507e26ab67d76ac552a024d9ef4462a2a4c97e7",
+    "tests": "TypeScript, engine, RTL, navigation, selector and regression not run",
+    "production": "untouched"
   }
 }
