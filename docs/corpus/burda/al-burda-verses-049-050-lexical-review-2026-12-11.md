@@ -2,7 +2,7 @@
 
 **Branche :** `dev/burda-verses-049-050-lexical-review-2026-12-11`  
 **Source primaire :** *Al Bourda.docx*, texte arabe natif déjà extrait dans `docs/corpus/burda/segment-verses-041-060-xml-integrated.md`.  
-**Témoin indépendant :** *al-ʿUmda fī Iʿrāb al-Burda*, page 41, notes lexicales 2 et 3.
+**Témoin indépendant :** *al-ʿUmda fī Iʿrāb al-Burda*, page 41, notes lexicales 2 et 3 ([consultation en ligne](https://najafdesertlibrary.com/book/%D8%A7%D9%84%D8%B9%D9%85%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A5%D8%B9%D8%B1%D8%A7%D8%A8-%D8%A7%D9%84%D8%A8%D8%B1%D8%AF%D8%A9-%D9%82%D8%B5%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D9%88%D8%B5%D9%8A%D8%B1%D9%8A/v/1/p/41)).
 
 ## Alerte de numérotation
 
