@@ -14,7 +14,7 @@
     "previouslyReportedBranch": {
       "name": "content/four-books-integration-cycle11",
       "verified": false,
-      "note": "GitHub branch search returned no matching branch; earlier reported commit hashes and workflow runs were not found on the live repository during this audit."
+      "note": "Le nom apparaît dans les résultats de search_branches du 2026-12-11, mais la lecture du registre cible sur cette référence a retourné HTTP 404. Existence du nom listé constatée; contenu et HEAD de cette branche non vérifiés. Ne pas l’utiliser comme base de travail."
     },
     "currentApplicationBaseline": {
       "corpusCatalog": "src/corpus.ts",
@@ -1107,7 +1107,8 @@
     "ci": "Non vérifiée.",
     "preview": "Non vérifiée; aucun déploiement déclenché.",
     "apk": "Indisponible; aucun APK compilé et vérifié.",
-    "production": "intacte"
+    "production": "intacte",
+    "branchAuditNote": "La branche de travail dev/corpus-integrity-2026-12-07 est lisible et utilisée. mainHead reste f5558c006394c759f2d22c28669b496ddb58dda5. Le nom content/four-books-integration-cycle11 apparaît dans la recherche des branches, mais la lecture du registre à cette référence échoue en 404; son contenu n’est donc pas validé."
   },
   "nextPriority": "Poursuivre la première priorité des trois qasidas : réconcilier Al-Burda 124–140, puis 151–161; traiter les réserves Al-Mudariyya et Al-Muhammadiyya et le commentaire d’Al-Bâjûrî avant de passer à Kitāb al-Ajnās.",
   "latestMudariyyaRecensionCollation": {
