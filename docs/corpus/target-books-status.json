@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T07:53:00Z",
+  "updatedAt": "2026-12-11T08:44:31Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -140,7 +140,7 @@
     },
     "latestCycleAudit": {
       "branchRead": "dev/corpus-integrity-2026-12-07",
-      "branchHeadAfterCycle": "f922ee9c854ccff92812e1e1a788b3a5e4551d6c",
+      "branchHeadAfterCycle": "7740c01525b2394bacaf025ac1598b337fbe7b03",
       "filesRead": [
         "src/corpus.ts",
         "src/asset/arabicTranscriptions.ts",
@@ -153,7 +153,7 @@
         "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf found; duplicate copies also present",
         "toukhi": "Exact Library file Toukhi utilisation des lettres et guerisons .(1).pdf verified; num_pages=36.",
         "solution18572": "Livre solution 18572.pdf found; catalogue records 150 pages",
-        "burda": "Al Bourda.docx found"
+        "burda": "Al Bourda.docx materialized and inspected; 248 Word paragraphs. Paragraphs 10–14 translated as editorial foreword. The full al-Bajuri commentary is not present; document ends with a prompt to continue its transcription."
       },
       "findings": [
         "The Ajnas PDF is 200 pages, not 150; catalog corrected to actual file length.",
@@ -161,7 +161,9 @@
         "Ajnas cover attribution to Asif ibn Barkhiya is printed on the cover but not authenticated.",
         "Jawshan pages 143–145 images inspected; not translated or integrated in this cycle because Ajnas precedes Jawshan in the user's priority order.",
         "The three qasida dictionaries already contain the stated Arabic/French keys; outstanding work is source comparison, independent validation and reader integration/testing.",
-        "Toukhi and Livre Solution 18572 exact source files have now been located and their page counts confirmed (36 and 150 respectively); no interior translation started in this cycle."
+        "Toukhi and Livre Solution 18572 exact source files have now been located and their page counts confirmed (36 and 150 respectively); no interior translation started in this cycle.",
+        "Al-Burda editorial foreword paragraphs 10–14 translated from the native DOCX text and committed separately; not counted as verse-dictionary entries.",
+        "The available DOCX contains the editorial description of al-Bajuri's abridged commentary but not the actual commentary pages; previous assertion that this file exposes all 73 pages is not supported by its extracted content."
       ],
       "commits": {
         "french": "a967a0ddf773f33a24e7d86b9e7059998e8ff83a",
@@ -1110,7 +1112,7 @@
     "production": "intacte",
     "branchAuditNote": "La branche de travail dev/corpus-integrity-2026-12-07 est lisible et utilisée. mainHead reste f5558c006394c759f2d22c28669b496ddb58dda5. Le nom content/four-books-integration-cycle11 apparaît dans la recherche des branches, mais la lecture du registre à cette référence échoue en 404; son contenu n’est donc pas validé."
   },
-  "nextPriority": "Poursuivre la première priorité des trois qasidas : réconcilier Al-Burda 124–140, puis 151–161; traiter les réserves Al-Mudariyya et Al-Muhammadiyya et le commentaire d’Al-Bâjûrî avant de passer à Kitāb al-Ajnās.",
+  "nextPriority": "Continue first-priority qasidas: resolve remaining Al-Mudariyya and Al-Muhammadiyya collation items, reconcile Al-Burda verses 124–161 and additional verses against the actual source, and obtain a complete source for al-Bajuri's commentary. Then resume Kitab al-Ajnas interior pages.",
   "latestMudariyyaRecensionCollation": {
     "timestamp": "2026-12-10T23:46:00Z",
     "sourceFile": "Al Bourda.docx",
@@ -1194,5 +1196,26 @@
     "independentValidation": "pending",
     "documentationCommit": "e008e5a1895b9c34fd842c71d8b043a0895741f9",
     "frenchCommit": "e75421f687a2cf93d68603d027e241a865b065ab"
+  },
+  "latestForewordTranslation": {
+    "source": "Al Bourda.docx",
+    "sourceParagraphs": [
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "sourceMethod": "DOCX native paragraphs extracted from word/document.xml via python-docx; no OCR reconstruction",
+    "content": "Arabic source and complete French translation of the editorial invocation, presentation and traditional account of the Burda, editor's description of al-Bajuri's commentary and abridgement, closing prayer, and signature",
+    "sourceStatus": "located and extracted",
+    "arabicTranscriptionStatus": "compared against native DOCX text",
+    "frenchTranslationStatus": "draft translated",
+    "comparisonStatus": "paragraph-level comparison complete",
+    "validationStatus": "independent philological review pending",
+    "integrationStatus": "documentation committed; not yet wired into Original/French reader",
+    "testsStatus": "not run",
+    "commit": "7740c01525b2394bacaf025ac1598b337fbe7b03",
+    "importantLimit": "The supplied DOCX has 248 paragraphs and ends by asking to continue transcribing al-Bajuri's commentary. The actual commentary pages 34–71 are not present in the available extracted file; the foreword is not the commentary itself."
   }
 }
