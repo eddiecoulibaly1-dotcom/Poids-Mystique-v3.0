@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T19:46:00Z",
+  "updatedAt": "2026-12-11T19:50:00Z",
   "branch": "dev/burda-verses-001-010-review-2026-12-11",
   "policy": {
     "production": "untouched",
@@ -1288,14 +1288,15 @@
     "integrationStatus": "Dictionnaire français mis à jour; l'affichage visuel du sélecteur Original/Français n'a pas été vérifié.",
     "documentation": "docs/corpus/burda/al-burda-verses-001-010-collation-2026-12-11.md",
     "commits": {
-      "translation": "d78dbef29e4226e18add7addd7115069d8256860",
+      "translation": "be15794f1aa297679855b13644591c086aa52118",
       "collation": "451e239775555363947808525352faeec8ac53bb"
     },
-    "tests": "TypeScript, test:engine, RTL, navigation, sélecteur Original/Français et régression non exécutés dans ce cycle.",
+    "tests": "TypeScript, test:engine, RTL, navigation, sélecteur Original/Français et régression non exécutés dans ce cycle; workflow push déclenché sur le commit intermédiaire d78dbef, résultat à vérifier et ne constitue pas une validation du HEAD corrigé.",
     "ci": "Aucun run associé au commit de traduction confirmé.",
     "preview": "Non déployée; aucun déploiement déclenché.",
     "apk": "Indisponible; aucun APK compilé, téléchargé et vérifié.",
     "production": "intacte",
-    "countedAsValidated": false
+    "countedAsValidated": false,
+    "findingCorrection": "Une première édition a ciblé par erreur les clés 1–10 du bloc Barhout; celles-ci ont été immédiatement restaurées depuis la branche de base. Les dix révisions sont désormais appliquées au bloc burda uniquement. Le commit correctif est be15794."
   }
 }
