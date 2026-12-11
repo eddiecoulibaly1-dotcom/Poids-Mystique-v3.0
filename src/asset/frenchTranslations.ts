@@ -269,7 +269,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     10: "Muhammad est l'ornement et la joie de ce monde ; Muhammad est celui par qui sont dissipées les détresses et les ténèbres.",
     11: "Muhammad est un maître dont les mérites sont purs et beaux ; le Tout-Miséricordieux l'a façonné en le comblant de bienfaits.",
     12: "Muhammad est l'élu du Créateur et Son choix ; Muhammad est pur de toute accusation.",
-    13: "Muhammad accueille son hôte avec un visage souriant et l'honore ; par Dieu, son voisin n'est jamais lésé.",
+    13: "Muhammad sourit à son hôte et l’honore ; par Dieu, son voisin n’est jamais lésé.",
     14: "Le monde est devenu meilleur par la mission de Muhammad ; Muhammad est venu avec les signes et les sagesses.",
     15: "Au jour où les êtres seront ressuscités, Muhammad sera notre intercesseur ; la lumière de Muhammad guide hors des ténèbres.",
     16: "Muhammad se consacre à Dieu avec de hautes aspirations ; Muhammad est le sceau de tous les messagers.",
