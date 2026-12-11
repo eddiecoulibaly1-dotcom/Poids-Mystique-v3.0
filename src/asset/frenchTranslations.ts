@@ -173,7 +173,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     127: "Elle fut à jamais prise en charge par eux, avec le meilleur des pères et le meilleur des époux ; elle ne fut donc ni orpheline ni veuve.",
     128: "Ils sont des montagnes : demande à ceux qui les ont affrontés ce qu’ils ont vu d’eux dans chaque choc.",
     129: "Interroge Ḥunayn, Badr et Uḥud : ces épisodes de mort furent pour eux plus redoutables que la maladie.",
-    130: "Ils revenaient avec les lames rougies, après avoir pénétré parmi les ennemis aux chevelures noires.",
+    130: "Les lames blanches revenaient rougies après avoir pénétré parmi les ennemis aux chevelures noires.",
     131: "Ils écrivaient avec leurs lances brunes, telles des calames : leurs traits ne laissaient aucune partie du corps sans une marque nettement inscrite.",
     132: "Leur armure et leurs armes portaient des signes qui les distinguaient ; de même, la rose se reconnaît à son signe, distinct de celui du *salam* (plante ainsi nommée dans le vers).",
     133: "Les vents de la victoire t’apportent leur parfum ; tant leur éclat est grand, tu pourrais prendre chaque guerrier pour une fleur encore enfermée dans son bouton.",
