@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T06:49:00Z",
+  "updatedAt": "2026-12-11T07:53:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -196,22 +196,36 @@
       "sourceContents": "Source DOCX full text read; 161 principal verses plus 7 additional verses explicitly marked as variant copies. Current branch dictionaries contain 161/161 Arabic/French. Independent comparison and validation pending.",
       "latestBatch": {
         "verses": [
-          121,
-          123
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150
         ],
-        "source": "Al Bourda.docx, XML natif, paragraphes Word 138–140; texte rendu PDF page 6.",
-        "arabicTranscription": "3/3 relues directement dans les nœuds w:t du DOCX; ponctuation/diacritiques source conservés.",
-        "frenchTranslation": "3/3 déjà présentes dans FRENCH_TRANSLATIONS.burda; aucune nouvelle traduction ajoutée.",
-        "comparison": "Comparaison directe source arabe ↔ traduction française effectuée pour les vers 121–123. Le texte OCR rendu est dégradé, mais l'XML natif du DOCX fournit les trois vers lisibles.",
+        "source": "Al Bourda.docx, word/document.xml, paragraphes Word 160–166; extraction directe des nœuds w:t depuis le fichier DOCX matérialisé. L’OCR rendu de la page 7 est dégradé et n’a pas servi à reconstituer le texte.",
+        "arabicTranscription": "7/7 leçons confrontées au XML natif; dictionnaire arabe inchangé car les clés 144–150 étaient déjà présentes.",
+        "frenchTranslation": "7/7 relues; vers 144 et 145 corrigés dans FRENCH_TRANSLATIONS.burda; vers 146–150 conservés après comparaison.",
+        "comparison": "Comparaison arabe/français effectuée pour 7/7. Les vers 144–145 ont été éclairés par des commentaires grammaticaux secondaires; divergences de numérotation entre témoins notées.",
         "reviewNotes": [
-          "121 : أشلاء شالت مع العقبان والرخم — la traduction existante « membres dispersés, emportés avec les aigles et les vautours » suit le sens du texte.",
-          "122 : ما لم تكن من ليالي الأشهر الحرم — la traduction existante rend correctement l'exception des nuits des mois sacrés.",
-          "123 : بكل قرم إلى لحم العدا قرم — la traduction existante conserve l'image du guerrier noble avide d'affronter les ennemis."
+          "144 : لم تسم — commentaire grammatical consulté : ne pas vouloir l’achat et ne pas l’entreprendre. Ancienne traduction « ne pas la mettre en vente » incorrecte; correction vers « n’a même pas voulu en entreprendre l’acquisition ».",
+          "145 : السلم — contrat de salam, prix payé d’avance et livraison différée. Ancienne formule « comptant ou à terme » trop vague; précision ajoutée.",
+          "146–150 : traductions existantes comparées à la leçon arabe du DOCX et conservées sans modification."
         ],
-        "validation": "Comparaison primaire effectuée pour 3/161; seconde édition et validation indépendante encore requises.",
-        "readerIntegration": "Clés 121–123 présentes dans les dictionnaires; intégration lecteur/page-image non confirmée.",
-        "tests": "Non exécutés.",
-        "countedAsValidated": "source-to-translation comparison only; not final editorial validation"
+        "validation": "Comparaison primaire XML et éclairage de témoins secondaires effectués; validation éditoriale indépendante finale encore en attente.",
+        "readerIntegration": "Clés 144–150 présentes dans les dictionnaires; traductions françaises 144–145 mises à jour. Rendu des vues Original/Français non testé.",
+        "tests": "TypeScript, test:engine, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
+        "documentation": "docs/corpus/burda/al-burda-verses-144-150-source-collation-2026-12-11.md",
+        "commits": {
+          "french": "e75421f687a2cf93d68603d027e241a865b065ab",
+          "documentation": "e008e5a1895b9c34fd842c71d8b043a0895741f9"
+        },
+        "ci": "Non vérifiée.",
+        "preview": "Non vérifiée; aucun déploiement déclenché.",
+        "apk": "Indisponible; aucun APK compilé et vérifié.",
+        "production": "intacte",
+        "countedAsValidated": "source-to-translation comparison only; not final independent editorial validation"
       },
       "latestWorkingDraft": {
         "verses": [
@@ -688,14 +702,14 @@
   ],
   "nextVerifiedBatch": {
     "book": "burda",
-    "part": "Al-Burda verses 131-140 from DOCX XML; then integrate Al-Mudariyya and Al-Muhammadiyya under distinct book IDs.",
-    "source": "Al Bourda.docx paragraphs 147-156 for verses 131-140; paragraphs 186-227 for Al-Mudariyya; 229-244 for Al-Muhammadiyya.",
-    "arabicTranscription": "source identified",
-    "frenchTranslation": "continue from Arabic source",
-    "comparison": "pending",
-    "independentReview": "pending",
-    "readerIntegration": "121-130 added to existing burda dictionaries",
-    "automatedTests": "pending"
+    "part": "Réconcilier et collationner Al-Burda 124–140, puis poursuivre 151–161 et la validation indépendante des qasidas.",
+    "source": "Al Bourda.docx, XML natif; clés 124–140 présentes dans les dictionnaires, mais registre actuel ne fournit pas une collation primaire vérifiable pour toute cette plage.",
+    "arabicTranscription": "Comparer chaque clé au XML natif et noter les éventuelles variantes.",
+    "frenchTranslation": "Relire les traductions depuis l’arabe; ne modifier que les formulations démontrablement incorrectes.",
+    "comparison": "À faire pour les segments non couverts par un rapport de collation vérifié.",
+    "independentReview": "En attente.",
+    "readerIntegration": "Dictionnaires déjà peuplés; vérifier les vues Original/Français et l’intégration des commentaires.",
+    "automatedTests": "Typecheck, test:engine, RTL, navigation, sélecteur et régression à exécuter quand environnement disponible."
   },
   "latestChanges": {
     "arabicCommit": "ed80a2eb32b27ab91015b28ce94a553807c7c620",
@@ -1073,28 +1087,29 @@
     "production": "untouched; no Release APK signed or published"
   },
   "latestCycleExecution": {
-    "date": "2026-12-11T06:49:00Z",
+    "date": "2026-12-11T07:53:00Z",
     "branch": "dev/corpus-integrity-2026-12-07",
-    "work": "Al-Burda — collation des vers 141–143 et révision de trois traductions françaises avec notes de commentaire",
-    "source": "Al Bourda.docx page rendue 6/10; témoins de commentaire arabes consultés aux pages 281–282 et al-Umda passage du vers 142.",
-    "arabicTranscription": "3/3 transcriptions existantes confrontées; aucune modification arabe.",
-    "frenchTranslation": "3/3 traductions révisées et intégrées dans FRENCH_TRANSLATIONS.burda; correction du sens de qalledani et du référent de fi al-halatayn.",
-    "commentary": "Notes françaises de commentaire sur le collier métaphorique, le hady et le sens de al-siba; consignées dans un document de collation. Non encore intégrées comme champ de commentaire dans le lecteur.",
-    "comparison": "Comparaison arabe/français effectuée; témoin secondaire de commentaire confirme que les deux activités sont poésie et services.",
-    "validation": "Validation indépendante finale en attente; témoins secondaires ne remplacent pas la source fournie.",
-    "integration": "Dictionnaire français modifié; dictionnaire arabe inchangé; documentation ajoutée.",
-    "documentation": "docs/corpus/burda/al-burda-verses-141-143-commentary-collation-2026-12-11.md",
+    "work": "Al-Burda — collation des vers 144–150 depuis le XML natif du DOCX et correction des traductions 144–145.",
+    "source": "Al Bourda.docx, word/document.xml, paragraphes Word 160–166; page PDF rendue 7/10 OCR dégradé. Source brute matérialisée et XML extrait directement.",
+    "arabicTranscription": "7/7 confrontées au XML; aucune modification du dictionnaire arabe.",
+    "frenchTranslation": "7/7 relues; 2 traductions corrigées et intégrées; 5 conservées.",
+    "commentary": "Notes lexicales sur لم تسم et السلم issues de commentaires grammaticaux secondaires; ne pas les attribuer à Al-Bâjûrî. Commentaire original d’Al-Bâjûrî non transcrit dans ce lot.",
+    "comparison": "7/7 comparées; les références secondaires confirment les leçons et éclairent les deux termes litigieux.",
+    "validation": "Validation indépendante finale en attente.",
+    "integration": "Dictionnaire français mis à jour pour les clés 144–145; documentation créée; dictionnaire arabe inchangé.",
+    "documentation": "docs/corpus/burda/al-burda-verses-144-150-source-collation-2026-12-11.md",
     "commits": {
-      "french": "f5ad43393cdf7011753f3c2fe8b84b50c0140c8a",
-      "documentation": "a5381f1428fd9bbd0c05661b81aeb031e2b6e16f"
+      "french": "e75421f687a2cf93d68603d027e241a865b065ab",
+      "documentation": "e008e5a1895b9c34fd842c71d8b043a0895741f9"
     },
+    "branchHeadBeforeRegistryUpdate": "e008e5a1895b9c34fd842c71d8b043a0895741f9",
     "tests": "TypeScript, test:engine, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
     "ci": "Non vérifiée.",
-    "preview": "Non vérifiée.",
+    "preview": "Non vérifiée; aucun déploiement déclenché.",
     "apk": "Indisponible; aucun APK compilé et vérifié.",
     "production": "intacte"
   },
-  "nextPriority": "Poursuivre Al-Burda à partir du vers 144; puis résoudre les réserves Al-Mudariyya et Al-Muhammadiyya avant Kitāb al-Ajnās.",
+  "nextPriority": "Poursuivre la première priorité des trois qasidas : réconcilier Al-Burda 124–140, puis 151–161; traiter les réserves Al-Mudariyya et Al-Muhammadiyya et le commentaire d’Al-Bâjûrî avant de passer à Kitāb al-Ajnās.",
   "latestMudariyyaRecensionCollation": {
     "timestamp": "2026-12-10T23:46:00Z",
     "sourceFile": "Al Bourda.docx",
@@ -1170,5 +1185,13 @@
     "apk": "Indisponible; aucun APK compilé et vérifié.",
     "production": "intacte",
     "countedAsValidated": false
+  },
+  "latestBurdaVerses144to150Review": {
+    "sourcePage": "Al Bourda.docx, page rendue 7/10; XML natif, paragraphes 160–166.",
+    "arabic": "7/7 confrontées",
+    "french": "7/7 relues, 2 corrigées",
+    "independentValidation": "pending",
+    "documentationCommit": "e008e5a1895b9c34fd842c71d8b043a0895741f9",
+    "frenchCommit": "e75421f687a2cf93d68603d027e241a865b065ab"
   }
 }
