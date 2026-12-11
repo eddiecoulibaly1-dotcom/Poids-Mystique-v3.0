@@ -244,9 +244,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     28: "Le souci m’a détourné de tout ce que je désirais ; et il est venu humblement, le cœur brisé. (Le sujet grammatical suit la leçon أتى de la copie consultée.)",
     29: "Je T’implore, Seigneur : fais-nous miséricorde dans les deux demeures, par le rang de Celui entre les mains duquel la pierre a proclamé la glorification de Dieu.",
     30: "Seigneur, augmente pour nous la récompense et le pardon, car Ta générosité est un océan sans limites.",
-    31: "Acquitte les dettes et dissipe notre détresse : Tu en as le pouvoir. [La séquence « لها الأخلاق ضائقة » du témoin est obscure ; sa lecture et son rattachement syntaxique restent à vérifier sur une édition mieux imprimée.]
+    31: "Acquitte les dettes et dissipe notre détresse : Tu en as le pouvoir. [La séquence « لها الأخلاق ضائقة » du témoin est obscure ; sa lecture et son rattachement syntaxique restent à vérifier sur une édition mieux imprimée.]",
     32: "Sois doux envers nous dans toute épreuve, d’une belle douceur par laquelle les terreurs se dissipent.",
-    33: "Par l’Élu, le Choisi, le meilleur des êtres ; et [par] la majesté à laquelle renvoient les sourates descendues en son éloge. [La construction « ومن جلالة نزلت في مدحه السور » demeure syntaxiquement incertaine dans cette copie.]
+    33: "Par l’Élu, le Choisi, le meilleur des êtres ; et [par] la majesté à laquelle renvoient les sourates descendues en son éloge. [La construction « ومن جلالة نزلت في مدحه السور » demeure syntaxiquement incertaine dans cette copie.]",
     34: "Puis que les bénédictions soient sur l’Élu aussi longtemps que le soleil du jour se lève et que la lune répand sa clarté.",
     35: "Et que l’agrément divin repose sur Abū Bakr, son successeur, qui se leva après lui pour défendre la religion.",
     36: "Et sur Abū Ḥafṣ, al-Fārūq, son compagnon : ʿUmar, dont la parole tranchait avec équité dans ses jugements.",
