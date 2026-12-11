@@ -1075,26 +1075,30 @@
   "latestCycleExecution": {
     "date": "2026-12-11T05:44:00Z",
     "branch": "dev/corpus-integrity-2026-12-07",
-    "work": "Al-Burda — collation du vers 130, correction de la leçon arabe et de la traduction française",
-    "source": "Al Bourda.docx, page source 6/10; comparaison avec trois témoins secondaires (Salawat PDF p.40, Salawat texte arabe, al-Umda fi i'rab al-Burda).",
-    "arabicTranscription": "Clé 130 existante corrigée et vocalisée: الْمُصْدِرِي الْبِيضَ حُمْرًا بَعْدَ مَا وَرَدَتْ مِنَ الْعِدَا كُلَّ مُسْوَدٍّ مِنَ اللِّمَمِ. Leçon consonantique confirmée par témoins secondaires.",
-    "frenchTranslation": "Traduction 130 révisée: « Les lames blanches revenaient rougies après avoir pénétré parmi les ennemis aux chevelures noires. »",
-    "comparison": "Le sujet est les lames blanches, non les combattants; اللِّمَم rend les chevelures/mèches. Nuances de المصدري encore à valider par spécialiste.",
-    "validation": "Collation primaire + trois témoins secondaires; validation philologique finale non acquise.",
-    "integration": "Deux dictionnaires mis à jour; clé existante conservée; document de collation créé.",
-    "documentation": "docs/corpus/burda/al-burda-verse-130-collation-2026-12-11.md",
+    "work": "Al-Burda — collation des clés 130–133 et révision française de la clé 132",
+    "source": "Al Bourda.docx, page 6/10; Salawat PDF p.40 and Salawat Arabic text (website numbering 129–132 for application keys 130–133).",
+    "arabicTranscription": "Clé 130 corrigée selon le témoin consonantique; vocalisation éditoriale signalée comme variante. Clés 131–133 existantes comparées au témoin; aucune modification arabe.",
+    "frenchTranslation": "Clé 130 révisée (« Les lames blanches revenaient rougies... »); clé 132 révisée (« Armés et bien équipés... »); clés 131 et 133 relues sans modification.",
+    "comparison": "La leçon de la clé 130 est confirmée par trois témoins; les vocalisations de البيض divergent. Clés 131–133 concordantes; la traduction 132 évite d'ajouter séparément armure et armes.",
+    "validation": "Comparaison primaire + témoins secondaires; validation indépendante finale encore requise, notamment pour المصدري, شَاكِي السِّلَاح et السلم.",
+    "integration": "Dictionnaire arabe corrigé pour clé 130; dictionnaire français corrigé pour clés 130 et 132; deux documents de collation.",
+    "documentation": [
+      "docs/corpus/burda/al-burda-verse-130-collation-2026-12-11.md",
+      "docs/corpus/burda/al-burda-verses-131-133-collation-2026-12-11.md"
+    ],
     "commits": {
       "arabic": "062cd25b8577f258c6f9fcbf7fb75eeb140c1178",
-      "french": "766176819fca7275494cc538ff3ba81d595025a9",
-      "documentation": "b3a2357a6979e585958df113807fa8aa73dca7ab"
+      "french": "e0ed4600d0e6e0b8bbb45e59c360687821420ee5",
+      "documentation130": "eede071ba9dc731dd9059eba63821439bfd96421",
+      "documentation131to133": "c26add75c52874c001081a4fc97c795e40630dfb"
     },
     "tests": "TypeScript, test:engine, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
-    "ci": "À vérifier après écriture.",
+    "ci": "Aucun workflow run retourné pour le HEAD final; aucun status check retourné.",
     "preview": "Non vérifiée.",
     "apk": "Indisponible; aucun APK compilé et vérifié.",
     "production": "intacte"
   },
-  "nextPriority": "Poursuivre Al-Burda au vers 131 après audit des clés source/dictionnaire; ensuite résoudre les réserves des trois qasidas avant d'entamer les pages intérieures de Kitāb al-Ajnās.",
+  "nextPriority": "Poursuivre la collation de l'Al-Burda à partir de la clé 134, en confrontant chaque leçon aux sources; ensuite terminer les réserves des trois qasidas avant d'entamer les pages intérieures de Kitāb al-Ajnās.",
   "latestMudariyyaRecensionCollation": {
     "timestamp": "2026-12-10T23:46:00Z",
     "sourceFile": "Al Bourda.docx",
