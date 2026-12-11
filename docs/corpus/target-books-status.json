@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T10:43:33Z",
+  "updatedAt": "2026-12-11T10:45:20Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -188,7 +188,8 @@
       "production": "intacte",
       "solution18572": "Exact Library file Livre solution 18572.pdf verified; num_pages=150; requested title/author retained.",
       "registryCommit": "c332a43c5e5fbe68ac5cdfafd3617e4898aa65af",
-      "branchHeadAfterContentChanges": "16651660f77435353327a57912ab4d7cec927995"
+      "branchHeadAfterContentChanges": "16651660f77435353327a57912ab4d7cec927995",
+      "branchHeadAfterCorpusChanges": "5662f04d8e1eb7e672270c73a44c63900294fcb5"
     }
   },
   "works": [
@@ -1127,13 +1128,16 @@
       "rtl": "not_run",
       "navigation": "not_run",
       "selector": "not_run",
-      "regression": "not_run"
+      "regression": "not_run",
+      "androidPreviewWorkflow": "started_for_french_translation_commit_41773ce5b17921d7c0ad07ae3ffb40f7a2c9bd01",
+      "artifact": "not_downloaded_or_integrity_checked; APK status remains unavailable"
     },
     "notes": [
       "French dictionary separator after key 143 repaired; previous missing comma was a TypeScript syntax defect.",
       "Open interpretive reservations: verses 154, 155, 157 and 159.",
       "The source DOCX paragraph count and direct text extraction were used; no OCR reconstruction."
-    ]
+    ],
+    "corpusChangesHead": "5662f04d8e1eb7e672270c73a44c63900294fcb5"
   },
   "latestCycleExecution": {
     "date": "2026-12-11T07:53:00Z",
