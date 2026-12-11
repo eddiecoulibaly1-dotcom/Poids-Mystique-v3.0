@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T19:52:00Z",
-  "branch": "dev/burda-verses-001-010-review-2026-12-11",
+  "updatedAt": "2026-12-11T20:50:00Z",
+  "branch": "dev/burda-verses-011-020-2026-12-11",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -221,20 +221,27 @@
       "sourceContents": "Source DOCX full text read; 161 principal verses plus 7 additional verses explicitly marked as variant copies. Current branch dictionaries contain 161/161 Arabic/French. Independent comparison and validation pending.",
       "latestBatch": {
         "verses": [
-          39,
-          40,
-          41
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
         ],
-        "source": "Al Bourda.docx, rendered page 9/10, Al-Mudariyya section.",
-        "arabicTranscription": "3/3 existing keys compared with source; no transcription changes.",
-        "frenchTranslation": "3/3 reviewed; verses 40–41 refined and integrated.",
-        "comparison": "Verse 40 phrase الغير remains unresolved and is explicitly marked; verse 41 preserves أو and the night/dawn temporal image.",
-        "validation": "Independent validation pending.",
-        "readerIntegration": "French dictionary updated; visual Original/French rendering not verified.",
+        "source": "Al Bourda.docx, rendered page 2/10; OCR imperfect. Cross-check by Arabic incipit against Salawat and Khzanah witnesses.",
+        "arabicTranscription": "10/10 existing Arabic keys compared by incipit; no Arabic dictionary changes. Printed page-image validation pending.",
+        "frenchTranslation": "10/10 reviewed; keys 11,16,18,20 revised and integrated; six retained after review.",
+        "comparison": "Two independent Arabic witnesses consulted; numbering normalized by incipit. DOCX OCR imperfections and printed image comparison remain noted.",
+        "validation": "Independent editorial validation pending.",
+        "readerIntegration": "French dictionary updated; Original/French visual rendering not tested.",
         "tests": "TypeScript, test:engine, RTL, navigation, selector and regression not executed.",
         "commits": {
-          "translation": "5ea8c7a89e17efcc89df7d9b785718f46de2684c",
-          "collation": "5c28c34d81862cc4c0fcf59452fa78af8c8e4b2b"
+          "translation": "e12b5f2b983662985f9bd0d3df19a2e991fe84cb",
+          "collation": "b43c2f33c60fe8858b3bf0def969feb2ab7613e7"
         }
       },
       "latestWorkingDraft": {
@@ -814,7 +821,7 @@
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
-    "branchRead": "dev/burda-verses-001-010-review-2026-12-11",
+    "branchRead": "dev/burda-verses-011-020-2026-12-11",
     "baseBranch": "dev/muhammadiyya-verse-13-collation-2026-12-11",
     "sourceLibraryAudit": "Al Bourda.docx retrouvé via Library search, matérialisé depuis le file_id exact; 248 paragraphes Word confirmés par python-docx. Les paragraphes 17–26 contiennent les vers Al-Burda 1–10.",
     "findings": [
@@ -822,7 +829,8 @@
       "Les vers Al-Burda 1–10 ont été extraits des paragraphes Word natifs 17–26, puis comparés aux dix clés arabes existantes.",
       "Dix traductions françaises ont été révisées et intégrées; les clés arabes n'ont pas été modifiées.",
       "Le vers 8 conserve البهار et العنَم en translittération, sans identification botanique conjecturale; la nuance de العلم au vers 5 reste à vérifier.",
-      "Le DOCX disponible contient l'introduction, les poèmes et une annonce éditoriale du commentaire abrégé d'Al-Bâjûrî, mais se termine par une invitation à poursuivre sa transcription; le corps des pages de commentaire n'est pas présent dans ce fichier."
+      "Le DOCX disponible contient l'introduction, les poèmes et une annonce éditoriale du commentaire abrégé d'Al-Bâjûrî, mais se termine par une invitation à poursuivre sa transcription; le corps des pages de commentaire n'est pas présent dans ce fichier.",
+      "Automation turn 11 at 20:50: audited live branch list, catalog, registry, Arabic/French dictionaries and Library sources. A branch named content/four-books-integration-cycle11 was listed by GitHub but its registry fetch returned 404; it was not used. The verified working base was dev/burda-verses-001-010-review-2026-12-11 at 56f5c0c. Al-Burda verses 11–20 resumed after the verified 1–10 batch. Native DOCX page 2 OCR was degraded; Arabic dictionary readings were cross-checked by incipit against Salawat and Khzanah Arabic witnesses. No Arabic transcription changes; four French entries (11,16,18,20) revised and integrated; remaining six retained after review. Printed page image comparison still pending."
     ],
     "commits": {
       "translation": "d78dbef29e4226e18add7addd7115069d8256860",
