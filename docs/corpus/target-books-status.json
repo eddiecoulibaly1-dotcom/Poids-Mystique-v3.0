@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T17:48:51Z",
+  "updatedAt": "2026-12-11T17:51:00Z",
   "branch": "dev/poids-mystique-muhammadiyya-01-07-09-16-2026-12-11",
   "policy": {
     "production": "untouched",
@@ -847,7 +847,14 @@
     "ci": "Not checked.",
     "preview": "Not deployed.",
     "apk": "Indisponible.",
-    "production": "untouched"
+    "production": "untouched",
+    "catalogSyntaxFix": {
+      "file": "src/corpus.ts",
+      "issue": "TypeScript CI run #128 failed at line 76 due to an ASCII apostrophe inside a single-quoted source string for the Jawshan catalogue entry.",
+      "fix": "Changed the source description to a double-quoted string and normalized the embedded apostrophe.",
+      "commit": "a513154d715b5d94685c5243e0cbe381b6378bdf",
+      "verification": "Updated source line fetched back from the development branch. A subsequent workflow run/status had not yet appeared at the time of this registry update."
+    }
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
@@ -1273,10 +1280,11 @@
       "french": "c8f65f0a437d174984ae7b9521c5ae4b254e5d39",
       "documentation": "60db0778ac0e05708d32efe8378deb75013f6395"
     },
-    "tests": "TypeScript, test:engine, RTL, navigation, Original/French selector and regression not executed.",
+    "tests": "GitHub Actions Android preview workflow #128 ran on translation commit c8f65f0 and failed at TypeScript check due to the pre-existing apostrophe defect in src/corpus.ts; engine, export and EAS build skipped. Defect corrected in a513154d715b5d94685c5243e0cbe381b6378bdf; follow-up workflow not yet returned at registry update time.",
     "ci": "Not checked for final branch head.",
     "preview": "Not deployed or verified.",
-    "apk": "Indisponible; no build, download and integrity verification.",
-    "production": "untouched"
+    "apk": "Indisponible; workflow #128 stopped at TypeScript check before EAS build.",
+    "production": "untouched",
+    "catalogSyntaxFixCommit": "a513154d715b5d94685c5243e0cbe381b6378bdf"
   }
 }
