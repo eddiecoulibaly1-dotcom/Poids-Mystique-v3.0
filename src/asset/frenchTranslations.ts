@@ -187,8 +187,8 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     141: "Je l’ai servi par un éloge, espérant obtenir par lui la rémission des péchés d’une vie passée dans la poésie et les services.",
     142: "Car la poésie et les services m’ont passé au cou une charge dont je redoute les conséquences ; par eux, je suis comme une bête destinée au sacrifice parmi les troupeaux.",
     143: "J’ai suivi l’égarement de la jeunesse dans ces deux occupations ; je n’en ai recueilli que des péchés et du regret."
-    144: "Quel malheur pour une âme dans son commerce ! Elle n’a pas acheté la religion au prix de ce monde et ne l’a pas même mise en vente.",
-    145: "Celui qui échange son bien futur contre son avantage immédiat verra clairement la perte de cette transaction, qu’elle soit comptant ou à terme.",
+    144: "Quel malheur pour une âme dans son commerce ! Elle n’a pas acheté la religion au prix de ce monde et n’a même pas voulu en entreprendre l’acquisition.",
+    145: "Celui qui cède le bien futur en échange de son avantage immédiat verra clairement son préjudice, dans une vente comme dans un contrat de salam (prix payé d’avance, livraison différée).",
     146: "Si je commets un péché, mon engagement envers le Prophète ne sera pas rompu, et mon lien avec lui ne sera pas tranché.",
     147: "Car j’ai auprès de lui un pacte, du fait que je porte le nom de Muhammad ; or il est le plus fidèle de toutes les créatures à ses engagements.",
     148: "S’il ne me prend pas par la main, par pure grâce, au Jour du retour, alors dis : quelle chute, quelle faute irréparable !",
