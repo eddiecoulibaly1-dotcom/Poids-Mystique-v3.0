@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T21:46:00Z",
-  "branch": "dev/burda-verses-021-030-2026-12-11",
+  "updatedAt": "2026-12-11T22:52:45Z",
+  "branch": "dev/burda-verses-031-040-2026-12-11",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -143,8 +143,8 @@
       }
     },
     "latestCycleAudit": {
-      "branchRead": "dev/poids-mystique-mudariyya-39-41-2026-12-11",
-      "branchHeadAfterCycle": "5c28c34d81862cc4c0fcf59452fa78af8c8e4b2b",
+      "branchRead": "dev/burda-verses-031-040-2026-12-11",
+      "branchHeadAfterCycle": "2711d2f3b2060e1526fdc26800e26a288afe7ae4",
       "filesRead": [
         "src/corpus.ts",
         "src/asset/arabicTranscriptions.ts",
@@ -178,7 +178,12 @@
         "Automation run 11: audited the dedicated development branch and resumed immediately after the documented Al-Mudariyya 19–23 batch. Materialized Al Bourda.docx and extracted native DOCX paragraphs 210–214 (zero-based) for verses 24–28.",
         "Al-Mudariyya verses 24–28: five existing Arabic transcription keys compared directly with native source text; no Arabic changes. Five French entries revised and integrated. Verse 24 phrase بحقك remains a literal rendering pending commentary; verse 28 implicit subject of أتى is explicitly marked uncertain.",
         "Source Library search reconfirmed Al Bourda.docx; it includes poem sections and an editorial description of al-Bajuri commentary, but actual commentary body pages remain unavailable in the extracted file.",
-        "Automation turn 11: audited live branch list and registry; the prior 34–38 batch was already recorded. Resumed at Al-Mudariyya 39–41 using native DOCX rendered page 9/10. Existing Arabic keys 39–41 compared with the source; no Arabic changes. French 40 and 41 refined, with the uncertain phrase الغير explicitly left unresolved."
+        "Automation turn 11: audited live branch list and registry; the prior 34–38 batch was already recorded. Resumed at Al-Mudariyya 39–41 using native DOCX rendered page 9/10. Existing Arabic keys 39–41 compared with the source; no Arabic changes. French 40 and 41 refined, with the uncertain phrase الغير explicitly left unresolved.",
+        "Automation turn 11 at 22:52: audited live branches, main HEAD, current dev branch, catalogue, register, dictionaries and Library source. The latest verified Al-Burda batch was verses 21–30 on dev/burda-verses-021-030-2026-12-11 at 010e6db. The separate content/four-books-integration-cycle11 branch was listed at bf10972; the previous 404 was a stale/incorrect path lookup, not proof the branch did not exist. It was not used.",
+        "Materialized Library Al Bourda.docx (248 paragraphs) and extracted native DOCX paragraphs 47–56 with python-docx. These are Al-Burda verses 31–40; all ten paragraphs were compared with existing ARABIC_TRANSCRIPTIONS.burda keys 31–40. No Arabic transcription changes.",
+        "Al-Burda verses 31–40: five French translations (31,32,33,36,40) revised from Arabic and integrated in FRENCH_TRANSLATIONS.burda. Verse 33 العصم, verse 36 أبر, verse 32 أيما شمم, and verse 40 الديم retain explicit lexical notes pending commentary/independent review.",
+        "The pre-existing latestWorkingDraft entry for verses 31–40 was a working draft; this cycle performed native-source extraction and formal collation. The new collation document records source, Arabic, French, separate statuses, and uncertainty notes.",
+        "Library search surfaced the source document's full editorial description: it claims a 73-page edition and a shortened al-Bajuri commentary, but the accessible DOCX text ends with a request to continue transcription of commentary pages 34–71. The commentary body itself is not in the materialized file; do not mark commentary translated."
       ],
       "commits": {
         "french": "a967a0ddf773f33a24e7d86b9e7059998e8ff83a",
@@ -221,27 +226,28 @@
       "sourceContents": "Source DOCX full text read; 161 principal verses plus 7 additional verses explicitly marked as variant copies. Current branch dictionaries contain 161/161 Arabic/French. Independent comparison and validation pending.",
       "latestBatch": {
         "verses": [
-          11,
-          12,
-          13,
-          14,
-          15,
-          16,
-          17,
-          18,
-          19,
-          20
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
         ],
-        "source": "Al Bourda.docx, rendered page 2/10; OCR imperfect. Cross-check by Arabic incipit against Salawat and Khzanah witnesses.",
-        "arabicTranscription": "10/10 existing Arabic keys compared by incipit; no Arabic dictionary changes. Printed page-image validation pending.",
-        "frenchTranslation": "10/10 reviewed; keys 11,16,18,20 revised and integrated; six retained after review.",
-        "comparison": "Two independent Arabic witnesses consulted; numbering normalized by incipit. DOCX OCR imperfections and printed image comparison remain noted.",
-        "validation": "Independent editorial validation pending.",
+        "source": "Al Bourda.docx, native Word paragraphs 47–56; python-docx extraction from the materialized Library DOCX.",
+        "arabicTranscription": "10/10 existing Arabic keys compared; no transcription edits.",
+        "frenchTranslation": "10/10 reviewed; verses 31,32,33,36,40 revised and integrated; verses 34,35,37,38,39 retained after review.",
+        "comparison": "Native Arabic source, Arabic dictionary and French entries compared verse by verse.",
+        "validation": "Independent philological review pending; notes retained for أيما شمم, العصم, أبر and الديم.",
         "readerIntegration": "French dictionary updated; Original/French visual rendering not tested.",
         "tests": "TypeScript, test:engine, RTL, navigation, selector and regression not executed.",
+        "documentation": "docs/corpus/burda/al-burda-verses-031-040-collation-2026-12-11.md",
         "commits": {
-          "translation": "e12b5f2b983662985f9bd0d3df19a2e991fe84cb",
-          "collation": "b43c2f33c60fe8858b3bf0def969feb2ab7613e7"
+          "translation": "f0e23d79c7c1bf9bde402b91e63d4f97ea45e138",
+          "collation": "2711d2f3b2060e1526fdc26800e26a288afe7ae4"
         }
       },
       "latestWorkingDraft": {
@@ -834,7 +840,9 @@
     ],
     "commits": {
       "translation": "d78dbef29e4226e18add7addd7115069d8256860",
-      "collation": "451e239775555363947808525352faeec8ac53bb"
+      "collation": "451e239775555363947808525352faeec8ac53bb",
+      "burda31to40French": "f0e23d79c7c1bf9bde402b91e63d4f97ea45e138",
+      "burda31to40Collation": "2711d2f3b2060e1526fdc26800e26a288afe7ae4"
     },
     "ci": "Non exécutée pour ce lot.",
     "preview": "Non vérifiée; aucun déploiement déclenché.",
@@ -1052,19 +1060,19 @@
     "production": "untouched; no Release APK signed or published."
   },
   "lastRun": {
-    "date": "2026-12-11T21:46:00Z",
-    "segment": "Al-Burda verses 21–30",
-    "source": "Al Bourda.docx native paragraphs 37–46 (python-docx zero-based)",
-    "sourceStatus": "10/10 native source paragraphs extracted",
+    "date": "2026-12-11T22:52:45Z",
+    "segment": "Al-Burda verses 31–40",
+    "source": "Al Bourda.docx native Word paragraphs 47–56 (python-docx zero-based), Library file materialized and extracted",
+    "sourceStatus": "10/10 source paragraphs extracted directly",
     "arabicTranscriptionStatus": "10/10 existing Arabic keys compared; no Arabic dictionary changes",
-    "frenchTranslationStatus": "10/10 reviewed; verses 21, 24, 29 and 30 revised and integrated",
-    "comparisonStatus": "Primary Arabic-to-French comparison documented for all ten verses",
-    "validationStatus": "Independent philological validation pending; lexical notes retained for verses 21, 24, 29 and 30",
-    "integrationStatus": "French dictionary updated; Original/French visual rendering not verified",
-    "documentation": "docs/corpus/burda/al-burda-verses-021-030-collation-2026-12-11.md",
+    "frenchTranslationStatus": "10/10 reviewed; verses 31,32,33,36,40 revised and integrated",
+    "comparisonStatus": "Primary DOCX Arabic compared with dictionary transcriptions and French renderings for all ten verses",
+    "validationStatus": "Independent philological validation pending; lexical notes retained for verses 32,33,36,40",
+    "integrationStatus": "FRENCH_TRANSLATIONS.burda updated; collation document created; visual Original/French reader rendering not verified",
+    "documentation": "docs/corpus/burda/al-burda-verses-031-040-collation-2026-12-11.md",
     "commits": {
-      "french": "400d2e4f2095c82a9a9f42f12c307eeb5eaa2195",
-      "documentation": "4f2a9893b6626247946de789fbbf5b65575f54fe"
+      "french": "f0e23d79c7c1bf9bde402b91e63d4f97ea45e138",
+      "documentation": "2711d2f3b2060e1526fdc26800e26a288afe7ae4"
     },
     "tests": {
       "typescript": "not run",
@@ -1074,7 +1082,7 @@
       "selector": "not run",
       "regression": "not run"
     },
-    "ci": "No workflow run verified for this new HEAD",
+    "ci": "No workflow run verified for this branch HEAD",
     "preview": "not deployed or verified",
     "apk": "unavailable; no build, download or integrity verification",
     "production": "untouched"
