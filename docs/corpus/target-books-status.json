@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:52:55Z",
-  "branch": "dev/corpus-integrity-2026-12-07",
+  "updatedAt": "2026-12-11T12:44:00Z",
+  "branch": "dev/poids-mystique-mudariyya-19-23-2026-12-11",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -143,8 +143,8 @@
       }
     },
     "latestCycleAudit": {
-      "branchRead": "dev/corpus-integrity-2026-12-07",
-      "branchHeadAfterCycle": "pending",
+      "branchRead": "dev/poids-mystique-mudariyya-19-23-2026-12-11",
+      "branchHeadAfterCycle": "pending-final-verification",
       "filesRead": [
         "src/corpus.ts",
         "src/asset/arabicTranscriptions.ts",
@@ -172,7 +172,8 @@
         "Les sept vers additionnels ont été collationnés à la section source dédiée; la clé 164 a reçu une révision française. Le vers 168 annonce textuellement 160 vers; divergence avec le décompte de 161 vers principaux conservée comme réserve.",
         "Al-Burda verses 151–161 extracted directly from Al Bourda.docx native Word paragraphs 167–177; all eleven Arabic dictionary keys compared with source.",
         "French translations 151–161 revised and integrated; unresolved notes explicitly retained for verses 154, 155, 157 and 159.",
-        "Detected and repaired missing comma after French dictionary key 143, which had made the object literal syntactically invalid."
+        "Detected and repaired missing comma after French dictionary key 143, which had made the object literal syntactically invalid.",
+        "Cycle 11 automation: Al-Mudariyya verses 19–23 read on page 8/10 of Library DOCX; Arabic dictionary keys 19–23 compared; French entries revised from Arabic. Verse 21 retained with explicit uncertainty note. A missing comma after Al-Burda French key 161 was detected in the fetched source and repaired in the same translation update."
       ],
       "commits": {
         "french": "a967a0ddf773f33a24e7d86b9e7059998e8ff83a",
@@ -180,7 +181,9 @@
         "catalog": "bb33b039e11b008e782361f5117ac5e3018ab748",
         "documentation": "4694ca30c1b671a6fa0ee0eb55834c9ca87b29f7",
         "additionalFrench": "8f3bbc35719f226c693d188404ecb474fc6f6b5d",
-        "additionalCollation": "16651660f77435353327a57912ab4d7cec927995"
+        "additionalCollation": "16651660f77435353327a57912ab4d7cec927995",
+        "mudariyya19_23": "2f58da911038d708aa75a1f664f28179d49c9242",
+        "mudariyya19_23Collation": "7c8a21b5b7d4987c3edac74368d72d268ad55c44"
       },
       "ci": "Non exécutée dans ce cycle.",
       "preview": "Non vérifiée; aucun déploiement déclenché.",
@@ -204,43 +207,30 @@
       "sourceStatus": "Library source found: Al Bourda.docx (libfile_fc1ba2e8df8c81919875a3a4a3aa5d95)",
       "arabicTranscription": "161/161 vers principaux et 7/7 vers additionnels présents (168 clés au total) dans le dictionnaire arabe.",
       "frenchTranslation": "161/161 vers principaux et 7/7 vers additionnels présents (168 clés au total) dans le dictionnaire français.",
-      "comparison": "Vers additionnels 162–168 collationnés avec la section الأبيات الملحقة في بعض النسخ du DOCX; clé 164 révisée. Validation indépendante des variantes encore en attente.",
+      "comparison": "Vers additionnels 162–168 collationnés; Al-Mudariyya 19–23 comparés à la source et révisés. Validation indépendante globale en attente.",
       "validation": "Validation éditoriale indépendante des 161 vers en attente; ne pas confondre intégration dictionnaire et validation finale.",
       "applicationIntegration": "168 paires de clés arabes/françaises présentes dans les dictionnaires; 7 variantes restent distinctes du corps principal. Rendu Original/Français et tests restent à vérifier.",
       "tests": "Typecheck/CI à confirmer sur le run Android Preview #79; RTL, navigation, sélecteur et régression non vérifiés.",
       "sourceContents": "Source DOCX full text read; 161 principal verses plus 7 additional verses explicitly marked as variant copies. Current branch dictionaries contain 161/161 Arabic/French. Independent comparison and validation pending.",
       "latestBatch": {
         "verses": [
-          144,
-          145,
-          146,
-          147,
-          148,
-          149,
-          150
+          19,
+          20,
+          21,
+          22,
+          23
         ],
-        "source": "Al Bourda.docx, word/document.xml, paragraphes Word 160–166; extraction directe des nœuds w:t depuis le fichier DOCX matérialisé. L’OCR rendu de la page 7 est dégradé et n’a pas servi à reconstituer le texte.",
-        "arabicTranscription": "7/7 leçons confrontées au XML natif; dictionnaire arabe inchangé car les clés 144–150 étaient déjà présentes.",
-        "frenchTranslation": "7/7 relues; vers 144 et 145 corrigés dans FRENCH_TRANSLATIONS.burda; vers 146–150 conservés après comparaison.",
-        "comparison": "Comparaison arabe/français effectuée pour 7/7. Les vers 144–145 ont été éclairés par des commentaires grammaticaux secondaires; divergences de numérotation entre témoins notées.",
-        "reviewNotes": [
-          "144 : لم تسم — commentaire grammatical consulté : ne pas vouloir l’achat et ne pas l’entreprendre. Ancienne traduction « ne pas la mettre en vente » incorrecte; correction vers « n’a même pas voulu en entreprendre l’acquisition ».",
-          "145 : السلم — contrat de salam, prix payé d’avance et livraison différée. Ancienne formule « comptant ou à terme » trop vague; précision ajoutée.",
-          "146–150 : traductions existantes comparées à la leçon arabe du DOCX et conservées sans modification."
-        ],
-        "validation": "Comparaison primaire XML et éclairage de témoins secondaires effectués; validation éditoriale indépendante finale encore en attente.",
-        "readerIntegration": "Clés 144–150 présentes dans les dictionnaires; traductions françaises 144–145 mises à jour. Rendu des vues Original/Français non testé.",
-        "tests": "TypeScript, test:engine, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
-        "documentation": "docs/corpus/burda/al-burda-verses-144-150-source-collation-2026-12-11.md",
+        "source": "Al Bourda.docx, page 8/10, section القصيدة المضرية في الصلاة على خير البرية; direct page text inspection.",
+        "arabicTranscription": "5/5 keys already present and compared with the source; no Arabic dictionary change.",
+        "frenchTranslation": "5/5 entries reviewed; verses 19, 20, 21 and 23 revised; verse 22 retained after source comparison.",
+        "comparison": "Arabic/French comparison completed for 5/5. Verse 21 remains literal with an explicit unresolved numerical-construction note.",
+        "validation": "Independent philological validation pending.",
+        "readerIntegration": "French dictionary updated on a dedicated development branch; visual Original/French reader rendering not tested.",
+        "tests": "TypeScript, RTL, navigation, selector and regression tests not executed.",
         "commits": {
-          "french": "e75421f687a2cf93d68603d027e241a865b065ab",
-          "documentation": "e008e5a1895b9c34fd842c71d8b043a0895741f9"
-        },
-        "ci": "Non vérifiée.",
-        "preview": "Non vérifiée; aucun déploiement déclenché.",
-        "apk": "Indisponible; aucun APK compilé et vérifié.",
-        "production": "intacte",
-        "countedAsValidated": "source-to-translation comparison only; not final independent editorial validation"
+          "translation": "2f58da911038d708aa75a1f664f28179d49c9242",
+          "collation": "7c8a21b5b7d4987c3edac74368d72d268ad55c44"
+        }
       },
       "latestWorkingDraft": {
         "verses": [
