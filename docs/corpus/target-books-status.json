@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T09:49:03Z",
+  "updatedAt": "2026-12-11T10:43:33Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -144,7 +144,7 @@
     },
     "latestCycleAudit": {
       "branchRead": "dev/corpus-integrity-2026-12-07",
-      "branchHeadAfterCycle": "c332a43c5e5fbe68ac5cdfafd3617e4898aa65af",
+      "branchHeadAfterCycle": "pending",
       "filesRead": [
         "src/corpus.ts",
         "src/asset/arabicTranscriptions.ts",
@@ -169,7 +169,10 @@
         "Al-Burda editorial foreword paragraphs 10–14 translated from the native DOCX text and committed separately; not counted as verse-dictionary entries.",
         "The available DOCX contains the editorial description of al-Bajuri's abridged commentary but not the actual commentary pages; previous assertion that this file exposes all 73 pages is not supported by its extracted content.",
         "Audit corrigé : les dictionnaires Al-Burda contiennent 168 clés chacun (161 vers principaux + 7 vers additionnels), et non 161 clés au total. Les clés 162–168 ont été recomptées directement dans les fichiers de la branche.",
-        "Les sept vers additionnels ont été collationnés à la section source dédiée; la clé 164 a reçu une révision française. Le vers 168 annonce textuellement 160 vers; divergence avec le décompte de 161 vers principaux conservée comme réserve."
+        "Les sept vers additionnels ont été collationnés à la section source dédiée; la clé 164 a reçu une révision française. Le vers 168 annonce textuellement 160 vers; divergence avec le décompte de 161 vers principaux conservée comme réserve.",
+        "Al-Burda verses 151–161 extracted directly from Al Bourda.docx native Word paragraphs 167–177; all eleven Arabic dictionary keys compared with source.",
+        "French translations 151–161 revised and integrated; unresolved notes explicitly retained for verses 154, 155, 157 and 159.",
+        "Detected and repaired missing comma after French dictionary key 143, which had made the object literal syntactically invalid."
       ],
       "commits": {
         "french": "a967a0ddf773f33a24e7d86b9e7059998e8ff83a",
@@ -1109,15 +1112,28 @@
     "production": "untouched; no Release APK signed or published."
   },
   "lastRun": {
-    "date": "2026-12-10T07:56:00Z",
-    "branch": "dev/corpus-integrity-2026-12-07",
-    "work": "Al-Mudariyya vers 1–10 : extraction XML native, comparaison primaire et révision/intégration des traductions françaises 1–9",
-    "result": "10 vers contrôlés à la source ; 9 formulations françaises révisées dans le dictionnaire applicatif ; vers 2 et 4 portent des réserves lexicales ; vers 10 conservé après revue.",
-    "commits": {
-      "review": "b88d774c9321a5bb61d402080a1b4fba26bfff42",
-      "french": "974661941e79965657de3232f5e0f5a118fbbb85"
+    "date": "2026-12-11T10:43:33Z",
+    "segment": "Al-Burda verses 151-161",
+    "source": "Al Bourda.docx native DOCX paragraphs 167-177",
+    "sourceStatus": "available_and_read",
+    "arabicTranscriptionStatus": "11_of_11_compared_no_changes",
+    "frenchTranslationStatus": "11_of_11_revised_and_integrated",
+    "comparisonStatus": "completed_with_open_lexical_and_commentary_reservations",
+    "validationStatus": "independent_validation_pending",
+    "integrationStatus": "french_dictionary_updated",
+    "tests": {
+      "typescript": "not_run",
+      "engine": "not_run",
+      "rtl": "not_run",
+      "navigation": "not_run",
+      "selector": "not_run",
+      "regression": "not_run"
     },
-    "production": "untouched; no Release APK signed or published"
+    "notes": [
+      "French dictionary separator after key 143 repaired; previous missing comma was a TypeScript syntax defect.",
+      "Open interpretive reservations: verses 154, 155, 157 and 159.",
+      "The source DOCX paragraph count and direct text extraction were used; no OCR reconstruction."
+    ]
   },
   "latestCycleExecution": {
     "date": "2026-12-11T07:53:00Z",
