@@ -182,7 +182,8 @@
         "Automation follow-up 23:50 UTC: Al-Burda keys 41–60 were already transcribed and translated in the reader dictionaries and documented in segment-verses-041-060-xml-integrated.md; no duplicate batch was created.",
         "Independent witness al-Umda fi I'rab al-Burda, p.41, footnotes 2–3: المنفحم means one rendered silent by inability in disputation; أمم means proximity. Existing translations for dictionary keys 49–50 were refined. Witness numbering at this section is one lower than the DOCX/dictionary keys; keys preserved.",
         "Register history preserved: the previous 31–40 batch was moved into burda.batchHistory before setting the latest batch to the 49–50 lexical review; no prior work was discarded.",
-        "Library search for al-Bajuri commentary returned only Al Bourda.docx and its editorial introduction/description; no separate commentary pages or full source PDF were found in Library. Do not claim the commentary body is translated."
+        "Library search for al-Bajuri commentary returned only Al Bourda.docx and its editorial introduction/description; no separate commentary pages or full source PDF were found in Library. Do not claim the commentary body is translated.",
+        "Commentary source discovery: Library still contains only Al Bourda.docx, whose accessible body has poem texts and editorial foreword but not the commentary pages. Web research identified an Internet Archive download candidate described as the abridged al-Bajuri commentary (73-page copy), but the PDF could not be retrieved in this run; treat as a lead, not an inspected source."
       ],
       "commits": {
         "french": "a967a0ddf773f33a24e7d86b9e7059998e8ff83a",
@@ -490,6 +491,18 @@
             "translation": "f0e23d79c7c1bf9bde402b91e63d4f97ea45e138",
             "collation": "2711d2f3b2060e1526fdc26800e26a288afe7ae4"
           }
+        }
+      ],
+      "commentarySourceLeads": [
+        {
+          "title": "مختصر شرح البردة للباجوري (candidate 73-page PDF)",
+          "url": "https://archive.org/download/bajoury/شرح%20البردة%20للباجوري.pdf",
+          "status": "Link identified from a bibliographic list; direct PDF retrieval failed; pages not inspected."
+        },
+        {
+          "title": "حاشية إبراهيم الباجوري على متن البردة",
+          "url": "https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/6240597/",
+          "status": "National Library of Tunisia catalogue record: Arabic printed edition, Cairo 1887, 88 pages; includes Khalid al-Azhari commentary in the margin; copy availability/download not verified."
         }
       ]
     },
