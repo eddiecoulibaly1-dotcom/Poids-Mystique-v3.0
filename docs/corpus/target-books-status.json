@@ -882,7 +882,7 @@
       ],
       "note": "81 clés communes après ajout des pages 142–145; présence dans les dictionnaires, pas validation éditoriale complète."
     },
-    "branchHeadAfterCycle": "pending registry commit",
+    "branchHeadAfterCycle": "see latestRegistryCommit",
     "latestAdditionalVersesBatch": {
       "work": "Al-Burda",
       "source": "Al Bourda.docx, paragraphs 178–185; heading explicitly says verses appended in some copies.",
@@ -905,7 +905,11 @@
       "Verse 24 French rendering refined and integrated literally: 'Tout cela est multiplié par le droit qui T’est dû, selon les souffles de Tes créatures, qu’ils soient peu nombreux ou nombreux.' The nuance of بحقك remains flagged for commentary review.",
       "Verses 16,17,18,28 remain explicitly unvalidated due unresolved ellipsis, lexeme/technical reading, syntax, or implicit subject."
     ],
-    "ci": "Not run in this cycle."
+    "ci": "Not run in this cycle.",
+    "branchHeadBeforeRegistryCommit": "dde72025758a0a2adaa401684d727132edf3e484",
+    "sourceLibraryAudit": {
+      "alBourdaDocx": "Library file file_0000000046fc8210abec17c5acd51bc3 materialized; python-docx read 248 paragraphs. Indexed rendered-page metadata reports 10 pages; no rendered page images were returned for this DOCX. Al-Bajuri commentary body not found in extracted paragraphs; the file ends with an invitation to continue its transcription."
+    }
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
@@ -1297,5 +1301,6 @@
     "preview": "Not verified; no deployment triggered.",
     "apk": "Indisponible; no build/download/integrity verification.",
     "production": "untouched"
-  }
+  },
+  "latestRegistryCommit": "pending"
 }
