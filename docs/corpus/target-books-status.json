@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T02:43:46Z",
+  "updatedAt": "2026-12-11T04:47:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -1073,24 +1073,26 @@
     "production": "untouched; no Release APK signed or published"
   },
   "latestCycleExecution": {
-    "date": "2026-12-11T03:44:57Z",
+    "date": "2026-12-11T04:47:00Z",
     "branch": "dev/corpus-integrity-2026-12-07",
-    "work": "Al-Muhammadiyya — collation source primaire des vers 1–16",
-    "source": "Al Bourda.docx, page rendue 9/10, section القصيدة المحمدية للإمام البوصيري; Library ref turn9file0.",
-    "arabicTranscription": "16/16 clés arabes existantes confrontées au texte de la source; OCR rendu dégradé, aucune nouvelle transcription ajoutée.",
-    "frenchTranslation": "16/16 traductions françaises existantes relues depuis l'arabe; aucune nouvelle traduction comptée et aucune correction canonique effectuée.",
-    "comparison": "Comparaison primaire 16/16. Vers 8 réservé: construction مجملاً حقاً على علم non résolue par le seul témoin disponible.",
-    "validation": "Validation indépendante et seconde édition en attente.",
-    "integration": "Aucune modification des dictionnaires; document de collation créé.",
-    "documentation": "docs/corpus/burda/al-muhammadiyya-verses-001-016-source-collation-2026-12-11.md",
-    "documentationCommit": "1e94bb7fcc36e674107af0606c4d3cb2ab96adfb",
-    "tests": "TypeScript, moteur, RTL, navigation, sélecteur et régression non exécutés.",
-    "ci": "Non déclenchée.",
+    "work": "Al-Burda — révision et intégration des traductions françaises des vers 124–129",
+    "source": "Al Bourda.docx, word/document.xml, paragraphes Word 140–145.",
+    "arabicTranscription": "6/6 clés arabes préexistantes comparées au XML natif; aucune nouvelle transcription ajoutée.",
+    "frenchTranslation": "6/6 traductions françaises révisées et intégrées au dictionnaire.",
+    "comparison": "Source primaire comparée pour les six vers; notes lexicales et métaphoriques consignées.",
+    "validation": "Validation indépendante en attente; lot non compté comme définitivement validé.",
+    "integration": "src/asset/frenchTranslations.ts modifié; document de collation créé.",
+    "commits": {
+      "french": "d4d3003e7664756c0939bcdbf5f007e5a3d61db0",
+      "documentation": "425802f107ac4111273a6906126bf330fc882aa0"
+    },
+    "tests": "Non exécutés.",
+    "ci": "Non vérifiée.",
     "preview": "Non vérifiée.",
-    "apk": "Indisponible; aucun APK compilé et vérifié pour ce HEAD.",
+    "apk": "Indisponible.",
     "production": "intacte"
   },
-  "nextPriority": "Résoudre la réserve du vers 8 de l'Al-Muhammadiyya par une seconde édition arabe, puis poursuivre la validation des trois qasidas; commentaires al-Bājūrī indisponibles dans le DOCX reçu. Après clôture de cette priorité, reprendre les pages intérieures de Kitāb al-Ajnās.",
+  "nextPriority": "Poursuivre la collation des vers Al-Burda à partir du vers 130; vers 130 source XML à vérifier car la leçon transcrite dans le DOCX (المصدري البيض) paraît suspecte et ne doit pas être normalisée sans témoin. Puis résoudre les réserves des trois qasidas avant Kitāb al-Ajnās.",
   "latestMudariyyaRecensionCollation": {
     "timestamp": "2026-12-10T23:46:00Z",
     "sourceFile": "Al Bourda.docx",
@@ -1138,5 +1140,33 @@
     "documentationCommit": "a507e26ab67d76ac552a024d9ef4462a2a4c97e7",
     "tests": "TypeScript, engine, RTL, navigation, selector and regression not run",
     "production": "untouched"
+  },
+  "latestBurdaVerses124to129Review": {
+    "timestamp": "2026-12-11T04:47:00Z",
+    "source": "Al Bourda.docx, word/document.xml, paragraphes Word 140–145; extraction directe des nœuds w:t.",
+    "verses": [
+      124,
+      125,
+      126,
+      127,
+      128,
+      129
+    ],
+    "arabicTranscription": "6/6 transcriptions déjà présentes dans ARABIC_TRANSCRIPTIONS.burda et confrontées au XML natif; aucune nouvelle clé arabe ajoutée.",
+    "frenchTranslation": "6/6 traductions françaises révisées dans FRENCH_TRANSLATIONS.burda.",
+    "comparison": "Comparaison primaire arabe↔français effectuée pour les six vers; nuances lexicales de khamis, musta'sil, mawsulat al-rahim et al-wakham documentées.",
+    "validation": "Validation indépendante en attente; traduction du vers 129 et nuances lexicales de 125/126 à revoir par un spécialiste.",
+    "integration": "Dictionnaire français modifié; intégration page-image/lecteur non vérifiée.",
+    "documentation": "docs/corpus/burda/al-burda-verses-124-129-source-collation-2026-12-11.md",
+    "commits": {
+      "french": "d4d3003e7664756c0939bcdbf5f007e5a3d61db0",
+      "documentation": "425802f107ac4111273a6906126bf330fc882aa0"
+    },
+    "tests": "TypeScript, moteur, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
+    "ci": "Non vérifiée.",
+    "preview": "Non vérifiée.",
+    "apk": "Indisponible; aucun APK compilé et vérifié.",
+    "production": "intacte",
+    "countedAsValidated": false
   }
 }
