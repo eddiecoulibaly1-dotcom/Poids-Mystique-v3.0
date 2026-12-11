@@ -218,22 +218,22 @@
       "sourceContents": "Source DOCX full text read; 161 principal verses plus 7 additional verses explicitly marked as variant copies. Current branch dictionaries contain 161/161 Arabic/French. Independent comparison and validation pending.",
       "latestBatch": {
         "verses": [
-          29,
-          30,
-          31,
-          32,
-          33
+          34,
+          35,
+          36,
+          37,
+          38
         ],
-        "source": "Al Bourda.docx, rendered pages 8–9, section القصيدة المضرية في الصلاة على خير البرية.",
-        "arabicTranscription": "5/5 existing Arabic keys compared; no transcription changes.",
-        "frenchTranslation": "5/5 French entries revised and integrated into src/asset/frenchTranslations.ts.",
-        "comparison": "Verse 31 phrase لها الأخلاق ضائقة and verse 33 construction ومن جلالة نزلت في مدحه السور retained with explicit uncertainty notes.",
-        "validation": "Independent philological validation pending; verses 31 and 33 require a clearer witness/commentary.",
+        "source": "Al Bourda.docx, rendered page 9/10, Al-Mudariyya section.",
+        "arabicTranscription": "5/5 existing keys compared with page source; no transcription changes.",
+        "frenchTranslation": "5/5 translations reviewed; verse 36 refined and integrated.",
+        "comparison": "Verse 36 'القول الفصل' rendered as decisive/authoritative speech; removed unsupported addition 'avec équité'.",
+        "validation": "Independent validation pending.",
         "readerIntegration": "French dictionary updated; visual Original/French rendering not verified.",
         "tests": "TypeScript, test:engine, RTL, navigation, selector and regression not executed.",
         "commits": {
-          "translation": "a8a7f829d30c0c6d7f455a640935889d40c37132",
-          "collation": "4314b49ff4405d7dc0d3bdc867e75510ea710bea"
+          "translation": "34537e12cc4d57a89407a63d75043439b9975278",
+          "collation": "7a2bdb436504e251c62bd1437e5c5e3aa36a29f6"
         }
       },
       "latestWorkingDraft": {
@@ -847,7 +847,9 @@
       "mudariyyaXmlReview": "a7419e92221ba63e4894ef4bb86439e3aec70616",
       "muhammadiyyaVerse8Collation": "b6426cb3d71dd8a0a67837d0dcd30f65657b370e",
       "mudariyya29_33": "a8a7f829d30c0c6d7f455a640935889d40c37132",
-      "mudariyya29_33Collation": "4314b49ff4405d7dc0d3bdc867e75510ea710bea"
+      "mudariyya29_33Collation": "4314b49ff4405d7dc0d3bdc867e75510ea710bea",
+      "mudariyya34_38": "34537e12cc4d57a89407a63d75043439b9975278",
+      "mudariyya34_38Collation": "7a2bdb436504e251c62bd1437e5c5e3aa36a29f6"
     },
     "preview": "Not deployed or verified.",
     "apk": "Indisponible; no test APK built, downloaded and integrity-checked.",
@@ -913,7 +915,8 @@
       "Verses 16,17,18,28 remain explicitly unvalidated due unresolved ellipsis, lexeme/technical reading, syntax, or implicit subject.",
       "Automation turn 11: resumed from the confirmed Al-Mudariyya 24–28 batch. Read the Library DOCX rendered pages 8–9 directly; compared existing Arabic keys 29–33 with the printed Arabic source.",
       "Al-Mudariyya 29–33: five existing Arabic entries compared; no transcription change. French translations 29–33 revised from Arabic. Verse 31 sequence لها الأخلاق ضائقة and verse 33 construction ومن جلالة نزلت في مدحه السور explicitly retained as unresolved philological uncertainties.",
-      "Post-write syntax inspection caught missing closing quote/comma delimiters on newly revised Al-Mudariyya keys 31 and 33; corrected immediately in commit a8a7f829d30c0c6d7f455a640935889d40c37132. Static delimiter inspection now passes for both lines; full TypeScript typecheck remains unrun."
+      "Post-write syntax inspection caught missing closing quote/comma delimiters on newly revised Al-Mudariyya keys 31 and 33; corrected immediately in commit a8a7f829d30c0c6d7f455a640935889d40c37132. Static delimiter inspection now passes for both lines; full TypeScript typecheck remains unrun.",
+      "Automation turn 11 continued immediately with Al-Mudariyya verses 34–38 from rendered page 9; all five Arabic entries compared; French verse 36 refined to avoid adding 'equity' absent from القول الفصل."
     ],
     "ci": "No CI run verified for this batch.",
     "branchHeadBeforeRegistryCommit": "dde72025758a0a2adaa401684d727132edf3e484",
