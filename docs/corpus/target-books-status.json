@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T12:44:00Z",
+  "updatedAt": "2026-12-11T13:51:00Z",
   "branch": "dev/poids-mystique-mudariyya-19-23-2026-12-11",
   "policy": {
     "production": "untouched",
@@ -149,7 +149,8 @@
         "src/corpus.ts",
         "src/asset/arabicTranscriptions.ts",
         "src/asset/frenchTranslations.ts",
-        "docs/corpus/target-books-status.json"
+        "docs/corpus/target-books-status.json",
+        "package.json"
       ],
       "sourceLibraryAudit": {
         "pdfFilesListed": 26,
@@ -173,7 +174,10 @@
         "Al-Burda verses 151–161 extracted directly from Al Bourda.docx native Word paragraphs 167–177; all eleven Arabic dictionary keys compared with source.",
         "French translations 151–161 revised and integrated; unresolved notes explicitly retained for verses 154, 155, 157 and 159.",
         "Detected and repaired missing comma after French dictionary key 143, which had made the object literal syntactically invalid.",
-        "Cycle 11 automation: Al-Mudariyya verses 19–23 read on page 8/10 of Library DOCX; Arabic dictionary keys 19–23 compared; French entries revised from Arabic. Verse 21 retained with explicit uncertainty note. A missing comma after Al-Burda French key 161 was detected in the fetched source and repaired in the same translation update."
+        "Cycle 11 automation: Al-Mudariyya verses 19–23 read on page 8/10 of Library DOCX; Arabic dictionary keys 19–23 compared; French entries revised from Arabic. Verse 21 retained with explicit uncertainty note. A missing comma after Al-Burda French key 161 was detected in the fetched source and repaired in the same translation update.",
+        "Automation run 11: audited the dedicated development branch and resumed immediately after the documented Al-Mudariyya 19–23 batch. Materialized Al Bourda.docx and extracted native DOCX paragraphs 210–214 (zero-based) for verses 24–28.",
+        "Al-Mudariyya verses 24–28: five existing Arabic transcription keys compared directly with native source text; no Arabic changes. Five French entries revised and integrated. Verse 24 phrase بحقك remains a literal rendering pending commentary; verse 28 implicit subject of أتى is explicitly marked uncertain.",
+        "Source Library search reconfirmed Al Bourda.docx; it includes poem sections and an editorial description of al-Bajuri commentary, but actual commentary body pages remain unavailable in the extracted file."
       ],
       "commits": {
         "french": "a967a0ddf773f33a24e7d86b9e7059998e8ff83a",
@@ -207,29 +211,29 @@
       "sourceStatus": "Library source found: Al Bourda.docx (libfile_fc1ba2e8df8c81919875a3a4a3aa5d95)",
       "arabicTranscription": "161/161 vers principaux et 7/7 vers additionnels présents (168 clés au total) dans le dictionnaire arabe.",
       "frenchTranslation": "161/161 vers principaux et 7/7 vers additionnels présents (168 clés au total) dans le dictionnaire français.",
-      "comparison": "Vers additionnels 162–168 collationnés; Al-Mudariyya 19–23 comparés à la source et révisés. Validation indépendante globale en attente.",
+      "comparison": "Al-Mudariyya 19–23 and 24–28 compared against native DOCX text; independent validation still pending.",
       "validation": "Validation éditoriale indépendante des 161 vers en attente; ne pas confondre intégration dictionnaire et validation finale.",
       "applicationIntegration": "168 paires de clés arabes/françaises présentes dans les dictionnaires; 7 variantes restent distinctes du corps principal. Rendu Original/Français et tests restent à vérifier.",
       "tests": "Typecheck/CI à confirmer sur le run Android Preview #79; RTL, navigation, sélecteur et régression non vérifiés.",
       "sourceContents": "Source DOCX full text read; 161 principal verses plus 7 additional verses explicitly marked as variant copies. Current branch dictionaries contain 161/161 Arabic/French. Independent comparison and validation pending.",
       "latestBatch": {
         "verses": [
-          19,
-          20,
-          21,
-          22,
-          23
+          24,
+          25,
+          26,
+          27,
+          28
         ],
-        "source": "Al Bourda.docx, page 8/10, section القصيدة المضرية في الصلاة على خير البرية; direct page text inspection.",
-        "arabicTranscription": "5/5 keys already present and compared with the source; no Arabic dictionary change.",
-        "frenchTranslation": "5/5 entries reviewed; verses 19, 20, 21 and 23 revised; verse 22 retained after source comparison.",
-        "comparison": "Arabic/French comparison completed for 5/5. Verse 21 remains literal with an explicit unresolved numerical-construction note.",
-        "validation": "Independent philological validation pending.",
-        "readerIntegration": "French dictionary updated on a dedicated development branch; visual Original/French reader rendering not tested.",
-        "tests": "TypeScript, RTL, navigation, selector and regression tests not executed.",
+        "source": "Al Bourda.docx, native DOCX paragraphs 210–214 (zero-based), section القصيدة المضرية في الصلاة على خير البرية.",
+        "arabicTranscription": "5/5 existing keys compared with native source; no Arabic dictionary changes.",
+        "frenchTranslation": "5/5 French entries revised and integrated into src/asset/frenchTranslations.ts.",
+        "comparison": "Verse 24 literal phrase بحقك retained with commentary caveat; verse 28 implicit subject of أتى explicitly marked uncertain.",
+        "validation": "Independent philological review pending, especially verses 24 and 28.",
+        "readerIntegration": "French dictionary updated; Original/French visual rendering not tested.",
+        "tests": "TypeScript, test:engine, RTL, navigation, selector and regression tests not executed.",
         "commits": {
-          "translation": "2f58da911038d708aa75a1f664f28179d49c9242",
-          "collation": "7c8a21b5b7d4987c3edac74368d72d268ad55c44"
+          "translation": "0896d1c3b7cd6eaa2b20eae1b0c672b4aed75897",
+          "collation": "66fda90e5aa886ca2c570bb70e0ee9617e554154"
         }
       },
       "latestWorkingDraft": {
