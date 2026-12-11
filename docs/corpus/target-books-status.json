@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T18:44:00Z",
-  "branch": "dev/muhammadiyya-verse-13-collation-2026-12-11",
+  "updatedAt": "2026-12-11T19:46:00Z",
+  "branch": "dev/burda-verses-001-010-review-2026-12-11",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -814,30 +814,24 @@
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
-    "branchRead": "dev/poids-mystique-muhammadiyya-01-07-09-16-2026-12-11",
-    "branchHeadBeforeCycle": "6f7281ddaeb3aa1e5315870d93a7f5d4b51cdbd5",
-    "sourceLibrary": "Al Bourda.docx matérialisé; 248 paragraphes natifs. Al-Muhammadiyya vers 1–16 aux paragraphes 229–244 (zéro-index); vers 13 au paragraphe 241.",
-    "sourceTextVerse13": "مُحَمَّدٌ ضَاحِكٌ لِلضَّيْفِ مُكْرِمُهُ مُحَمَّدٌ جَارُهُ وَاللهِ لَمْ يُضَمِ",
-    "work": "Vers 13 recollationné à partir du DOCX natif et de trois témoins externes indépendants (Markaz al-Fuhum, Dhikr Hub, PDF Misbahul Quran). Sens « le voisin n'est jamais lésé » corroboré; transcription arabe conservée sans correction. Traduction française 13 affinée et intégrée.",
-    "verse8": "Non traité dans ce lot; arbitrage toujours ouvert.",
+    "branchRead": "dev/burda-verses-001-010-review-2026-12-11",
+    "baseBranch": "dev/muhammadiyya-verse-13-collation-2026-12-11",
+    "sourceLibraryAudit": "Al Bourda.docx retrouvé via Library search, matérialisé depuis le file_id exact; 248 paragraphes Word confirmés par python-docx. Les paragraphes 17–26 contiennent les vers Al-Burda 1–10.",
+    "findings": [
+      "Le registre et le catalogue ont été relus avant modification; le catalogue contient les trois qasidas et les ouvrages secondaires.",
+      "Les vers Al-Burda 1–10 ont été extraits des paragraphes Word natifs 17–26, puis comparés aux dix clés arabes existantes.",
+      "Dix traductions françaises ont été révisées et intégrées; les clés arabes n'ont pas été modifiées.",
+      "Le vers 8 conserve البهار et العنَم en translittération, sans identification botanique conjecturale; la nuance de العلم au vers 5 reste à vérifier.",
+      "Le DOCX disponible contient l'introduction, les poèmes et une annonce éditoriale du commentaire abrégé d'Al-Bâjûrî, mais se termine par une invitation à poursuivre sa transcription; le corps des pages de commentaire n'est pas présent dans ce fichier."
+    ],
     "commits": {
-      "french": "bdfbd810fd941bb264c50891c74698f855339316",
-      "collation": "52fb06679096bed4e44b6bfc0f317d95548d0c88"
+      "translation": "d78dbef29e4226e18add7addd7115069d8256860",
+      "collation": "451e239775555363947808525352faeec8ac53bb"
     },
-    "status": {
-      "source": "consultée",
-      "arabicTranscription": "comparée et inchangée",
-      "frenchTranslation": "révisée et intégrée",
-      "comparison": "3 témoins concordants",
-      "validation": "sens général corroboré; vocalisation à conserver selon source",
-      "applicationIntegration": "dictionnaire intégré; rendu visuel non vérifié",
-      "tests": "typecheck, engine, RTL et navigation non exécutés"
-    },
-    "ci": "Le workflow Android Preview #129 a échoué; correction de syntaxe du catalogue dans commit a513154 n'a pas suffi. Consulter les logs du run 48840746323 avant une nouvelle tentative.",
-    "preview": "non déployée",
-    "apk": "indisponible",
-    "production": "intacte",
-    "next": "Reprendre l'arbitrage du vers 8; ensuite reprendre les réserves Al-Mudariyya et Al-Burda selon priorité. Le commentaire complet d'al-Bâjûrî reste absent du DOCX."
+    "ci": "Non exécutée pour ce lot.",
+    "preview": "Non vérifiée; aucun déploiement déclenché.",
+    "apk": "Indisponible; aucun APK compilé et vérifié.",
+    "production": "intacte"
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
@@ -1269,5 +1263,39 @@
     "apk": "Indisponible pending completion of workflow #129.",
     "production": "untouched",
     "catalogSyntaxFixCommit": "a513154d715b5d94685c5243e0cbe381b6378bdf"
+  },
+  "latestBurdaVerses001to010Review": {
+    "timestamp": "2026-12-11T19:46:00Z",
+    "source": "Al Bourda.docx, paragraphes Word natifs 17–26 (indexation zéro python-docx), section بُرْدَةُ المديح (كاملة); extraction du DOCX matérialisé depuis Library.",
+    "sourceFile": "Al Bourda.docx",
+    "verses": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "sourceStatus": "10/10 paragraphes natifs retrouvés et extraits; OCR non utilisé comme source primaire.",
+    "arabicTranscriptionStatus": "10/10 clés arabes existantes confrontées au texte source; aucune modification de transcription.",
+    "frenchTranslationStatus": "10/10 traductions françaises révisées depuis l'arabe et intégrées dans src/asset/frenchTranslations.ts.",
+    "comparisonStatus": "Comparaison primaire effectuée; notes conservées pour les nuances lexicales des vers 5, 6 et 8.",
+    "validationStatus": "Validation philologique indépendante en attente; vers 8 garde les deux noms botaniques en translittération.",
+    "integrationStatus": "Dictionnaire français mis à jour; l'affichage visuel du sélecteur Original/Français n'a pas été vérifié.",
+    "documentation": "docs/corpus/burda/al-burda-verses-001-010-collation-2026-12-11.md",
+    "commits": {
+      "translation": "d78dbef29e4226e18add7addd7115069d8256860",
+      "collation": "451e239775555363947808525352faeec8ac53bb"
+    },
+    "tests": "TypeScript, test:engine, RTL, navigation, sélecteur Original/Français et régression non exécutés dans ce cycle.",
+    "ci": "Aucun run associé au commit de traduction confirmé.",
+    "preview": "Non déployée; aucun déploiement déclenché.",
+    "apk": "Indisponible; aucun APK compilé, téléchargé et vérifié.",
+    "production": "intacte",
+    "countedAsValidated": false
   }
 }
