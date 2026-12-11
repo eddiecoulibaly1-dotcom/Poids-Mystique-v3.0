@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T04:47:00Z",
+  "updatedAt": "2026-12-11T05:44:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -1073,26 +1073,28 @@
     "production": "untouched; no Release APK signed or published"
   },
   "latestCycleExecution": {
-    "date": "2026-12-11T04:47:00Z",
+    "date": "2026-12-11T05:44:00Z",
     "branch": "dev/corpus-integrity-2026-12-07",
-    "work": "Al-Burda — révision et intégration des traductions françaises des vers 124–129",
-    "source": "Al Bourda.docx, word/document.xml, paragraphes Word 140–145.",
-    "arabicTranscription": "6/6 clés arabes préexistantes comparées au XML natif; aucune nouvelle transcription ajoutée.",
-    "frenchTranslation": "6/6 traductions françaises révisées et intégrées au dictionnaire.",
-    "comparison": "Source primaire comparée pour les six vers; notes lexicales et métaphoriques consignées.",
-    "validation": "Validation indépendante en attente; lot non compté comme définitivement validé.",
-    "integration": "src/asset/frenchTranslations.ts modifié; document de collation créé.",
+    "work": "Al-Burda — collation du vers 130, correction de la leçon arabe et de la traduction française",
+    "source": "Al Bourda.docx, page source 6/10; comparaison avec trois témoins secondaires (Salawat PDF p.40, Salawat texte arabe, al-Umda fi i'rab al-Burda).",
+    "arabicTranscription": "Clé 130 existante corrigée et vocalisée: الْمُصْدِرِي الْبِيضَ حُمْرًا بَعْدَ مَا وَرَدَتْ مِنَ الْعِدَا كُلَّ مُسْوَدٍّ مِنَ اللِّمَمِ. Leçon consonantique confirmée par témoins secondaires.",
+    "frenchTranslation": "Traduction 130 révisée: « Les lames blanches revenaient rougies après avoir pénétré parmi les ennemis aux chevelures noires. »",
+    "comparison": "Le sujet est les lames blanches, non les combattants; اللِّمَم rend les chevelures/mèches. Nuances de المصدري encore à valider par spécialiste.",
+    "validation": "Collation primaire + trois témoins secondaires; validation philologique finale non acquise.",
+    "integration": "Deux dictionnaires mis à jour; clé existante conservée; document de collation créé.",
+    "documentation": "docs/corpus/burda/al-burda-verse-130-collation-2026-12-11.md",
     "commits": {
-      "french": "d4d3003e7664756c0939bcdbf5f007e5a3d61db0",
-      "documentation": "425802f107ac4111273a6906126bf330fc882aa0"
+      "arabic": "062cd25b8577f258c6f9fcbf7fb75eeb140c1178",
+      "french": "766176819fca7275494cc538ff3ba81d595025a9",
+      "documentation": "b3a2357a6979e585958df113807fa8aa73dca7ab"
     },
-    "tests": "Non exécutés.",
-    "ci": "Non vérifiée.",
+    "tests": "TypeScript, test:engine, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
+    "ci": "À vérifier après écriture.",
     "preview": "Non vérifiée.",
-    "apk": "Indisponible.",
+    "apk": "Indisponible; aucun APK compilé et vérifié.",
     "production": "intacte"
   },
-  "nextPriority": "Poursuivre la collation des vers Al-Burda à partir du vers 130; vers 130 source XML à vérifier car la leçon transcrite dans le DOCX (المصدري البيض) paraît suspecte et ne doit pas être normalisée sans témoin. Puis résoudre les réserves des trois qasidas avant Kitāb al-Ajnās.",
+  "nextPriority": "Poursuivre Al-Burda au vers 131 après audit des clés source/dictionnaire; ensuite résoudre les réserves des trois qasidas avant d'entamer les pages intérieures de Kitāb al-Ajnās.",
   "latestMudariyyaRecensionCollation": {
     "timestamp": "2026-12-10T23:46:00Z",
     "sourceFile": "Al Bourda.docx",
