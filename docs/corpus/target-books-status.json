@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T13:51:00Z",
+  "updatedAt": "2026-12-11T14:52:32Z",
   "branch": "dev/poids-mystique-mudariyya-19-23-2026-12-11",
   "policy": {
     "production": "untouched",
@@ -287,7 +287,7 @@
             "V8 : مُجْمِلاً حَقّاً عَلَى عَلَمِ — syntaxe/sens de la seconde proposition à éclaircir; traduction actuelle conservée provisoirement.",
             "V13 : لَمْ يُضَمِ — lecture finale incertaine dans la copie; formulation française existante non validée."
           ],
-          "validation": "Verse 13 reading independently confirmed; verse 8 remains uncertain.",
+          "validation": "Vers 13 lecture confirmée par témoin secondaire; vers 8 : leçon arabe corroborée par plusieurs témoins, mais sens du second hémistiche non résolu; validation en attente.",
           "applicationIntegration": "16 clés arabes et 16 françaises déjà présentes; identifiant muhammadiyya distinct dans le catalogue. Pas de modification du dictionnaire durant ce lot.",
           "reviewDocument": "docs/corpus/burda/al-muhammadiyya-verses-001-016-source-review.md",
           "tests": "TypeScript, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
@@ -299,7 +299,17 @@
           "resolved": [
             13
           ],
-          "verse13Note": "Witness confirms لم يضم; neighbor not wronged. First hemistich vocalization differs from the DOCX; retain variant."
+          "verse13Note": "Witness confirms لم يضم; neighbor not wronged. First hemistich vocalization differs from the DOCX; retain variant.",
+          "verse8WitnessCollation": {
+            "source": "Al Bourda.docx, clé arabe 8; comparaison avec quatre témoins indépendants arabes et deux éditions PDF bilingues.",
+            "arabicTranscription": "Leçon مُحَمَّدٌ مُجْمِلاً حَقّاً عَلَى عَلَمِ corroborée; aucune correction de transcription.",
+            "frenchTranslation": "Traduction existante non validée; témoins proposent des interprétations divergentes. Aucune modification du dictionnaire afin de ne pas choisir arbitrairement.",
+            "comparison": "Le syntagme حقاً على علم demeure syntaxiquement et sémantiquement ambigu.",
+            "validation": "En attente d'un commentaire grammatical ou d'une édition critique explicitant l'hémistiche.",
+            "integration": "Note de collation intégrée; entrée de lecteur inchangée.",
+            "tests": "Non exécutés.",
+            "document": "docs/corpus/burda/al-muhammadiyya-verse-008-witness-collation-2026-12-11.md"
+          }
         }
       },
       "alMudariyya": {
@@ -834,7 +844,8 @@
       "1": "21bc12d613e9dda29bd00fa1f584e8a449f8163c",
       "2": "7f8ffd1e23f336b0217995ddface85fd7a4b1def",
       "mudariyyaVerse24": "pending read-back",
-      "mudariyyaXmlReview": "a7419e92221ba63e4894ef4bb86439e3aec70616"
+      "mudariyyaXmlReview": "a7419e92221ba63e4894ef4bb86439e3aec70616",
+      "muhammadiyyaVerse8Collation": "b6426cb3d71dd8a0a67837d0dcd30f65657b370e"
     },
     "preview": "Not verified in this cycle.",
     "apk": "Not built; unavailable.",
@@ -903,7 +914,8 @@
     "branchHeadBeforeRegistryCommit": "dde72025758a0a2adaa401684d727132edf3e484",
     "sourceLibraryAudit": {
       "alBourdaDocx": "Library file file_0000000046fc8210abec17c5acd51bc3 materialized; python-docx read 248 paragraphs. Indexed rendered-page metadata reports 10 pages; no rendered page images were returned for this DOCX. Al-Bajuri commentary body not found in extracted paragraphs; the file ends with an invitation to continue its transcription."
-    }
+    },
+    "muhammadiyyaVerse8": "Plusieurs témoins confirment la leçon arabe; les traductions secondaires divergent. Dictionnaire français non modifié; ambiguïté documentée."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
