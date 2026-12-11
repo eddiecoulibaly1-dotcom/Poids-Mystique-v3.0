@@ -253,8 +253,8 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     37: "Et accorde Ta faveur à ʿUthmān, détenteur des deux lumières, dont les mérites furent accomplis dans les deux demeures et couronnés de réussite.",
     38: "De même, ʿAlī, ses deux fils et leur mère, les Gens du Manteau, comme le rapporte la tradition qui nous est parvenue.",
     39: "Saʿd, Saʿīd ibn ʿAwf, Ṭalḥa, Abū ʿUbayda et al-Zubayr : des maîtres éminents et illustres.",
-    40: "Ainsi que Ḥamza et notre maître al-ʿAbbās, et son fils le savant éminent, par qui les adversités furent dissipées.",
-    41: "Et sur toute la famille, les compagnons et leurs successeurs, aussi longtemps que la nuit profonde revient ou que paraît l’aube.",
+    40: "Ainsi que Ḥamza et notre maître al-ʿAbbās, ainsi que son fils, le grand savant ; la proposition « مَنْ زَالَتْ بِهِ الغِيَرُ » est conservée comme incertaine quant au sens précis de الغِيَر.",
+    41: "Et sur toute la famille, les compagnons et l’ensemble de leurs successeurs, aussi longtemps que tombe la nuit profonde ou que paraît l’aube.",
   },
   muhammadiyya: {
     1: "Muhammad est le plus noble des Arabes et des non-Arabes ; Muhammad est le meilleur de ceux qui marchent sur terre.",
