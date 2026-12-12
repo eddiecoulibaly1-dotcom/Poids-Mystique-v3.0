@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T11:44:00+00:00",
-  "branch": "dev/burda-additional-verses-162-168-collation-2026-12-12",
+  "updatedAt": "2026-12-12T13:46:00+00:00",
+  "branch": "dev/burda-commentary-verses-071-082-2026-12-12",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -595,32 +595,7 @@
           "status": "National Library of Tunisia catalogue record: Arabic printed edition, Cairo 1887, 88 pages; includes Khalid al-Azhari commentary in the margin; copy availability/download not verified."
         }
       ],
-      "commentaryStatus": {
-        "libraryDocx": "Al Bourda.docx contains title, introduction and poems; its final page asks to continue transcribing commentary pages 34–71, but those commentary pages are not included in the DOCX payload.",
-        "externalAbridgedWitness": "A separate digitized PDF titled with مختصر شرح الشيخ إبراهيم الباجوري is accessible; this run transcribed and translated its notes for printed verses 60–69 (printed pages 46–48).",
-        "scope": "Partial translation of an abridged commentary only; the full original 1887 Ḥāshiya (catalogued as 88 pages) remains to be obtained and collated.",
-        "next": "Récupérer l'image de la page de la note et poursuivre dans l'ordre après le commentaire des vers imprimés 60–69.",
-        "archiveItem": "https://archive.org/details/AlBurdah_201512",
-        "archivePdf": "https://archive.org/download/AlBurdah_201512/Al-Burdah.pdf",
-        "archiveOcr": "https://archive.org/stream/AlBurdah_201512/Al-Burdah_djvu.txt",
-        "latestRecovery": {
-          "source": "Internet Archive AlBurdah_201512, OCR arabe, lignes 1009–1016; page image non récupérée.",
-          "readableArabic": "قال الشيخ الباجوري رحمه الله : ويوجد في بعض النسخ",
-          "french": "Le cheikh al-Bâjûrî — que Dieu lui fasse miséricorde — a dit : « On trouve dans certaines copies… »",
-          "unreadable": "La suite est dégradée dans l'OCR; ne pas transcrire/traduire avant inspection de l'image.",
-          "integration": "Aucune; phrase conservée dans le dossier de repérage seulement.",
-          "status": {
-            "source": "identified",
-            "arabicTranscription": "partial",
-            "frenchTranslation": "partial",
-            "comparison": "incomplete",
-            "validation": "pending image",
-            "integration": "not integrated",
-            "tests": "not run"
-          },
-          "documentation": "docs/corpus/burda/commentary-source-recovery-additional-verses-2026-12-12.md"
-        }
-      },
+      "commentaryStatus": "Glose abrégée d’al-Bājūrī intégrée pour les clés 61–83; ce lot couvre les vers 71–82 et la transition du vers 70. Le reste du commentaire demeure incomplet.",
       "latestCommentarySourceAudit": {
         "source": "Internet Archive AlBurdah_201512, OCR arabe, lignes 1009–1016; page image non récupérée.",
         "readableArabic": "قال الشيخ الباجوري رحمه الله : ويوجد في بعض النسخ",
@@ -637,6 +612,17 @@
           "tests": "not run"
         },
         "documentation": "docs/corpus/burda/commentary-source-recovery-additional-verses-2026-12-12.md"
+      },
+      "latestCommentaryBatch": {
+        "source": "Bajuri_Sharh-alBurda_2.pdf, printed pages 48–51, PDF text/OCR lines 1097–1154",
+        "arabicTranscription": "Glose de transition et gloses des vers 71–82 transcrites dans burdaCommentary.ts; OCR uncertainty explicitly marked for يقفو أثر; no claim of image inspection.",
+        "frenchTranslation": "13 commentarial entries translated into French, retaining the source's unusual identification المسيح with Yunus as a source reading.",
+        "comparison": "Compared each explanatory note with its quoted poem verse and the surrounding commentary text.",
+        "validation": "Specialist validation pending; visual scan check needed for OCR variants and the المسيح reading.",
+        "integration": "getBurdaCommentary extended; keys 71–83 now available to existing Original/French reader integration.",
+        "tests": "TypeScript, RTL, navigation, language selector and regression not yet run.",
+        "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-071-082-fr.md",
+        "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf"
       }
     },
     {
@@ -1022,7 +1008,20 @@
     "ci": "Not yet run on resulting HEAD.",
     "preview": "Not deployed.",
     "apk": "Indisponible; no build, download or integrity verification in this run.",
-    "production": "untouched; main and release unchanged."
+    "production": "untouched; main and release unchanged.",
+    "workingBranch": "dev/burda-commentary-verses-071-082-2026-12-12",
+    "baseCommit": "9e3b75cc3e1a090a8b029d70b4a939906a0034fb",
+    "commentaryBatch": {
+      "source": "Bajuri_Sharh-alBurda_2.pdf, printed pages 48–51, PDF text/OCR lines 1097–1154",
+      "arabicTranscription": "Glose de transition et gloses des vers 71–82 transcrites dans burdaCommentary.ts; OCR uncertainty explicitly marked for يقفو أثر; no claim of image inspection.",
+      "frenchTranslation": "13 commentarial entries translated into French, retaining the source's unusual identification المسيح with Yunus as a source reading.",
+      "comparison": "Compared each explanatory note with its quoted poem verse and the surrounding commentary text.",
+      "validation": "Specialist validation pending; visual scan check needed for OCR variants and the المسيح reading.",
+      "integration": "getBurdaCommentary extended; keys 71–83 now available to existing Original/French reader integration.",
+      "tests": "TypeScript, RTL, navigation, language selector and regression not yet run.",
+      "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-071-082-fr.md",
+      "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf"
+    }
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
