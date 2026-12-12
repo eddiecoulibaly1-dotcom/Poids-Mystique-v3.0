@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T04:45:18+00:00",
+  "updatedAt": "2026-12-12T04:47:00+00:00",
   "branch": "dev/muhammadiyya-verses-009-016-collation-2026-12-12",
   "policy": {
     "production": "untouched",
@@ -144,7 +144,7 @@
     },
     "latestCycleAudit": {
       "branchRead": "dev/muhammadiyya-verses-009-016-collation-2026-12-12",
-      "branchHeadAfterCycle": "49d2782ad500826d0084732fea056e968b2f88e1",
+      "branchHeadAfterCycle": "5d3a6d99a2c49622a66b2ef3f3c8fba83e50d396",
       "filesRead": [
         "src/corpus.ts",
         "src/asset/arabicTranscriptions.ts",
@@ -201,7 +201,8 @@
         "mudariyya39_41": "5ea8c7a89e17efcc89df7d9b785718f46de2684c",
         "mudariyya39_41Collation": "5c28c34d81862cc4c0fcf59452fa78af8c8e4b2b",
         "muhammadiyya9_16French": "964adfc2a1bac82b2144bdbdd1253036ea2dffb3",
-        "muhammadiyya9_16Collation": "49d2782ad500826d0084732fea056e968b2f88e1"
+        "muhammadiyya9_16Collation": "49d2782ad500826d0084732fea056e968b2f88e1",
+        "muhammadiyya9_16DocumentationCorrection": "5d3a6d99a2c49622a66b2ef3f3c8fba83e50d396"
       },
       "ci": "Non exécutée dans ce cycle.",
       "preview": "Non vérifiée; aucun déploiement déclenché.",
@@ -350,7 +351,7 @@
             "document": "docs/corpus/burda/al-muhammadiyya-verse-008-witness-collation-2026-12-11.md"
           },
           "batch9_16": {
-            "source": "Al Bourda.docx, paragraphes Word 237–244, plus section Muhammadiyya du PDF abrégé d'al-Bājūrī (p. imprimée 22), Markaz al-Fuhum et Qasida Collection.",
+            "source": "Al Bourda.docx, section Al-Muhammadiyya, paragraphes Word 237–244 (indexation de la section, vers 9–16), plus section Muhammadiyya du PDF abrégé d'al-Bājūrī (p. imprimée 22), Markaz al-Fuhum et Qasida Collection.",
             "arabicTranscription": "8/8 clés existantes comparées; aucune modification arabe.",
             "frenchTranslation": "8/8 relues; clé 16 révisée et intégrée; clés 9–15 conservées.",
             "comparison": "Trois témoins arabes indépendants consultés; leçons principales concordantes.",
