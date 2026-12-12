@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T05:48:00+00:00",
+  "updatedAt": "2026-12-12T05:52:00+00:00",
   "branch": "dev/ajnas-pages-005-006-translation-2026-12-12",
   "policy": {
     "production": "untouched",
@@ -173,7 +173,9 @@
         "ajnasFrench": "b28e13672acbdc21f31f268c088e7f89340ace33",
         "ajnasCatalog": "c2b0e0ce7a3ccec9aa15bbce1439e413e121fd28",
         "ajnasDocumentation": "b1ae48f5a9a37e7ea143557889157ba92408a64e",
-        "ajnasReviewDocument": "5abf442cd06f9b0bddcaf69d5cd52eba36a18227"
+        "ajnasReviewDocument": "5abf442cd06f9b0bddcaf69d5cd52eba36a18227",
+        "ajnasFrenchRefinement": "21653d4500b249acf7f4647e455669a1a764b6a1",
+        "ajnasDocumentationRefinement": "f42237c93e77dafa0c67b99b9d7c47cec6a32007"
       },
       "ci": "Non exécutée dans ce lot; aucun résultat CI associé au nouveau HEAD vérifié.",
       "preview": "Non déployée ni vérifiée.",
@@ -597,7 +599,7 @@
         ],
         "source": "کتاب_الاجناس__arbic.pdf, PDF pages 5–6; original PDF rendered at 220 dpi and visually inspected.",
         "arabicTranscription": "2/2 pages transcribed for all visible text; uncertainties explicitly retained for عاردا, ما لفظت المتقدمون, المثلة, التي هي أبو العالم and المنوية; proper names ميططرون and رقيائيل preserved as printed.",
-        "frenchTranslation": "2/2 pages translated from Arabic, not from any English rendering; authorial claims remain attributed to the source.",
+        "frenchTranslation": "2/2 pages translated directly from Arabic and refined to preserve source ambiguities; no uncertain wording silently resolved.",
         "comparison": "Visual comparison against high-resolution page images; OCR not treated as authoritative.",
         "validation": "Independent philological validation pending; no second edition consulted.",
         "integration": "Keys 5 and 6 added to ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas; catalog notes actual PDF length 200 and keeps available=false.",
@@ -608,7 +610,9 @@
           "french": "b28e13672acbdc21f31f268c088e7f89340ace33",
           "catalog": "c2b0e0ce7a3ccec9aa15bbce1439e413e121fd28",
           "documentation": "b1ae48f5a9a37e7ea143557889157ba92408a64e",
-          "reviewDocument": "5abf442cd06f9b0bddcaf69d5cd52eba36a18227"
+          "reviewDocument": "5abf442cd06f9b0bddcaf69d5cd52eba36a18227",
+          "frenchRefinement": "21653d4500b249acf7f4647e455669a1a764b6a1",
+          "documentationRefinement": "f42237c93e77dafa0c67b99b9d7c47cec6a32007"
         }
       }
     },
@@ -849,14 +853,14 @@
   ],
   "nextVerifiedBatch": {
     "book": "ajnas",
-    "part": "Kitāb al-Ajnās — PDF pages 3–4, preceding the completed pages 5–6; inspect original page images and transcribe/translate Arabic in order.",
-    "source": "کتاب_الاجناس__arbic.pdf, 200 pages; Library file materialized and verified.",
-    "arabicTranscription": "Read page images; preserve uncertain letters and names; no OCR-only reconstruction.",
-    "frenchTranslation": "Translate directly from Arabic; preserve headings, paragraphs and lists.",
-    "comparison": "Compare transcription line-by-line to page images.",
-    "independentReview": "Pending.",
-    "readerIntegration": "Add pages 3–4 to Original/French dictionaries and keep available=false until full corpus is embedded.",
-    "automatedTests": "Run npm run typecheck, npm run test:engine, RTL/navigation/selector/regression when environment permits."
+    "part": "Kitāb al-Ajnās — pages PDF 3–4, dans l’ordre avant les pages 5–6 déjà transcrites et traduites.",
+    "source": "کتاب_الاجناس__arbic.pdf, 200 pages; source Library matérialisée, pages 5–6 déjà inspectées à 220 dpi.",
+    "arabicTranscription": "Inspecter les scans originaux des pages 3–4; transcription diplomatique sans correction conjecturale.",
+    "frenchTranslation": "Traduire depuis l’arabe, en conservant titres, paragraphes et réserves.",
+    "comparison": "Comparer ligne par ligne avec les images haute définition.",
+    "independentReview": "En attente.",
+    "readerIntegration": "Ajouter les clés 3 et 4 aux dictionnaires Original/Français; garder available=false jusqu’à l’intégration complète du livre.",
+    "automatedTests": "TypeScript, test:engine, RTL, navigation, sélecteur et régression quand l’environnement le permet."
   },
   "latestChanges": {
     "arabicCommit": "ed80a2eb32b27ab91015b28ce94a553807c7c620",
