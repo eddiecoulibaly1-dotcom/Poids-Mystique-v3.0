@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T13:46:27+00:00",
-  "branch": "dev/burda-commentary-verses-071-082-2026-12-12",
+  "updatedAt": "2026-12-12T22:44:04+00:00",
+  "branch": "dev/burda-commentary-verses-083-085-2026-12-12-2244",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -160,7 +160,9 @@
       "preview": "Non déployée.",
       "apk": "Indisponible; aucune compilation ni vérification de fichier.",
       "production": "Branche dev uniquement; main, release et Production non modifiées."
-    }
+    },
+    "workingBranch": "dev/burda-commentary-verses-083-085-2026-12-12-2244",
+    "baseCommit": "54bf6d23ab57f3a1de9e461a0b0c0e8ced4fe783"
   },
   "works": [
     {
@@ -1502,15 +1504,15 @@
     "findingCorrection": "Une première édition intermédiaire a ciblé par erreur les clés 1–10 du bloc Barhout. Elles ont été restaurées à l’identique depuis la branche de base, puis les dix traductions ont été appliquées au bloc burda. Le commit correctif vérifié est be15794; la comparaison des blocs montre que Barhout est restauré."
   },
   "next": {
-    "book": "muhammadiyya",
-    "part": "Arbitrer le vers 8 d'Al-Muhammadiyya à partir du texte arabe de la source et d'un commentaire grammatical fiable; poursuivre ensuite les réserves restantes des qasidas sans dupliquer les clés déjà intégrées.",
-    "source": "Al Bourda.docx et témoins arabes indépendants; commentaire al-Bājūrī uniquement après consultation effective des pages du PDF.",
-    "arabicTranscription": "Comparer les clés arabes existantes aux paragraphes natifs; aucune correction conjecturale.",
-    "frenchTranslation": "Réviser depuis l'arabe et marquer les ambiguïtés non résolues.",
-    "comparison": "Source primaire + témoin indépendant et commentaire lorsqu'il est réellement accessible.",
+    "book": "burda",
+    "part": "Poursuivre les gloses al-Bājūrī 86–90 à partir de la suite du PDF arabe, puis reprendre les variantes et réserves des qasidas; ne pas dupliquer les clés 84–86.",
+    "source": "Mukhtasar Sharh al-Burda, extraction arabe du PDF, pages imprimées suivantes; inspection visuelle des pages requise dès qu'un rendu est disponible.",
+    "arabicTranscription": "Transcrire les gloses 86–90 depuis l'arabe et préserver les notes.",
+    "frenchTranslation": "Traduire chaque glose en français en distinguant texte du commentateur et réserves éditoriales.",
+    "comparison": "Comparer les gloses avec les vers arabes et les références coraniques.",
     "independentReview": "En attente.",
-    "readerIntegration": "Conserver les dictionnaires et les vues Original/Français sans créer de doublons.",
-    "automatedTests": "npm run typecheck; npm run test:engine; RTL/navigation/sélecteur/régression lorsque l'environnement est accessible."
+    "readerIntegration": "Dictionnaire de commentaires Original/Français déjà relié par le getter; vérifier le rendu et les tests.",
+    "automatedTests": "npm run typecheck; npm run test:engine; RTL/navigation/sélecteur/régression si environnement accessible."
   },
   "latestBurdaVerses071to080": {
     "timestamp": "2026-12-12T01:44:25Z",
@@ -1596,5 +1598,37 @@
     "main": "untouched",
     "release": "untouched",
     "apk": "indisponible"
+  },
+  "latestBurdaCommentary083to085": {
+    "timestamp": "2026-12-12T22:44:04Z",
+    "source": "Mukhtasar Sharh al-Burda, PDF arabe 73 pages, extraction textuelle consultée lignes 1163–1179; pages imprimées 51–52. Témoin PDF: https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+    "printedVerses": [
+      83,
+      84,
+      85
+    ],
+    "internalKeys": [
+      84,
+      85,
+      86
+    ],
+    "sourceStatus": "Glose arabe retrouvée pour les trois vers; la continuation de la glose 85, y compris l'épisode de David, a été récupérée après la coupure initiale.",
+    "arabicTranscriptionStatus": "3/3 transcriptions intégrées dans src/asset/burdaCommentary.ts; transcription issue de l'extraction textuelle du PDF, images non vérifiées visuellement.",
+    "frenchTranslationStatus": "3/3 traductions françaises réalisées depuis l'arabe et intégrées; la glose 85 comprend le développement sur Adam, Abraham, Joseph et David.",
+    "comparisonStatus": "Comparaison entre le texte des gloses 83–85 et les vers imprimés correspondants; citations coraniques et renvois conservés.",
+    "validationStatus": "Validation indépendante par arabiste en attente; notes de bas de page (1) et (2) non intégrées au corps.",
+    "integrationStatus": "Clés internes 84–86 ajoutées à BURDA_COMMENTARY_061_085; le getter existant les expose au lecteur de commentaires Original/Français. Rendu visuel non vérifié.",
+    "testsStatus": "Aucun test TypeScript, moteur, RTL, navigation, sélecteur ou régression exécuté dans ce cycle.",
+    "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-083-085-fr.md",
+    "commits": {
+      "firstIntegration": "70a424122ce19cb379d2cd5198da30be29d2e25c",
+      "completionAndSeparatorFix": "65081c1a332d48541eaa372c1845c9fe1822eaa8",
+      "documentation": "053a8dfe92051db150d1fd2f4efc8e12479a001d",
+      "documentationCompletion": "689a7ac358e8256b0fa8c38b047f06f0def9a2fe"
+    },
+    "ci": "À vérifier après le dernier commit; aucun résultat de test présumé.",
+    "preview": "Non déployée.",
+    "apk": "Indisponible; aucune compilation, aucun téléchargement ni vérification d'intégrité.",
+    "production": "main, release et Production non modifiés."
   }
 }
