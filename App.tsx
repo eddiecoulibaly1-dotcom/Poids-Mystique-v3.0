@@ -17,6 +17,7 @@ import { CORPUS } from './src/corpus';
 import { CORPUS_PAGES } from './src/asset/corpusPages';
 import { getFrenchTranslation } from './src/asset/frenchTranslations';
 import { getArabicTranscription } from './src/asset/arabicTranscriptions';
+import { getBurdaCommentary } from './src/asset/burdaCommentary';
 import { loadHistory, saveHistory, type SavedCalculation } from './src/storage';
 
 const GREEN = '#0D2A22';
@@ -119,6 +120,7 @@ function Corpus({ onBack }: { onBack: () => void }) {
   const pageImage = CORPUS_PAGES[selected]?.[page];
   const french = getFrenchTranslation(selected, page);
   const arabic = getArabicTranscription(selected, page);
+  const burdaCommentary = selected === 'burda' ? getBurdaCommentary(page) : undefined;
   const hasFrench = Boolean(french);
 
   useEffect(() => { setPage(1); }, [selected]);
@@ -130,7 +132,7 @@ function Corpus({ onBack }: { onBack: () => void }) {
       <Text style={styles.subtitle}>{book.subtitle}</Text>
       <Card>
         {selected === 'barhout' || (Boolean(arabic) && hasFrench) ? <View style={styles.modeSwitch}><Pressable onPress={() => setViewMode('original')} style={[styles.modeButton, viewMode === 'original' && styles.modeButtonActive]}><Text style={[styles.modeButtonText, viewMode === 'original' && styles.modeButtonTextActive]}>Original</Text></Pressable><Pressable disabled={!hasFrench} onPress={() => setViewMode('french')} style={[styles.modeButton, viewMode === 'french' && styles.modeButtonActive, !hasFrench && styles.modeButtonDisabled]}><Text style={[styles.modeButtonText, viewMode === 'french' && styles.modeButtonTextActive]}>{hasFrench ? 'Français' : 'Français indisponible'}</Text></Pressable></View> : null}
-        {viewMode === 'french' && french ? <View style={styles.frenchPage}><Text style={styles.translation}>{french}</Text></View> : arabic ? <View style={styles.arabicCorpusPage}><Text style={styles.arabicCorpusText}>{arabic}</Text></View> : pageImage ? <Image source={pageImage} style={styles.pageImage} resizeMode="contain" /> : <View style={styles.missingBook}><Text style={styles.missingBookTitle}>{book.available ? 'Page non disponible' : 'Document à intégrer'}</Text><Text style={styles.muted}>{book.source}</Text>{book.pages ? <Text style={styles.muted}>{book.pages} pages identifiées, en attente de transfert dans cette application.</Text> : null}</View>}
+        {viewMode === 'french' && french ? <View style={styles.frenchPage}><Text style={styles.translation}>{french}</Text>{burdaCommentary ? <View style={styles.commentaryBlock}><Text style={styles.commentaryTitle}>Commentaire abrégé d’Ibrāhīm al-Bājūrī — vers {burdaCommentary.sourceVerse}</Text><Text style={styles.commentaryText}>{burdaCommentary.french}</Text>{burdaCommentary.uncertainty ? <Text style={styles.commentaryNote}>Réserve éditoriale : {burdaCommentary.uncertainty}</Text> : null}</View> : null}</View> : arabic ? <View style={styles.arabicCorpusPage}><Text style={styles.arabicCorpusText}>{arabic}</Text>{burdaCommentary ? <View style={styles.commentaryBlock}><Text style={styles.commentaryTitle}>مختصر شرح الباجوري — البيت {burdaCommentary.sourceVerse}</Text><Text style={styles.commentaryArabic}>{burdaCommentary.arabic}</Text>{burdaCommentary.uncertainty ? <Text style={styles.commentaryNote}>ملاحظة تحقيقية: {burdaCommentary.uncertainty}</Text> : null}</View> : null}</View> : pageImage ? <Image source={pageImage} style={styles.pageImage} resizeMode="contain" /> : <View style={styles.missingBook}><Text style={styles.missingBookTitle}>{book.available ? 'Page non disponible' : 'Document à intégrer'}</Text><Text style={styles.muted}>{book.source}</Text>{book.pages ? <Text style={styles.muted}>{book.pages} pages identifiées, en attente de transfert dans cette application.</Text> : null}</View>}
         {book.available || Boolean(book.pages) ? <><View style={styles.pageNav}>
           <Pressable disabled={page <= 1} onPress={() => setPage(p => Math.max(1, p - 1))} style={[styles.navButton, page <= 1 && styles.disabled]}><Text style={styles.navText}>‹</Text></Pressable>
           <Text style={styles.pageNumber}>Page {page} / {book.pages}</Text>
@@ -234,6 +236,11 @@ const styles = StyleSheet.create({
   pageInput: { alignSelf: 'center', marginTop: 10, width: 70, borderWidth: 1, borderColor: '#D9D0BF', borderRadius: 10, padding: 8, textAlign: 'center', color: GREEN },
   disabled: { opacity: 0.3 },
   translation: { color: TEXT, lineHeight: 23, fontSize: 15 },
+  commentaryBlock: { marginTop: 18, paddingTop: 14, borderTopWidth: 1, borderTopColor: '#D9D0BF', gap: 8 },
+  commentaryTitle: { color: GREEN, fontSize: 14, fontWeight: '800' },
+  commentaryText: { color: TEXT, fontSize: 14, lineHeight: 22 },
+  commentaryArabic: { color: GREEN, fontSize: 18, lineHeight: 34, textAlign: 'right', writingDirection: 'rtl' },
+  commentaryNote: { color: '#8A5A18', fontSize: 12, lineHeight: 18 },
   table: { flexDirection: 'row', flexWrap: 'wrap', marginTop: 10 },
   cell: { width: '16.66%', borderWidth: 0.5, borderColor: '#E2D9C9', paddingVertical: 8, alignItems: 'center' },
   arabic: { fontSize: 22, color: GREEN },
