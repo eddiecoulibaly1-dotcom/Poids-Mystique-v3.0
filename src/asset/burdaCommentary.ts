@@ -13,7 +13,7 @@ export type BurdaCommentaryEntry = {
   uncertainty?: string;
 };
 
-export const BURDA_COMMENTARY_061_070: Record<number, BurdaCommentaryEntry> = {
+export const BURDA_COMMENTARY_061_073: Record<number, BurdaCommentaryEntry> = {
   61: {
     sourceVerse: 60,
     arabic: "تفرس فيه الفرس: أي ظهر لهم بطريق الفراسة بكسر الفاء، وهي قوة يدرك بها الإنسان المعاني اللطيفة بسبب المخايل الظاهرة. والفرس: بضم الفاء والراء أهل مملكة فارس، وكانوا يتجسسون بعبدان النار بعد رفع كتابهم حين بدلوه، وإنما سموا فرساً لأنه ولد لأبيهم بضعة عشر رجلاً، كل منهم شجاع فارس، فسموا الفرس لذلك. وقوله: «أنهموا» بالإشباع، وقوله: «قد أنذروا» أي أعلموا بالبناء للمجهول، وقوله: «بحلول البؤس والنقم» أي بنزول البؤس والغم بهم، والبؤس هو الشدة المؤثرة في القلب الهم والحزن، والغم جمع غمة وهي العقبة.",
@@ -86,5 +86,5 @@ export const BURDA_COMMENTARY_061_070: Record<number, BurdaCommentaryEntry> = {
 };
 
 export function getBurdaCommentary(key: number): BurdaCommentaryEntry | undefined {
-  return BURDA_COMMENTARY_061_070[key];
+  return BURDA_COMMENTARY_061_073[key];
 }
