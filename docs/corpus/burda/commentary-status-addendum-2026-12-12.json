@@ -1,0 +1,15 @@
+{
+  "updatedAt": "2026-12-12T14:48:24Z",
+  "branch": "dev/burda-commentary-source-gap-after-082-2026-12-12",
+  "scope": "Al-Burda / commentaire abrégé d'Ibrahim al-Bâjûrî",
+  "catalogue": {"books": 9, "burdaArabicKeys": 168, "burdaFrenchKeys": 168, "burdaPrincipalVerses": 161, "burdaAdditionalVariants": 7, "mudariyyaVerses": 41, "muhammadiyyaVerses": 16},
+  "commentary": {"internalKeysPresent": [61,83], "internalKeyCount": 23, "printedVersesCovered": [60,82], "nextPrintedVerse": 83, "sourceImageAccess": "blocked", "newArabicTranscription": 0, "newFrenchTranslation": 0, "integration": "no new application content"},
+  "sourceBlocker": "The public 73-page PDF opens without readable text in web extraction and direct download to the work environment failed. Alternative commentaries found online are not treated as the requested al-Bajuri source.",
+  "tests": {"typecheck": "not run", "engine": "not run", "rtl": "not run", "navigation": "not run", "languageSelector": "not run", "regression": "not run"},
+  "preview": "not deployed",
+  "apk": "indisponible",
+  "production": "untouched",
+  "main": "untouched",
+  "release": "untouched",
+  "report": "docs/corpus/burda/commentary-source-gap-after-verse-082-2026-12-12.md"
+}
