@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T13:46:00+00:00",
+  "updatedAt": "2026-12-12T13:46:27+00:00",
   "branch": "dev/burda-commentary-verses-071-082-2026-12-12",
   "policy": {
     "production": "untouched",
@@ -595,7 +595,7 @@
           "status": "National Library of Tunisia catalogue record: Arabic printed edition, Cairo 1887, 88 pages; includes Khalid al-Azhari commentary in the margin; copy availability/download not verified."
         }
       ],
-      "commentaryStatus": "Glose abrégée d’al-Bājūrī intégrée pour les clés 61–83; ce lot couvre les vers 71–82 et la transition du vers 70. Le reste du commentaire demeure incomplet.",
+      "commentaryStatus": "Glose abrégée d’al-Bājūrī intégrée pour les clés 61–83; les gloses des vers 71–82 sont ajoutées dans ce lot. Le commentaire complet demeure incomplet.",
       "latestCommentarySourceAudit": {
         "source": "Internet Archive AlBurdah_201512, OCR arabe, lignes 1009–1016; page image non récupérée.",
         "readableArabic": "قال الشيخ الباجوري رحمه الله : ويوجد في بعض النسخ",
@@ -614,15 +614,19 @@
         "documentation": "docs/corpus/burda/commentary-source-recovery-additional-verses-2026-12-12.md"
       },
       "latestCommentaryBatch": {
-        "source": "Bajuri_Sharh-alBurda_2.pdf, printed pages 48–51, PDF text/OCR lines 1097–1154",
-        "arabicTranscription": "Glose de transition et gloses des vers 71–82 transcrites dans burdaCommentary.ts; OCR uncertainty explicitly marked for يقفو أثر; no claim of image inspection.",
-        "frenchTranslation": "13 commentarial entries translated into French, retaining the source's unusual identification المسيح with Yunus as a source reading.",
-        "comparison": "Compared each explanatory note with its quoted poem verse and the surrounding commentary text.",
-        "validation": "Specialist validation pending; visual scan check needed for OCR variants and the المسيح reading.",
-        "integration": "getBurdaCommentary extended; keys 71–83 now available to existing Original/French reader integration.",
-        "tests": "TypeScript, RTL, navigation, language selector and regression not yet run.",
+        "source": "Bajuri_Sharh-alBurda_2.pdf, PDF text layer, printed pages 48–51, gloses 71–82 and transition after 70",
+        "arabicTranscription": "13 gloses intégrées dans src/asset/burdaCommentary.ts, clés internes 71–83; une variante OCR يقفو أثر / يقذفوا إثر et l’identification المسيح=Yunus sont explicitement signalées.",
+        "frenchTranslation": "13 entrées de commentaire traduites en français depuis l’arabe.",
+        "comparison": "Chaque glose a été confrontée au vers cité et au contexte immédiat de l’édition.",
+        "validation": "Validation spécialisée en attente; les lignes OCR signalées nécessitent contrôle sur image imprimée.",
+        "applicationIntegration": "Le module de commentaires existant est étendu jusqu’à la clé 83; le getter getBurdaCommentary utilise maintenant BURDA_COMMENTARY_061_082. App.tsx utilise déjà ce getter pour les vues Original/Français.",
+        "tests": "Aucun test TypeScript/engine/RTL/navigation/sélecteur/régression exécuté; aucun workflow push retourné pour le commit final.",
         "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-071-082-fr.md",
-        "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf"
+        "commits": {
+          "module": "21382ff90d0d59473c3830a485af3785f80e7e42",
+          "documentation": "eef8821f7e168c9a86154130c8fe15a0d61b300f",
+          "getter": "2caf39fc103d809f1fa02f2fe4f370973f3db808"
+        }
       }
     },
     {
@@ -1012,15 +1016,19 @@
     "workingBranch": "dev/burda-commentary-verses-071-082-2026-12-12",
     "baseCommit": "9e3b75cc3e1a090a8b029d70b4a939906a0034fb",
     "commentaryBatch": {
-      "source": "Bajuri_Sharh-alBurda_2.pdf, printed pages 48–51, PDF text/OCR lines 1097–1154",
-      "arabicTranscription": "Glose de transition et gloses des vers 71–82 transcrites dans burdaCommentary.ts; OCR uncertainty explicitly marked for يقفو أثر; no claim of image inspection.",
-      "frenchTranslation": "13 commentarial entries translated into French, retaining the source's unusual identification المسيح with Yunus as a source reading.",
-      "comparison": "Compared each explanatory note with its quoted poem verse and the surrounding commentary text.",
-      "validation": "Specialist validation pending; visual scan check needed for OCR variants and the المسيح reading.",
-      "integration": "getBurdaCommentary extended; keys 71–83 now available to existing Original/French reader integration.",
-      "tests": "TypeScript, RTL, navigation, language selector and regression not yet run.",
+      "source": "Bajuri_Sharh-alBurda_2.pdf, PDF text layer, printed pages 48–51, gloses 71–82 and transition after 70",
+      "arabicTranscription": "13 gloses intégrées dans src/asset/burdaCommentary.ts, clés internes 71–83; une variante OCR يقفو أثر / يقذفوا إثر et l’identification المسيح=Yunus sont explicitement signalées.",
+      "frenchTranslation": "13 entrées de commentaire traduites en français depuis l’arabe.",
+      "comparison": "Chaque glose a été confrontée au vers cité et au contexte immédiat de l’édition.",
+      "validation": "Validation spécialisée en attente; les lignes OCR signalées nécessitent contrôle sur image imprimée.",
+      "applicationIntegration": "Le module de commentaires existant est étendu jusqu’à la clé 83; le getter getBurdaCommentary utilise maintenant BURDA_COMMENTARY_061_082. App.tsx utilise déjà ce getter pour les vues Original/Français.",
+      "tests": "Aucun test TypeScript/engine/RTL/navigation/sélecteur/régression exécuté; aucun workflow push retourné pour le commit final.",
       "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-071-082-fr.md",
-      "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf"
+      "commits": {
+        "module": "21382ff90d0d59473c3830a485af3785f80e7e42",
+        "documentation": "eef8821f7e168c9a86154130c8fe15a0d61b300f",
+        "getter": "2caf39fc103d809f1fa02f2fe4f370973f3db808"
+      }
     }
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
