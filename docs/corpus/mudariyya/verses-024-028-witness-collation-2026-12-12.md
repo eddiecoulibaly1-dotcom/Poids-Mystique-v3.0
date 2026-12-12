@@ -29,7 +29,7 @@ Date : 12 décembre 2026. Branche de travail : `dev/mudariyya-verses-024-028-wit
 
 27. J’ai commis d’innombrables péchés, mais Ton pardon ne laisse subsister aucune faute.
 
-28. Le souci m’a détourné de tout ce que je désirais ; puis je suis venu, humble et le cœur brisé. Le sujet implicite de أتى est interprété comme le locuteur ; cette lecture reste à confirmer par un commentaire.
+28. Le souci m’a détourné de tout ce que je désirais ; et il est venu humblement, le cœur brisé. Le sujet de أتى est conservé à la troisième personne, conformément à la copie primaire et au témoin Markaz ; son référent précis demeure à éclaircir.
 
 ## Statuts par vers
 
@@ -39,8 +39,10 @@ Date : 12 décembre 2026. Branche de travail : `dev/mudariyya-verses-024-028-wit
 | 25 | identifiée | déjà intégré | révisé/confirmé | 2 témoins | en attente | dictionnaire | non exécutés |
 | 26 | identifiée | déjà intégré | révisé/confirmé | variante signalée | en attente | dictionnaire | non exécutés |
 | 27 | identifiée | déjà intégré | révisé/confirmé | variante signalée | en attente | dictionnaire | non exécutés |
-| 28 | identifiée | déjà intégré | révisé | variante lexicale + sujet incertain | en attente | dictionnaire français actualisé | non exécutés |
+| 28 | identifiée | déjà intégré | confirmé, sans changement | variantes signalées | en attente | traduction existante conservée | non exécutés |
 
 ## Réserves
+
+Cette tranche réexamine un lot déjà présent dans le dossier 21–28 : aucun vers n’est compté une seconde fois comme nouvellement traduit. Le contrôle supplémentaire avec Markaz confirme les leçons أشغلني et أتى; la variante Katara أشملني est conservée comme variante. Le choix français antérieur à la troisième personne a été rétabli : aucune nouvelle modification du dictionnaire n’est retenue.
 
 La collation textuelle ne constitue pas une validation philologique spécialisée. Les variantes de Katara sont consignées et ne remplacent pas silencieusement le texte de la copie primaire. La prochaine tranche reste les vers 29–33, puis la comparaison des éventuelles variantes de fin de qasida.
