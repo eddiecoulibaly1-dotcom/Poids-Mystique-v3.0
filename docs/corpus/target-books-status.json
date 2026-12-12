@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T11:44:00+00:00",
-  "branch": "dev/burda-additional-verses-162-168-collation-2026-12-12",
+  "updatedAt": "2026-12-12T12:47:00+00:00",
+  "branch": "dev/burda-source-audit-docx-commentary-2026-12-12",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -143,22 +143,24 @@
       }
     },
     "latestCycleAudit": {
-      "branchRead": "dev/mudariyya-verse-005-source-correction-2026-12-12",
-      "workingBranch": "dev/burda-additional-verses-162-168-collation-2026-12-12",
-      "baseCommit": "ba1f6802bcc9261f919681ac930dd5459e51447c",
-      "sourceAudit": "Audit GitHub du catalogue et des dictionnaires; Al Bourda.docx retrouvé dans Library et relu; PDF Jawshan, Ajnas, Toukhi et Livre Solution 18572 présents dans Library. Le PDF du commentaire abrégé al-Bâjûrî a été retrouvé publiquement sur Internet Archive; son OCR texte est consultable, mais la page image requise pour une transcription fiable n'a pas été récupérée.",
+      "branchRead": "dev/burda-additional-verses-162-168-collation-2026-12-12",
+      "workingBranch": "dev/burda-source-audit-docx-commentary-2026-12-12",
+      "baseCommit": "9e3b75cc3e1a090a8b029d70b4a939906a0034fb",
+      "sourceAudit": "Al Bourda.docx Library relu intégralement (10 pages rendues). Le DOCX contient page de titre, introduction et les trois poèmes; malgré sa présentation, il ne contient pas le corps des pages 34–71 du commentaire d'al-Bājūrī. La dernière page demande explicitement de poursuivre cette transcription. Le fragment OCR قال الشيخ الباجوري رحمه الله ويوجد في بعض النسخ reste incomplet et non intégrable.",
       "findings": [
-        "Les vers additionnels Al-Burda 162–168 sont déjà présents et collationnés dans le registre du 2026-12-11; aucune nouvelle clé ni traduction dupliquée.",
-        "Le texte OCR du PDF Al-Burdah (Internet Archive, item AlBurdah_201512) fournit la phrase de commentaire قال الشيخ الباجوري رحمه الله ويوجد في بعض النسخ; seule cette phrase est suffisamment lisible.",
-        "La suite de la note est dégradée dans l'OCR; elle est marquée illisible et n'est ni reconstruite ni intégrée.",
-        "Les images de pages nécessaires pour continuer le commentaire abrégé n'ont pas pu être récupérées; le segment précédent 60–69 reste le dernier commentaire effectivement intégré."
+        "Al-Burda 161 vers principaux et 7 additionnels : clés existantes, aucun doublon créé.",
+        "Al-Mudariyya 41 vers et Al-Muhammadiyya 16 vers : clés existantes; réserves philologiques déjà consignées, aucun nouveau texte conjectural.",
+        "Commentaire al-Bājūrī : le DOCX fourni ne contient pas les pages 34–71 annoncées; seule la glose déjà intégrée pour les vers imprimés 60–69 est comptabilisée.",
+        "La phrase OCR retrouvée sur Internet Archive est un fragment illisible au-delà de ويوجد في بعض النسخ; aucune traduction de la suite n'est inventée.",
+        "Jawshan pages PDF 142–145 relues visuellement dans Library; le registre du dépôt les indique déjà transcrites/traduites. Elles ne sont donc pas comptées comme nouvelles."
       ],
+      "documentation": "docs/corpus/burda/audit-source-commentary-docx-2026-12-12.md",
       "commits": {
-        "documentation": "49f2af5983c3bd2a3a21a38a95424106773736ae"
+        "documentation": "2a9d918a34bc1e152d3c3dc29368333a81a1a506"
       },
-      "ci": "Aucun test exécuté; aucune modification du code applicatif dans ce lot.",
+      "ci": "Aucun test applicatif exécuté dans ce lot documentaire.",
       "preview": "Non déployée.",
-      "apk": "Indisponible; aucune compilation ni vérification de fichier.",
+      "apk": "Indisponible; aucune compilation, aucun téléchargement ni contrôle d'intégrité.",
       "production": "Branche dev uniquement; main, release et Production non modifiées."
     }
   },
