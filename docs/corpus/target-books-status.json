@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T23:50:10Z",
-  "branch": "dev/burda-verses-049-050-lexical-review-2026-12-11",
+  "updatedAt": "2026-12-12T00:53:07Z",
+  "branch": "dev/burda-verses-061-070-collation-2026-12-12",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -227,21 +227,44 @@
       "sourceContents": "Source DOCX full text read; 161 principal verses plus 7 additional verses explicitly marked as variant copies. Current branch dictionaries contain 161/161 Arabic/French. Independent comparison and validation pending.",
       "latestBatch": {
         "verses": [
-          49,
-          50
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70
         ],
-        "source": "Al Bourda.docx native XML (already integrated in segment-verses-041-060-xml-integrated.md), checked against al-Umda fi I'rab al-Burda, p.41, footnotes 2–3.",
-        "arabicTranscription": "Existing Arabic keys 49–50 compared; no changes. Independent witness numbering is one lower; application keys preserved.",
-        "frenchTranslation": "Keys 49 and 50 refined and integrated: explicit sense of being struck silent/incapable of replying for المنفحم, and close range for أمم.",
-        "comparison": "Native source XML, Arabic/French dictionaries and independent Arabic grammatical commentary compared.",
-        "validation": "Lexical meanings of both difficult expressions corroborated; full poem review still pending.",
-        "readerIntegration": "French dictionary updated; Arabic dictionary unchanged; visual Original/French reader check pending.",
-        "tests": "No typecheck, engine, RTL, navigation, selector or regression tests executed in this run.",
+        "printedPoemVerses": [
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69
+        ],
+        "source": "Al Bourda.docx (Library, 10 rendered pages: title/introduction and poems only) cross-checked against the digitized abridged al-Bajuri commentary PDF, printed pages 46–48; poem witness lines in the PDF and ArabicDawa al-Burda commentary pages 171–180.",
+        "arabicTranscription": "10/10 existing poem keys compared; no Arabic poem key changed. Abridged commentary notes for printed verses 60–69 transcribed into src/asset/burdaCommentary.ts (10/10).",
+        "frenchTranslation": "Poem keys 63,64,65,67,70 revised; keys 61,62,66,68,69 reviewed and retained. Abridged al-Bajuri commentary notes 60–69 translated into French (10/10).",
+        "comparison": "Poem Arabic and existing dictionary compared to the digitized text; commentary cross-checked with ArabicDawa al-Burda commentary. Internal application keys 61–70 map to printed poem verses 60–69; mapping preserved.",
+        "validation": "Lexical commentary consulted. OCR uncertainty retained for page 46 phrase بعبدان النار and أنهموا; pronoun عليه in note 63 and image in verse 69 remain explicit editorial reservations. Independent specialist validation pending.",
+        "applicationIntegration": "French poem dictionary updated. New burdaCommentary.ts integrated into App.tsx: Original view displays Arabic commentary; Français view displays French commentary and editorial reservations. Catalogue source updated. Full 73-page abridged commentary not yet translated.",
+        "tests": "Not yet run in this cycle; TypeScript, engine, RTL, navigation, Original/Français selector and regression awaiting CI.",
+        "documentation": "docs/corpus/burda/al-burda-commentary-verses-061-070-al-bajuri-fr.md",
         "commits": {
-          "translation": "9d4ad968fe054d3a858cbb19a343283578d4b956",
-          "collation": "ea14e7bc9e306dce4a0fd866cb41e4817bee6e19"
-        },
-        "documentation": "docs/corpus/burda/al-burda-verses-049-050-lexical-review-2026-12-11.md"
+          "french": "c157ab72bd2001b8314583fa853a757cb10cb117",
+          "commentaryModule": "b5727e15f3e540e0cc6642abd484f4e2e0daf259",
+          "reader": "cba2e2cf6e8f622dc67823b1f000570ef1faf783",
+          "documentation": "375fe74c9f327ce80d7e0b9be9c8bdff415e9c17",
+          "catalogue": "c2bac34c3bcd7a12efe323a7ab73164d37d6c8e4"
+        }
       },
       "latestWorkingDraft": {
         "verses": [
@@ -491,9 +514,55 @@
             "translation": "f0e23d79c7c1bf9bde402b91e63d4f97ea45e138",
             "collation": "2711d2f3b2060e1526fdc26800e26a288afe7ae4"
           }
+        },
+        {
+          "verses": [
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70
+          ],
+          "printedPoemVerses": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ],
+          "source": "Al Bourda.docx (Library, 10 rendered pages: title/introduction and poems only) cross-checked against the digitized abridged al-Bajuri commentary PDF, printed pages 46–48; poem witness lines in the PDF and ArabicDawa al-Burda commentary pages 171–180.",
+          "arabicTranscription": "10/10 existing poem keys compared; no Arabic poem key changed. Abridged commentary notes for printed verses 60–69 transcribed into src/asset/burdaCommentary.ts (10/10).",
+          "frenchTranslation": "Poem keys 63,64,65,67,70 revised; keys 61,62,66,68,69 reviewed and retained. Abridged al-Bajuri commentary notes 60–69 translated into French (10/10).",
+          "comparison": "Poem Arabic and existing dictionary compared to the digitized text; commentary cross-checked with ArabicDawa al-Burda commentary. Internal application keys 61–70 map to printed poem verses 60–69; mapping preserved.",
+          "validation": "Lexical commentary consulted. OCR uncertainty retained for page 46 phrase بعبدان النار and أنهموا; pronoun عليه in note 63 and image in verse 69 remain explicit editorial reservations. Independent specialist validation pending.",
+          "applicationIntegration": "French poem dictionary updated. New burdaCommentary.ts integrated into App.tsx: Original view displays Arabic commentary; Français view displays French commentary and editorial reservations. Catalogue source updated. Full 73-page abridged commentary not yet translated.",
+          "tests": "Not yet run in this cycle; TypeScript, engine, RTL, navigation, Original/Français selector and regression awaiting CI.",
+          "documentation": "docs/corpus/burda/al-burda-commentary-verses-061-070-al-bajuri-fr.md",
+          "commits": {
+            "french": "c157ab72bd2001b8314583fa853a757cb10cb117",
+            "commentaryModule": "b5727e15f3e540e0cc6642abd484f4e2e0daf259",
+            "reader": "cba2e2cf6e8f622dc67823b1f000570ef1faf783",
+            "documentation": "375fe74c9f327ce80d7e0b9be9c8bdff415e9c17",
+            "catalogue": "c2bac34c3bcd7a12efe323a7ab73164d37d6c8e4"
+          }
         }
       ],
       "commentarySourceLeads": [
+        {
+          "title": "مختصر شرح الشيخ إبراهيم الباجوري على البردة — PDF numérisé",
+          "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+          "status": "Accessible text extraction; printed pages 46–48 transcribed and translated for verses 60–69. Full abridged PDF not yet fully translated; screenshot/download attempts failed."
+        },
         {
           "title": "مختصر شرح البردة للباجوري (candidate 73-page PDF)",
           "url": "https://archive.org/download/bajoury/شرح%20البردة%20للباجوري.pdf",
@@ -504,7 +573,13 @@
           "url": "https://www.bibliotheque.nat.tn/BNT/doc/SYRACUSE/6240597/",
           "status": "National Library of Tunisia catalogue record: Arabic printed edition, Cairo 1887, 88 pages; includes Khalid al-Azhari commentary in the margin; copy availability/download not verified."
         }
-      ]
+      ],
+      "commentaryStatus": {
+        "libraryDocx": "Al Bourda.docx contains title, introduction and poems; its final page asks to continue transcribing commentary pages 34–71, but those commentary pages are not included in the DOCX payload.",
+        "externalAbridgedWitness": "A separate digitized PDF titled with مختصر شرح الشيخ إبراهيم الباجوري is accessible; this run transcribed and translated its notes for printed verses 60–69 (printed pages 46–48).",
+        "scope": "Partial translation of an abridged commentary only; the full original 1887 Ḥāshiya (catalogued as 88 pages) remains to be obtained and collated.",
+        "next": "Continue the accessible abridged commentary in page order; separately seek the 1887/1903/1908 original scans."
+      }
     },
     {
       "id": "ajnas",
@@ -804,8 +879,8 @@
     "frenchCommit": "9e3b481f9bf4d41e8dea24269d5a4df3905a75d3",
     "editorialCommit": "ea52678436db8a35fd4146912108affdbdb7ec98",
     "statusCommit": "524474d9832f725e72bd0b7710857ef81a952629",
-    "scope": "development branch only; Production untouched",
-    "frenchBatchCommit": "same batch",
+    "scope": "Al-Burda dictionary keys 61–70; abridged al-Bajuri commentary notes for printed verses 60–69 integrated into Original/French reader views.",
+    "frenchBatchCommit": "c157ab72bd2001b8314583fa853a757cb10cb117",
     "frenchBatchPages": [
       67,
       68
@@ -818,10 +893,10 @@
       21,
       30
     ],
-    "catalogueCommit": "3c2cc14b473a47481a02afd7623f11ea9418cca9",
+    "catalogueCommit": "c2bac34c3bcd7a12efe323a7ab73164d37d6c8e4",
     "syntaxFixCommit": "684b00de9d5981ab7787d0eda5488a99d234fc13",
     "burdaVerses31to40WorkingDraftCommit": "60e9a4a4db7551be489d6c5b70af9777243734cd",
-    "tests": "No test result obtained in this run; workflow status must be checked.",
+    "tests": "Not run yet; CI status pending.",
     "burdaVerses31to40ArabicCommit": "157df2d556cb6d57a94694a3ff48ee3f51215e99",
     "burdaVerses31to40FrenchCommit": "cceea0172a23d099dab3d3895f7b02acc6bf440e",
     "alMudariyyaDraftCommit": "b15bdc3541cfb85b2c32d96ccee55f28410ac0dd",
@@ -856,7 +931,14 @@
     "alBurdaVerses141to150DocumentationCommit": "83c8bb58cc2ae427d53d245e753d95b365ee31c8",
     "alBurdaVerses151to161ArabicCommit": "5a6557034d0491e7e98cd8d004e20babd1a35f13",
     "alBurdaVerses151to161FrenchCommit": "dbd3369c1dffc47f876a3f7ae66d144d58cf256b",
-    "alBurdaVerses151to161DocumentationCommit": "6726a3f7f2974d07aa3f400522d287188febb414"
+    "alBurdaVerses151to161DocumentationCommit": "6726a3f7f2974d07aa3f400522d287188febb414",
+    "branch": "dev/burda-verses-061-070-collation-2026-12-12",
+    "commentaryModuleCommit": "b5727e15f3e540e0cc6642abd484f4e2e0daf259",
+    "readerIntegrationCommit": "cba2e2cf6e8f622dc67823b1f000570ef1faf783",
+    "commentaryDocumentationCommit": "375fe74c9f327ce80d7e0b9be9c8bdff415e9c17",
+    "preview": "Not deployed/verified.",
+    "apk": "Indisponible; no build/download/integrity check completed.",
+    "production": "Intacte; no main or release changes."
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
@@ -1346,5 +1428,16 @@
     "production": "intacte",
     "countedAsValidated": false,
     "findingCorrection": "Une première édition intermédiaire a ciblé par erreur les clés 1–10 du bloc Barhout. Elles ont été restaurées à l’identique depuis la branche de base, puis les dix traductions ont été appliquées au bloc burda. Le commit correctif vérifié est be15794; la comparaison des blocs montre que Barhout est restauré."
+  },
+  "next": {
+    "book": "burda",
+    "part": "Poursuivre l’abrégé du commentaire d’al-Bājūrī dans l’ordre des pages, puis collationner les vers 71–80 du poème. Obtenir séparément la Ḥāshiya originale de 1887/1903/1908.",
+    "source": "PDF abrégé al-Bājūrī (pages suivant 48) et Al Bourda.docx pour le texte des vers.",
+    "arabicTranscription": "Transcrire les notes arabes depuis le PDF; signaler OCR incertain et vérifier les images dès qu’elles sont accessibles.",
+    "frenchTranslation": "Traduire intégralement la glose depuis l’arabe, sans s’appuyer sur une traduction anglaise.",
+    "comparison": "Comparer chaque note à la source et aux témoins secondaires sans confondre l’abrégé et la Ḥāshiya originale.",
+    "independentReview": "En attente.",
+    "readerIntegration": "Conserver le couple Original/Français pour les vers et leur commentaire.",
+    "automatedTests": "Typecheck, test:engine, RTL, navigation, sélecteur Original/Français et régression après le dernier commit."
   }
 }
