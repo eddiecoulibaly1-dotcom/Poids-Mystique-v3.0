@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T05:45:00+00:00",
+  "updatedAt": "2026-12-12T05:48:00+00:00",
   "branch": "dev/ajnas-pages-005-006-translation-2026-12-12",
   "policy": {
     "production": "untouched",
@@ -172,7 +172,8 @@
         "ajnasArabic": "12ef997a3c84ffbccd04a166681accb4526b01ed",
         "ajnasFrench": "b28e13672acbdc21f31f268c088e7f89340ace33",
         "ajnasCatalog": "c2b0e0ce7a3ccec9aa15bbce1439e413e121fd28",
-        "ajnasDocumentation": "b1ae48f5a9a37e7ea143557889157ba92408a64e"
+        "ajnasDocumentation": "b1ae48f5a9a37e7ea143557889157ba92408a64e",
+        "ajnasReviewDocument": "5abf442cd06f9b0bddcaf69d5cd52eba36a18227"
       },
       "ci": "Non exécutée dans ce lot; aucun résultat CI associé au nouveau HEAD vérifié.",
       "preview": "Non déployée ni vérifiée.",
@@ -606,7 +607,8 @@
           "arabic": "12ef997a3c84ffbccd04a166681accb4526b01ed",
           "french": "b28e13672acbdc21f31f268c088e7f89340ace33",
           "catalog": "c2b0e0ce7a3ccec9aa15bbce1439e413e121fd28",
-          "documentation": "b1ae48f5a9a37e7ea143557889157ba92408a64e"
+          "documentation": "b1ae48f5a9a37e7ea143557889157ba92408a64e",
+          "reviewDocument": "5abf442cd06f9b0bddcaf69d5cd52eba36a18227"
         }
       }
     },
