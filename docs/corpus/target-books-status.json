@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T13:46:27+00:00",
-  "branch": "dev/burda-commentary-verses-071-082-2026-12-12",
+  "updatedAt": "2026-12-12T16:49:00+00:00",
+  "branch": "dev/mudariyya-verses-019-023-french-refinement-2026-12-12-1649",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -313,10 +313,10 @@
         "source": "Al Bourda.docx, XML natif, paragraphes 186–227.",
         "arabicTranscription": "41/41 intégrés sous ARABIC_TRANSCRIPTIONS.mudariyya.",
         "frenchTranslation": "41/41 intégrés sous FRENCH_TRANSLATIONS.mudariyya.",
-        "comparison": "Vers 1–10 comparés au DOCX natif et à une recension indépendante; vers 11–18 comparés au DOCX et à deux recensions arabes indépendantes; lots antérieurs 19–41 documentés. Validation spécialisée globale des 41 vers encore en attente.",
+        "comparison": "Vers 1–10 comparés au DOCX natif et à une recension indépendante; vers 11–18 comparés au DOCX et à deux recensions arabes indépendantes; vers 19–23 comparés au DOCX natif et à deux témoins arabes. Validation spécialisée globale des 41 vers encore en attente.",
         "validation": "Vers 5 source corrigée et confirmée par deux témoins; vers 11–18 confrontés à trois témoins au total, avec réserves grammaticales explicites. Validation spécialisée complète des 41 vers non acquise.",
-        "applicationIntegration": "41 clés arabes/françaises conservées; vers 5 arabe corrigé au lot précédent; traductions françaises 11,12,15,16,17,18 affinées au commit d8a473ba. Rendu Original/Français et tests UI non vérifiés.",
-        "tests": "Aucun test exécuté sur le HEAD de ce lot; typecheck, test:engine, RTL, navigation, sélecteur et régression restent à exécuter.",
+        "applicationIntegration": "41 clés arabes/françaises conservées. Vers 5 arabe corrigé au lot antérieur; traductions françaises 11,12,15,16,17,18 affinées; vers 19,20,21,23 révisés dans ce lot. Rendu Original/Français et tests UI restent à vérifier.",
+        "tests": "Aucun test exécuté sur le HEAD du présent lot; typecheck, test:engine, RTL, navigation, sélecteur et régression restent à exécuter.",
         "latestSourceReview": {
           "verses": [
             1,
@@ -420,32 +420,24 @@
         },
         "latestBatch": {
           "verses": [
-            11,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18
+            19,
+            20,
+            21,
+            22,
+            23
           ],
-          "source": "Al Bourda.docx, transcription native Al-Mudariyya; comparaison avec Mashraba (41 vers), Qasida Collection (texte arabe) et récitation arabe Dr Mohamed Alawady.",
-          "arabicTranscription": "8/8 clés existantes comparées; aucune modification arabe.",
-          "frenchTranslation": "8/8 revues; clés 11,12,15,16,17,18 affinées et intégrées; clés 13–14 conservées après relecture.",
-          "comparison": "DOCX primaire et deux recensions arabes indépendantes. Traduction anglaise de Qasida Collection non utilisée comme source française.",
-          "validation": "Validation spécialisée en attente. Réserves : المأمور (v12), suffixe مقداره (v14), portée أو يذروا (v16), الفَرْشِ (v17), rattachement صلاة دواماً (v18).",
-          "applicationIntegration": "Dictionnaire français mis à jour; dictionnaire arabe inchangé. Rendu Original/Français non testé.",
-          "tests": "Non exécutés sur ce HEAD.",
-          "documentation": "docs/corpus/mudariyya/verses-011-018-three-witness-collation-2026-12-12.md",
+          "source": "Al Bourda.docx, XML natif déjà intégré; confrontation des leçons arabes aux recensions Markaz al-Fuhum (41 vers) et Salawat.com (44 couplets annoncés).",
+          "arabicTranscription": "5/5 leçons arabes existantes comparées; aucune modification de transcription.",
+          "frenchTranslation": "Vers 19, 20, 21 et 23 révisés dans src/asset/frenchTranslations.ts; vers 22 comparé et conservé.",
+          "comparison": "Comparaison primaire et deux témoins arabes; aucune variante lexicale significative sur 19–23. Divergence structurelle de recension 41 vers / 44 vers consignée séparément.",
+          "validation": "Validation philologique indépendante finale en attente; vers 21 conserve une réserve sur la portée quantitative de أضعاف ... مع ضعف أضعافه.",
+          "applicationIntegration": "Quatre formulations françaises mises à jour dans FRENCH_TRANSLATIONS.mudariyya; cinq clés arabes conservées. Dossier docs/corpus/mudariyya/verses-019-023-french-review-2026-12-12.md.",
+          "tests": "TypeScript, test:engine, RTL, navigation, sélecteur Original/Français et régression non exécutés sur ce HEAD.",
           "commits": {
-            "french": "d8a473ba303bed405d525f1a123e1ccf0834a3dc",
-            "documentation": "c473a462c33b6ef83b20e2de4606db6d5ac627fe"
+            "french": "1e57b9e7b32757e20e7a4ee561f9a3a6b696f8a6",
+            "documentation": "78433c19545d8ecbe8b16d5d60b7ff7d68365c71"
           },
-          "correctedReadings": {
-            "verse15": "الصُّوَرُ = les formes/images; ne pas traduire par « la Trompe ».",
-            "verse16": "أَوْ يَذَرُوا = ou cessent de cligner (traduction provisoire).",
-            "verse17": "الفَرْشِ = étendue de la terre selon les deux témoins, arabe conservé en note."
-          }
+          "status": "révision intégrée; non comptabilisée comme nouvelles clés ni comme validation finale"
         },
         "latestSourceReview2and4": {
           "timestamp": "2026-12-12T07:43:00+00:00",
