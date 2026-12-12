@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T07:43:00+00:00",
-  "branch": "dev/mudariyya-verses-002-004-witness-collation-2026-12-12",
+  "updatedAt": "2026-12-12T08:44:58+00:00",
+  "branch": "dev/french-corpus-ajnas-key-attribution-fix-2026-12-12",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -1261,7 +1261,7 @@
     "production": "intacte",
     "branchAuditNote": "La branche de travail dev/corpus-integrity-2026-12-07 est lisible et utilisée. mainHead reste f5558c006394c759f2d22c28669b496ddb58dda5. Le nom content/four-books-integration-cycle11 apparaît dans la recherche des branches, mais la lecture du registre à cette référence échoue en 404; son contenu n’est donc pas validé."
   },
-  "nextPriority": "Poursuivre la comparaison des vers Al-Muhammadiyya 1–16 et de leurs commentaires natifs; puis traiter les pages de commentaire al-Bājūrī réellement présentes dans la source DOCX (pages de commentaire annoncées 34–71) avant d'avancer aux ouvrages secondaires. Ne pas refaire les lots Al-Mudariyya 19–41 déjà enregistrés.",
+  "nextPriority": "Resume the primary-source collation of the three qasidas, beginning with unresolved Al-Muhammadiyya verse 8 and Al-Mudariyya lexical reservations, while recovering actual al-Bajuri commentary pages. Then continue Kitab al-Ajnas from PDF pages 3–4 before page 7; pages 5–6 remain integrated under ajnas only.",
   "latestMudariyyaRecensionCollation": {
     "timestamp": "2026-12-10T23:46:00Z",
     "sourceFile": "Al Bourda.docx",
@@ -1548,5 +1548,18 @@
       "documentation": "e4686d26f4817c0037975760d5f2e20f382d7662",
       "registry": "228c1e80a1e78977467f50fdf396505b018d2a43"
     }
+  },
+  "latestCorpusAttributionCorrection": {
+    "timestamp": "2026-12-12T08:44:58Z",
+    "source": "Direct fetch of src/asset/frenchTranslations.ts and src/asset/arabicTranscriptions.ts from the verified development branch; compared top-level book blocks and page keys.",
+    "finding": "French translations for Kitāb al-Ajnās PDF pages 5 and 6 were duplicated under both barhout and ajnas. The Arabic transcriptions for those pages were correctly stored under ajnas only.",
+    "action": "Removed the two misattributed duplicate French keys from the barhout block. Preserved ajnas pages 5 and 6 unchanged. No source text or Arabic transcription was altered.",
+    "status": "Correction integrated; page content remains counted only under ajnas.",
+    "validation": "Static source-level uniqueness check confirms one French page-5 and one French page-6 entry remain, under ajnas. Full TypeScript and UI tests not run.",
+    "commit": "9f2ecb2c1c304d2aff5a6a9cae0b9dd7dd658d9f",
+    "production": "untouched",
+    "main": "untouched",
+    "release": "untouched",
+    "apk": "indisponible"
   }
 }
