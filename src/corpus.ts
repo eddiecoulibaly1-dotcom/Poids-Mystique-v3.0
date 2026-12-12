@@ -37,7 +37,7 @@ export const CORPUS: CorpusBook[] = [
     title: 'Al-Burda',
     subtitle: 'الكواكب الدرية في مدح خير البرية — القصيدة البردة',
     pages: 73,
-    source: 'Al Bourda.docx — Al-Burda, 161 vers principaux et vers additionnels. Dictionnaires arabe/français partiels ; validation éditoriale et intégration complète en attente.',
+    source: 'Al Bourda.docx — Al-Burda, 161 vers principaux et 7 vers additionnels. Dictionnaires arabe/français présents ; glose abrégée attribuée à al-Bājūrī transcrite/traduite pour les clés 61–70 et affichée dans Original/Français. Corpus complet, variantes et Ḥāshiya originale encore à valider.',
     file: 'Al Bourda.docx',
     available: false
   },
