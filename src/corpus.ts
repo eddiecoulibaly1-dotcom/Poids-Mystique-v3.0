@@ -3,6 +3,8 @@ export type CorpusBook = {
   title: string;
   subtitle: string;
   pages: number | null;
+  entries?: number;
+  unit?: 'page' | 'verse';
   source: string;
   file?: string;
   available: boolean;
@@ -37,6 +39,8 @@ export const CORPUS: CorpusBook[] = [
     title: 'Al-Burda',
     subtitle: 'الكواكب الدرية في مدح خير البرية — القصيدة البردة',
     pages: 73,
+    entries: 168,
+    unit: 'verse',
     source: 'Al Bourda.docx — Al-Burda, 161 vers principaux et 7 vers additionnels. Dictionnaires arabe/français présents ; glose abrégée attribuée à al-Bājūrī transcrite/traduite pour les clés 61–70 et affichée dans Original/Français. Corpus complet, variantes et Ḥāshiya originale encore à valider.',
     file: 'Al Bourda.docx',
     available: false
@@ -45,7 +49,9 @@ export const CORPUS: CorpusBook[] = [
     id: 'mudariyya',
     title: 'Al-Mudariyya',
     subtitle: 'القصيدة المضرية في الصلاة على خير البرية',
-    pages: 41,
+    pages: null,
+    entries: 41,
+    unit: 'verse',
     source: 'Al Bourda.docx, paragraphes Word 186–227. 41 vers arabes et français intégrés aux dictionnaires ; comparaison indépendante et validation éditoriale en attente.',
     file: 'Al Bourda.docx',
     available: true
@@ -54,7 +60,9 @@ export const CORPUS: CorpusBook[] = [
     id: 'muhammadiyya',
     title: 'Al-Muhammadiyya',
     subtitle: 'القصيدة المحمدية للإمام البوصيري',
-    pages: 16,
+    pages: null,
+    entries: 16,
+    unit: 'verse',
     source: 'Al Bourda.docx, paragraphes Word 229–244. 16 vers arabes et français intégrés aux dictionnaires ; comparaison indépendante et validation éditoriale en attente.',
     file: 'Al Bourda.docx',
     available: true
