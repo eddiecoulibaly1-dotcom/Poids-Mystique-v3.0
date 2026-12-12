@@ -143,23 +143,27 @@
       }
     },
     "latestCycleAudit": {
-      "branchRead": "dev/mudariyya-verse-005-source-correction-2026-12-12",
-      "workingBranch": "dev/burda-additional-verses-162-168-collation-2026-12-12",
-      "baseCommit": "ba1f6802bcc9261f919681ac930dd5459e51447c",
-      "sourceAudit": "Audit GitHub du catalogue et des dictionnaires; Al Bourda.docx retrouvé dans Library et relu; PDF Jawshan, Ajnas, Toukhi et Livre Solution 18572 présents dans Library. Le PDF du commentaire abrégé al-Bâjûrî a été retrouvé publiquement sur Internet Archive; son OCR texte est consultable, mais la page image requise pour une transcription fiable n'a pas été récupérée.",
+      "branch": "dev/burda-commentary-verses-083-085-2026-12-12-2244",
+      "baseCommit": "54bf6d23ab57f3a1de9e461a0b0c0e8ced4fe783",
+      "sourceAudit": "Dépôt et registre vérifiés; Al Bourda.docx relu pages 8–10; PDF al-Bājūrī public ouvert et lignes 1163–1179 consultées. Le fichier Library DOCX ne contient pas les pages du commentaire; le PDF public les fournit en extraction textuelle. La capture image du PDF a échoué.",
       "findings": [
-        "Les vers additionnels Al-Burda 162–168 sont déjà présents et collationnés dans le registre du 2026-12-11; aucune nouvelle clé ni traduction dupliquée.",
-        "Le texte OCR du PDF Al-Burdah (Internet Archive, item AlBurdah_201512) fournit la phrase de commentaire قال الشيخ الباجوري رحمه الله ويوجد في بعض النسخ; seule cette phrase est suffisamment lisible.",
-        "La suite de la note est dégradée dans l'OCR; elle est marquée illisible et n'est ni reconstruite ni intégrée.",
-        "Les images de pages nécessaires pour continuer le commentaire abrégé n'ont pas pu être récupérées; le segment précédent 60–69 reste le dernier commentaire effectivement intégré."
+        "Les gloses 83–85 suivent directement les gloses 71–82 déjà intégrées; aucune duplication des clés précédentes.",
+        "Les clés internes 84, 85 et 86 correspondent aux vers imprimés 83, 84 et 85.",
+        "La glose du vers 85 a été complétée après récupération de la continuation sur Joseph et David; les notes de bas de page (1) et (2) restent non intégrées.",
+        "Les séparateurs TypeScript manquants entre les entrées 70/71 et 83/84 ont été corrigés dans le module de commentaires.",
+        "Le catalogue indique désormais la couverture des gloses 60–85; available=false reste inchangé car le corpus complet n'est pas embarqué."
       ],
       "commits": {
-        "documentation": "49f2af5983c3bd2a3a21a38a95424106773736ae"
+        "initialCommentary": "70a424122ce19cb379d2cd5198da30be29d2e25c",
+        "commentaryAndSeparatorFix": "65081c1a332d48541eaa372c1845c9fe1822eaa8",
+        "commentaryDocumentation": "689a7ac358e8256b0fa8c38b047f06f0def9a2fe",
+        "catalog": "e9bdc45597c78852792915cbc19b280aad7e64d0",
+        "registry": "pending"
       },
-      "ci": "Aucun test exécuté; aucune modification du code applicatif dans ce lot.",
+      "ci": "Aucun workflow GitHub Actions associé au dernier commit de registre au moment de la vérification; aucun test applicatif exécuté.",
       "preview": "Non déployée.",
-      "apk": "Indisponible; aucune compilation ni vérification de fichier.",
-      "production": "Branche dev uniquement; main, release et Production non modifiées."
+      "apk": "Indisponible; aucune compilation, aucun téléchargement et aucune vérification d'intégrité.",
+      "production": "main, release et Production non modifiés."
     },
     "workingBranch": "dev/burda-commentary-verses-083-085-2026-12-12-2244",
     "baseCommit": "54bf6d23ab57f3a1de9e461a0b0c0e8ced4fe783"
@@ -1618,7 +1622,7 @@
     "comparisonStatus": "Comparaison entre le texte des gloses 83–85 et les vers imprimés correspondants; citations coraniques et renvois conservés.",
     "validationStatus": "Validation indépendante par arabiste en attente; notes de bas de page (1) et (2) non intégrées au corps.",
     "integrationStatus": "Clés internes 84–86 ajoutées à BURDA_COMMENTARY_061_085; le getter existant les expose au lecteur de commentaires Original/Français. Rendu visuel non vérifié.",
-    "testsStatus": "Aucun test TypeScript, moteur, RTL, navigation, sélecteur ou régression exécuté dans ce cycle.",
+    "testsStatus": "Contrôle statique des clés 84–86, du getter et des séparateurs 70/71 et 83/84 effectué; TypeScript et tests applicatifs non exécutés.",
     "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-083-085-fr.md",
     "commits": {
       "firstIntegration": "70a424122ce19cb379d2cd5198da30be29d2e25c",
@@ -1629,6 +1633,8 @@
     "ci": "À vérifier après le dernier commit; aucun résultat de test présumé.",
     "preview": "Non déployée.",
     "apk": "Indisponible; aucune compilation, aucun téléchargement ni vérification d'intégrité.",
-    "production": "main, release et Production non modifiés."
+    "production": "main, release et Production non modifiés.",
+    "catalogCommit": "e9bdc45597c78852792915cbc19b280aad7e64d0",
+    "registryCommit": "pending"
   }
 }
