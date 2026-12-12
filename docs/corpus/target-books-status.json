@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T03:49:35+00:00",
-  "branch": "dev/muhammadiyya-verse-008-arbitrage-2026-12-12",
+  "updatedAt": "2026-12-12T04:45:18+00:00",
+  "branch": "dev/muhammadiyya-verses-009-016-collation-2026-12-12",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -143,8 +143,8 @@
       }
     },
     "latestCycleAudit": {
-      "branchRead": "dev/burda-verses-049-050-lexical-review-2026-12-11",
-      "branchHeadAfterCycle": "5c28c34d81862cc4c0fcf59452fa78af8c8e4b2b",
+      "branchRead": "dev/muhammadiyya-verses-009-016-collation-2026-12-12",
+      "branchHeadAfterCycle": "49d2782ad500826d0084732fea056e968b2f88e1",
       "filesRead": [
         "src/corpus.ts",
         "src/asset/arabicTranscriptions.ts",
@@ -158,7 +158,8 @@
         "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf found; duplicate copies also present",
         "toukhi": "Exact Library file Toukhi utilisation des lettres et guerisons .(1).pdf verified; num_pages=36.",
         "solution18572": "Livre solution 18572.pdf found; catalogue records 150 pages",
-        "burda": "Al Bourda.docx materialized and inspected; 248 Word paragraphs. Paragraphs 10–14 translated as editorial foreword. The full al-Bajuri commentary is not present; document ends with a prompt to continue its transcription."
+        "burda": "Al Bourda.docx materialized and inspected; 248 Word paragraphs. Paragraphs 10–14 translated as editorial foreword. The full al-Bajuri commentary is not present; document ends with a prompt to continue its transcription.",
+        "alMuhammadiyya": "Al Bourda.docx relu; vers 9–16 collationnés à partir des clés arabes existantes et confrontés à trois témoins arabes indépendants."
       },
       "findings": [
         "The Ajnas PDF is 200 pages, not 150; catalog corrected to actual file length.",
@@ -183,7 +184,10 @@
         "Independent witness al-Umda fi I'rab al-Burda, p.41, footnotes 2–3: المنفحم means one rendered silent by inability in disputation; أمم means proximity. Existing translations for dictionary keys 49–50 were refined. Witness numbering at this section is one lower than the DOCX/dictionary keys; keys preserved.",
         "Register history preserved: the previous 31–40 batch was moved into burda.batchHistory before setting the latest batch to the 49–50 lexical review; no prior work was discarded.",
         "Library search for al-Bajuri commentary returned only Al Bourda.docx and its editorial introduction/description; no separate commentary pages or full source PDF were found in Library. Do not claim the commentary body is translated.",
-        "Commentary source discovery: Library still contains only Al Bourda.docx, whose accessible body has poem texts and editorial foreword but not the commentary pages. Web research identified an Internet Archive download candidate described as the abridged al-Bajuri commentary (73-page copy), but the PDF could not be retrieved in this run; treat as a lead, not an inspected source."
+        "Commentary source discovery: Library still contains only Al Bourda.docx, whose accessible body has poem texts and editorial foreword but not the commentary pages. Web research identified an Internet Archive download candidate described as the abridged al-Bajuri commentary (73-page copy), but the PDF could not be retrieved in this run; treat as a lead, not an inspected source.",
+        "Automation run 11, 2026-12-12 04:45 UTC: live branch search confirmed the prior development branch and registry; the previous Muhammadiyya verse 8 issue remains unresolved and was not overwritten.",
+        "Al-Muhammadiyya verses 9–16: eight existing Arabic entries compared with the Library DOCX text and three Arabic witnesses (Bajuri PDF text section, Markaz al-Fuhum, Qasida Collection). No Arabic transcription changed. Eight French entries reviewed; verse 16 refined from قائم لله to « se tient au service de Dieu, animé de hautes résolutions ». The other seven French entries retained.",
+        "Al-Muhammadiyya verse 8 remains under philological reservation; this batch does not claim to resolve it. No duplicate keys added."
       ],
       "commits": {
         "french": "a967a0ddf773f33a24e7d86b9e7059998e8ff83a",
@@ -195,7 +199,9 @@
         "mudariyya19_23": "2f58da911038d708aa75a1f664f28179d49c9242",
         "mudariyya19_23Collation": "7c8a21b5b7d4987c3edac74368d72d268ad55c44",
         "mudariyya39_41": "5ea8c7a89e17efcc89df7d9b785718f46de2684c",
-        "mudariyya39_41Collation": "5c28c34d81862cc4c0fcf59452fa78af8c8e4b2b"
+        "mudariyya39_41Collation": "5c28c34d81862cc4c0fcf59452fa78af8c8e4b2b",
+        "muhammadiyya9_16French": "964adfc2a1bac82b2144bdbdd1253036ea2dffb3",
+        "muhammadiyya9_16Collation": "49d2782ad500826d0084732fea056e968b2f88e1"
       },
       "ci": "Non exécutée dans ce cycle.",
       "preview": "Non vérifiée; aucun déploiement déclenché.",
@@ -286,8 +292,8 @@
         "source": "Al Bourda.docx, XML natif, paragraphes 229–244.",
         "arabicTranscription": "16/16 intégrés sous ARABIC_TRANSCRIPTIONS.muhammadiyya.",
         "frenchTranslation": "16/16 intégrés sous FRENCH_TRANSLATIONS.muhammadiyya.",
-        "comparison": "Comparaison à une seconde édition en attente.",
-        "validation": "Relecture indépendante en attente.",
+        "comparison": "Vers 1–16 comparés à la source primaire; vers 8 et 13 ont des dossiers de variantes. Vers 9–16 confrontés à trois témoins arabes dans le dernier lot. Validation spécialisée globale en attente.",
+        "validation": "En attente d'une validation philologique indépendante, particulièrement pour le vers 8; vers 13 et 9–16 disposent de collations documentées.",
         "applicationIntegration": "Identifiant catalogue distinct muhammadiyya ajouté; available=true.",
         "tests": "CI Android Preview en attente; RTL/navigation/sélecteur/régression non encore testés.",
         "latestSourceReview": {
@@ -342,6 +348,16 @@
             "integration": "Note de collation intégrée; entrée de lecteur inchangée.",
             "tests": "Non exécutés.",
             "document": "docs/corpus/burda/al-muhammadiyya-verse-008-witness-collation-2026-12-11.md"
+          },
+          "batch9_16": {
+            "source": "Al Bourda.docx, paragraphes Word 237–244, plus section Muhammadiyya du PDF abrégé d'al-Bājūrī (p. imprimée 22), Markaz al-Fuhum et Qasida Collection.",
+            "arabicTranscription": "8/8 clés existantes comparées; aucune modification arabe.",
+            "frenchTranslation": "8/8 relues; clé 16 révisée et intégrée; clés 9–15 conservées.",
+            "comparison": "Trois témoins arabes indépendants consultés; leçons principales concordantes.",
+            "validation": "Validation spécialisée indépendante en attente.",
+            "integration": "Dictionnaire français clé 16 mis à jour; dossier de collation ajouté.",
+            "tests": "Non exécutés sur ce HEAD.",
+            "document": "docs/corpus/muhammadiyya/verses-009-016-collation-2026-12-12.md"
           }
         }
       },
