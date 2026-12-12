@@ -1,10 +1,10 @@
 /**
  * Collation de la glose abrégée attribuée à Ibrahim al-Bajuri.
  * Source : مختصر شرح الشيخ إبراهيم الباجوري على البردة,
- * édition numérisée, pages imprimées 46–52.
+ * édition numérisée, pages imprimées 46–54.
  *
- * Les clés 61–86 sont les clés internes du lecteur. Elles correspondent
- * aux vers 60–85 dans la numérotation imprimée de cette édition.
+ * Les clés 61–89 sont les clés internes du lecteur. Elles correspondent
+ * aux vers 60–88 dans la numérotation imprimée de cette édition.
  */
 export type BurdaCommentaryEntry = {
   sourceVerse: number;
@@ -174,5 +174,5 @@ export const BURDA_COMMENTARY_061_088: Record<number, BurdaCommentaryEntry> = {
 };
 
 export function getBurdaCommentary(key: number): BurdaCommentaryEntry | undefined {
-  return BURDA_COMMENTARY_061_085[key];
+  return BURDA_COMMENTARY_061_088[key];
 }
