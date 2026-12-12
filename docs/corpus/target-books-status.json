@@ -151,7 +151,17 @@
         "Verses 1–4 and 6–10 checked against the primary DOCX and independent witness; no further edits were justified.",
         "No unverified commentary or additional verses were invented."
       ],
-      "commitsPending": "Arabic and French dictionary commits recorded; documentation and registry commits follow."
+      "commitsPending": "Arabic and French dictionary commits recorded; documentation and registry commits follow.",
+      "commits": {
+        "arabic": "86af22da97aa6b0e9de7b2d65fbaad6b8c5292c6",
+        "french": "f1f912b7a66cedd74308f73b87b2d8cdc6d429b3",
+        "registryBeforeFinalConsolidation": "9ff37fc7fe4b4f8a517ecb854419ac327cf9c90b",
+        "documentation": "3df66f09414ce460e16f2013868bfd333b9f5665"
+      },
+      "ci": "Aucun workflow push retourné pour le commit documentaire final; aucun test CI revendiqué.",
+      "preview": "Non déployée.",
+      "apk": "Indisponible; aucune compilation, aucun téléchargement ni contrôle SHA-256 effectué dans ce cycle.",
+      "production": "main et release non modifiées; Production intacte."
     }
   },
   "works": [
