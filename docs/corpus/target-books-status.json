@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T10:49:00+00:00",
-  "branch": "dev/mudariyya-verses-011-018-witness-review-2026-12-12",
+  "updatedAt": "2026-12-12T11:44:00+00:00",
+  "branch": "dev/burda-additional-verses-162-168-collation-2026-12-12",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -144,24 +144,22 @@
     },
     "latestCycleAudit": {
       "branchRead": "dev/mudariyya-verse-005-source-correction-2026-12-12",
-      "workingBranch": "dev/mudariyya-verses-011-018-witness-review-2026-12-12",
-      "baseCommit": "ab318ea958370a15ff331769bfe634389a1777a5",
-      "sourceAudit": "Al Bourda.docx relu dans Library; XML natif des qasidas disponible. Trois recensions arabes consultées pour Al-Mudariyya 11–18. Les sources PDF Ajnas, Jawshan, Toukhi et Solution 18572 sont confirmées dans Library; aucune nouvelle page de ces ouvrages traitée dans ce lot.",
+      "workingBranch": "dev/burda-additional-verses-162-168-collation-2026-12-12",
+      "baseCommit": "ba1f6802bcc9261f919681ac930dd5459e51447c",
+      "sourceAudit": "Audit GitHub du catalogue et des dictionnaires; Al Bourda.docx retrouvé dans Library et relu; PDF Jawshan, Ajnas, Toukhi et Livre Solution 18572 présents dans Library. Le PDF du commentaire abrégé al-Bâjûrî a été retrouvé publiquement sur Internet Archive; son OCR texte est consultable, mais la page image requise pour une transcription fiable n'a pas été récupérée.",
       "findings": [
-        "Al-Mudariyya 11–18 comparée au DOCX primaire et à deux recensions arabes indépendantes; aucune transcription arabe modifiée.",
-        "Six traductions françaises (11,12,15,16,17,18) affinées directement depuis l'arabe.",
-        "Vers 15 : correction sémantique importante; الصُّوَرُ signifie les formes/images dans les témoins consultés, non الصُّورُ la Trompe.",
-        "Vers 17 : الفَرْشِ rendu provisoirement par « étendue de la terre », lecture des deux témoins, terme arabe conservé en note.",
-        "Les réserves grammaticales des vers 12,14,16,17,18 sont conservées; validation spécialisée non revendiquée."
+        "Les vers additionnels Al-Burda 162–168 sont déjà présents et collationnés dans le registre du 2026-12-11; aucune nouvelle clé ni traduction dupliquée.",
+        "Le texte OCR du PDF Al-Burdah (Internet Archive, item AlBurdah_201512) fournit la phrase de commentaire قال الشيخ الباجوري رحمه الله ويوجد في بعض النسخ; seule cette phrase est suffisamment lisible.",
+        "La suite de la note est dégradée dans l'OCR; elle est marquée illisible et n'est ni reconstruite ni intégrée.",
+        "Les images de pages nécessaires pour continuer le commentaire abrégé n'ont pas pu être récupérées; le segment précédent 60–69 reste le dernier commentaire effectivement intégré."
       ],
       "commits": {
-        "french": "d8a473ba303bed405d525f1a123e1ccf0834a3dc",
-        "documentation": "c473a462c33b6ef83b20e2de4606db6d5ac627fe"
+        "documentation": "49f2af5983c3bd2a3a21a38a95424106773736ae"
       },
-      "ci": "Aucun test local/CI exécuté sur ce HEAD; commandes disponibles dans package.json : npm run typecheck et npm run test:engine.",
+      "ci": "Aucun test exécuté; aucune modification du code applicatif dans ce lot.",
       "preview": "Non déployée.",
-      "apk": "Indisponible; aucune compilation, aucun téléchargement ni vérification SHA-256 dans ce cycle.",
-      "production": "Travail sur branche dev uniquement; main, release et Production non modifiées."
+      "apk": "Indisponible; aucune compilation ni vérification de fichier.",
+      "production": "Branche dev uniquement; main, release et Production non modifiées."
     }
   },
   "works": [
@@ -601,7 +599,44 @@
         "libraryDocx": "Al Bourda.docx contains title, introduction and poems; its final page asks to continue transcribing commentary pages 34–71, but those commentary pages are not included in the DOCX payload.",
         "externalAbridgedWitness": "A separate digitized PDF titled with مختصر شرح الشيخ إبراهيم الباجوري is accessible; this run transcribed and translated its notes for printed verses 60–69 (printed pages 46–48).",
         "scope": "Partial translation of an abridged commentary only; the full original 1887 Ḥāshiya (catalogued as 88 pages) remains to be obtained and collated.",
-        "next": "Continue the accessible abridged commentary in page order; separately seek the 1887/1903/1908 original scans."
+        "next": "Récupérer l'image de la page de la note et poursuivre dans l'ordre après le commentaire des vers imprimés 60–69.",
+        "archiveItem": "https://archive.org/details/AlBurdah_201512",
+        "archivePdf": "https://archive.org/download/AlBurdah_201512/Al-Burdah.pdf",
+        "archiveOcr": "https://archive.org/stream/AlBurdah_201512/Al-Burdah_djvu.txt",
+        "latestRecovery": {
+          "source": "Internet Archive AlBurdah_201512, OCR arabe, lignes 1009–1016; page image non récupérée.",
+          "readableArabic": "قال الشيخ الباجوري رحمه الله : ويوجد في بعض النسخ",
+          "french": "Le cheikh al-Bâjûrî — que Dieu lui fasse miséricorde — a dit : « On trouve dans certaines copies… »",
+          "unreadable": "La suite est dégradée dans l'OCR; ne pas transcrire/traduire avant inspection de l'image.",
+          "integration": "Aucune; phrase conservée dans le dossier de repérage seulement.",
+          "status": {
+            "source": "identified",
+            "arabicTranscription": "partial",
+            "frenchTranslation": "partial",
+            "comparison": "incomplete",
+            "validation": "pending image",
+            "integration": "not integrated",
+            "tests": "not run"
+          },
+          "documentation": "docs/corpus/burda/commentary-source-recovery-additional-verses-2026-12-12.md"
+        }
+      },
+      "latestCommentarySourceAudit": {
+        "source": "Internet Archive AlBurdah_201512, OCR arabe, lignes 1009–1016; page image non récupérée.",
+        "readableArabic": "قال الشيخ الباجوري رحمه الله : ويوجد في بعض النسخ",
+        "french": "Le cheikh al-Bâjûrî — que Dieu lui fasse miséricorde — a dit : « On trouve dans certaines copies… »",
+        "unreadable": "La suite est dégradée dans l'OCR; ne pas transcrire/traduire avant inspection de l'image.",
+        "integration": "Aucune; phrase conservée dans le dossier de repérage seulement.",
+        "status": {
+          "source": "identified",
+          "arabicTranscription": "partial",
+          "frenchTranslation": "partial",
+          "comparison": "incomplete",
+          "validation": "pending image",
+          "integration": "not integrated",
+          "tests": "not run"
+        },
+        "documentation": "docs/corpus/burda/commentary-source-recovery-additional-verses-2026-12-12.md"
       }
     },
     {
