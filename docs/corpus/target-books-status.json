@@ -158,9 +158,9 @@
         "commentaryAndSeparatorFix": "65081c1a332d48541eaa372c1845c9fe1822eaa8",
         "commentaryDocumentation": "689a7ac358e8256b0fa8c38b047f06f0def9a2fe",
         "catalog": "e9bdc45597c78852792915cbc19b280aad7e64d0",
-        "registry": "pending"
+        "registry": "2a50569669ada4d71be44ea00dd20d139f649b54"
       },
-      "ci": "Aucun workflow GitHub Actions associé au dernier commit de registre au moment de la vérification; aucun test applicatif exécuté.",
+      "ci": "Aucun workflow GitHub Actions associé au commit de registre 2a505696; tests applicatifs non exécutés.",
       "preview": "Non déployée.",
       "apk": "Indisponible; aucune compilation, aucun téléchargement et aucune vérification d'intégrité.",
       "production": "main, release et Production non modifiés."
@@ -1628,9 +1628,10 @@
       "firstIntegration": "70a424122ce19cb379d2cd5198da30be29d2e25c",
       "completionAndSeparatorFix": "65081c1a332d48541eaa372c1845c9fe1822eaa8",
       "documentation": "053a8dfe92051db150d1fd2f4efc8e12479a001d",
-      "documentationCompletion": "689a7ac358e8256b0fa8c38b047f06f0def9a2fe"
+      "documentationCompletion": "689a7ac358e8256b0fa8c38b047f06f0def9a2fe",
+      "registryCommit": "2a50569669ada4d71be44ea00dd20d139f649b54"
     },
-    "ci": "À vérifier après le dernier commit; aucun résultat de test présumé.",
+    "ci": "Aucun workflow associé au commit de registre 2a505696; tests applicatifs non exécutés.",
     "preview": "Non déployée.",
     "apk": "Indisponible; aucune compilation, aucun téléchargement ni vérification d'intégrité.",
     "production": "main, release et Production non modifiés.",
