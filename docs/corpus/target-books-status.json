@@ -1029,7 +1029,8 @@
       "Library Al Bourda.docx est rendu en 10 pages; il contient la présentation et les trois qasidas. Le texte introductif mentionne 73 pages, mais le document lui-même ne contient pas le commentaire intégral.",
       "Trois gloses consécutives d’al-Bājūrī pour les versets 71–73 ont été transcrites en arabe et traduites en français depuis le PDF arabe numérisé, page PDF 50.",
       "Les entrées 71–73 ont été ajoutées au module de gloses appelé par App.tsx; aucun vers poétique n’a été dupliqué.",
-      "La référence bibliographique de la note (1) sur le récit de l’arbre reste à identifier."
+      "La référence bibliographique de la note (1) sur le récit de l’arbre reste à identifier.",
+      "La fiche catalogue src/corpus.ts a été corrigée pour signaler que les gloses 71–73 sont maintenant disponibles, sans prétendre que le commentaire entier est traduit."
     ]
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
@@ -1638,15 +1639,16 @@
     "frenchTranslation": "3/3 gloses traduites du texte arabe en français. Aucun passage anglais utilisé.",
     "comparison": "Lexèmes, explications grammaticales et récit de l'arbre comparés à l'extrait arabe. La référence de la note (1) sur le récit n'est pas identifiée.",
     "validation": "Validation indépendante spécialisée en attente; le récit transmis est attribué au commentateur et non présenté comme fait historiquement vérifié.",
-    "integration": "Clés 71–73 ajoutées à src/asset/burdaCommentary.ts; App.tsx appelle déjà getBurdaCommentary(page), réutilisant le rendu Original/Français existant. Nom de la table aligné BURDA_COMMENTARY_061_073.",
+    "integration": "Clés 71–73 ajoutées à src/asset/burdaCommentary.ts; App.tsx appelle déjà getBurdaCommentary(page), réutilisant le rendu Original/Français existant. Nom de la table aligné BURDA_COMMENTARY_061_073. Description du catalogue src/corpus.ts actualisée.",
     "documentation": "docs/corpus/burda/al-burda-commentary-verse-071-al-bajuri-fr.md",
     "commits": {
       "verse71": "90f4686f2337370f300030e398bb5952ed0b4771",
       "verses72_73": "6a21b9c64eafd1e981f29c5cc0f8171fd935b019",
       "dictionaryRange": "0d8c649f82b3f85e43f133bc0e99c2ba976bfc9e",
-      "documentation": "cb0d20e9ad2a8f169ffda73cd11f813f341f4641"
+      "documentation": "cb0d20e9ad2a8f169ffda73cd11f813f341f4641",
+      "catalogue": "8041f8d04e56ed0c6425a6ab8b3891847e649a87"
     },
-    "tests": "TypeScript et tests applicatifs non exécutés; aucune action CI déclenchée par les commits de contenu dans cette branche.",
+    "tests": "Vérification statique des trois clés 71–73, du getter et du point d’appel App.tsx effectuée. TypeScript, moteur, RTL, navigation, sélecteur et régression non exécutés. Aucun workflow GitHub associé aux commits vérifié.",
     "preview": "Non déployée.",
     "apk": "Indisponible; aucun APK compilé, téléchargé et vérifié.",
     "production": "main, release et Production non modifiés."
