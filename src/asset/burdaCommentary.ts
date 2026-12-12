@@ -1,7 +1,7 @@
 /**
  * Collation de la glose abrégée attribuée à Ibrahim al-Bajuri.
  * Source : مختصر شرح الشيخ إبراهيم الباجوري على البردة,
- * édition numérisée, pages imprimées 46–48.
+ * édition numérisée, pages imprimées 46–51.
  *
  * Les clés 61–83 sont les clés internes du lecteur. Elles correspondent
  * aux vers 60–82 dans la numérotation imprimée de cette édition.
