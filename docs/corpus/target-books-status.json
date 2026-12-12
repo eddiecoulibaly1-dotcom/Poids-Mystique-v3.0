@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T04:47:00+00:00",
-  "branch": "dev/muhammadiyya-verses-009-016-collation-2026-12-12",
+  "updatedAt": "2026-12-12T05:45:00+00:00",
+  "branch": "dev/ajnas-pages-005-006-translation-2026-12-12",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -153,66 +153,31 @@
         "package.json"
       ],
       "sourceLibraryAudit": {
-        "pdfFilesListed": 26,
-        "ajnas": "کتاب_الاجناس__arbic.pdf found; 200 pages confirmed",
-        "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf found; duplicate copies also present",
-        "toukhi": "Exact Library file Toukhi utilisation des lettres et guerisons .(1).pdf verified; num_pages=36.",
-        "solution18572": "Livre solution 18572.pdf found; catalogue records 150 pages",
-        "burda": "Al Bourda.docx materialized and inspected; 248 Word paragraphs. Paragraphs 10–14 translated as editorial foreword. The full al-Bajuri commentary is not present; document ends with a prompt to continue its transcription.",
-        "alMuhammadiyya": "Al Bourda.docx relu; vers 9–16 collationnés à partir des clés arabes existantes et confrontés à trois témoins arabes indépendants."
+        "ajnas": "کتاب_الاجناس__arbic.pdf; PDF metadata confirms 200 pages; original PDF materialized and pages 5–6 rendered at 220 dpi and visually inspected.",
+        "burda": "Al Bourda.docx: 248 Word paragraphs; poem text and editorial introduction available; actual al-Bajuri commentary body pages absent.",
+        "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf found; Arabic remains the source of translation.",
+        "toukhi": "Toukhi utilisation des lettres et guerisons .(1).pdf; 36 pages.",
+        "solution18572": "Livre solution 18572.pdf; 150 pages; title Livre Solution 18572 and author Inconnu retained."
       },
       "findings": [
-        "The Ajnas PDF is 200 pages, not 150; catalog corrected to actual file length.",
-        "Ajnas PDF page 2 cover translated and integrated; page 5 partial working reading; page 6 image inspected but not transcribed.",
-        "Ajnas cover attribution to Asif ibn Barkhiya is printed on the cover but not authenticated.",
-        "Jawshan pages 143–145 images inspected; not translated or integrated in this cycle because Ajnas precedes Jawshan in the user's priority order.",
-        "The three qasida dictionaries already contain the stated Arabic/French keys; outstanding work is source comparison, independent validation and reader integration/testing.",
-        "Toukhi and Livre Solution 18572 exact source files have now been located and their page counts confirmed (36 and 150 respectively); no interior translation started in this cycle.",
-        "Al-Burda editorial foreword paragraphs 10–14 translated from the native DOCX text and committed separately; not counted as verse-dictionary entries.",
-        "The available DOCX contains the editorial description of al-Bajuri's abridged commentary but not the actual commentary pages; previous assertion that this file exposes all 73 pages is not supported by its extracted content.",
-        "Audit corrigé : les dictionnaires Al-Burda contiennent 168 clés chacun (161 vers principaux + 7 vers additionnels), et non 161 clés au total. Les clés 162–168 ont été recomptées directement dans les fichiers de la branche.",
-        "Les sept vers additionnels ont été collationnés à la section source dédiée; la clé 164 a reçu une révision française. Le vers 168 annonce textuellement 160 vers; divergence avec le décompte de 161 vers principaux conservée comme réserve.",
-        "Al-Burda verses 151–161 extracted directly from Al Bourda.docx native Word paragraphs 167–177; all eleven Arabic dictionary keys compared with source.",
-        "French translations 151–161 revised and integrated; unresolved notes explicitly retained for verses 154, 155, 157 and 159.",
-        "Detected and repaired missing comma after French dictionary key 143, which had made the object literal syntactically invalid.",
-        "Cycle 11 automation: Al-Mudariyya verses 19–23 read on page 8/10 of Library DOCX; Arabic dictionary keys 19–23 compared; French entries revised from Arabic. Verse 21 retained with explicit uncertainty note. A missing comma after Al-Burda French key 161 was detected in the fetched source and repaired in the same translation update.",
-        "Automation run 11: audited the dedicated development branch and resumed immediately after the documented Al-Mudariyya 19–23 batch. Materialized Al Bourda.docx and extracted native DOCX paragraphs 210–214 (zero-based) for verses 24–28.",
-        "Al-Mudariyya verses 24–28: five existing Arabic transcription keys compared directly with native source text; no Arabic changes. Five French entries revised and integrated. Verse 24 phrase بحقك remains a literal rendering pending commentary; verse 28 implicit subject of أتى is explicitly marked uncertain.",
-        "Source Library search reconfirmed Al Bourda.docx; it includes poem sections and an editorial description of al-Bajuri commentary, but actual commentary body pages remain unavailable in the extracted file.",
-        "Automation turn 11: audited live branch list and registry; the prior 34–38 batch was already recorded. Resumed at Al-Mudariyya 39–41 using native DOCX rendered page 9/10. Existing Arabic keys 39–41 compared with the source; no Arabic changes. French 40 and 41 refined, with the uncertain phrase الغير explicitly left unresolved.",
-        "Automation follow-up 23:50 UTC: Al-Burda keys 41–60 were already transcribed and translated in the reader dictionaries and documented in segment-verses-041-060-xml-integrated.md; no duplicate batch was created.",
-        "Independent witness al-Umda fi I'rab al-Burda, p.41, footnotes 2–3: المنفحم means one rendered silent by inability in disputation; أمم means proximity. Existing translations for dictionary keys 49–50 were refined. Witness numbering at this section is one lower than the DOCX/dictionary keys; keys preserved.",
-        "Register history preserved: the previous 31–40 batch was moved into burda.batchHistory before setting the latest batch to the 49–50 lexical review; no prior work was discarded.",
-        "Library search for al-Bajuri commentary returned only Al Bourda.docx and its editorial introduction/description; no separate commentary pages or full source PDF were found in Library. Do not claim the commentary body is translated.",
-        "Commentary source discovery: Library still contains only Al Bourda.docx, whose accessible body has poem texts and editorial foreword but not the commentary pages. Web research identified an Internet Archive download candidate described as the abridged al-Bajuri commentary (73-page copy), but the PDF could not be retrieved in this run; treat as a lead, not an inspected source.",
-        "Automation run 11, 2026-12-12 04:45 UTC: live branch search confirmed the prior development branch and registry; the previous Muhammadiyya verse 8 issue remains unresolved and was not overwritten.",
-        "Al-Muhammadiyya verses 9–16: eight existing Arabic entries compared with the Library DOCX text and three Arabic witnesses (Bajuri PDF text section, Markaz al-Fuhum, Qasida Collection). No Arabic transcription changed. Eight French entries reviewed; verse 16 refined from قائم لله to « se tient au service de Dieu, animé de hautes résolutions ». The other seven French entries retained.",
-        "Al-Muhammadiyya verse 8 remains under philological reservation; this batch does not claim to resolve it. No duplicate keys added."
+        "Ajnas PDF pages 5–6 were inspected from high-resolution renders of the original PDF, not OCR alone.",
+        "Page 5 Arabic transcription completed for all visible text; lexical/grammatical uncertainties عاردا, ما لفظت المتقدمون, المثلة and التي هي أبو العالم are preserved rather than silently normalized.",
+        "Page 6 Arabic transcription completed for all visible text; المنوية remains explicitly uncertain; proper names ميططرون and رقيائيل are transcribed as printed.",
+        "French translations for pages 5–6 were prepared directly from the Arabic transcription. Claims in the source are rendered as claims of the author, not endorsed as factual.",
+        "Pages 5–6 integrated into ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas; page 2 retained. Catalog continues to report 200 actual PDF pages and available=false because the whole book is not embedded.",
+        "Page 5 and page 6 are not independently validated; no second edition consulted. Pages 3–4 precede them and remain the next gap to process.",
+        "No new qasida work duplicated: the prior registry records the current Al-Mudariyya batches and Al-Muhammadiyya 9–16 review; Al-Muhammadiyya verse 8 remains under reservation."
       ],
       "commits": {
-        "french": "a967a0ddf773f33a24e7d86b9e7059998e8ff83a",
-        "arabic": "3fa65cfcba87dd785ea681a5de3fdb07ff5d69c5",
-        "catalog": "bb33b039e11b008e782361f5117ac5e3018ab748",
-        "documentation": "4694ca30c1b671a6fa0ee0eb55834c9ca87b29f7",
-        "additionalFrench": "8f3bbc35719f226c693d188404ecb474fc6f6b5d",
-        "additionalCollation": "16651660f77435353327a57912ab4d7cec927995",
-        "mudariyya19_23": "2f58da911038d708aa75a1f664f28179d49c9242",
-        "mudariyya19_23Collation": "7c8a21b5b7d4987c3edac74368d72d268ad55c44",
-        "mudariyya39_41": "5ea8c7a89e17efcc89df7d9b785718f46de2684c",
-        "mudariyya39_41Collation": "5c28c34d81862cc4c0fcf59452fa78af8c8e4b2b",
-        "muhammadiyya9_16French": "964adfc2a1bac82b2144bdbdd1253036ea2dffb3",
-        "muhammadiyya9_16Collation": "49d2782ad500826d0084732fea056e968b2f88e1",
-        "muhammadiyya9_16DocumentationCorrection": "5d3a6d99a2c49622a66b2ef3f3c8fba83e50d396"
+        "ajnasArabic": "12ef997a3c84ffbccd04a166681accb4526b01ed",
+        "ajnasFrench": "b28e13672acbdc21f31f268c088e7f89340ace33",
+        "ajnasCatalog": "c2b0e0ce7a3ccec9aa15bbce1439e413e121fd28",
+        "ajnasDocumentation": "b1ae48f5a9a37e7ea143557889157ba92408a64e"
       },
-      "ci": "Non exécutée dans ce cycle.",
-      "preview": "Non vérifiée; aucun déploiement déclenché.",
-      "apk": "Indisponible; aucun APK compilé et vérifié.",
-      "production": "intacte",
-      "solution18572": "Exact Library file Livre solution 18572.pdf verified; num_pages=150; requested title/author retained.",
-      "registryCommit": "c332a43c5e5fbe68ac5cdfafd3617e4898aa65af",
-      "branchHeadAfterContentChanges": "16651660f77435353327a57912ab4d7cec927995",
-      "branchHeadAfterCorpusChanges": "5662f04d8e1eb7e672270c73a44c63900294fcb5",
-      "branchHeadBeforeRegistryUpdate": "cd28cb51733da695186bfb574b7a144c8c020c6f"
+      "ci": "Non exécutée dans ce lot; aucun résultat CI associé au nouveau HEAD vérifié.",
+      "preview": "Non déployée ni vérifiée.",
+      "apk": "Indisponible; aucun APK compilé, téléchargé et contrôlé.",
+      "production": "intacte; main et release non modifiées."
     }
   },
   "works": [
@@ -626,26 +591,23 @@
       "pages": 200,
       "latestBatch": {
         "pages": [
-          2,
           5,
           6
         ],
-        "source": "Library file file_000000008090824384ce16fdb0227291; Files reports num_pages=200. Page images 2, 5 and 6 visually inspected.",
-        "arabicTranscription": {
-          "page2": "complete",
-          "page5": "partial",
-          "page6": "not transcribed"
-        },
-        "frenchTranslation": {
-          "page2": "complete and integrated",
-          "page5": "partial working draft, not integrated",
-          "page6": "not started"
-        },
-        "comparison": "Visual source comparison on cover p.2; partial visual reading p.5; p.6 image inspected only.",
-        "validation": "Page 2 transcription only; attribution unverified. Pages 5–6 pending.",
-        "integration": "Page 2 integrated into both dictionaries; catalog pages corrected from 150 to 200. available remains false.",
-        "tests": "Not run.",
-        "reviewDocument": "docs/corpus/ajnas/pages-002-006-source-review-fr.md"
+        "source": "کتاب_الاجناس__arbic.pdf, PDF pages 5–6; original PDF rendered at 220 dpi and visually inspected.",
+        "arabicTranscription": "2/2 pages transcribed for all visible text; uncertainties explicitly retained for عاردا, ما لفظت المتقدمون, المثلة, التي هي أبو العالم and المنوية; proper names ميططرون and رقيائيل preserved as printed.",
+        "frenchTranslation": "2/2 pages translated from Arabic, not from any English rendering; authorial claims remain attributed to the source.",
+        "comparison": "Visual comparison against high-resolution page images; OCR not treated as authoritative.",
+        "validation": "Independent philological validation pending; no second edition consulted.",
+        "integration": "Keys 5 and 6 added to ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas; catalog notes actual PDF length 200 and keeps available=false.",
+        "tests": "TypeScript, engine, RTL, navigation, selector and regression not run in this lot.",
+        "documentation": "docs/corpus/ajnas/pages-005-006-collation-traduction-fr.md",
+        "commits": {
+          "arabic": "12ef997a3c84ffbccd04a166681accb4526b01ed",
+          "french": "b28e13672acbdc21f31f268c088e7f89340ace33",
+          "catalog": "c2b0e0ce7a3ccec9aa15bbce1439e413e121fd28",
+          "documentation": "b1ae48f5a9a37e7ea143557889157ba92408a64e"
+        }
       }
     },
     {
@@ -884,15 +846,15 @@
     }
   ],
   "nextVerifiedBatch": {
-    "book": "burda",
-    "part": "Réconcilier et collationner Al-Burda 124–140, puis poursuivre 151–161 et la validation indépendante des qasidas.",
-    "source": "Al Bourda.docx, XML natif; clés 124–140 présentes dans les dictionnaires, mais registre actuel ne fournit pas une collation primaire vérifiable pour toute cette plage.",
-    "arabicTranscription": "Comparer chaque clé au XML natif et noter les éventuelles variantes.",
-    "frenchTranslation": "Relire les traductions depuis l’arabe; ne modifier que les formulations démontrablement incorrectes.",
-    "comparison": "À faire pour les segments non couverts par un rapport de collation vérifié.",
-    "independentReview": "En attente.",
-    "readerIntegration": "Dictionnaires déjà peuplés; vérifier les vues Original/Français et l’intégration des commentaires.",
-    "automatedTests": "Typecheck, test:engine, RTL, navigation, sélecteur et régression à exécuter quand environnement disponible."
+    "book": "ajnas",
+    "part": "Kitāb al-Ajnās — PDF pages 3–4, preceding the completed pages 5–6; inspect original page images and transcribe/translate Arabic in order.",
+    "source": "کتاب_الاجناس__arbic.pdf, 200 pages; Library file materialized and verified.",
+    "arabicTranscription": "Read page images; preserve uncertain letters and names; no OCR-only reconstruction.",
+    "frenchTranslation": "Translate directly from Arabic; preserve headings, paragraphs and lists.",
+    "comparison": "Compare transcription line-by-line to page images.",
+    "independentReview": "Pending.",
+    "readerIntegration": "Add pages 3–4 to Original/French dictionaries and keep available=false until full corpus is embedded.",
+    "automatedTests": "Run npm run typecheck, npm run test:engine, RTL/navigation/selector/regression when environment permits."
   },
   "latestChanges": {
     "arabicCommit": "ed80a2eb32b27ab91015b28ce94a553807c7c620",
