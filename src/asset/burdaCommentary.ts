@@ -1,10 +1,10 @@
 /**
  * Collation de la glose abrégée attribuée à Ibrahim al-Bajuri.
  * Source : مختصر شرح الشيخ إبراهيم الباجوري على البردة,
- * édition numérisée, pages imprimées 46–51.
+ * édition numérisée, pages imprimées 46–52.
  *
- * Les clés 61–83 sont les clés internes du lecteur. Elles correspondent
- * aux vers 60–82 dans la numérotation imprimée de cette édition.
+ * Les clés 61–86 sont les clés internes du lecteur. Elles correspondent
+ * aux vers 60–85 dans la numérotation imprimée de cette édition.
  */
 export type BurdaCommentaryEntry = {
   sourceVerse: number;
@@ -13,7 +13,7 @@ export type BurdaCommentaryEntry = {
   uncertainty?: string;
 };
 
-export const BURDA_COMMENTARY_061_082: Record<number, BurdaCommentaryEntry> = {
+export const BURDA_COMMENTARY_061_085: Record<number, BurdaCommentaryEntry> = {
   61: {
     sourceVerse: 60,
     arabic: "تفرس فيه الفرس: أي ظهر لهم بطريق الفراسة بكسر الفاء، وهي قوة يدرك بها الإنسان المعاني اللطيفة بسبب المخايل الظاهرة. والفرس: بضم الفاء والراء أهل مملكة فارس، وكانوا يتجسسون بعبدان النار بعد رفع كتابهم حين بدلوه، وإنما سموا فرساً لأنه ولد لأبيهم بضعة عشر رجلاً، كل منهم شجاع فارس، فسموا الفرس لذلك. وقوله: «أنهموا» بالإشباع، وقوله: «قد أنذروا» أي أعلموا بالبناء للمجهول، وقوله: «بحلول البؤس والنقم» أي بنزول البؤس والغم بهم، والبؤس هو الشدة المؤثرة في القلب الهم والحزن، والغم جمع غمة وهي العقبة.",
@@ -136,8 +136,26 @@ export const BURDA_COMMENTARY_061_082: Record<number, BurdaCommentaryEntry> = {
     french: "Le mot الالتماس désigne une demande formulée avec humilité et déférence. « La richesse des deux demeures » signifie la suffisance dans la demeure terrestre et, dans l’au-delà, le salut à l’égard du châtiment. « De sa main » renvoie à ses bienfaits ﷺ. « J’ai reçu » signifie : j’ai pris ma part. الندى, avec fatḥa sur le nūn et sans hamza finale, désigne le don et la générosité. « Le meilleur auprès de qui recevoir » : il ﷺ est le meilleur dispensateur, car il ne renvoie pas celui qui lui demande."
   }
 
+  84: {
+    sourceVerse: 83,
+    arabic: "أي لا تنكر الوحي حال كونه مبتدأ من رؤياه في النوم؛ فإن بدء الوحي كان بالرؤيا الصالحة في النوم، وكان ﷺ لا يرى رؤيا إلا جاءت مثل فلق الصبح. وقوله «إن له قلبًا» إلخ تعليل لما قبله، أي إن له ﷺ قلبًا له اليقظة الدائمة، وقد ورد في الصحيحين: «إن عيني تنامان ولا ينام قلبي».",
+    french: "« Ne nie pas la révélation lorsqu’elle commence par une vision durant le sommeil » : le commentateur explique que le début de la révélation se manifesta par des visions véridiques pendant le sommeil. Le Prophète ﷺ ne voyait aucune vision sans qu’elle se réalisât avec la netteté de la clarté de l’aube. L’expression « il possède un cœur » justifie ce qui précède : son cœur ﷺ demeure continuellement éveillé. Le commentateur rappelle le récit transmis dans les deux recueils authentiques : « Mes deux yeux s’endorment, mais mon cœur ne s’endort pas. »",
+    uncertainty: "La transcription suit le texte arabe extrait du PDF numérisé; l’image de la page n’a pas pu être vérifiée visuellement dans ce cycle."
+  },
+  85: {
+    sourceVerse: 84,
+    arabic: "قوله «وذاك»: اسم الإشارة راجع للوحي من رؤياه في النوم، وقوله «حين يبلغ من نبوته» أي حين وصول إلى نبوته. والمراد بحال المحتلم: الوحي من رؤياه في النوم؛ لأن المحتلم هو النائم، وحاله: ما يراه في نومه، والحاصل أن ذلك إنما كان في ابتداء النبوة، وقد نُبِّئ على رأس أربعين سنة، وذلك حد مبدأ النبوة.",
+    french: "Le démonstratif « cela » renvoie à la révélation reçue à travers une vision pendant le sommeil. « Lorsqu’il atteignait le commencement de sa prophétie » signifie : au moment où il entrait dans sa mission prophétique. L’expression « l’état de celui qui fait un rêve » désigne ici la révélation par vision nocturne : le مُحْتَلِم est celui qui dort, et son état est ce qu’il voit en dormant. En somme, cette forme de révélation se produisit au début de la prophétie. Le commentateur situe l’avènement de celle-ci à l’âge de quarante ans, qu’il présente comme son commencement.",
+    uncertainty: "La formulation « حين يبلغ من نبوته » est expliquée par le commentateur comme l’accès au début de la prophétie; traduction littérale conservée dans le dossier de collation."
+  },
+  86: {
+    sourceVerse: 85,
+    arabic: "تبارك الله: تنزه الله تعالى وارتفع عما يقوله الكافرون علوًا كبيرًا، وقوله «ما أوحى بمكتسب» أي ليس وحي، وإن قل، بمكتسب لأحد بسببه فيه، فالذي عليه أهل الحق أن الوحي ليس مكتسبًا، قال تعالى: ﴿الله أعلم حيث يجعل رسالته﴾ [الأنعام: ١٢٤]. وقوله: «ولا نبي على غيب يتهم» أي ولا نبي من الأنبياء عليهم الصلاة والسلام يتهم على إخبار غيب، أي على الإخبار بأمر غائب؛ لأن الأنبياء عليهم الصلاة والسلام معصومون من الكذب، كسائر المعاصي، ولا يرد قوله تعالى: ﴿ليغفر لك الله ما تقدم من ذنبك وما تأخر﴾ [الفتح: ٢]، وقوله تعالى: ﴿ووضعنا عنك وزرك﴾ [الشرح: ٢]، ونحو ذلك؛ لأن ما يقع منهم من باب «حسنات الأبرار سيئات المقربين»، وفي ذلك إشارة إلى قوله تعالى: ﴿وما هو على الغيب بضنين﴾ [التكوير: ٢٤]، أي يتهم، وإلى قوله تعالى: ﴿وما ينطق عن الهوى (٣) إن هو إلا وحي يوحى (٤)﴾ [النجم: ٣، ٤]. والحاصل: أن الأنبياء معصومون من الكبائر وصغائر الخسة بإجماع، فأما قصة آدم، وهي أنه أكل من الشجرة، وقد نهاه الله عنها، فمحمولة على أنه تأول النهي، مع أنه وإن كان منهيًا ظاهرًا فهو مأمور باطنًا لحكمة يعلمها الله تعالى، وأما قول إبراهيم عليه وعلى نبينا أفضل الصلاة وأتم السلام «هذا ربي» فقد ذكره مجاراة لهم، أي هذا ربي بزعمكم، وأما هم يوسف بزليخا فهو أمر جبلي لا اختياري حتى يكون مذمومًا، والرغبة في النساء محمودة، إذ عدمها يدل على العنة، وهي نقيصة، ولما هم يوسف بمقتضى الجبلة امتنع لكونه رأى برهان ربه.",
+    french: "« Dieu est exalté » : Dieu Très-Haut est au-dessus, dans une élévation immense, de ce que disent les mécréants. « Ce qu’Il a révélé n’est pas acquis » signifie qu’aucune révélation, même limitée, n’est obtenue par quelqu’un en raison d’un mérite personnel. Selon la doctrine que le commentateur attribue aux gens de vérité, la révélation ne s’acquiert pas. Il cite : « Dieu sait mieux où placer Son message » (Coran, 6:124). « Aucun prophète n’est suspecté lorsqu’il annonce une chose relevant de l’invisible » : les prophètes ne sont pas accusés de mensonge lorsqu’ils rapportent ce qui échappe à la perception ordinaire, car ils sont préservés du mensonge et des autres fautes. Le commentateur explique que les passages coraniques évoquant une faute ou un fardeau doivent être compris selon la distinction « les bonnes actions des hommes pieux sont, pour les rapprochés, comme des fautes »; il renvoie également aux versets 81:24 et 53:3–4. Il conclut que les prophètes sont préservés des grands péchés et des fautes viles, selon le consensus qu’il invoque. Il interprète ensuite le récit d’Adam mangeant de l’arbre interdit comme une interprétation de l’interdiction, tout en affirmant qu’un ordre intérieur, dont Dieu connaît la sagesse, se trouvait derrière l’interdiction apparente. Il explique la parole d’Abraham « Celui-ci est mon Seigneur » comme une reprise de l’affirmation de ses interlocuteurs : « celui-ci est votre seigneur, selon votre prétention ». Enfin, il présente l’inclination de Joseph envers la femme comme un mouvement de nature instinctive et non comme un choix blâmable; il ajoute que le désir des femmes n’est pas en soi une imperfection, et que Joseph s’en abstint lorsqu’il vit la preuve de son Seigneur.",
+    uncertainty: "La glose reproduit une argumentation théologique et des interprétations du commentateur, non une validation indépendante de ces positions. Le passage OCR se coupe après « برهان ربه »; aucune suite n’a été ajoutée."
+  }
 };
 
 export function getBurdaCommentary(key: number): BurdaCommentaryEntry | undefined {
-  return BURDA_COMMENTARY_061_082[key];
+  return BURDA_COMMENTARY_061_085[key];
 }
