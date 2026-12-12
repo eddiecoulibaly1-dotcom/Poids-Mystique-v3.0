@@ -122,6 +122,8 @@ function Corpus({ onBack }: { onBack: () => void }) {
   const arabic = getArabicTranscription(selected, page);
   const burdaCommentary = selected === 'burda' ? getBurdaCommentary(page) : undefined;
   const hasFrench = Boolean(french);
+  const navigationTotal = book.entries ?? book.pages ?? 0;
+  const navigationLabel = book.unit === 'verse' ? 'Vers' : 'Page';
 
   useEffect(() => { setPage(1); }, [selected]);
 
@@ -133,12 +135,12 @@ function Corpus({ onBack }: { onBack: () => void }) {
       <Card>
         {selected === 'barhout' || (Boolean(arabic) && hasFrench) ? <View style={styles.modeSwitch}><Pressable onPress={() => setViewMode('original')} style={[styles.modeButton, viewMode === 'original' && styles.modeButtonActive]}><Text style={[styles.modeButtonText, viewMode === 'original' && styles.modeButtonTextActive]}>Original</Text></Pressable><Pressable disabled={!hasFrench} onPress={() => setViewMode('french')} style={[styles.modeButton, viewMode === 'french' && styles.modeButtonActive, !hasFrench && styles.modeButtonDisabled]}><Text style={[styles.modeButtonText, viewMode === 'french' && styles.modeButtonTextActive]}>{hasFrench ? 'Français' : 'Français indisponible'}</Text></Pressable></View> : null}
         {viewMode === 'french' && french ? <View style={styles.frenchPage}><Text style={styles.translation}>{french}</Text>{burdaCommentary ? <View style={styles.commentaryBlock}><Text style={styles.commentaryTitle}>Commentaire abrégé d’Ibrāhīm al-Bājūrī — vers {burdaCommentary.sourceVerse}</Text><Text style={styles.commentaryText}>{burdaCommentary.french}</Text>{burdaCommentary.uncertainty ? <Text style={styles.commentaryNote}>Réserve éditoriale : {burdaCommentary.uncertainty}</Text> : null}</View> : null}</View> : arabic ? <View style={styles.arabicCorpusPage}><Text style={styles.arabicCorpusText}>{arabic}</Text>{burdaCommentary ? <View style={styles.commentaryBlock}><Text style={styles.commentaryTitle}>مختصر شرح الباجوري — البيت {burdaCommentary.sourceVerse}</Text><Text style={styles.commentaryArabic}>{burdaCommentary.arabic}</Text>{burdaCommentary.uncertainty ? <Text style={styles.commentaryNote}>ملاحظة تحقيقية: {burdaCommentary.uncertainty}</Text> : null}</View> : null}</View> : pageImage ? <Image source={pageImage} style={styles.pageImage} resizeMode="contain" /> : <View style={styles.missingBook}><Text style={styles.missingBookTitle}>{book.available ? 'Page non disponible' : 'Document à intégrer'}</Text><Text style={styles.muted}>{book.source}</Text>{book.pages ? <Text style={styles.muted}>{book.pages} pages identifiées, en attente de transfert dans cette application.</Text> : null}</View>}
-        {book.available || Boolean(book.pages) ? <><View style={styles.pageNav}>
+        {book.available || Boolean(navigationTotal) ? <><View style={styles.pageNav}>
           <Pressable disabled={page <= 1} onPress={() => setPage(p => Math.max(1, p - 1))} style={[styles.navButton, page <= 1 && styles.disabled]}><Text style={styles.navText}>‹</Text></Pressable>
-          <Text style={styles.pageNumber}>Page {page} / {book.pages}</Text>
-          <Pressable disabled={page >= (book.pages ?? 1)} onPress={() => setPage(p => Math.min(book.pages ?? p, p + 1))} style={[styles.navButton, page >= (book.pages ?? 1) && styles.disabled]}><Text style={styles.navText}>›</Text></Pressable>
+          <Text style={styles.pageNumber}>{navigationLabel} {page} / {navigationTotal}</Text>
+          <Pressable disabled={page >= navigationTotal} onPress={() => setPage(p => Math.min(navigationTotal, p + 1))} style={[styles.navButton, page >= (book.pages ?? 1) && styles.disabled]}><Text style={styles.navText}>›</Text></Pressable>
         </View>
-        <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (book.pages ?? 1)) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} /></> : null}
+        <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= navigationTotal) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} /></> : null}
       </Card>
       {selected !== 'barhout' && !(arabic && hasFrench) ? <Card>
         <Text style={styles.cardTitle}>Traduction française</Text>
