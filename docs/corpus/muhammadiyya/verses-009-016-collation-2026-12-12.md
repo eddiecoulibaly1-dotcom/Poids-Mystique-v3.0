@@ -5,7 +5,7 @@ Branche : dev/muhammadiyya-verses-009-016-collation-2026-12-12
 
 ## Périmètre et méthode
 
-La source primaire est **Al Bourda.docx**, section Al-Muhammadiyya, paragraphes Word 229–244. Les clés arabes 9 à 16 du dictionnaire `ARABIC_TRANSCRIPTIONS.muhammadiyya` ont été conservées et comparées aux leçons publiées dans trois témoins : le texte arabe du commentaire abrégé de la Burda (PDF, section « القصيدة المحمدية », p. imprimée 22), Markaz al-Fuhum et Qasida Collection. La translittération et la traduction anglaise ne servent pas de base à la traduction française.
+La source primaire est **Al Bourda.docx**, section Al-Muhammadiyya, paragraphes Word 237–244 (indexation de la section, vers 9–16). Les clés arabes 9 à 16 du dictionnaire `ARABIC_TRANSCRIPTIONS.muhammadiyya` ont été conservées et comparées aux leçons publiées dans trois témoins : le texte arabe du commentaire abrégé de la Burda (PDF, section « القصيدة المحمدية », p. imprimée 22), Markaz al-Fuhum et Qasida Collection. La translittération et la traduction anglaise ne servent pas de base à la traduction française.
 
 ## Texte arabe et traduction française retenue
 
