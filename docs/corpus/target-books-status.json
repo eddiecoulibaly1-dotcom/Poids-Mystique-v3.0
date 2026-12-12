@@ -131,15 +131,15 @@
         "note": "Recomptage direct des dictionnaires au HEAD après collation des vers additionnels : 168 clés dans chaque langue, soit 161 vers principaux et 7 vers additionnels (clés 162–168). La précédente valeur 161 décrivait le corps principal et non le total des clés. Présence des clés ne vaut pas validation éditoriale."
       },
       "jawshanDictionaryAudit": {
-        "arabic": 77,
-        "french": 77,
+        "arabic": 81,
+        "french": 81,
         "matchingKeys": true,
         "ranges": [
           "21–30",
           "33–78",
-          "121–141"
+          "121–145"
         ],
-        "note": "Comptage recalculé dans les deux fichiers de dictionnaire au HEAD 6dea691 et revérifié après révision; CORPUS_PAGES ne contient pas d'images Jawshan, donc available=false demeure."
+        "note": "Recomptage direct des objets jawshan dans src/asset/arabicTranscriptions.ts et src/asset/frenchTranslations.ts : 81 clés arabes et 81 françaises identiques. Les clés 121–145 sont présentes; le registre précédent s'arrêtait à 121–141 et sous-comptait 4 entrées."
       }
     },
     "latestCycleAudit": {
@@ -751,11 +751,11 @@
         140,
         141
       ],
-      "arabicTranscription": "77 entrées de pages/segments arabes présentes après restauration des clés 134–137 et intégration des pages PDF 138–141; couverture discontinue.",
-      "frenchTranslation": "77 entrées de pages/segments françaises présentes; couverture discontinue.",
+      "arabicTranscription": "81 clés arabes présentes et identiques aux clés françaises; plages 21–30, 33–78 et 121–145. Les autres pages ne sont pas déclarées transcrites.",
+      "frenchTranslation": "81 traductions françaises présentes; traduction effectuée depuis les leçons arabes pour les lots documentés. Couverture discontinue.",
       "comparison": "Pages PDF 138–141 examinées par images; p.138 refrain, pp.139–141 section 25. Translittération/anglais imprimés utilisés uniquement comme contrôle secondaire. Relecture indépendante requise.",
       "validation": "En attente de validation philologique indépendante.",
-      "applicationIntegration": "Clés 134–141 présentes dans les deux dictionnaires; défaut de virgule après 133 corrigé et doublons supprimés sans perte des clés 134–137.",
+      "applicationIntegration": "81 clés communes Original/Français; navigation de pages disponible, mais aucun ensemble complet des 566 pages embarqué.",
       "tests": "Tests TypeScript, RTL, navigation, sélecteur Original/Français et régression non exécutés après ces modifications.",
       "sourceReview121to124": "Résolu par inspection directe des images PDF 121–124 : l’OCR arabe est corrompu mais les quatre lignes ont été transcrites depuis les scans, traduites en français et intégrées aux dictionnaires. Relecture indépendante et tests applicatifs encore requis.",
       "latestEditorialLot": {
@@ -862,7 +862,8 @@
           "french": "01cfb95d776476fbca5b87a07f43f3418f58e7f3",
           "documentation": "00b3964064dec38818f16b812db1b3330c29f13e"
         }
-      }
+      },
+      "source": "PDF Library retrouvé : Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf. 81 clés arabes/françaises communes vérifiées (21–30, 33–78 et 121–145); les entrées 142–145 sont déjà intégrées. Couverture discontinue, sans corpus d'images Jawshan embarqué ni validation intégrale des 566 pages."
     },
     {
       "id": "toukhi",
