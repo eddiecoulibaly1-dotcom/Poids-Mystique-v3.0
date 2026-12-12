@@ -13,7 +13,7 @@ export type BurdaCommentaryEntry = {
   uncertainty?: string;
 };
 
-export const BURDA_COMMENTARY_061_070: Record<number, BurdaCommentaryEntry> = {
+export const BURDA_COMMENTARY_061_082: Record<number, BurdaCommentaryEntry> = {
   61: {
     sourceVerse: 60,
     arabic: "تفرس فيه الفرس: أي ظهر لهم بطريق الفراسة بكسر الفاء، وهي قوة يدرك بها الإنسان المعاني اللطيفة بسبب المخايل الظاهرة. والفرس: بضم الفاء والراء أهل مملكة فارس، وكانوا يتجسسون بعبدان النار بعد رفع كتابهم حين بدلوه، وإنما سموا فرساً لأنه ولد لأبيهم بضعة عشر رجلاً، كل منهم شجاع فارس، فسموا الفرس لذلك. وقوله: «أنهموا» بالإشباع، وقوله: «قد أنذروا» أي أعلموا بالبناء للمجهول، وقوله: «بحلول البؤس والنقم» أي بنزول البؤس والغم بهم، والبؤس هو الشدة المؤثرة في القلب الهم والحزن، والغم جمع غمة وهي العقبة.",
@@ -68,6 +68,74 @@ export const BURDA_COMMENTARY_061_070: Record<number, BurdaCommentaryEntry> = {
     french: "Le commentateur explique que les météores continuèrent de tomber jusqu’à ce que se produise la scène décrite. غدا signifie ici « devenir ». La « voie de la révélation » désigne le ciel ; الوحي est la parole secrète ou transmise discrètement ; منهزم signifie un fuyard. « Parmi les démons » précise de qui il s’agit. La lecture correcte de يقفو أثر est : suivre la trace d’un autre fuyard. Le sens d’ensemble est que les météores ne cessèrent de tomber jusqu’à ce qu’un démon, fuyant le ciel — voie de la révélation —, se mette à suivre les traces d’un autre démon en fuite ; ils s’enfuyaient ainsi les uns à la suite des autres.",
     uncertainty: "Le texte OCR de la glose donne une graphie fautive proche de « يقذفوا » ; elle est corrigée en « يقفو أثر » par comparaison avec le vers cité et l’explication qui suit."
   }
+
+  71: {
+    sourceVerse: 70,
+    arabic: "وقوله: «من الشياطين» بيان لهم، وقوله: «يقفو أثر منهم» أي يتبع أثر هارب آخر. وحاصل المعنى: ولم تزل الشهب تنقض إلى أن صار هارب من الشياطين عن السماء التي هي طريق الوحي يتبع أثر هارب آخر، وهم جرا.",
+    french: "« Parmi les démons » précise de qui il s’agit. L’expression « suivre la trace de l’un d’eux » signifie suivre les traces d’un autre fuyard. Le sens d’ensemble est que les météores continuèrent de tomber jusqu’à ce qu’un démon, fuyant le ciel — la voie de la révélation —, se mette à suivre les traces d’un autre démon en fuite, et ainsi de suite.",
+    uncertainty: "Le témoin OCR donne une graphie incertaine proche de « يقذفوا » dans une ligne, tandis que la glose explicative porte « يقفو أثر ». La leçon explicative est retenue provisoirement; contrôle de l’image imprimée encore nécessaire."
+  },
+  72: {
+    sourceVerse: 71,
+    arabic: "قوله: «كأنهم هرباً» إلخ الضمير للشياطين. والأبطال: جمع بطل، وهو الشجاع القوي جداً. وأبرهة: بالصرف للضرورة الشعرية: ملك اليمن. والعسكر: الجيش، والحصى: حجارة صغيرة صلبة. والراحتان: بطنا الكف. ورمي الحصى كان في غزوة بدر.",
+    french: "Le pronom de « comme s’ils fuyaient » renvoie aux démons. أبطال est le pluriel de بطل : un homme extrêmement courageux et puissant. Abraha, dont le nom est ici décliné pour les besoins du mètre, est le roi du Yémen. العسكر désigne l’armée; الحصى, de petits cailloux durs; et الراحتان, les paumes des deux mains. Le commentateur rattache le lancer de cailloux à la bataille de Badr."
+  },
+  73: {
+    sourceVerse: 72,
+    arabic: "قوله: «نبذا به» إلخ أي نبذه ﷺ نبذاً، وقوله: «به» أي بالحصى، الحصى المرمي به سبح في كفه ﷺ. وقوله: «نبذ المسيح من أحشاء ملتقم» أي كنبذ المسيح، الذي هو يونس عليه السلام، من أحشاء الملتقم له، والأحشاء: ما انضمت عليه الأضلاع، وقيل: الأمعاء. والملتقم له هو الحوت، قال الله تعالى: ﴿فَالْتَقَمَهُ الْحُوتُ وَهُوَ مُلِيمٌ﴾.",
+    french: "« Il les lança » : le Prophète ﷺ les lança effectivement; le pronom « les » désigne les cailloux, qui, selon le commentaire, se mirent à glorifier Dieu dans sa paume. « Le rejet du Messie hors des entrailles de celui qui l’avait englouti » est rapproché du rejet de Yūnus — que la paix soit sur lui — hors des entrailles de celui qui l’avait avalé. Le commentateur identifie explicitement ici le nom المسيح à Yūnus; cette identification inhabituelle est reproduite comme leçon de la source, sans la corriger. Les entrailles sont ce que renferment les côtes, ou, selon une autre explication, les intestins. Celui qui l’avait englouti est le poisson, conformément au verset coranique cité."
+  },
+  74: {
+    sourceVerse: 73,
+    arabic: "قوله: «جاءت لدعوته الأشجار» إلخ أي أتت لطلبه الأشجار إلخ، وقوله: «ساجدة» والمراد بالسجود هنا معناه اللغوي، وهو الخضوع، والساق: ما تحت الفروع من الشجرة، وقوله: «بلا قدم» صفة للساق، أو متعلق بتمشي.",
+    french: "« Les arbres vinrent à son appel » signifie qu’ils se déplacèrent vers lui à sa demande. Le mot « prosternés » est pris ici dans son sens linguistique de soumission et d’humilité. La ساق est la partie de l’arbre située sous ses branches; « sans pied » qualifie cette tige ou se rattache au verbe « marcher ». Le commentateur rapporte ensuite le récit d’un Bédouin qui demanda un signe : l’arbre se serait incliné, aurait avancé jusqu’au Prophète ﷺ, l’aurait salué, puis serait retourné à son emplacement sur son ordre."
+  },
+  75: {
+    sourceVerse: 74,
+    arabic: "المعنى: كأنما سطرت تلك الأشجار في حال مشيها سطراً الذي كتبته فروعها، وهو الخط البديع، أي الذي لم يعهد مثله، المرسوم في القلم، اللقم: بفتح اللام والقاف: وسط الطريق لكونها مشت مشى استقامة.",
+    french: "Le sens est que ces arbres, en marchant, semblaient tracer une ligne avec leurs branches : une écriture d’une beauté remarquable, sans précédent, comme si elle avait été dessinée à la plume. اللُّقَم, avec fatḥa sur le lām et le qāf, désigne le milieu du chemin; l’image vient de ce que les arbres avançaient en ligne droite."
+  },
+  76: {
+    sourceVerse: 75,
+    arabic: "قوله: «مثل الغمامة» إلخ أي هي مثل الغمامة: السحابة. وقوله: «أني سار سائر» أي في أي موضع سار هي سائرة، وقوله: «حر وطيس» أي حر الشمس الشديدة بالوطيس في الحرارة، وقوله: «للهجير» أي عند الهجير، والهجير: وسط النهار إذا كان حاراً.",
+    french: "« Comme le nuage » : il s’agit bien d’un nuage. « Où qu’un voyageur se dirige » signifie que le nuage l’accompagnait partout où il allait. « La chaleur intense » désigne la chaleur ardente du soleil; « au moment du zénith » renvoie au milieu d’une journée brûlante. Le commentateur explique ainsi la protection contre la chaleur de midi."
+  },
+  77: {
+    sourceVerse: 76,
+    arabic: "قوله: «أقسمت بالقمر» إلخ أي أقسمت برب القمر إلخ، وقوله: «المنشق» أي الذي انشق آية له ﷺ؛ لأن أهل مكة سألوه آية فأراهم انشقاق القمر فلقتين، فكانت فلقة فوق الجبل وفلقة دونه. والمراد بالنسبة: المناسبة والمشابهة في الانشقاق.",
+    french: "« J’ai juré par la lune fendue » signifie : j’ai juré par le Seigneur de la lune. « Fendue » désigne le signe accordé au Prophète ﷺ : les habitants de La Mecque lui demandèrent un miracle et il leur montra la lune séparée en deux parties, l’une au-dessus de la montagne et l’autre en dessous. Le mot « rapport » désigne ici une correspondance ou une ressemblance dans la fente."
+  },
+  78: {
+    sourceVerse: 77,
+    arabic: "الغار: ثقب في الجبل، وكان في جبل ثور بأسفل مكة، وقوله: «من خير ومن كرم» بيان لما حوى الغار، وكل منهما للكل من النبي ﷺ ومن أبي بكر، ويحتمل أن الأول للنبي ﷺ والثاني لأبي بكر. وقوله: «وكل طرف» إلخ أي والحال أن كل طرف إلخ، والطرف بسكون الراء هو البصر. وقوله: «عمي» يحتمل جعله فعلاً، وجعله اسماً.",
+    french: "La grotte est une cavité dans la montagne; elle se trouvait dans le mont Thawr, au sud de La Mecque. « Ce que la grotte contenait de bien et de noblesse » peut désigner à la fois le Prophète ﷺ et Abū Bakr; une autre lecture attribue le premier terme au Prophète et le second à Abū Bakr. الطرف, avec sukūn sur le rāʾ, signifie la vue ou le regard. عمي peut être analysé soit comme un verbe (« fut aveuglé »), soit comme un nom."
+  },
+  79: {
+    sourceVerse: 78,
+    arabic: "قوله: «فالصدق» إلخ أي فذو الصدق، أو يؤول الصدق بالصادق، وقوله «والصديق» أي في الغار، وقوله «لم يرما» أي لم يبرحا، وأصله يرمياء، حذفت منه الياء. وقوله «وهم يقولون» أي والحال أنهم يقولون إلخ، والضمير راجع للكفار. «ما بالغار من أرم» وأرم بفتح الهمزة وكسر الراء بمعنى أحد، أي ليس في الغار شيء.",
+    french: "« Le véridique dans la grotte » peut se comprendre comme « celui qui possède la véracité », ou comme l’emploi de الصدق au sens de الصادق, le véridique. « Le Véridique » désigne Abū Bakr dans la grotte. لم يرما signifie « ils ne quittèrent pas les lieux »; le commentateur indique une forme originelle dont le yāʾ a été supprimé. Le pronom de « ils disent » renvoie aux mécréants. أَرَم, avec fatḥa sur l’hamza et kasra sur le rāʾ, signifie « quelqu’un » : ils prétendaient donc qu’il n’y avait personne dans la grotte."
+  },
+  80: {
+    sourceVerse: 79,
+    arabic: "قوله «ظنوا الحمام» إلخ هذا البيت كالتعليل لما قبله، كما علمت، وقوله «على خير البرية» البرية: الخلق، وخيرهم: محمد ﷺ، وقوله «لم تنسج» بكسر السين وضمها راجع للعنكبوت، وقوله «ولم تحم» بضم الحاء راجع للحمام، وسبب ظنهم ذلك أن هذين الحيوانين متى أحسا بالإنسان فرّا منه، ولم يعلموا أن الله تعالى يحفظ من شاء من عباده بما شاء من خلقه.",
+    french: "Ce vers explique le précédent. البرية signifie les créatures, et le meilleur d’entre elles est Muhammad ﷺ. « Elle n’avait pas tissé » se rapporte à l’araignée; « elle n’avait pas couvé » se rapporte à la colombe. Les poursuivants pensèrent cela parce que ces deux animaux fuient ordinairement lorsqu’ils perçoivent la présence d’un être humain. Ils ignoraient que Dieu protège qui Il veut parmi Ses serviteurs au moyen de telle ou telle de Ses créatures."
+  },
+  81: {
+    sourceVerse: 80,
+    arabic: "قوله «وقاية الله» إلخ أي حفظ الله لهما من الكفار أغناهما عن مضاعفة من الدروع بأن يلبس الشخص درعاً فوق درع للحفظ من العدو، أو أن تنسج الدرع حلقتين، وقوله «وعن عال من الأطم» أي: وأغنت عن عال من الحصون.",
+    french: "« La protection de Dieu » signifie que la sauvegarde accordée aux deux compagnons contre les mécréants les dispensaient de protections supplémentaires : porter une cotte de mailles par-dessus une autre pour se défendre de l’ennemi, ou fabriquer une armure à double rang d’anneaux. « Une haute forteresse » désigne également un rempart ou un fort élevé."
+  },
+  82: {
+    sourceVerse: 81,
+    arabic: "قوله: «ما ضامني الدهر يوماً» إلخ أي ما ظلمني الدهر في يوم إلخ، وقوله «واستجرت به» أي طلبت منه أن يجيرني من ذلك، وقوله «إلا ونلت جواراً منه» أي إلا وأعطيت جواراً بكسر الجيم وضمها أي حمى وحفظاً، وقوله «لم يضم» بالبناء للمجهول أي لم يحتقر، بل يحترم.",
+    french: "« Chaque fois que le temps m’a opprimé » signifie : chaque fois que les vicissitudes du temps m’ont fait subir une injustice. « J’ai cherché refuge auprès de lui » signifie que je lui ai demandé de m’en protéger. « J’ai obtenu sa protection » : le mot جوار, avec kasra ou ḍamma sur le jīm, désigne un asile et une sauvegarde. « Qui ne fut pas méprisé » est au passif : cette protection n’a pas été dédaignée, mais honorée."
+  },
+  83: {
+    sourceVerse: 82,
+    arabic: "«ولا التمست»: الالتماس: الطلب بخضوع وذلة. وقوله «غنى الدارين» أي دار الدنيا والآخرة، والغنى في الأولى بالكفاية، وفي الثانية بالسلامة من العذاب. وقوله «من يده» أي من نعمه ﷺ، وقوله «إلا استلمت» أي إلا أخذت، وقوله «الندى» بفتح النون مع القصر هو العطاء والكرم، وقوله «من خير مستلم» بفتح اللام، أي من خير مستلم منه، وإنما كان ﷺ خير مستلم منه لأنه لا يرد سائله.",
+    french: "Le mot الالتماس désigne une demande formulée avec humilité et déférence. « La richesse des deux demeures » signifie la suffisance dans la demeure terrestre et, dans l’au-delà, le salut à l’égard du châtiment. « De sa main » renvoie à ses bienfaits ﷺ. « J’ai reçu » signifie : j’ai pris ma part. الندى, avec fatḥa sur le nūn et sans hamza finale, désigne le don et la générosité. « Le meilleur auprès de qui recevoir » : il ﷺ est le meilleur dispensateur, car il ne renvoie pas celui qui lui demande."
+  }
+
 };
 
 export function getBurdaCommentary(key: number): BurdaCommentaryEntry | undefined {
