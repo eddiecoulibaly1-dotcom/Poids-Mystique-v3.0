@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T11:44:00+00:00",
-  "branch": "dev/burda-additional-verses-162-168-collation-2026-12-12",
+  "updatedAt": "2026-12-12T18:48:00+00:00",
+  "branch": "dev/burda-additional-variants-commentary-fr-2026-12-12-1848",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -143,23 +143,23 @@
       }
     },
     "latestCycleAudit": {
-      "branchRead": "dev/mudariyya-verse-005-source-correction-2026-12-12",
-      "workingBranch": "dev/burda-additional-verses-162-168-collation-2026-12-12",
-      "baseCommit": "ba1f6802bcc9261f919681ac930dd5459e51447c",
-      "sourceAudit": "Audit GitHub du catalogue et des dictionnaires; Al Bourda.docx retrouvé dans Library et relu; PDF Jawshan, Ajnas, Toukhi et Livre Solution 18572 présents dans Library. Le PDF du commentaire abrégé al-Bâjûrî a été retrouvé publiquement sur Internet Archive; son OCR texte est consultable, mais la page image requise pour une transcription fiable n'a pas été récupérée.",
+      "branchRead": "dev/burda-additional-verses-162-168-collation-2026-12-12",
+      "workingBranch": "dev/burda-additional-variants-commentary-fr-2026-12-12-1848",
+      "baseCommit": "9e3b75cc3e1a090a8b029d70b4a939906a0034fb",
+      "sourceAudit": "Library Al Bourda.docx and corpus registry reviewed. DOCX includes the poems and additional verses but not the actual commentary pages; separate digitized abridged al-Bajuri PDF consulted for its explicit note introducing additional verses.",
       "findings": [
-        "Les vers additionnels Al-Burda 162–168 sont déjà présents et collationnés dans le registre du 2026-12-11; aucune nouvelle clé ni traduction dupliquée.",
-        "Le texte OCR du PDF Al-Burdah (Internet Archive, item AlBurdah_201512) fournit la phrase de commentaire قال الشيخ الباجوري رحمه الله ويوجد في بعض النسخ; seule cette phrase est suffisamment lisible.",
-        "La suite de la note est dégradée dans l'OCR; elle est marquée illisible et n'est ni reconstruite ni intégrée.",
-        "Les images de pages nécessaires pour continuer le commentaire abrégé n'ont pas pu être récupérées; le segment précédent 60–69 reste le dernier commentaire effectivement intégré."
+        "The seven additional Burda verses 162–168 already exist in Arabic and French dictionaries; no duplicate poem keys were added.",
+        "A source passage by al-Bajuri was located: it says that some copies contain verses not explained by any of the commentators, but that they may be retained.",
+        "The sentence was transcribed from the Arabic witness and translated into French; no individual explanations were fabricated.",
+        "Page-image verification and independent philological validation remain pending."
       ],
       "commits": {
-        "documentation": "49f2af5983c3bd2a3a21a38a95424106773736ae"
+        "commentaryDocumentation": "498ff18940f21d40bc8cf4d3a2b44de5f964d56a"
       },
-      "ci": "Aucun test exécuté; aucune modification du code applicatif dans ce lot.",
-      "preview": "Non déployée.",
-      "apk": "Indisponible; aucune compilation ni vérification de fichier.",
-      "production": "Branche dev uniquement; main, release et Production non modifiées."
+      "ci": "No tests run; documentation-only commit.",
+      "preview": "Not deployed.",
+      "apk": "Indisponible; no build, download or integrity verification in this cycle.",
+      "production": "Development branch only; main, release and Production untouched."
     }
   },
   "works": [
@@ -1492,15 +1492,15 @@
     "findingCorrection": "Une première édition intermédiaire a ciblé par erreur les clés 1–10 du bloc Barhout. Elles ont été restaurées à l’identique depuis la branche de base, puis les dix traductions ont été appliquées au bloc burda. Le commit correctif vérifié est be15794; la comparaison des blocs montre que Barhout est restauré."
   },
   "next": {
-    "book": "muhammadiyya",
-    "part": "Arbitrer le vers 8 d'Al-Muhammadiyya à partir du texte arabe de la source et d'un commentaire grammatical fiable; poursuivre ensuite les réserves restantes des qasidas sans dupliquer les clés déjà intégrées.",
-    "source": "Al Bourda.docx et témoins arabes indépendants; commentaire al-Bājūrī uniquement après consultation effective des pages du PDF.",
-    "arabicTranscription": "Comparer les clés arabes existantes aux paragraphes natifs; aucune correction conjecturale.",
-    "frenchTranslation": "Réviser depuis l'arabe et marquer les ambiguïtés non résolues.",
-    "comparison": "Source primaire + témoin indépendant et commentaire lorsqu'il est réellement accessible.",
-    "independentReview": "En attente.",
-    "readerIntegration": "Conserver les dictionnaires et les vues Original/Français sans créer de doublons.",
-    "automatedTests": "npm run typecheck; npm run test:engine; RTL/navigation/sélecteur/régression lorsque l'environnement est accessible."
+    "book": "burda",
+    "part": "Continue the abridged al-Bājūrī commentary after the last integrated commentary segment (printed verses 60–69) only when page images/text are available; otherwise continue the remaining first-priority qasida source reviews, without counting already integrated keys twice.",
+    "source": "Digitized al-Bājūrī PDF and image-level pages; Al Bourda.docx for poem source. Do not treat the DOCX as containing commentary pages 34–71.",
+    "arabicTranscription": "Transcribe only text confirmed by the Arabic page image or legible source text; mark uncertain OCR.",
+    "frenchTranslation": "Translate from Arabic and preserve the commenter's explicit statement that the seven additional verses have no individual gloss in his commentary.",
+    "comparison": "Compare against the primary DOCX and the Arabic al-Bājūrī witness.",
+    "independentReview": "Pending.",
+    "readerIntegration": "Add the common note to Original/French reader only after a UI insertion point is verified; avoid duplicating it seven times.",
+    "automatedTests": "npm run typecheck; npm run test:engine; RTL/navigation/Original-French selector/regression when the repository environment is available."
   },
   "latestBurdaVerses071to080": {
     "timestamp": "2026-12-12T01:44:25Z",
@@ -1586,5 +1586,21 @@
     "main": "untouched",
     "release": "untouched",
     "apk": "indisponible"
+  },
+  "latestBurdaAdditionalVariantsCommentary": {
+    "timestamp": "2026-12-12T18:48:00+00:00",
+    "source": "Mukhtaṣar Sharḥ al-Burda, passage attributed to Ibrāhīm al-Bājūrī, Arabic text at PDF pages 71 and 29: https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+    "sourceArabic": "قال الشيخ الباجوري رحمه الله: ويوجد في بعض النسخ أبيات لم يشرح عليها أحد من الشارحين، لكن لا بأس بها وهي:",
+    "sourceStatus": "Passage located and textually readable; page image not inspected in this cycle.",
+    "arabicTranscription": "One introductory sentence transcribed; no invented individual glosses for the seven additional verses.",
+    "frenchTranslation": "Le cheikh al-Bājūrī — que Dieu lui fasse miséricorde — écrit : « On trouve dans certaines copies des vers qu’aucun des commentateurs n’a expliqués. Ils peuvent néanmoins être conservés sans objection ; les voici. »",
+    "comparison": "The note introduces the seven additional verses 162–168 already present in both dictionaries. It identifies them as occurring in some copies and explicitly says no commentator explained them.",
+    "validation": "Independent specialist validation pending; image-level verification pending.",
+    "integration": "Source translation documented in docs/corpus/burda/al-bajuri-note-on-additional-verses-162-168-fr.md; not yet wired into the Original/French reader.",
+    "tests": "No TypeScript, RTL, navigation, selector or regression tests run for this documentation-only change.",
+    "commit": "498ff18940f21d40bc8cf4d3a2b44de5f964d56a",
+    "countedAsNewPoemVerses": 0,
+    "countedAsNewPoemTranslations": 0,
+    "status": "commentary introduction translated; individual commentary absent in source"
   }
 }
