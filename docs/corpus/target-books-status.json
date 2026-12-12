@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T02:47:00Z",
-  "branch": "dev/mudariyya-31-33-40-collation-2026-12-12",
+  "updatedAt": "2026-12-12T03:49:35+00:00",
+  "branch": "dev/muhammadiyya-verse-008-arbitrage-2026-12-12",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -1226,7 +1226,7 @@
     "production": "intacte",
     "branchAuditNote": "La branche de travail dev/corpus-integrity-2026-12-07 est lisible et utilisée. mainHead reste f5558c006394c759f2d22c28669b496ddb58dda5. Le nom content/four-books-integration-cycle11 apparaît dans la recherche des branches, mais la lecture du registre à cette référence échoue en 404; son contenu n’est donc pas validé."
   },
-  "nextPriority": "Continue Al-Burda verses 31–40 from native DOCX paragraphs; then reconcile seven appended variants and remaining flagged verses. Preserve priority for Al-Mudariyya and Al-Muhammadiyya and obtain actual al-Bajuri commentary pages before claiming commentary translation.",
+  "nextPriority": "Poursuivre la comparaison des vers Al-Muhammadiyya 1–16 et de leurs commentaires natifs; puis traiter les pages de commentaire al-Bājūrī réellement présentes dans la source DOCX (pages de commentaire annoncées 34–71) avant d'avancer aux ouvrages secondaires. Ne pas refaire les lots Al-Mudariyya 19–41 déjà enregistrés.",
   "latestMudariyyaRecensionCollation": {
     "timestamp": "2026-12-10T23:46:00Z",
     "sourceFile": "Al Bourda.docx",
@@ -1480,5 +1480,20 @@
     "integration": "Dictionnaire français mis à jour; clés Original/Français préservées; rendu visuel non vérifié.",
     "tests": "TypeScript, test:engine, RTL, navigation, sélecteur et régression non exécutés.",
     "collationFile": "docs/corpus/mudariyya/verses-031-033-040-collation-2026-12-12.md"
+  },
+  "latestMuhammadiyyaVerse008": {
+    "source": "Al Bourda.docx, page rendue 9/10, section Al-Muhammadiyya, vers 8; extraction OCR spatialement dégradée.",
+    "arabicTranscription": "مُحَمَّدٌ دِينُهُ حَقٌّ نَدِينُ بِهِ مُحَمَّدٌ مُجْمِلاً حَقّاً عَلَى عَلَمِ",
+    "arabicStatus": "transcription existante conservée; leçon du DOCX confirmée par deux témoins indépendants; variante النذير به observée dans deux autres témoins et documentée séparément.",
+    "frenchStatus": "traduction provisoire affinée et intégrée; seconde moitié explicitement signalée comme incertaine.",
+    "comparison": "DOCX + Kasnazan + Qasida Collection concordent sur ندين به; Mashraba et Siraj Munir transmettent النذير به. Le sens de مجملا حقا على علم reste discuté.",
+    "validation": "validation philologique spécialisée en attente.",
+    "integration": "FRENCH_TRANSLATIONS.muhammadiyya[8] mise à jour; aucune clé arabe modifiée.",
+    "tests": "TypeScript, tests moteur, RTL, navigation, sélecteur et régression non exécutés dans cet environnement.",
+    "documentation": "docs/corpus/muhammadiyya/verse-008-witness-collation-2026-12-12.md",
+    "commits": {
+      "french": "db6ad8e3767cbe5f650d96ab788bd422ab394548",
+      "collation": "65a725d61b9d37f37bf78af54d2b927d3b928ce5"
+    }
   }
 }
