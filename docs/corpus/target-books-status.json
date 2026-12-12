@@ -477,7 +477,12 @@
             "https://markazulfuhum.app/qasidas/245",
             "https://salawat.com/ar/القصيدة-المضرية/",
             "https://www.qasidacollection.com/ps/qasida/ed9txcA0XrDVrbXuanGr"
-          ]
+          ],
+          "commits": {
+            "french": "80825914660c8f88ef2719a69683a98499d26922",
+            "documentation": "e4686d26f4817c0037975760d5f2e20f382d7662",
+            "registry": "228c1e80a1e78977467f50fdf396505b018d2a43"
+          }
         }
       },
       "previousIntegratedBatch": {
@@ -1539,8 +1544,9 @@
     "integration": "Existing French keys updated; no duplicates",
     "tests": "Not run",
     "commits": {
-      "french": "PENDING_LOOKUP",
-      "documentation": "PENDING_LOOKUP"
+      "french": "80825914660c8f88ef2719a69683a98499d26922",
+      "documentation": "e4686d26f4817c0037975760d5f2e20f382d7662",
+      "registry": "228c1e80a1e78977467f50fdf396505b018d2a43"
     }
   }
 }
