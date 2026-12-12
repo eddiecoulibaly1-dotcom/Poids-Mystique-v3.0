@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T00:57:30Z",
+  "updatedAt": "2026-12-12T00:58:10Z",
   "branch": "dev/burda-verses-061-070-collation-2026-12-12",
   "policy": {
     "production": "untouched",
@@ -940,13 +940,16 @@
     "commentaryDocumentationCommit": "375fe74c9f327ce80d7e0b9be9c8bdff415e9c17",
     "preview": "Android bundle export succeeded; no APK and no Vercel Preview deployment.",
     "apk": "Indisponible; EAS did not queue a build, no download or integrity verification.",
-    "production": "Intacte; no main or release changes."
+    "production": "Intacte; no main or release changes.",
+    "registryFinalCommit": "859af236f1bfde317e9b908e5696782121309a8f",
+    "draftPullRequest": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/pull/3",
+    "mainHeadAtAudit": "f5558c006394c759f2d22c28669b496ddb58dda5"
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
     "date": "2026-12-12T00:57:30Z",
     "branch": "dev/burda-verses-061-070-collation-2026-12-12",
-    "head": "24b29c84c760e9fa6585176a8d5d4c95a8f682fa",
+    "head": "859af236f1bfde317e9b908e5696782121309a8f",
     "work": "Al-Burda keys 61–70 and abridged al-Bajuri commentary for printed verses 60–69",
     "source": "Al Bourda.docx Library source (10 rendered pages) plus abridged al-Bajuri PDF printed pp.46–48 and independent commentary pages 171–180",
     "arabicTranscription": "10 poem keys compared; 10 abridged commentary notes transcribed",
@@ -955,7 +958,9 @@
     "tests": "typecheck PASS; test:engine PASS; expo export android PASS; EAS build blocked by monthly quota; RTL/navigation/selector/regression pending",
     "preview": "not deployed",
     "apk": "unavailable",
-    "production": "untouched"
+    "production": "untouched",
+    "ciCodeHead": "c2bac34c3bcd7a12efe323a7ab73164d37d6c8e4",
+    "note": "The final commit after CI is registry-only; tested application code and catalogue are unchanged from the CI head."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
