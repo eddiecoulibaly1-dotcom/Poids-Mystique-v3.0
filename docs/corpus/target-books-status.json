@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T08:44:58+00:00",
-  "branch": "dev/french-corpus-ajnas-key-attribution-fix-2026-12-12",
+  "updatedAt": "2026-12-12T09:46:12+00:00",
+  "branch": "dev/mudariyya-verse-005-source-correction-2026-12-12",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -143,40 +143,15 @@
       }
     },
     "latestCycleAudit": {
-      "branchRead": "dev/mudariyya-verses-011-018-review-2026-12-12",
-      "branchHeadAfterCycle": "5d3a6d99a2c49622a66b2ef3f3c8fba83e50d396",
-      "filesRead": [
-        "src/asset/frenchTranslations.ts",
-        "src/asset/arabicTranscriptions.ts",
-        "docs/corpus/target-books-status.json"
-      ],
-      "sourceLibraryAudit": {
-        "ajnas": "کتاب_الاجناس__arbic.pdf; PDF metadata confirms 200 pages; original PDF materialized and pages 5–6 rendered at 220 dpi and visually inspected.",
-        "burda": "Al Bourda.docx: 248 Word paragraphs; poem text and editorial introduction available; actual al-Bajuri commentary body pages absent.",
-        "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf found; Arabic remains the source of translation.",
-        "toukhi": "Toukhi utilisation des lettres et guerisons .(1).pdf; 36 pages.",
-        "solution18572": "Livre solution 18572.pdf; 150 pages; title Livre Solution 18572 and author Inconnu retained."
-      },
+      "branchRead": "dev/french-corpus-ajnas-key-attribution-fix-2026-12-12",
+      "sourceLibraryAudit": "Al Bourda.docx: 10 rendered pages; page 8 contains the Arabic Al-Mudariyya text. Jawshan PDF found in Library. Registry retains Toukhi 36 pages, Livre Solution 18572 150 pages, and Ajnas PDF 200 pages.",
       "findings": [
-        "Reprise depuis le registre réellement récupéré sur la branche Ajnas pages 5–6; aucune page Ajnas 3–4 déclarée traitée car le PDF n'a pas été retrouvé dans les résultats de fichiers de ce cycle.",
-        "Al-Mudariyya vers 11–18 révisés directement depuis les leçons arabes déjà intégrées; huit traductions françaises mises à jour sans changer les clés arabes.",
-        "Le texte source Library Al Bourda.docx a été relu; les pages de commentaire abrégé d'al-Bajuri ne sont pas accessibles par rendu PDF exploitable dans cet environnement."
+        "Al-Mudariyya verse 5 dictionary transcription previously contained مِنْهَا, while the Library DOCX and independent Arabic witness both read رَيَّا.",
+        "Verse 5 Arabic transcription and French translation corrected directly from Arabic.",
+        "Verses 1–4 and 6–10 checked against the primary DOCX and independent witness; no further edits were justified.",
+        "No unverified commentary or additional verses were invented."
       ],
-      "commits": {
-        "ajnasArabic": "12ef997a3c84ffbccd04a166681accb4526b01ed",
-        "ajnasFrench": "b28e13672acbdc21f31f268c088e7f89340ace33",
-        "ajnasCatalog": "c2b0e0ce7a3ccec9aa15bbce1439e413e121fd28",
-        "ajnasDocumentation": "b1ae48f5a9a37e7ea143557889157ba92408a64e",
-        "ajnasReviewDocument": "5abf442cd06f9b0bddcaf69d5cd52eba36a18227",
-        "ajnasFrenchRefinement": "21653d4500b249acf7f4647e455669a1a764b6a1",
-        "ajnasDocumentationRefinement": "f42237c93e77dafa0c67b99b9d7c47cec6a32007",
-        "ajnasArabicBoundary": "614c52f2b951991416358d4b6226469ee16a5096",
-        "ajnasDocumentationBoundary": "a0533988c34c1772806ba202f3e2ab6d7f54a203"
-      },
-      "ci": "Non exécutée sur le nouveau HEAD.",
-      "preview": "Non déployée.",
-      "apk": "Indisponible; aucun APK compilé, téléchargé et vérifié.",
-      "production": "intacte; main et release non modifiées."
+      "commitsPending": "Arabic and French dictionary commits recorded; documentation and registry commits follow."
     }
   },
   "works": [
@@ -330,9 +305,9 @@
         "source": "Al Bourda.docx, XML natif, paragraphes 186–227.",
         "arabicTranscription": "41/41 intégrés sous ARABIC_TRANSCRIPTIONS.mudariyya.",
         "frenchTranslation": "41/41 intégrés sous FRENCH_TRANSLATIONS.mudariyya.",
-        "comparison": "Comparaison à une seconde édition en attente.",
-        "validation": "Relecture indépendante en attente.",
-        "applicationIntegration": "Identifiant catalogue distinct mudariyya ajouté; available=true.",
+        "comparison": "Verses 1–10 checked against the native DOCX and an independent Arabic recension; verse 5 source mismatch corrected. Full independent edition review remains pending.",
+        "validation": "Verse 5 source reading confirmed by DOCX and Markaz; specialist validation of all 41 verses remains pending.",
+        "applicationIntegration": "41 Arabic/French keys retained; verse 5 corrected in both dictionaries. Visual reader verification and app tests remain pending.",
         "tests": "CI Android Preview en attente; RTL/navigation/sélecteur/régression non encore testés.",
         "latestSourceReview": {
           "verses": [
@@ -437,26 +412,36 @@
         },
         "latestBatch": {
           "verses": [
-            11,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18
+            5
           ],
-          "source": "Al Bourda.docx, section Al-Mudariyya, XML natif; paragraphes attendus 198–205, indexation à confirmer au rendu visuel.",
-          "arabicTranscription": "8/8 clés existantes vérifiées dans le dictionnaire; aucune modification arabe.",
-          "frenchTranslation": "8/8 traductions révisées directement depuis l’arabe et intégrées dans FRENCH_TRANSLATIONS.mudariyya.",
-          "comparison": "Comparaison du texte arabe natif et des clés du dictionnaire; aucun second témoin indépendant obtenu pour ce lot.",
-          "validation": "En attente d’une collation externe et d’une validation philologique; réserves explicites maintenues aux vers 11, 12, 14, 16, 17 et 18.",
-          "applicationIntegration": "Huit clés françaises existantes mises à jour; aucun doublon ni nouvelle clé.",
-          "tests": "TypeScript, moteur, RTL, navigation, sélecteur Original/Français et régression non exécutés sur ce HEAD.",
-          "documentation": "docs/corpus/mudariyya/verses-011-018-review-2026-12-12.md",
-          "commits": {
-            "french": "d8a0fb48e51cf805d2d42a9681650dd0879312dc",
-            "documentation": "d18e0511aa9506347ec9a2e886f7bd04fdab062c"
+          "reviewedVerses": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "source": "Al Bourda.docx, page rendue 8/10, section Al-Mudariyya; témoin indépendant Markaz al-Fuhum (41 vers).",
+          "arabicTranscription": "Vers 5 corrigé dans ARABIC_TRANSCRIPTIONS.mudariyya[5]: مِنْهَا remplacé par رَيَّا, leçon de la source primaire et du témoin.",
+          "frenchTranslation": "Vers 5 révisé directement depuis l'arabe : « Que soient accordées les bénédictions les plus pures, les plus fécondes et les plus nobles : leur diffusion parfumée embaume l’univers de son effluve. »",
+          "comparison": "Le DOCX et Markaz concordent sur يُعَطِّرُ الْكَوْنَ رَيَّا نَشْرِهَا الْعَطِرُ. La lecture antérieure مِنْهَا dans le dictionnaire était erronée.",
+          "validation": "Correction source vérifiée par deux témoins arabes; validation philologique indépendante complète des 41 vers toujours en attente.",
+          "integration": "Clé 5 mise à jour dans les dictionnaires arabe et français; aucune nouvelle clé.",
+          "tests": "TypeScript, moteur Abjad, RTL, navigation, sélecteur Original/Français et régression non exécutés sur ce HEAD.",
+          "documentation": "docs/corpus/mudariyya/verse-005-source-correction-2026-12-12.md",
+          "status": {
+            "source": "verified",
+            "arabicTranscription": "corrected",
+            "frenchTranslation": "integrated",
+            "comparison": "two Arabic witnesses concordant",
+            "validation": "specialist review pending",
+            "integration": "committed",
+            "tests": "pending"
           }
         },
         "latestSourceReview2and4": {
