@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T06:46:00+00:00",
-  "branch": "dev/mudariyya-verses-011-018-review-2026-12-12",
+  "updatedAt": "2026-12-12T07:43:00+00:00",
+  "branch": "dev/mudariyya-verses-002-004-witness-collation-2026-12-12",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -458,6 +458,26 @@
             "french": "d8a0fb48e51cf805d2d42a9681650dd0879312dc",
             "documentation": "d18e0511aa9506347ec9a2e886f7bd04fdab062c"
           }
+        },
+        "latestSourceReview2and4": {
+          "timestamp": "2026-12-12T07:43:00+00:00",
+          "source": "Al Bourda.docx, Word paragraphs 188 and 190, native DOCX XML; original Library file materialized and checked.",
+          "versesReviewed": [
+            2,
+            4
+          ],
+          "arabicTranscription": "Existing keys compared; no Arabic text altered.",
+          "frenchTranslation": "Verses 2 and 4 revised and integrated in FRENCH_TRANSLATIONS.mudariyya.",
+          "comparison": "DOCX compared with Markaz al-Fuhum, Salawat and Qasida Collection. Verse 2 variant وشيعته/وشيمته recorded. Verse 4 variant واعتصبوا/واغتصبوا and فانتصروا/وانتصروا recorded. 41-verse and 44-verse recension difference recorded; no extra verses imported.",
+          "validation": "Independent specialist validation pending; lexical reservations remain for لطي الدين and اعتصبوا.",
+          "applicationIntegration": "Two existing French dictionary keys updated; Arabic keys unchanged. Original/French reader rendering not yet tested.",
+          "tests": "TypeScript, engine, RTL, navigation, selector and regression not run on this HEAD.",
+          "documentation": "docs/corpus/mudariyya/verses-002-004-witness-collation-2026-12-12.md",
+          "witnesses": [
+            "https://markazulfuhum.app/qasidas/245",
+            "https://salawat.com/ar/القصيدة-المضرية/",
+            "https://www.qasidacollection.com/ps/qasida/ed9txcA0XrDVrbXuanGr"
+          ]
         }
       },
       "previousIntegratedBatch": {
@@ -959,17 +979,20 @@
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
-    "timestamp": "2026-12-12T01:44:25Z",
-    "branch": "dev/burda-verses-071-080-2026-12-12",
-    "baseCommit": "0ed5bbc86bf22beaf7fe894f7d4c6e78936a0048",
-    "repositoryAudit": "Branches vérifiées par search_branches. Branche de développement créée depuis le commit vérifié 0ed5bbc; main HEAD conservé à f5558c0. Catalogue et registre relus.",
-    "sourceLibraryAudit": "files.search library/conversation: Al Bourda.docx retrouvé; le fichier fournit les poèmes et préface mais pas le corps de la glose. Aucun PDF al-Bājūrī n'est présent dans Library. Jawshan PDF et copies confirmées; le registre indique les pages 142–145 précédemment examinées depuis les images. Ajnas 200 pages, Toukhi 36, Livre Solution 18572 150.",
-    "work": "Revue lexicale des vers Al-Burda 71–80 déjà intégrés. Les fichiers segment-verses-071-080-xml-integrated.md et segment-verses-081-090-xml-integrated.md existaient au HEAD de base. 10 sources primaires relues, 8 traductions existantes affinées; aucune nouvelle transcription ni première intégration.",
-    "tests": "Pas encore exécutés sur le nouveau HEAD; run #142 antérieur: typecheck PASS, test:engine PASS, Expo Android export PASS; EAS bloqué par quota mensuel.",
-    "preview": "Non déployée.",
-    "apk": "Indisponible.",
-    "production": "Untouched.",
-    "baselineCorrection": "L'audit du contenu GitHub après création de la branche a révélé que les segments Al-Burda 71–80 et 81–90 étaient déjà documentés/intégrés avant ce cycle. Les modifications 71–80 sont donc classées comme révision, pas comme nouveau lot. Aucun doublon de clés n'a été ajouté."
+    "branch": "dev/mudariyya-verses-002-004-witness-collation-2026-12-12",
+    "baseHead": "c7d637b63d1ba2818436df1709c9e19f384fa9d8",
+    "sourceLibraryAudit": {
+      "burda": "Al Bourda.docx materialized from Library; 248 paragraphs. Introductory paragraph claims 73 pages, but accessible body contains title/introduction and poems, ending with a prompt to continue al-Bajuri commentary; actual commentary pages 34–71 are absent.",
+      "ajnas": "کتاب_الاجناس__arbic.pdf previously documented as 200 pages; do not relabel as 150 without a separate edition.",
+      "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf found in Library; Arabic is the translation source.",
+      "toukhi": "Toukhi utilisation des lettres et guerisons .(1).pdf, 36 pages, prior registry entry.",
+      "solution18572": "Livre solution 18572.pdf, 150 pages; exact title and author Inconnu retained."
+    },
+    "work": "Al-Mudariyya verses 2 and 4 collation. Existing Arabic keys compared against primary DOCX and three Arabic witnesses; two French translations refined. Recension difference (41 vs 44 verses) documented; no unverified additional verses imported.",
+    "ci": "Not yet run on resulting HEAD.",
+    "preview": "Not deployed.",
+    "apk": "Indisponible; no build, download or integrity verification in this run.",
+    "production": "untouched; main and release unchanged."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
@@ -1501,6 +1524,23 @@
     "commits": {
       "french": "db6ad8e3767cbe5f650d96ab788bd422ab394548",
       "collation": "65a725d61b9d37f37bf78af54d2b927d3b928ce5"
+    }
+  },
+  "latestMudariyyaVerses002004": {
+    "verses": [
+      2,
+      4
+    ],
+    "source": "Al Bourda.docx Word paragraphs 188 and 190; XML native extraction",
+    "arabicTranscription": "2/2 existing keys compared; no Arabic edits",
+    "frenchTranslation": "2/2 revised and integrated",
+    "comparison": "3 independent Arabic web witnesses compared; 41/44 verse recension divergence recorded",
+    "validation": "Pending specialist review",
+    "integration": "Existing French keys updated; no duplicates",
+    "tests": "Not run",
+    "commits": {
+      "french": "PENDING_LOOKUP",
+      "documentation": "PENDING_LOOKUP"
     }
   }
 }
