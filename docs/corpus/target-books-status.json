@@ -1433,14 +1433,14 @@
   },
   "next": {
     "book": "burda",
-    "part": "Poursuivre le commentaire abrégé al-Bājūrī à partir des pages suivant 48 seulement si le PDF est effectivement récupérable; sinon avancer sur la collation des vers 81–90 depuis Al Bourda.docx. Rechercher en parallèle un scan consultable de l'édition 1887 sans la confondre avec l'abrégé.",
-    "source": "Al Bourda.docx paragraphes 97–106 pour les vers 81–90; PDF al-Bājūrī 73 pages si accessible.",
-    "arabicTranscription": "Comparer les clés arabes existantes au DOCX natif; ne pas prétendre transcrire le commentaire sans page source consultée.",
-    "frenchTranslation": "Réviser depuis l'arabe et signaler les ambiguïtés non résolues.",
-    "comparison": "Collation primaire ligne à ligne; témoin secondaire seulement comme corroboration.",
+    "part": "Ne pas reprendre les vers 71–90 : les deux segments sont déjà intégrés. Le PDF abrégé al-Bājūrī après les pages déjà collationnées reste inaccessible; poursuivre sa récupération sans inventer de notes. À défaut d'accès, reprendre les réserves prioritaires d'Al-Mudariyya (31, 33, 40) depuis le DOCX et un témoin indépendant, puis arbitrer le vers 8 d'Al-Muhammadiyya.",
+    "source": "Al Bourda.docx pour les poèmes; PDF abrégé de 73 pages ou édition 1887 de la Ḥāshiya pour le commentaire. Aucun de ces PDF de commentaire n'est actuellement disponible dans Library.",
+    "arabicTranscription": "Comparer les clés arabes existantes aux paragraphes natifs; transcription du commentaire uniquement après consultation effective de ses pages.",
+    "frenchTranslation": "Réviser les traductions depuis l'arabe; ne pas normaliser les lectures incertaines.",
+    "comparison": "Collation primaire et témoin indépendant; distinguer la glose abrégée de la Ḥāshiya originale.",
     "independentReview": "En attente.",
-    "readerIntegration": "Maintenir les dictionnaires dans les vues Original/Français.",
-    "automatedTests": "npm run typecheck; npm run test:engine; tests RTL/navigation/sélecteur/régression disponibles."
+    "readerIntegration": "Conserver les clés existantes et les vues Original/Français; ne pas créer de doublons.",
+    "automatedTests": "npm run typecheck et npm run test:engine dès que le dépôt peut être cloné; ajouter tests RTL, navigation, sélecteur et régression."
   },
   "latestBurdaVerses071to080": {
     "timestamp": "2026-12-12T01:44:25Z",
