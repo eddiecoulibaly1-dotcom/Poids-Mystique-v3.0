@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T22:44:04+00:00",
-  "branch": "dev/burda-commentary-verses-083-085-2026-12-12-2244",
+  "updatedAt": "2026-12-12T23:46:26+00:00",
+  "branch": "dev/burda-commentary-verses-086-088-2026-12-12-2346",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -143,29 +143,29 @@
       }
     },
     "latestCycleAudit": {
-      "branch": "dev/burda-commentary-verses-083-085-2026-12-12-2244",
-      "baseCommit": "54bf6d23ab57f3a1de9e461a0b0c0e8ced4fe783",
-      "sourceAudit": "Dépôt et registre vérifiés; Al Bourda.docx relu pages 8–10; PDF al-Bājūrī public ouvert et lignes 1163–1179 consultées. Le fichier Library DOCX ne contient pas les pages du commentaire; le PDF public les fournit en extraction textuelle. La capture image du PDF a échoué.",
+      "branch": "dev/burda-commentary-verses-086-088-2026-12-12-2346",
+      "baseCommit": "529a9a18174c2414e7a328ca7ff31d3cb0668ca7",
+      "sourceAudit": "Audit direct du ref GitHub, du catalogue src/corpus.ts, du registre et du module de commentaires. PDF al-Bājūrī 73 pages consulté par extraction textuelle; page PDF 54 (pagination imprimée 53) pour les gloses 86–88. Al Bourda.docx Library reste limité aux poèmes et à l'introduction, non au corps du commentaire.",
       "findings": [
-        "Les gloses 83–85 suivent directement les gloses 71–82 déjà intégrées; aucune duplication des clés précédentes.",
-        "Les clés internes 84, 85 et 86 correspondent aux vers imprimés 83, 84 et 85.",
-        "La glose du vers 85 a été complétée après récupération de la continuation sur Joseph et David; les notes de bas de page (1) et (2) restent non intégrées.",
-        "Les séparateurs TypeScript manquants entre les entrées 70/71 et 83/84 ont été corrigés dans le module de commentaires.",
-        "Le catalogue indique désormais la couverture des gloses 60–85; available=false reste inchangé car le corpus complet n'est pas embarqué."
+        "Les gloses imprimées 83–85 (clés internes 84–86) étaient déjà intégrées; reprise au vers imprimé 86 sans doublon.",
+        "Trois gloses imprimées 86–88 transcrites depuis l'arabe de la page PDF 54 et traduites en français.",
+        "La séquence OCR « فشع نعمة » au vers 86 est conservée et signalée incertaine; la page image n'a pas été inspectée.",
+        "Les clés internes 87–89 ont été ajoutées et le nom de la table ainsi que le getter ont été alignés sur 061–088.",
+        "Le catalogue annonce désormais la couverture des gloses jusqu'au vers imprimé 88; available=false reste inchangé."
       ],
       "commits": {
-        "initialCommentary": "70a424122ce19cb379d2cd5198da30be29d2e25c",
-        "commentaryAndSeparatorFix": "65081c1a332d48541eaa372c1845c9fe1822eaa8",
-        "commentaryDocumentation": "689a7ac358e8256b0fa8c38b047f06f0def9a2fe",
-        "catalog": "e9bdc45597c78852792915cbc19b280aad7e64d0",
-        "registry": "2a50569669ada4d71be44ea00dd20d139f649b54"
+        "commentary": "710bcf529876a4cb40ed4d039a2824cf89797b25",
+        "rangeAndGetterFix": "af9715f634157e0a1a0d5d90ee5644468b36a48a",
+        "catalog": "d8ba206913267966f1978dbbfee1b80f35e28228",
+        "documentation": "043bc7ff8b5d49bd0dc07df494c8983b78348bcb",
+        "registry": "pending"
       },
-      "ci": "Aucun workflow GitHub Actions associé au commit de registre 2a505696; tests applicatifs non exécutés.",
+      "ci": "Aucun test local exécuté dans cet environnement; workflow à vérifier après le commit du registre.",
       "preview": "Non déployée.",
-      "apk": "Indisponible; aucune compilation, aucun téléchargement et aucune vérification d'intégrité.",
+      "apk": "Indisponible; aucune compilation, aucun téléchargement et aucune vérification d'intégrité dans ce cycle.",
       "production": "main, release et Production non modifiés."
     },
-    "workingBranch": "dev/burda-commentary-verses-083-085-2026-12-12-2244",
+    "workingBranch": "dev/burda-commentary-verses-086-088-2026-12-12-2346",
     "baseCommit": "54bf6d23ab57f3a1de9e461a0b0c0e8ced4fe783"
   },
   "works": [
@@ -620,20 +620,38 @@
         "documentation": "docs/corpus/burda/commentary-source-recovery-additional-verses-2026-12-12.md"
       },
       "latestCommentaryBatch": {
-        "source": "Bajuri_Sharh-alBurda_2.pdf, PDF text layer, printed pages 48–51, gloses 71–82 and transition after 70",
-        "arabicTranscription": "13 gloses intégrées dans src/asset/burdaCommentary.ts, clés internes 71–83; une variante OCR يقفو أثر / يقذفوا إثر et l’identification المسيح=Yunus sont explicitement signalées.",
-        "frenchTranslation": "13 entrées de commentaire traduites en français depuis l’arabe.",
-        "comparison": "Chaque glose a été confrontée au vers cité et au contexte immédiat de l’édition.",
-        "validation": "Validation spécialisée en attente; les lignes OCR signalées nécessitent contrôle sur image imprimée.",
-        "applicationIntegration": "Le module de commentaires existant est étendu jusqu’à la clé 83; le getter getBurdaCommentary utilise maintenant BURDA_COMMENTARY_061_082. App.tsx utilise déjà ce getter pour les vues Original/Français.",
-        "tests": "Aucun test TypeScript/engine/RTL/navigation/sélecteur/régression exécuté; aucun workflow push retourné pour le commit final.",
-        "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-071-082-fr.md",
+        "timestamp": "2026-12-12T23:46:26Z",
+        "source": "Mukhtasar Sharh al-Burda, PDF arabe 73 pages, page PDF 54 (pagination imprimée 53), extraction textuelle du témoin https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=54",
+        "printedVerses": [
+          86,
+          87,
+          88
+        ],
+        "internalKeys": [
+          87,
+          88,
+          89
+        ],
+        "sourceStatus": "Glose arabe extraite pour 3/3 vers; page image non inspectée.",
+        "arabicTranscriptionStatus": "3/3 intégrées dans src/asset/burdaCommentary.ts; la séquence فشع نعمة et le terme يتشكشك restent signalés pour vérification OCR.",
+        "frenchTranslationStatus": "3/3 traductions françaises réalisées depuis l'arabe et intégrées; récits rapportés explicitement comme propos de la source.",
+        "comparisonStatus": "Alignement avec les vers cités; lexique (وصباً، أرباً، الشهباء، الأعصر، البطاح، العرم) explicité.",
+        "validationStatus": "Validation philologique indépendante en attente; variantes du récit d'Anas et lecture de فشع نعمة à vérifier.",
+        "integrationStatus": "Clés internes 87–89 ajoutées; table BURDA_COMMENTARY_061_088 et getter alignés; catalogue mis à jour. Rendu visuel non vérifié.",
+        "testsStatus": "Contrôle statique après commit à effectuer; TypeScript, moteur, RTL, navigation, sélecteur et régression non exécutés.",
+        "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-086-088-fr.md",
         "commits": {
-          "module": "21382ff90d0d59473c3830a485af3785f80e7e42",
-          "documentation": "eef8821f7e168c9a86154130c8fe15a0d61b300f",
-          "getter": "2caf39fc103d809f1fa02f2fe4f370973f3db808"
-        }
-      }
+          "commentary": "710bcf529876a4cb40ed4d039a2824cf89797b25",
+          "rangeAndGetterFix": "af9715f634157e0a1a0d5d90ee5644468b36a48a",
+          "catalog": "d8ba206913267966f1978dbbfee1b80f35e28228",
+          "documentation": "043bc7ff8b5d49bd0dc07df494c8983b78348bcb"
+        },
+        "ci": "En attente de vérification du workflow après commit du registre.",
+        "preview": "Non déployée.",
+        "apk": "Indisponible; aucun APK compilé, téléchargé ou vérifié.",
+        "production": "main, release et Production non modifiés."
+      },
+      "commentaryCoverage": "Gloses al-Bājūrī transcrites/traduites pour les vers imprimés 60–88 (clés internes 61–89); validation indépendante et inspection des images restent en attente."
     },
     {
       "id": "ajnas",
@@ -1509,14 +1527,14 @@
   },
   "next": {
     "book": "burda",
-    "part": "Poursuivre les gloses al-Bājūrī 86–90 à partir de la suite du PDF arabe, puis reprendre les variantes et réserves des qasidas; ne pas dupliquer les clés 84–86.",
-    "source": "Mukhtasar Sharh al-Burda, extraction arabe du PDF, pages imprimées suivantes; inspection visuelle des pages requise dès qu'un rendu est disponible.",
-    "arabicTranscription": "Transcrire les gloses 86–90 depuis l'arabe et préserver les notes.",
-    "frenchTranslation": "Traduire chaque glose en français en distinguant texte du commentateur et réserves éditoriales.",
-    "comparison": "Comparer les gloses avec les vers arabes et les références coraniques.",
+    "part": "Poursuivre les gloses al-Bājūrī des vers imprimés 89–93 depuis la page PDF suivante; vérifier visuellement les pages 54–55 et résoudre les lectures OCR incertaines des gloses 86–88.",
+    "source": "Mukhtasar Sharh al-Burda, PDF arabe 73 pages, page PDF suivante après la page 54; Al Bourda.docx pour les vers du poème.",
+    "arabicTranscription": "Transcrire les gloses 89–93 depuis l'arabe et signaler toute incertitude OCR.",
+    "frenchTranslation": "Traduire les gloses intégralement en français, sans compléter les passages manquants.",
+    "comparison": "Aligner chaque glose avec son vers et vérifier les citations coraniques/hadiths.",
     "independentReview": "En attente.",
-    "readerIntegration": "Dictionnaire de commentaires Original/Français déjà relié par le getter; vérifier le rendu et les tests.",
-    "automatedTests": "npm run typecheck; npm run test:engine; RTL/navigation/sélecteur/régression si environnement accessible."
+    "readerIntegration": "Clés de commentaires 90–94 à ajouter après contrôle des plages; vérifier le rendu Original/Français.",
+    "automatedTests": "npm run typecheck; npm run test:engine; RTL, navigation, sélecteur et régression si environnement disponible."
   },
   "latestBurdaVerses071to080": {
     "timestamp": "2026-12-12T01:44:25Z",
@@ -1637,5 +1655,37 @@
     "production": "main, release et Production non modifiés.",
     "catalogCommit": "e9bdc45597c78852792915cbc19b280aad7e64d0",
     "registryCommit": "pending"
+  },
+  "latestBurdaCommentary086to088": {
+    "timestamp": "2026-12-12T23:46:26Z",
+    "source": "Mukhtasar Sharh al-Burda, PDF arabe 73 pages, page PDF 54 (pagination imprimée 53), extraction textuelle du témoin https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=54",
+    "printedVerses": [
+      86,
+      87,
+      88
+    ],
+    "internalKeys": [
+      87,
+      88,
+      89
+    ],
+    "sourceStatus": "Glose arabe extraite pour 3/3 vers; page image non inspectée.",
+    "arabicTranscriptionStatus": "3/3 intégrées dans src/asset/burdaCommentary.ts; la séquence فشع نعمة et le terme يتشكشك restent signalés pour vérification OCR.",
+    "frenchTranslationStatus": "3/3 traductions françaises réalisées depuis l'arabe et intégrées; récits rapportés explicitement comme propos de la source.",
+    "comparisonStatus": "Alignement avec les vers cités; lexique (وصباً، أرباً، الشهباء، الأعصر، البطاح، العرم) explicité.",
+    "validationStatus": "Validation philologique indépendante en attente; variantes du récit d'Anas et lecture de فشع نعمة à vérifier.",
+    "integrationStatus": "Clés internes 87–89 ajoutées; table BURDA_COMMENTARY_061_088 et getter alignés; catalogue mis à jour. Rendu visuel non vérifié.",
+    "testsStatus": "Contrôle statique après commit à effectuer; TypeScript, moteur, RTL, navigation, sélecteur et régression non exécutés.",
+    "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-086-088-fr.md",
+    "commits": {
+      "commentary": "710bcf529876a4cb40ed4d039a2824cf89797b25",
+      "rangeAndGetterFix": "af9715f634157e0a1a0d5d90ee5644468b36a48a",
+      "catalog": "d8ba206913267966f1978dbbfee1b80f35e28228",
+      "documentation": "043bc7ff8b5d49bd0dc07df494c8983b78348bcb"
+    },
+    "ci": "En attente de vérification du workflow après commit du registre.",
+    "preview": "Non déployée.",
+    "apk": "Indisponible; aucun APK compilé, téléchargé ou vérifié.",
+    "production": "main, release et Production non modifiés."
   }
 }
