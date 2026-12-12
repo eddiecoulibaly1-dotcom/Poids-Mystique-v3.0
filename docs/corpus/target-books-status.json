@@ -631,10 +631,25 @@
         "documentation": "docs/corpus/burda/commentary-source-recovery-additional-verses-2026-12-12.md"
       },
       "latestCommentaryBatch": {
+        "source": "Bajuri_Sharh-alBurda_2.pdf, couche texte du PDF, pages imprimées 48–51, gloses 71–82 et transition après 70",
+        "arabicTranscription": "13 gloses intégrées dans src/asset/burdaCommentary.ts, clés internes 71–83; une variante OCR يقفو أثر / يقذفوا إثر et l’identification المسيح=Yunus sont explicitement signalées.",
+        "frenchTranslation": "13 entrées de commentaire traduites en français depuis l’arabe.",
+        "comparison": "Chaque glose a été confrontée au vers cité et au contexte immédiat de l’édition.",
+        "validation": "Validation spécialisée en attente; les lignes OCR signalées nécessitent contrôle sur image imprimée.",
+        "applicationIntegration": "Le module de commentaires existant est étendu jusqu’à la clé 83; le getter getBurdaCommentary utilise maintenant BURDA_COMMENTARY_061_082. App.tsx utilise déjà ce getter pour les vues Original/Français.",
+        "tests": "Aucun test TypeScript/engine/RTL/navigation/sélecteur/régression exécuté; aucun workflow push retourné pour le commit final.",
+        "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-071-082-fr.md",
+        "commits": {
+          "module": "21382ff90d0d59473c3830a485af3785f80e7e42",
+          "documentation": "eef8821f7e168c9a86154130c8fe15a0d61b300f",
+          "getter": "2caf39fc103d809f1fa02f2fe4f370973f3db808"
+        }
+      },
+      "latestSecondaryWitnessVerse074": {
         "printedVerse": 74,
         "internalKey": 75,
         "source": "Citation secondaire d'un article universitaire renvoyant à Sharh al-Burda d'al-Bajuri, p.73; image du PDF primaire non inspectée.",
-        "arabicTranscription": "Citation arabe relevée : وقوله (للهجير) أي عند الهجير، فاللام بمعنى (عند)، وهو ظرف لـ(حر وطيس)، أو لقوله (تقيه)، والهجير والهاجرة بمعنى واحد، وهو وسط النهار إذا كان حارًّا.",
+        "arabicTranscription": "وقوله (للهجير) أي عند الهجير، فاللام بمعنى (عند)، وهو ظرف لـ(حر وطيس)، أو لقوله (تقيه)، والهجير والهاجرة بمعنى واحد، وهو وسط النهار إذا كان حارًّا.",
         "frenchTranslation": "Traduction de travail intégrée au dossier documentaire uniquement; aucune entrée du dictionnaire de l'application créée.",
         "comparison": "Non comparée à l'image de la source primaire.",
         "validation": "En attente.",
