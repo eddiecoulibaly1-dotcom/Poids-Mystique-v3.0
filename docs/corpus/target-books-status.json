@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T00:59:30Z",
+  "updatedAt": "2026-12-12T01:00:00Z",
   "branch": "dev/burda-verses-061-070-collation-2026-12-12",
   "policy": {
     "production": "untouched",
@@ -256,7 +256,7 @@
         "comparison": "Poem Arabic and existing dictionary compared to the digitized text; commentary cross-checked with ArabicDawa al-Burda commentary. Internal application keys 61–70 map to printed poem verses 60–69; mapping preserved.",
         "validation": "Lexical commentary consulted. OCR uncertainty retained for page 46 phrase بعبدان النار and أنهموا; pronoun عليه in note 63 and image in verse 69 remain explicit editorial reservations. Independent specialist validation pending.",
         "applicationIntegration": "French poem dictionary updated. New burdaCommentary.ts integrated into App.tsx: Original view displays Arabic commentary; Français view displays French commentary and editorial reservations. Catalogue source updated. Full 73-page abridged commentary not yet translated.",
-        "tests": "GitHub Actions run #140: npm install succeeded; npm run typecheck succeeded; npm run test:engine succeeded; npx expo export --platform android succeeded. EAS build failed before a build was queued because the Expo account exhausted its monthly Android builds; quota resets 2027-01-01. APK download/artifact skipped. RTL, navigation, selector and regression not run.",
+        "tests": "GitHub Actions run #142 on code HEAD 130567a: npm run typecheck PASS; npm run test:engine PASS; npx expo export --platform android PASS. EAS build FAIL because the Expo account exhausted its monthly Android free-plan quota (resets 2027-01-01). Download/artifact skipped. RTL, navigation, selector and regression not separately automated.",
         "documentation": "docs/corpus/burda/al-burda-commentary-verses-061-070-al-bajuri-fr.md",
         "commits": {
           "french": "c157ab72bd2001b8314583fa853a757cb10cb117",
@@ -265,8 +265,9 @@
           "documentation": "375fe74c9f327ce80d7e0b9be9c8bdff415e9c17",
           "catalogue": "c2bac34c3bcd7a12efe323a7ab73164d37d6c8e4"
         },
-        "apk": "Indisponible — no EAS build ID, no downloaded APK, no integrity check.",
-        "preview": "No Vercel Preview deployment; Android JS export succeeded but no APK."
+        "apk": "Indisponible — EAS refused to queue build due monthly free-plan quota; no APK file exists to download or verify.",
+        "preview": "No Vercel Preview deployment; Android JS export succeeded but no APK.",
+        "navigation": "Reader navigation corrected: qasida entries use verse counts, not PDF page counts; Al-Burda 168 (161 + 7 variants), Al-Mudariyya 41, Al-Muhammadiyya 16. Labels now show Vers."
       },
       "latestWorkingDraft": {
         "verses": [
@@ -898,7 +899,7 @@
     "catalogueCommit": "c2bac34c3bcd7a12efe323a7ab73164d37d6c8e4",
     "syntaxFixCommit": "684b00de9d5981ab7787d0eda5488a99d234fc13",
     "burdaVerses31to40WorkingDraftCommit": "60e9a4a4db7551be489d6c5b70af9777243734cd",
-    "tests": "Run #140: typecheck PASS, test:engine PASS, Expo Android export PASS; EAS build blocked by exhausted monthly Android free-plan quota. Navigation fix commits are being checked by run #142; RTL/navigation/selector/regression still not independently covered.",
+    "tests": "Run #142 (code HEAD 130567a): typecheck PASS, Abjad engine PASS, Expo Android export PASS. EAS build failed before queueing because monthly Android free-plan quota is exhausted (reset 2027-01-01). RTL/navigation/selector/regression not separately run.",
     "burdaVerses31to40ArabicCommit": "157df2d556cb6d57a94694a3ff48ee3f51215e99",
     "burdaVerses31to40FrenchCommit": "cceea0172a23d099dab3d3895f7b02acc6bf440e",
     "alMudariyyaDraftCommit": "b15bdc3541cfb85b2c32d96ccee55f28410ac0dd",
@@ -917,7 +918,7 @@
       120
     ],
     "syntaxCorrection": "The first TS run caught a malformed object insertion; both dictionaries were reconstructed with keys 41–70 inside the burda object and re-fetched to confirm contiguous 1–70 keys.",
-    "androidPreviewWorkflow": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/48909357942",
+    "androidPreviewWorkflow": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/48909593133",
     "latestAlBurdaVerses": [
       111,
       120
@@ -939,14 +940,15 @@
     "readerIntegrationCommit": "cba2e2cf6e8f622dc67823b1f000570ef1faf783",
     "commentaryDocumentationCommit": "375fe74c9f327ce80d7e0b9be9c8bdff415e9c17",
     "preview": "Android bundle export succeeded; no APK and no Vercel Preview deployment.",
-    "apk": "Indisponible; EAS did not queue a build, no download or integrity verification.",
+    "apk": "Indisponible; EAS quota exhausted; no APK build ID, download or integrity check.",
     "production": "Intacte; no main or release changes.",
     "registryFinalCommit": "859af236f1bfde317e9b908e5696782121309a8f",
     "draftPullRequest": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/pull/3",
     "mainHeadAtAudit": "f5558c006394c759f2d22c28669b496ddb58dda5",
     "navigationModelCommit": "72eb1a169a3f2ff32048de29fedb35fe821c5664",
     "navigationReaderCommit": "130567a3f87c46a1cea917fc568fc7238dcabfa4",
-    "workflowRun142": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/48909593133"
+    "workflowRun142": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/48909593133",
+    "navigation": "Qasida reader now navigates by verse entry counts (Burda 168, Mudariyya 41, Muhammadiyya 16) and labels these controls as Vers, not Page."
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
@@ -958,12 +960,12 @@
     "arabicTranscription": "10 poem keys compared; 10 abridged commentary notes transcribed",
     "frenchTranslation": "5 poem translations revised; 10 commentary notes translated",
     "integration": "Commentary integrated into Original/French reader views",
-    "tests": "typecheck PASS; test:engine PASS; expo export android PASS; EAS build blocked by monthly quota; RTL/navigation/selector/regression pending",
+    "tests": "Run #142: typecheck PASS; test:engine PASS; Expo Android export PASS; EAS build FAIL due monthly free-plan Android build quota; RTL/navigation/selector/regression not separately run.",
     "preview": "not deployed",
-    "apk": "unavailable",
+    "apk": "Indisponible",
     "production": "untouched",
     "ciCodeHead": "c2bac34c3bcd7a12efe323a7ab73164d37d6c8e4",
-    "note": "The final commit after CI is registry-only; tested application code and catalogue are unchanged from the CI head.",
+    "note": "Final registry-only commit follows tested code HEAD; no source code changed after the CI run.",
     "navigationFix": {
       "commit": "72eb1a169a3f2ff32048de29fedb35fe821c5664",
       "readerCommit": "130567a3f87c46a1cea917fc568fc7238dcabfa4",
