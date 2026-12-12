@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T18:48:00+00:00",
-  "branch": "dev/burda-additional-variants-commentary-fr-2026-12-12-1848",
+  "updatedAt": "2026-12-12T19:47:00+00:00",
+  "branch": "dev/burda-commentary-verse-071-2026-12-12-1947",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -1022,7 +1022,14 @@
     "ci": "Not yet run on resulting HEAD.",
     "preview": "Not deployed.",
     "apk": "Indisponible; no build, download or integrity verification in this run.",
-    "production": "untouched; main and release unchanged."
+    "production": "untouched; main and release unchanged.",
+    "workingBranch": "dev/burda-commentary-verse-071-2026-12-12-1947",
+    "baseCommit": "25460d5027405e03db7a50c247c9831e9c1d6eb9",
+    "findings": [
+      "L’audit de Library confirme que Al Bourda.docx est un document rendu en 10 pages; son texte contient la présentation et les trois qasidas, mais pas les pages de commentaire al-Bājūrī. L’affirmation de 73 pages dans un paragraphe du document est un texte introductif annonçant une transcription qui n’est pas incluse.",
+      "Une glose arabe indépendante d’al-Bājūrī sur le vers 71 a été retrouvée dans le PDF numérisé, page PDF 50 (pagination imprimée 49), puis transcrite et traduite intégralement.",
+      "L’entrée 71 est ajoutée au module de gloses déjà appelé par App.tsx; aucun vers poétique ni clé arabe/frenchTranslations n’a été dupliqué."
+    ]
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
@@ -1602,5 +1609,24 @@
     "countedAsNewPoemVerses": 0,
     "countedAsNewPoemTranslations": 0,
     "status": "commentary introduction translated; individual commentary absent in source"
+  },
+  "latestBurdaCommentaryVerse071": {
+    "timestamp": "2026-12-12T19:47:00+00:00",
+    "source": "Mukhtaṣar Sharḥ al-Burda attribué à Ibrāhīm al-Bājūrī, PDF page 50, pagination imprimée 49, entrée (71): https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=50",
+    "sourceStatus": "Passage arabe lisible dans le témoin numérisé et extrait textuellement; contrôle de l'image à refaire si une variante OCR apparaît.",
+    "arabicTranscription": "قوله: «كأنهم هرباً» إلخ الضمير للشياطين. والأبطال: جمع بطل، وهو الشجاع القوي جداً. وأبرهة: بالصرف للضرورة الشعرية: ملك اليمن. والعسكر: الجيش، والحصى: حجارة صغيرة صلبة. والراحتان: بطنا الكف. ورمي الحصى كان في غزوة بدر.",
+    "frenchTranslation": "Dans « comme s’ils fuyaient, tels les guerriers d’Abraha », le pronom renvoie aux démons. الأبطال est le pluriel de بطل : il désigne l’homme extrêmement brave et vigoureux. Le nom أبرهة reçoit ici le tanwīn par nécessité poétique ; Abraha est présenté par le commentateur comme le roi du Yémen. العسكر signifie l’armée ; الحصى, de petits cailloux durs ; الراحتان désigne les deux paumes, c’est-à-dire l’intérieur des mains. Le commentateur précise que le jet de cailloux eut lieu lors de la bataille de Badr.",
+    "comparison": "La glose est collationnée avec le passage arabe du PDF et ses entrées lexicales traduites dans l’ordre. L’affirmation sur Badr est rapportée comme propos du commentateur, non comme validation historique indépendante.",
+    "validation": "Validation philologique indépendante en attente.",
+    "integration": "Entrée 71 ajoutée à src/asset/burdaCommentary.ts; App.tsx appelle déjà getBurdaCommentary(page), donc l’entrée réutilise le point d’intégration existant. Tests d’exécution non encore lancés.",
+    "documentation": "docs/corpus/burda/al-burda-commentary-verse-071-al-bajuri-fr.md",
+    "commits": {
+      "code": "90f4686f2337370f300030e398bb5952ed0b4771",
+      "documentation": "56ee86c7b7298b0ace951b8853bc62a060d23a56"
+    },
+    "tests": "Pas encore exécutés dans ce cycle.",
+    "preview": "Non déployée.",
+    "apk": "Indisponible; aucun APK compilé, téléchargé et vérifié.",
+    "production": "main, release et Production non modifiés."
   }
 }
