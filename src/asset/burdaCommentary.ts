@@ -68,6 +68,11 @@ export const BURDA_COMMENTARY_061_070: Record<number, BurdaCommentaryEntry> = {
     french: "Le commentateur explique que les météores continuèrent de tomber jusqu’à ce que se produise la scène décrite. غدا signifie ici « devenir ». La « voie de la révélation » désigne le ciel ; الوحي est la parole secrète ou transmise discrètement ; منهزم signifie un fuyard. « Parmi les démons » précise de qui il s’agit. La lecture correcte de يقفو أثر est : suivre la trace d’un autre fuyard. Le sens d’ensemble est que les météores ne cessèrent de tomber jusqu’à ce qu’un démon, fuyant le ciel — voie de la révélation —, se mette à suivre les traces d’un autre démon en fuite ; ils s’enfuyaient ainsi les uns à la suite des autres.",
     uncertainty: "Le texte OCR de la glose donne une graphie fautive proche de « يقذفوا » ; elle est corrigée en « يقفو أثر » par comparaison avec le vers cité et l’explication qui suit."
   }
+  71: {
+    sourceVerse: 71,
+    arabic: "قوله: «كأنهم هرباً» إلخ الضمير للشياطين. والأبطال: جمع بطل، وهو الشجاع القوي جداً. وأبرهة: بالصرف للضرورة الشعرية: ملك اليمن. والعسكر: الجيش، والحصى: حجارة صغيرة صلبة. والراحتان: بطنا الكف. ورمي الحصى كان في غزوة بدر.",
+    french: "Dans « comme s’ils fuyaient, tels les guerriers d’Abraha », le pronom renvoie aux démons. الأبطال est le pluriel de بطل : il désigne l’homme extrêmement brave et vigoureux. Le nom أبرهة reçoit ici le tanwīn par nécessité poétique ; Abraha est présenté par le commentateur comme le roi du Yémen. العسكر signifie l’armée ; الحصى, de petits cailloux durs ; الراحتان désigne les deux paumes, c’est-à-dire l’intérieur des mains. Le commentateur précise que le jet de cailloux eut lieu lors de la bataille de Badr."
+  }
 };
 
 export function getBurdaCommentary(key: number): BurdaCommentaryEntry | undefined {
