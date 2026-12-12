@@ -67,8 +67,7 @@ export const BURDA_COMMENTARY_061_082: Record<number, BurdaCommentaryEntry> = {
     arabic: "قوله: «حتى غدا» إلخ أي ولم تزل الشهب تنقض إلى أن غدا إلخ، وغدا: بمعنى صار، وقوله «عن طريق الوحي» طريق الوحي: هو السماء. والوحي: الكلام الخفي، والمنهزم: الهارب. وقوله: «من الشياطين» بيان لهم، وقوله: «يقفو أثر منهم» أي يتبع أثر هارب آخر. وحاصل المعنى: ولم تزل الشهب تنقض إلى أن صار هارب من الشياطين عن السماء التي هي طريق الوحي يتبع أثر هارب آخر، وهم جرا.",
     french: "Le commentateur explique que les météores continuèrent de tomber jusqu’à ce que se produise la scène décrite. غدا signifie ici « devenir ». La « voie de la révélation » désigne le ciel ; الوحي est la parole secrète ou transmise discrètement ; منهزم signifie un fuyard. « Parmi les démons » précise de qui il s’agit. La lecture correcte de يقفو أثر est : suivre la trace d’un autre fuyard. Le sens d’ensemble est que les météores ne cessèrent de tomber jusqu’à ce qu’un démon, fuyant le ciel — voie de la révélation —, se mette à suivre les traces d’un autre démon en fuite ; ils s’enfuyaient ainsi les uns à la suite des autres.",
     uncertainty: "Le texte OCR de la glose donne une graphie fautive proche de « يقذفوا » ; elle est corrigée en « يقفو أثر » par comparaison avec le vers cité et l’explication qui suit."
-  }
-
+  },
   71: {
     sourceVerse: 70,
     arabic: "وقوله: «من الشياطين» بيان لهم، وقوله: «يقفو أثر منهم» أي يتبع أثر هارب آخر. وحاصل المعنى: ولم تزل الشهب تنقض إلى أن صار هارب من الشياطين عن السماء التي هي طريق الوحي يتبع أثر هارب آخر، وهم جرا.",
