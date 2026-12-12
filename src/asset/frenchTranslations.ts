@@ -186,7 +186,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     2: "Et bénis, Seigneur, le Guide, ses partisans et ses compagnons, ceux qui ont diffusé les enseignements de la religion. [La construction لِطَيِّ الدِّينِ reste à éclaircir ; formulation prudente, sans correction du texte arabe.]",
     3: "Ils ont combattu à ses côtés pour Dieu, déployé leurs efforts, émigré, lui ont accordé refuge et lui ont prêté secours.",
     4: "Ils ont exposé les obligations et les pratiques recommandées ; ils ont fait corps pour Dieu, se sont attachés à Lui et ont triomphé. [اعْتَصَبُوا : rendu prudemment par « faire corps » ; nuance lexicale à confirmer.]",
-    5: "Que les bénédictions les plus pures, les plus abondantes et les plus nobles soient accordées ; leur effluve parfumé embaume l’univers.",
+    5: "Que soient accordées les bénédictions les plus pures, les plus fécondes et les plus nobles : leur diffusion parfumée embaume l’univers de son effluve.",
     6: "Mêlées au parfum du musc et d’une pureté exquise, elles répandent par leur fragrance le parfum de l’agrément divin.",
     7: "Aussi nombreuses que les cailloux, la terre meuble et le sable, puis que les étoiles du ciel, les plantes de la terre et les mottes de terre.",
     8: "Et autant que le poids des montagnes compté en mithqāls, puis que les gouttes de toute eau et de toute pluie.",
