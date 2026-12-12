@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T05:54:00+00:00",
-  "branch": "dev/ajnas-pages-005-006-translation-2026-12-12",
+  "updatedAt": "2026-12-12T06:46:00+00:00",
+  "branch": "dev/mudariyya-verses-011-018-review-2026-12-12",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -143,14 +143,12 @@
       }
     },
     "latestCycleAudit": {
-      "branchRead": "dev/muhammadiyya-verses-009-016-collation-2026-12-12",
+      "branchRead": "dev/mudariyya-verses-011-018-review-2026-12-12",
       "branchHeadAfterCycle": "5d3a6d99a2c49622a66b2ef3f3c8fba83e50d396",
       "filesRead": [
-        "src/corpus.ts",
-        "src/asset/arabicTranscriptions.ts",
         "src/asset/frenchTranslations.ts",
-        "docs/corpus/target-books-status.json",
-        "package.json"
+        "src/asset/arabicTranscriptions.ts",
+        "docs/corpus/target-books-status.json"
       ],
       "sourceLibraryAudit": {
         "ajnas": "کتاب_الاجناس__arbic.pdf; PDF metadata confirms 200 pages; original PDF materialized and pages 5–6 rendered at 220 dpi and visually inspected.",
@@ -160,13 +158,9 @@
         "solution18572": "Livre solution 18572.pdf; 150 pages; title Livre Solution 18572 and author Inconnu retained."
       },
       "findings": [
-        "Ajnas PDF pages 5–6 were inspected from high-resolution renders of the original PDF, not OCR alone.",
-        "Page 5 Arabic transcription completed for all visible text; lexical/grammatical uncertainties عاردا, ما لفظت المتقدمون, المثلة and التي هي أبو العالم are preserved rather than silently normalized.",
-        "Page 6 Arabic transcription completed for all visible text; المنوية remains explicitly uncertain; proper names ميططرون and رقيائيل are transcribed as printed.",
-        "French translations for pages 5–6 were prepared directly from the Arabic transcription. Claims in the source are rendered as claims of the author, not endorsed as factual.",
-        "Pages 5–6 integrated into ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas; page 2 retained. Catalog continues to report 200 actual PDF pages and available=false because the whole book is not embedded.",
-        "Page 5 and page 6 are not independently validated; no second edition consulted. Pages 3–4 precede them and remain the next gap to process.",
-        "No new qasida work duplicated: the prior registry records the current Al-Mudariyya batches and Al-Muhammadiyya 9–16 review; Al-Muhammadiyya verse 8 remains under reservation."
+        "Reprise depuis le registre réellement récupéré sur la branche Ajnas pages 5–6; aucune page Ajnas 3–4 déclarée traitée car le PDF n'a pas été retrouvé dans les résultats de fichiers de ce cycle.",
+        "Al-Mudariyya vers 11–18 révisés directement depuis les leçons arabes déjà intégrées; huit traductions françaises mises à jour sans changer les clés arabes.",
+        "Le texte source Library Al Bourda.docx a été relu; les pages de commentaire abrégé d'al-Bajuri ne sont pas accessibles par rendu PDF exploitable dans cet environnement."
       ],
       "commits": {
         "ajnasArabic": "12ef997a3c84ffbccd04a166681accb4526b01ed",
@@ -179,9 +173,9 @@
         "ajnasArabicBoundary": "614c52f2b951991416358d4b6226469ee16a5096",
         "ajnasDocumentationBoundary": "a0533988c34c1772806ba202f3e2ab6d7f54a203"
       },
-      "ci": "Non exécutée dans ce lot; aucun résultat CI associé au nouveau HEAD vérifié.",
-      "preview": "Non déployée ni vérifiée.",
-      "apk": "Indisponible; aucun APK compilé, téléchargé et contrôlé.",
+      "ci": "Non exécutée sur le nouveau HEAD.",
+      "preview": "Non déployée.",
+      "apk": "Indisponible; aucun APK compilé, téléchargé et vérifié.",
       "production": "intacte; main et release non modifiées."
     }
   },
@@ -439,6 +433,30 @@
             "verse21": "وَعَدَّ أَضْعَافِ (confirmed witness spelling)",
             "verse27": "وَقَدْ أَتَيْتُ ذُنُوبًا (first person, confirmed)",
             "verse28": "وَقَدْ أَتَى خَاضِعًا (third person in both consulted witnesses)"
+          }
+        },
+        "latestBatch": {
+          "verses": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "source": "Al Bourda.docx, section Al-Mudariyya, XML natif; paragraphes attendus 198–205, indexation à confirmer au rendu visuel.",
+          "arabicTranscription": "8/8 clés existantes vérifiées dans le dictionnaire; aucune modification arabe.",
+          "frenchTranslation": "8/8 traductions révisées directement depuis l’arabe et intégrées dans FRENCH_TRANSLATIONS.mudariyya.",
+          "comparison": "Comparaison du texte arabe natif et des clés du dictionnaire; aucun second témoin indépendant obtenu pour ce lot.",
+          "validation": "En attente d’une collation externe et d’une validation philologique; réserves explicites maintenues aux vers 11, 12, 14, 16, 17 et 18.",
+          "applicationIntegration": "Huit clés françaises existantes mises à jour; aucun doublon ni nouvelle clé.",
+          "tests": "TypeScript, moteur, RTL, navigation, sélecteur Original/Français et régression non exécutés sur ce HEAD.",
+          "documentation": "docs/corpus/mudariyya/verses-011-018-review-2026-12-12.md",
+          "commits": {
+            "french": "d8a0fb48e51cf805d2d42a9681650dd0879312dc",
+            "documentation": "d18e0511aa9506347ec9a2e886f7bd04fdab062c"
           }
         }
       },
