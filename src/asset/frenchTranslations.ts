@@ -272,7 +272,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     13: "Muhammad sourit à son hôte et l’honore ; par Dieu, son voisin n’est jamais lésé.",
     14: "Le monde est devenu meilleur par la mission de Muhammad ; Muhammad est venu avec les signes et les sagesses.",
     15: "Au jour où les êtres seront ressuscités, Muhammad sera notre intercesseur ; la lumière de Muhammad guide hors des ténèbres.",
-    16: "Muhammad se consacre à Dieu avec de hautes aspirations ; Muhammad est le sceau de tous les messagers.",
+    16: "Muhammad se tient au service de Dieu, animé de hautes résolutions ; Muhammad est le sceau de tous les messagers.",
   },
   jawshan: {
     23: "Ô Celui à qui appartiennent la royauté et la majesté ! Ô Celui qui est le Très-Grand, le Sublime !",
