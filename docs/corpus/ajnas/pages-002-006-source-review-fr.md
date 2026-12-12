@@ -3,7 +3,7 @@
 Source Library : `کتاب_الاجناس__arbic.pdf`  
 Nombre réel de pages constaté par Files : **200** (la fiche initiale indiquait 150).  
 Pages examinées visuellement : PDF p.2, p.5 et p.6.  
-Statut : p.2 transcrite/traduite et intégrée ; p.5 lecture partielle ; p.6 non transcrite.
+Statut actualisé : p.2 transcrite/traduite/intégrée ; p.5 et p.6 transcrites et traduites depuis les scans haute définition, intégrées dans les dictionnaires ; validation indépendante en attente. Voir aussi `pages-005-006-collation-traduction-fr.md`.
 
 ## Page PDF 2 — couverture
 
@@ -24,12 +24,12 @@ Statut : p.2 transcrite/traduite et intégrée ; p.5 lecture partielle ; p.6 non
 
 ## Page PDF 5 — préface, lecture de travail partielle
 
-### Arabe transcrit (début lisible)
+### Arabe transcrit — version de travail antérieure, désormais remplacée par la transcription complète de la page PDF 5
 `بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ`
 
 `أَمَّا بَعْدُ، فَإِنَّكَ تَسْأَلُنِي أَنْ أُوَضِّحَ لَكَ كِتَابًا مُشْتَمِلًا عَلَى فَوَائِدَ مَنْظُومَةٍ، فَرَأَيْتُ أَنْ أُسْعِفَكَ إِلَى مَا رَشَدَ بِهِ أَهْلُ الْحَقَائِقِ مِنْ مَأْخَذِ الْوَثَائِقِ عَلَى سَبِيلِ الِاخْتِصَارِ، [نهاية الجملة à relire sur scan haute définition].`
 
-### Traduction française de travail
+### Traduction française — version de travail antérieure, désormais remplacée par la traduction complète de la page PDF 5
 « Ensuite, tu me demandes de t’exposer un ouvrage réunissant des enseignements organisés. J’ai donc voulu répondre à ta demande en présentant brièvement les fondements auxquels se réfèrent les gens de la connaissance. [La fin de la phrase doit être relue sur un scan de meilleure définition avant validation.] »
 
 ### Limites
@@ -44,7 +44,7 @@ Image examinée ; transcription intégrale et traduction non réalisées. À rep
 | Page | Source/image | Arabe | Français | Comparaison | Validation | Intégration |
 |---:|---|---|---|---|---|---|
 | 2 | examinée | complet | complet | primaire | attribution non vérifiée | dictionnaires |
-| 5 | examinée | partiel | partiel | partielle | en attente | non |
-| 6 | examinée | non | non | non | non | non |
+| 5 | examinée en haute définition | complet avec réserves | complet avec réserves | visuelle | en attente | dictionnaires |
+| 6 | examinée en haute définition | complet avec réserve | complet avec réserve | visuelle | en attente | dictionnaires |
 
 Aucun passage incertain n’est complété silencieusement.
