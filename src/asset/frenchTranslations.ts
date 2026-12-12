@@ -185,9 +185,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
   },
   mudariyya: {
     1: "Seigneur, répands Tes bénédictions sur l’Élu issu de Muḍar, ainsi que sur les prophètes et l’ensemble des messagers, aussi longtemps qu’ils seront évoqués.",
-    2: "Et bénis, Seigneur, le Guide, ses fidèles et ses compagnons, eux qui ont contribué à répandre la religion.",
+    2: "Et bénis, Seigneur, le Guide, ses partisans et ses compagnons, ceux qui ont diffusé les enseignements de la religion. [La construction لِطَيِّ الدِّينِ reste à éclaircir ; formulation prudente, sans correction du texte arabe.]",
     3: "Ils ont combattu à ses côtés pour Dieu, déployé leurs efforts, émigré, lui ont accordé refuge et lui ont prêté secours.",
-    4: "Ils ont exposé les obligations et les pratiques recommandées, se sont rassemblés pour Dieu, se sont attachés à Dieu et ont remporté la victoire.",
+    4: "Ils ont exposé les obligations et les pratiques recommandées ; ils ont fait corps pour Dieu, se sont attachés à Lui et ont triomphé. [اعْتَصَبُوا : rendu prudemment par « faire corps » ; nuance lexicale à confirmer.]",
     5: "Que les bénédictions les plus pures, les plus abondantes et les plus nobles soient accordées ; leur effluve parfumé embaume l’univers.",
     6: "Mêlées au parfum du musc et d’une pureté exquise, elles répandent par leur fragrance le parfum de l’agrément divin.",
     7: "Aussi nombreuses que les cailloux, la terre meuble et le sable, puis que les étoiles du ciel, les plantes de la terre et les mottes de terre.",
