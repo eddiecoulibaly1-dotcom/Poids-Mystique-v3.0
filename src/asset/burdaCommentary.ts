@@ -3,8 +3,8 @@
  * Source : مختصر شرح الشيخ إبراهيم الباجوري على البردة,
  * édition numérisée, pages imprimées 46–48.
  *
- * Les clés 61–70 sont les clés internes du lecteur. Elles correspondent
- * aux vers 60–69 dans la numérotation imprimée de cette édition.
+ * Les clés 61–83 sont les clés internes du lecteur. Elles correspondent
+ * aux vers 60–82 dans la numérotation imprimée de cette édition.
  */
 export type BurdaCommentaryEntry = {
   sourceVerse: number;
