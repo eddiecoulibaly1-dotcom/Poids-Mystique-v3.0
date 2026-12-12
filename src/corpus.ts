@@ -41,7 +41,7 @@ export const CORPUS: CorpusBook[] = [
     pages: 73,
     entries: 168,
     unit: 'verse',
-    source: 'Al Bourda.docx — Al-Burda, 161 vers principaux et 7 vers additionnels. Dictionnaires arabe/français présents; glose abrégée attribuée à al-Bājūrī transcrite/traduite pour les clés 61–70. Vers 71–80 collationnés depuis les paragraphes natifs; 8 traductions françaises affinées. Glose 71–80 non récupérée; corpus complet, variantes et Ḥāshiya originale encore à valider.',
+    source: 'Al Bourda.docx — Al-Burda, 161 vers principaux et 7 vers additionnels. Dictionnaires arabe/français présents; glose abrégée attribuée à al-Bājūrī transcrite/traduite pour les clés 61–83 (gloses des vers imprimés 60–82). Vers 71–80 collationnés depuis les paragraphes natifs; 8 traductions françaises affinées. Glose 71–80 non récupérée; corpus complet, variantes et Ḥāshiya originale encore à valider.',
     file: 'Al Bourda.docx',
     available: false
   },
