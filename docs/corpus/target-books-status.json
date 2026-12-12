@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T01:44:25Z",
-  "branch": "dev/burda-verses-071-080-2026-12-12",
+  "updatedAt": "2026-12-12T02:47:00Z",
+  "branch": "dev/mudariyya-31-33-40-collation-2026-12-12",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -1432,15 +1432,15 @@
     "findingCorrection": "Une première édition intermédiaire a ciblé par erreur les clés 1–10 du bloc Barhout. Elles ont été restaurées à l’identique depuis la branche de base, puis les dix traductions ont été appliquées au bloc burda. Le commit correctif vérifié est be15794; la comparaison des blocs montre que Barhout est restauré."
   },
   "next": {
-    "book": "burda",
-    "part": "Ne pas reprendre les vers 71–90 : les deux segments sont déjà intégrés. Le PDF abrégé al-Bājūrī après les pages déjà collationnées reste inaccessible; poursuivre sa récupération sans inventer de notes. À défaut d'accès, reprendre les réserves prioritaires d'Al-Mudariyya (31, 33, 40) depuis le DOCX et un témoin indépendant, puis arbitrer le vers 8 d'Al-Muhammadiyya.",
-    "source": "Al Bourda.docx pour les poèmes; PDF abrégé de 73 pages ou édition 1887 de la Ḥāshiya pour le commentaire. Aucun de ces PDF de commentaire n'est actuellement disponible dans Library.",
-    "arabicTranscription": "Comparer les clés arabes existantes aux paragraphes natifs; transcription du commentaire uniquement après consultation effective de ses pages.",
-    "frenchTranslation": "Réviser les traductions depuis l'arabe; ne pas normaliser les lectures incertaines.",
-    "comparison": "Collation primaire et témoin indépendant; distinguer la glose abrégée de la Ḥāshiya originale.",
+    "book": "muhammadiyya",
+    "part": "Arbitrer le vers 8 d'Al-Muhammadiyya à partir du texte arabe de la source et d'un commentaire grammatical fiable; poursuivre ensuite les réserves restantes des qasidas sans dupliquer les clés déjà intégrées.",
+    "source": "Al Bourda.docx et témoins arabes indépendants; commentaire al-Bājūrī uniquement après consultation effective des pages du PDF.",
+    "arabicTranscription": "Comparer les clés arabes existantes aux paragraphes natifs; aucune correction conjecturale.",
+    "frenchTranslation": "Réviser depuis l'arabe et marquer les ambiguïtés non résolues.",
+    "comparison": "Source primaire + témoin indépendant et commentaire lorsqu'il est réellement accessible.",
     "independentReview": "En attente.",
-    "readerIntegration": "Conserver les clés existantes et les vues Original/Français; ne pas créer de doublons.",
-    "automatedTests": "npm run typecheck et npm run test:engine dès que le dépôt peut être cloné; ajouter tests RTL, navigation, sélecteur et régression."
+    "readerIntegration": "Conserver les dictionnaires et les vues Original/Français sans créer de doublons.",
+    "automatedTests": "npm run typecheck; npm run test:engine; RTL/navigation/sélecteur/régression lorsque l'environnement est accessible."
   },
   "latestBurdaVerses071to080": {
     "timestamp": "2026-12-12T01:44:25Z",
@@ -1469,5 +1469,16 @@
     "preview": "Non déployée.",
     "apk": "Indisponible; quota EAS Android gratuit épuisé jusqu'au 2027-01-01; aucun APK compilé, téléchargé ou vérifié.",
     "production": "Intacte; main et release non modifiés."
+  },
+  "latestMudariyyaVerses31_33_40": {
+    "timestamp": "2026-12-12T02:47:00Z",
+    "source": "Al Bourda.docx, page rendue 9/10, vers 31, 33 et 40; comparaison avec Markaz al-Fuhum et Salawat.",
+    "arabicTranscription": "Clés arabes 31, 33 et 40 comparées aux deux témoins indépendants; aucun changement du dictionnaire arabe.",
+    "frenchTranslation": "Traductions françaises 31, 33 et 40 révisées et intégrées. Vers 31 : syntaxe de لها الأخلاق ضائقة signalée. Vers 33 : [par] éditorial entre crochets. Vers 40 : الغِيَر rendu par vicissitudes d'après le المعجم الوسيط.",
+    "comparison": "Deux témoins arabes concordants; contrôle lexical de الغِيَر auprès de l'Académie de langue arabe du Caire.",
+    "validation": "Validation indépendante spécialisée en attente.",
+    "integration": "Dictionnaire français mis à jour; clés Original/Français préservées; rendu visuel non vérifié.",
+    "tests": "TypeScript, test:engine, RTL, navigation, sélecteur et régression non exécutés.",
+    "collationFile": "docs/corpus/mudariyya/verses-031-033-040-collation-2026-12-12.md"
   }
 }
