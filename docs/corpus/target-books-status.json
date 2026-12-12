@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T20:44:02+00:00",
-  "branch": "dev/muhammadiyya-verse-008-arabic-arbitrage-2026-12-12-2044",
+  "updatedAt": "2026-12-12T21:46:00+00:00",
+  "branch": "dev/burda-commentary-verse-074-secondary-witness-2026-12-12-2146",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -631,19 +631,16 @@
         "documentation": "docs/corpus/burda/commentary-source-recovery-additional-verses-2026-12-12.md"
       },
       "latestCommentaryBatch": {
-        "source": "Bajuri_Sharh-alBurda_2.pdf, PDF text layer, printed pages 48–51, gloses 71–82 and transition after 70",
-        "arabicTranscription": "13 gloses intégrées dans src/asset/burdaCommentary.ts, clés internes 71–83; une variante OCR يقفو أثر / يقذفوا إثر et l’identification المسيح=Yunus sont explicitement signalées.",
-        "frenchTranslation": "13 entrées de commentaire traduites en français depuis l’arabe.",
-        "comparison": "Chaque glose a été confrontée au vers cité et au contexte immédiat de l’édition.",
-        "validation": "Validation spécialisée en attente; les lignes OCR signalées nécessitent contrôle sur image imprimée.",
-        "applicationIntegration": "Le module de commentaires existant est étendu jusqu’à la clé 83; le getter getBurdaCommentary utilise maintenant BURDA_COMMENTARY_061_082. App.tsx utilise déjà ce getter pour les vues Original/Français.",
-        "tests": "Aucun test TypeScript/engine/RTL/navigation/sélecteur/régression exécuté; aucun workflow push retourné pour le commit final.",
-        "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-071-082-fr.md",
-        "commits": {
-          "module": "21382ff90d0d59473c3830a485af3785f80e7e42",
-          "documentation": "eef8821f7e168c9a86154130c8fe15a0d61b300f",
-          "getter": "2caf39fc103d809f1fa02f2fe4f370973f3db808"
-        }
+        "printedVerse": 74,
+        "internalKey": 75,
+        "source": "Citation secondaire d'un article universitaire renvoyant à Sharh al-Burda d'al-Bajuri, p.73; image du PDF primaire non inspectée.",
+        "arabicTranscription": "Citation arabe relevée : وقوله (للهجير) أي عند الهجير، فاللام بمعنى (عند)، وهو ظرف لـ(حر وطيس)، أو لقوله (تقيه)، والهجير والهاجرة بمعنى واحد، وهو وسط النهار إذا كان حارًّا.",
+        "frenchTranslation": "Traduction de travail intégrée au dossier documentaire uniquement; aucune entrée du dictionnaire de l'application créée.",
+        "comparison": "Non comparée à l'image de la source primaire.",
+        "validation": "En attente.",
+        "applicationIntegration": "Non intégrée.",
+        "tests": "Non exécutés.",
+        "documentation": "docs/corpus/burda/al-bajuri-verse-074-secondary-witness-fr.md"
       }
     },
     {
@@ -1016,40 +1013,30 @@
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
-    "branch": "dev/mudariyya-verses-002-004-witness-collation-2026-12-12",
-    "baseHead": "c7d637b63d1ba2818436df1709c9e19f384fa9d8",
-    "sourceLibraryAudit": {
-      "burda": "Al Bourda.docx materialized from Library; 248 paragraphs. Introductory paragraph claims 73 pages, but accessible body contains title/introduction and poems, ending with a prompt to continue al-Bajuri commentary; actual commentary pages 34–71 are absent.",
-      "ajnas": "کتاب_الاجناس__arbic.pdf previously documented as 200 pages; do not relabel as 150 without a separate edition.",
-      "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf found in Library; Arabic is the translation source.",
-      "toukhi": "Toukhi utilisation des lettres et guerisons .(1).pdf, 36 pages, prior registry entry.",
-      "solution18572": "Livre solution 18572.pdf, 150 pages; exact title and author Inconnu retained."
+    "branch": "dev/burda-commentary-verse-074-secondary-witness-2026-12-12-2146",
+    "baseCommit": "87e1708e96eaf02c8c14efbab57a56b8f7cb8e39",
+    "sourceAudit": "Relecture de Al Bourda.docx via Library : 10 pages effectivement rendues par Files, dont pages 8–10 montrent la fin de la Mudariyya et la Muhammadiyya. Le texte introductif du DOCX affirme 73 pages et commentaire intégral, mais le fichier effectivement lu s'arrête à la page rendue 10; ce contenu ne fournit donc pas les images/pages du commentaire. Témoin web secondaire consulté : article universitaire citant explicitement al-Bājūrī, Sharḥ al-Burda p.73, sur le vers imprimé 74. PDF primaire public repéré mais image non inspectée.",
+    "findings": [
+      "Aucun nouveau vers de poème n'a été ajouté : les trois qasidas ont déjà leurs clés arabes et françaises dans le dictionnaire; le vers 8 de la Muhammadiyya reste litigieux.",
+      "Pour le vers imprimé 74 de la Burda, un extrait secondaire attribué à al-Bājūrī donne l'analyse de للهجير comme عند الهجير et conserve deux rattachements syntaxiques possibles. Traduction française provisoire documentée séparément.",
+      "Le témoignage secondaire ne remplace pas le scan primaire et n'autorise aucune intégration au lecteur."
+    ],
+    "documentation": "docs/corpus/burda/al-bajuri-verse-074-secondary-witness-fr.md",
+    "commits": {
+      "documentation": "83cc7393a550853c1715d131c5ce66aa5ce6a793"
     },
-    "work": "Al-Mudariyya verses 2 and 4 collation. Existing Arabic keys compared against primary DOCX and three Arabic witnesses; two French translations refined. Recension difference (41 vs 44 verses) documented; no unverified additional verses imported.",
-    "ci": "Not yet run on resulting HEAD.",
-    "preview": "Not deployed.",
-    "apk": "Indisponible; no build, download or integrity verification in this run.",
-    "production": "untouched; main and release unchanged.",
-    "workingBranch": "dev/burda-commentary-verses-071-082-2026-12-12",
-    "baseCommit": "9e3b75cc3e1a090a8b029d70b4a939906a0034fb",
-    "commentaryBatch": {
-      "source": "Bajuri_Sharh-alBurda_2.pdf, PDF text layer, printed pages 48–51, gloses 71–82 and transition after 70",
-      "arabicTranscription": "13 gloses intégrées dans src/asset/burdaCommentary.ts, clés internes 71–83; une variante OCR يقفو أثر / يقذفوا إثر et l’identification المسيح=Yunus sont explicitement signalées.",
-      "frenchTranslation": "13 entrées de commentaire traduites en français depuis l’arabe.",
-      "comparison": "Chaque glose a été confrontée au vers cité et au contexte immédiat de l’édition.",
-      "validation": "Validation spécialisée en attente; les lignes OCR signalées nécessitent contrôle sur image imprimée.",
-      "applicationIntegration": "Existing App.tsx getter integration retained; module extended through key 83; src/corpus.ts catalogue description updated to keys 61–83.",
-      "tests": "No GitHub Actions run or status check was returned for the final branch head; TypeScript, engine, RTL, navigation, selector and regression remain unexecuted.",
-      "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-071-082-fr.md",
-      "commits": {
-        "module": "21382ff90d0d59473c3830a485af3785f80e7e42",
-        "documentation": "eef8821f7e168c9a86154130c8fe15a0d61b300f",
-        "getter": "2caf39fc103d809f1fa02f2fe4f370973f3db808",
-        "catalogue": "86cead3abb761c14f132f3b8643f51d77427697e",
-        "mappingHeader": "58d2505f85eb38df8fb3d1c13978270ae0736bc5",
-        "sourceRangeHeader": "8142784d40d19ac96c971b0d33180b923632e01e"
-      }
-    }
+    "status": {
+      "arabicSecondaryCitation": "transcribed",
+      "frenchTranslation": "working",
+      "primaryImageComparison": "pending",
+      "philologicalValidation": "pending",
+      "applicationIntegration": "not integrated",
+      "tests": "not run"
+    },
+    "ci": "Aucun test applicatif exécuté; ajout documentaire uniquement.",
+    "preview": "Non déployée.",
+    "apk": "Indisponible; aucune compilation, aucun téléchargement et aucune vérification de fichier.",
+    "production": "Branche dev uniquement; main, release et Production non modifiées."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
