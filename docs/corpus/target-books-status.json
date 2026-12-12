@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T01:00:00Z",
-  "branch": "dev/burda-verses-061-070-collation-2026-12-12",
+  "updatedAt": "2026-12-12T01:44:25Z",
+  "branch": "dev/burda-verses-071-080-2026-12-12",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -952,25 +952,16 @@
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
-    "date": "2026-12-12T00:57:30Z",
-    "branch": "dev/burda-verses-061-070-collation-2026-12-12",
-    "head": "130567a3f87c46a1cea917fc568fc7238dcabfa4",
-    "work": "Al-Burda keys 61–70 and abridged al-Bajuri commentary for printed verses 60–69",
-    "source": "Al Bourda.docx Library source (10 rendered pages) plus abridged al-Bajuri PDF printed pp.46–48 and independent commentary pages 171–180",
-    "arabicTranscription": "10 poem keys compared; 10 abridged commentary notes transcribed",
-    "frenchTranslation": "5 poem translations revised; 10 commentary notes translated",
-    "integration": "Commentary integrated into Original/French reader views",
-    "tests": "Run #142: typecheck PASS; test:engine PASS; Expo Android export PASS; EAS build FAIL due monthly free-plan Android build quota; RTL/navigation/selector/regression not separately run.",
-    "preview": "not deployed",
-    "apk": "Indisponible",
-    "production": "untouched",
-    "ciCodeHead": "c2bac34c3bcd7a12efe323a7ab73164d37d6c8e4",
-    "note": "Final registry-only commit follows tested code HEAD; no source code changed after the CI run.",
-    "navigationFix": {
-      "commit": "72eb1a169a3f2ff32048de29fedb35fe821c5664",
-      "readerCommit": "130567a3f87c46a1cea917fc568fc7238dcabfa4",
-      "details": "Qasida reader now navigates by verse entries (Al-Burda 168 including 7 variants; Al-Mudariyya 41; Al-Muhammadiyya 16) and labels the control Vers instead of Page. Physical PDF page counts remain separate."
-    }
+    "timestamp": "2026-12-12T01:44:25Z",
+    "branch": "dev/burda-verses-071-080-2026-12-12",
+    "baseCommit": "0ed5bbc86bf22beaf7fe894f7d4c6e78936a0048",
+    "repositoryAudit": "Branches vérifiées par search_branches. Branche de développement créée depuis le commit vérifié 0ed5bbc; main HEAD conservé à f5558c0. Catalogue et registre relus.",
+    "sourceLibraryAudit": "files.search library/conversation: Al Bourda.docx retrouvé; le fichier fournit les poèmes et préface mais pas le corps de la glose. Aucun PDF al-Bājūrī n'est présent dans Library. Jawshan PDF et copies confirmées; le registre indique les pages 142–145 précédemment examinées depuis les images. Ajnas 200 pages, Toukhi 36, Livre Solution 18572 150.",
+    "work": "Al-Burda vers 71–80: source native extraite, 10 clés arabes comparées, 8 traductions françaises affinées. Pas de transcription/traduction du commentaire 71–80 faute d'accès aux pages.",
+    "tests": "Pas encore exécutés sur le nouveau HEAD; run #142 antérieur: typecheck PASS, test:engine PASS, Expo Android export PASS; EAS bloqué par quota mensuel.",
+    "preview": "Non déployée.",
+    "apk": "Indisponible.",
+    "production": "Untouched."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
@@ -1441,13 +1432,41 @@
   },
   "next": {
     "book": "burda",
-    "part": "Poursuivre l’abrégé du commentaire d’al-Bājūrī dans l’ordre des pages, puis collationner les vers 71–80 du poème. Obtenir séparément la Ḥāshiya originale de 1887/1903/1908.",
-    "source": "PDF abrégé al-Bājūrī (pages suivant 48) et Al Bourda.docx pour le texte des vers.",
-    "arabicTranscription": "Transcrire les notes arabes depuis le PDF; signaler OCR incertain et vérifier les images dès qu’elles sont accessibles.",
-    "frenchTranslation": "Traduire intégralement la glose depuis l’arabe, sans s’appuyer sur une traduction anglaise.",
-    "comparison": "Comparer chaque note à la source et aux témoins secondaires sans confondre l’abrégé et la Ḥāshiya originale.",
+    "part": "Poursuivre le commentaire abrégé al-Bājūrī à partir des pages suivant 48 seulement si le PDF est effectivement récupérable; sinon avancer sur la collation des vers 81–90 depuis Al Bourda.docx. Rechercher en parallèle un scan consultable de l'édition 1887 sans la confondre avec l'abrégé.",
+    "source": "Al Bourda.docx paragraphes 97–106 pour les vers 81–90; PDF al-Bājūrī 73 pages si accessible.",
+    "arabicTranscription": "Comparer les clés arabes existantes au DOCX natif; ne pas prétendre transcrire le commentaire sans page source consultée.",
+    "frenchTranslation": "Réviser depuis l'arabe et signaler les ambiguïtés non résolues.",
+    "comparison": "Collation primaire ligne à ligne; témoin secondaire seulement comme corroboration.",
     "independentReview": "En attente.",
-    "readerIntegration": "Conserver le couple Original/Français pour les vers et leur commentaire.",
-    "automatedTests": "Typecheck, test:engine, RTL, navigation, sélecteur Original/Français et régression après le dernier commit."
+    "readerIntegration": "Maintenir les dictionnaires dans les vues Original/Français.",
+    "automatedTests": "npm run typecheck; npm run test:engine; tests RTL/navigation/sélecteur/régression disponibles."
+  },
+  "latestBurdaVerses071to080": {
+    "timestamp": "2026-12-12T01:44:25Z",
+    "source": "Al Bourda.docx, paragraphes Word natifs 87–96 (index zéro python-docx), extraits du fichier Library matérialisé.",
+    "verses": [
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "sourceStatus": "10/10 paragraphes natifs extraits.",
+    "arabicTranscriptionStatus": "10/10 clés arabes existantes comparées au texte natif; aucune modification de transcription.",
+    "frenchTranslationStatus": "8 traductions affinées et intégrées (71,73,75–80); 72 et 74 conservées provisoirement avec réserves.",
+    "comparisonStatus": "10/10 confrontées à la source primaire. Les ambiguïtés de 72, 74, 76, 78 et 79 restent explicitement ouvertes.",
+    "validationStatus": "Validation indépendante en attente; aucune validation du commentaire al-Bājūrī pour 71–80.",
+    "integrationStatus": "Dictionnaire français mis à jour; navigation existante Original/Français conserve les clés de vers.",
+    "commentaryStatus": "Aucune note de commentaire 71–80 transcrite. Le PDF abrégé 73 pages est bibliographiquement identifié mais téléchargement inaccessible; Ḥāshiya originale 1887 distincte et non récupérée.",
+    "documentation": "docs/corpus/burda/al-burda-verses-071-080-collation-2026-12-12.md",
+    "tests": "À exécuter après commits de contenu et registre.",
+    "preview": "Non déployée.",
+    "apk": "Indisponible; quota EAS Android gratuit épuisé jusqu'au 2027-01-01; aucun APK compilé, téléchargé ou vérifié.",
+    "production": "Intacte; main et release non modifiés."
   }
 }
