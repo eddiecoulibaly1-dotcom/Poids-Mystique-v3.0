@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-12T15:51:00Z",
+  "branch": "dev/muhammadiyya-verse-008-witness-review-2026-12-12-1551",
+  "baseBranch": "dev/burda-commentary-source-gap-after-082-2026-12-12",
+  "scope": "Al-Muhammadiyya, vers 8 uniquement",
+  "source": "Al Bourda.docx dans Library, confronté à plusieurs témoins arabes publiés.",
+  "arabicTranscription": "Conservée sans modification : مُحَمَّدٌ دِينُهُ حَقٌّ نَدِينُ بِهِ مُحَمَّدٌ مُجْمِلاً حَقّاً عَلَى عَلَمِ",
+  "frenchTranslation": "Reformulation provisoire intégrée : La religion de Muhammad est la vérité que nous professons ; Muhammad, considéré dans son ensemble, est une vérité manifeste, tel un étendard éminent.",
+  "comparison": "Leçon arabe concordante dans DOCX Library, Misbah ul Quran, Qasida Collection, Dhikr Hub, Muwasala et Qafiyah. Les traductions secondaires divergent; elles n'ont pas servi de source.",
+  "validation": "Non définitive; analyse de مُجْمِلًا et عَلَم toujours requise.",
+  "integration": "Clé 8 du dictionnaire français remplacée sans créer de doublon; dictionnaire arabe inchangé.",
+  "tests": "TypeScript, moteur, RTL, navigation, sélecteur et régression non exécutés.",
+  "preview": "Non déployée.",
+  "apk": "Indisponible.",
+  "production": "Intacte.",
+  "main": "Intacte.",
+  "release": "Intacte.",
+  "documentation": "docs/corpus/muhammadiyya/verse-008-collation-addendum-2026-12-12-1551.md"
+}
