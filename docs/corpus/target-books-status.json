@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T00:58:10Z",
+  "updatedAt": "2026-12-12T00:59:30Z",
   "branch": "dev/burda-verses-061-070-collation-2026-12-12",
   "policy": {
     "production": "untouched",
@@ -898,7 +898,7 @@
     "catalogueCommit": "c2bac34c3bcd7a12efe323a7ab73164d37d6c8e4",
     "syntaxFixCommit": "684b00de9d5981ab7787d0eda5488a99d234fc13",
     "burdaVerses31to40WorkingDraftCommit": "60e9a4a4db7551be489d6c5b70af9777243734cd",
-    "tests": "GitHub Actions Android Preview run #140: TypeScript PASS, Abjad engine PASS, Expo Android export PASS; EAS build FAIL because monthly free-plan Android build quota exhausted (reset 2027-01-01). RTL/navigation/selector/regression not run.",
+    "tests": "Run #140: typecheck PASS, test:engine PASS, Expo Android export PASS; EAS build blocked by exhausted monthly Android free-plan quota. Navigation fix commits are being checked by run #142; RTL/navigation/selector/regression still not independently covered.",
     "burdaVerses31to40ArabicCommit": "157df2d556cb6d57a94694a3ff48ee3f51215e99",
     "burdaVerses31to40FrenchCommit": "cceea0172a23d099dab3d3895f7b02acc6bf440e",
     "alMudariyyaDraftCommit": "b15bdc3541cfb85b2c32d96ccee55f28410ac0dd",
@@ -943,13 +943,16 @@
     "production": "Intacte; no main or release changes.",
     "registryFinalCommit": "859af236f1bfde317e9b908e5696782121309a8f",
     "draftPullRequest": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/pull/3",
-    "mainHeadAtAudit": "f5558c006394c759f2d22c28669b496ddb58dda5"
+    "mainHeadAtAudit": "f5558c006394c759f2d22c28669b496ddb58dda5",
+    "navigationModelCommit": "72eb1a169a3f2ff32048de29fedb35fe821c5664",
+    "navigationReaderCommit": "130567a3f87c46a1cea917fc568fc7238dcabfa4",
+    "workflowRun142": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/48909593133"
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
     "date": "2026-12-12T00:57:30Z",
     "branch": "dev/burda-verses-061-070-collation-2026-12-12",
-    "head": "859af236f1bfde317e9b908e5696782121309a8f",
+    "head": "130567a3f87c46a1cea917fc568fc7238dcabfa4",
     "work": "Al-Burda keys 61–70 and abridged al-Bajuri commentary for printed verses 60–69",
     "source": "Al Bourda.docx Library source (10 rendered pages) plus abridged al-Bajuri PDF printed pp.46–48 and independent commentary pages 171–180",
     "arabicTranscription": "10 poem keys compared; 10 abridged commentary notes transcribed",
@@ -960,7 +963,12 @@
     "apk": "unavailable",
     "production": "untouched",
     "ciCodeHead": "c2bac34c3bcd7a12efe323a7ab73164d37d6c8e4",
-    "note": "The final commit after CI is registry-only; tested application code and catalogue are unchanged from the CI head."
+    "note": "The final commit after CI is registry-only; tested application code and catalogue are unchanged from the CI head.",
+    "navigationFix": {
+      "commit": "72eb1a169a3f2ff32048de29fedb35fe821c5664",
+      "readerCommit": "130567a3f87c46a1cea917fc568fc7238dcabfa4",
+      "details": "Qasida reader now navigates by verse entries (Al-Burda 168 including 7 variants; Al-Mudariyya 41; Al-Muhammadiyya 16) and labels the control Vers instead of Page. Physical PDF page counts remain separate."
+    }
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
