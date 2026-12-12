@@ -1,4 +1,4 @@
-# Al-Burda — collation des vers 71–80
+# Al-Burda — révision lexicale des vers 71–80
 
 Date : 2026-12-12  
 Branche : `dev/burda-verses-071-080-2026-12-12`  
@@ -6,6 +6,8 @@ Source primaire : `Al Bourda.docx`, paragraphes Word natifs 87–96 (index zéro
 Témoin du poème : édition Al-Burda avec glose abrégée attribuée à Ibrahim al-Bājūrī, PDF de 73 pages. Le PDF n'a pas été téléchargé dans ce cycle; il n'est donc pas utilisé pour valider ces dix vers ni pour inventer des notes de commentaire.
 
 ## Statuts
+
+**Correction de périmètre :** le dépôt contenait déjà `docs/corpus/burda/segment-verses-071-080-xml-integrated.md` et les dix clés des dictionnaires. Ce cycle ne constitue donc pas une première intégration ni une nouvelle transcription; il s'agit d'une relecture source et d'une révision de huit traductions existantes. Le lot 81–90 est également déjà documenté et intégré; il n'a pas été repris.
 
 - Source : 10/10 paragraphes natifs extraits.
 - Transcription arabe : 10/10 clés existantes comparées au DOCX; aucune modification arabe.
