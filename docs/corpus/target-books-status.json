@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T05:54:00+00:00",
-  "branch": "dev/ajnas-pages-005-006-translation-2026-12-12",
+  "updatedAt": "2026-12-12T17:45:00+00:00",
+  "branch": "dev/mudariyya-verses-024-028-witness-collation-2026-12-12-1745",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -418,7 +418,7 @@
             27,
             28
           ],
-          "comparison": "Comparaison primaire des huit vers avec les entrées françaises existantes.",
+          "comparison": "Original DOCX readings for verses 21–28 additionally checked against Markaz al-Fuhum; previous third-person reading for verse 28 remains unchanged. Katara variants are documented separately.",
           "frenchRevision": "Verse 24 preserves anfās (souffles); verse 28 follows the third-person witness reading.",
           "uncertainties": [
             21,
@@ -430,8 +430,10 @@
           ],
           "validation": "Two independent Arabic witnesses consulted; French specialist review pending.",
           "integration": "Vers 24 révisé dans FRENCH_TRANSLATIONS.mudariyya; pas d'intégration page-image.",
-          "documentation": "docs/corpus/burda/al-mudariyya-verses-021-028-source-review.md",
+          "documentation": "docs/corpus/mudariyya/verses-024-028-witness-collation-2026-12-12.md",
           "secondaryWitnesses": [
+            "https://markazulfuhum.app/qasidas/245",
+            "https://katarapoet.com/القصيدة-المضرية-في-الصلاة-على-خير-البر/",
             "https://www.mashraba.org/read/mudariyya",
             "https://naseemalsham.com/subjects/view/42201"
           ],
@@ -1192,28 +1194,26 @@
     "production": "untouched"
   },
   "latestCycleExecution": {
-    "date": "2026-12-11T07:53:00Z",
-    "branch": "dev/corpus-integrity-2026-12-07",
-    "work": "Al-Burda — collation des vers 144–150 depuis le XML natif du DOCX et correction des traductions 144–145.",
-    "source": "Al Bourda.docx, word/document.xml, paragraphes Word 160–166; page PDF rendue 7/10 OCR dégradé. Source brute matérialisée et XML extrait directement.",
-    "arabicTranscription": "7/7 confrontées au XML; aucune modification du dictionnaire arabe.",
-    "frenchTranslation": "7/7 relues; 2 traductions corrigées et intégrées; 5 conservées.",
-    "commentary": "Notes lexicales sur لم تسم et السلم issues de commentaires grammaticaux secondaires; ne pas les attribuer à Al-Bâjûrî. Commentaire original d’Al-Bâjûrî non transcrit dans ce lot.",
-    "comparison": "7/7 comparées; les références secondaires confirment les leçons et éclairent les deux termes litigieux.",
-    "validation": "Validation indépendante finale en attente.",
-    "integration": "Dictionnaire français mis à jour pour les clés 144–145; documentation créée; dictionnaire arabe inchangé.",
-    "documentation": "docs/corpus/burda/al-burda-verses-144-150-source-collation-2026-12-11.md",
+    "timestamp": "2026-12-12T17:45:00Z",
+    "branch": "dev/mudariyya-verses-024-028-witness-collation-2026-12-12-1745",
+    "baseCommit": "6d451aad7107870dbc95020954ca8fcbd619e4fc",
+    "scope": "Additional witness collation of Al-Mudariyya verses 24–28; overlapping an already-reviewed range, not counted as five newly translated verses.",
+    "sourceAudit": "Library Al Bourda.docx and current dictionary entries inspected; independent Markaz and Katara Arabic recensions consulted. Existing 41-verse qasida remains integrated.",
+    "findings": [
+      "Markaz confirms integrated readings جيرتنا (v26), أتيت (v27), أشغلني (v28), and أتى (v28).",
+      "Katara records variants جيراننا, أتت بذنوب and أشملني; variants documented, not substituted.",
+      "The prior third-person French rendering for verse 28 was restored; no net translation-code change remains.",
+      "Verses 24–28 were not recounted as newly translated; the additional review is documented."
+    ],
     "commits": {
-      "french": "e75421f687a2cf93d68603d027e241a865b065ab",
-      "documentation": "e008e5a1895b9c34fd842c71d8b043a0895741f9"
+      "temporaryFrenchDraft": "c9a07caa6a0b328328eebafc681515fae4fd137d",
+      "restoredFrenchReading": "4db57964b8b025d2c34ffdfa0c327b4745ac5f90",
+      "documentation": "committed before registry update"
     },
-    "branchHeadBeforeRegistryUpdate": "e008e5a1895b9c34fd842c71d8b043a0895741f9",
-    "tests": "TypeScript, test:engine, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
-    "ci": "Non vérifiée.",
-    "preview": "Non vérifiée; aucun déploiement déclenché.",
-    "apk": "Indisponible; aucun APK compilé et vérifié.",
-    "production": "intacte",
-    "branchAuditNote": "La branche de travail dev/corpus-integrity-2026-12-07 est lisible et utilisée. mainHead reste f5558c006394c759f2d22c28669b496ddb58dda5. Le nom content/four-books-integration-cycle11 apparaît dans la recherche des branches, mais la lecture du registre à cette référence échoue en 404; son contenu n’est donc pas validé."
+    "ci": "Awaiting workflow after registry commit; no test result claimed.",
+    "preview": "Not deployed.",
+    "apk": "Indisponible — no build, download or integrity verification in this lot.",
+    "production": "main, release and Production untouched."
   },
   "nextPriority": "Poursuivre la comparaison des vers Al-Muhammadiyya 1–16 et de leurs commentaires natifs; puis traiter les pages de commentaire al-Bājūrī réellement présentes dans la source DOCX (pages de commentaire annoncées 34–71) avant d'avancer aux ouvrages secondaires. Ne pas refaire les lots Al-Mudariyya 19–41 déjà enregistrés.",
   "latestMudariyyaRecensionCollation": {
@@ -1232,7 +1232,7 @@
     "validation": "Pending independent primary-edition collation."
   },
   "latestMudariyyaVerses011to028Review": {
-    "timestamp": "2026-12-11T00:47:00Z",
+    "timestamp": "2026-12-12T17:45:00Z",
     "source": "Al Bourda.docx, section al-Mudariyya, extracted source page 9/10",
     "versesReviewed": [
       11,
@@ -1254,14 +1254,14 @@
       27,
       28
     ],
-    "arabicTranscription": "18/18 existing keys compared against available source extraction; no new transcription inserted",
-    "frenchTranslation": "18/18 existing translations reviewed from Arabic; no new translation counted",
-    "comparison": "13 generally coherent; verses 16,17,18,24,28 retain explicit lexical/syntactic reservations",
-    "validation": "Independent validation pending; five reservations unresolved",
-    "integration": "Dictionaries unchanged; review document committed",
-    "documentation": "docs/corpus/burda/al-mudariyya-verses-011-028-collation-2026-12-11.md",
+    "arabicTranscription": "18/18 existing keys compared; no new Arabic key. Verses 24–28 received an additional witness check against Markaz al-Fuhum; no Arabic source reading was changed.",
+    "frenchTranslation": "No new translation counted. Existing French 24–27 retained. Verse 28's established third-person rendering retained after the additional check; the temporary draft alteration was reverted.",
+    "comparison": "Markaz confirms integrated readings أشغلني and أتى in verse 28, and جيرتنا and أتيت in verses 26–27. Katara variants جيراننا, أتت and أشملني are recorded, not silently substituted.",
+    "validation": "Independent specialist validation pending. Verse 24's بحقك and the exact referent of the implicit subject in verse 28 remain editorial reservations.",
+    "integration": "No net change to Arabic or French dictionary; the established verse-28 reading is restored. Documentation updated.",
+    "documentation": "docs/corpus/mudariyya/verses-024-028-witness-collation-2026-12-12.md",
     "documentationCommit": "a507e26ab67d76ac552a024d9ef4462a2a4c97e7",
-    "tests": "TypeScript, engine, RTL, navigation, selector and regression not run",
+    "tests": "Not run in this lot; workflow status to be checked after registry commit.",
     "production": "untouched"
   },
   "latestBurdaVerses124to129Review": {
