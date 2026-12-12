@@ -139,5 +139,5 @@ export const BURDA_COMMENTARY_061_082: Record<number, BurdaCommentaryEntry> = {
 };
 
 export function getBurdaCommentary(key: number): BurdaCommentaryEntry | undefined {
-  return BURDA_COMMENTARY_061_070[key];
+  return BURDA_COMMENTARY_061_082[key];
 }
