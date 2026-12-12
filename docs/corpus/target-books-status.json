@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T09:46:12+00:00",
-  "branch": "dev/mudariyya-verse-005-source-correction-2026-12-12",
+  "updatedAt": "2026-12-12T10:49:00+00:00",
+  "branch": "dev/mudariyya-verses-011-018-witness-review-2026-12-12",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -143,25 +143,25 @@
       }
     },
     "latestCycleAudit": {
-      "branchRead": "dev/french-corpus-ajnas-key-attribution-fix-2026-12-12",
-      "sourceLibraryAudit": "Al Bourda.docx: 10 rendered pages; page 8 contains the Arabic Al-Mudariyya text. Jawshan PDF found in Library. Registry retains Toukhi 36 pages, Livre Solution 18572 150 pages, and Ajnas PDF 200 pages.",
+      "branchRead": "dev/mudariyya-verse-005-source-correction-2026-12-12",
+      "workingBranch": "dev/mudariyya-verses-011-018-witness-review-2026-12-12",
+      "baseCommit": "ab318ea958370a15ff331769bfe634389a1777a5",
+      "sourceAudit": "Al Bourda.docx relu dans Library; XML natif des qasidas disponible. Trois recensions arabes consultées pour Al-Mudariyya 11–18. Les sources PDF Ajnas, Jawshan, Toukhi et Solution 18572 sont confirmées dans Library; aucune nouvelle page de ces ouvrages traitée dans ce lot.",
       "findings": [
-        "Al-Mudariyya verse 5 dictionary transcription previously contained مِنْهَا, while the Library DOCX and independent Arabic witness both read رَيَّا.",
-        "Verse 5 Arabic transcription and French translation corrected directly from Arabic.",
-        "Verses 1–4 and 6–10 checked against the primary DOCX and independent witness; no further edits were justified.",
-        "No unverified commentary or additional verses were invented."
+        "Al-Mudariyya 11–18 comparée au DOCX primaire et à deux recensions arabes indépendantes; aucune transcription arabe modifiée.",
+        "Six traductions françaises (11,12,15,16,17,18) affinées directement depuis l'arabe.",
+        "Vers 15 : correction sémantique importante; الصُّوَرُ signifie les formes/images dans les témoins consultés, non الصُّورُ la Trompe.",
+        "Vers 17 : الفَرْشِ rendu provisoirement par « étendue de la terre », lecture des deux témoins, terme arabe conservé en note.",
+        "Les réserves grammaticales des vers 12,14,16,17,18 sont conservées; validation spécialisée non revendiquée."
       ],
-      "commitsPending": "Arabic and French dictionary commits recorded; documentation and registry commits follow.",
       "commits": {
-        "arabic": "86af22da97aa6b0e9de7b2d65fbaad6b8c5292c6",
-        "french": "f1f912b7a66cedd74308f73b87b2d8cdc6d429b3",
-        "registryBeforeFinalConsolidation": "9ff37fc7fe4b4f8a517ecb854419ac327cf9c90b",
-        "documentation": "3df66f09414ce460e16f2013868bfd333b9f5665"
+        "french": "d8a473ba303bed405d525f1a123e1ccf0834a3dc",
+        "documentation": "c473a462c33b6ef83b20e2de4606db6d5ac627fe"
       },
-      "ci": "Aucun workflow push retourné pour le commit documentaire final; aucun test CI revendiqué.",
+      "ci": "Aucun test local/CI exécuté sur ce HEAD; commandes disponibles dans package.json : npm run typecheck et npm run test:engine.",
       "preview": "Non déployée.",
-      "apk": "Indisponible; aucune compilation, aucun téléchargement ni contrôle SHA-256 effectué dans ce cycle.",
-      "production": "main et release non modifiées; Production intacte."
+      "apk": "Indisponible; aucune compilation, aucun téléchargement ni vérification SHA-256 dans ce cycle.",
+      "production": "Travail sur branche dev uniquement; main, release et Production non modifiées."
     }
   },
   "works": [
@@ -315,10 +315,10 @@
         "source": "Al Bourda.docx, XML natif, paragraphes 186–227.",
         "arabicTranscription": "41/41 intégrés sous ARABIC_TRANSCRIPTIONS.mudariyya.",
         "frenchTranslation": "41/41 intégrés sous FRENCH_TRANSLATIONS.mudariyya.",
-        "comparison": "Verses 1–10 checked against the native DOCX and an independent Arabic recension; verse 5 source mismatch corrected. Full independent edition review remains pending.",
-        "validation": "Verse 5 source reading confirmed by DOCX and Markaz; specialist validation of all 41 verses remains pending.",
-        "applicationIntegration": "41 Arabic/French keys retained; verse 5 corrected in both dictionaries. Visual reader verification and app tests remain pending.",
-        "tests": "CI Android Preview en attente; RTL/navigation/sélecteur/régression non encore testés.",
+        "comparison": "Vers 1–10 comparés au DOCX natif et à une recension indépendante; vers 11–18 comparés au DOCX et à deux recensions arabes indépendantes; lots antérieurs 19–41 documentés. Validation spécialisée globale des 41 vers encore en attente.",
+        "validation": "Vers 5 source corrigée et confirmée par deux témoins; vers 11–18 confrontés à trois témoins au total, avec réserves grammaticales explicites. Validation spécialisée complète des 41 vers non acquise.",
+        "applicationIntegration": "41 clés arabes/françaises conservées; vers 5 arabe corrigé au lot précédent; traductions françaises 11,12,15,16,17,18 affinées au commit d8a473ba. Rendu Original/Français et tests UI non vérifiés.",
+        "tests": "Aucun test exécuté sur le HEAD de ce lot; typecheck, test:engine, RTL, navigation, sélecteur et régression restent à exécuter.",
         "latestSourceReview": {
           "verses": [
             1,
@@ -422,36 +422,31 @@
         },
         "latestBatch": {
           "verses": [
-            5
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
           ],
-          "reviewedVerses": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
-          ],
-          "source": "Al Bourda.docx, page rendue 8/10, section Al-Mudariyya; témoin indépendant Markaz al-Fuhum (41 vers).",
-          "arabicTranscription": "Vers 5 corrigé dans ARABIC_TRANSCRIPTIONS.mudariyya[5]: مِنْهَا remplacé par رَيَّا, leçon de la source primaire et du témoin.",
-          "frenchTranslation": "Vers 5 révisé directement depuis l'arabe : « Que soient accordées les bénédictions les plus pures, les plus fécondes et les plus nobles : leur diffusion parfumée embaume l’univers de son effluve. »",
-          "comparison": "Le DOCX et Markaz concordent sur يُعَطِّرُ الْكَوْنَ رَيَّا نَشْرِهَا الْعَطِرُ. La lecture antérieure مِنْهَا dans le dictionnaire était erronée.",
-          "validation": "Correction source vérifiée par deux témoins arabes; validation philologique indépendante complète des 41 vers toujours en attente.",
-          "integration": "Clé 5 mise à jour dans les dictionnaires arabe et français; aucune nouvelle clé.",
-          "tests": "TypeScript, moteur Abjad, RTL, navigation, sélecteur Original/Français et régression non exécutés sur ce HEAD.",
-          "documentation": "docs/corpus/mudariyya/verse-005-source-correction-2026-12-12.md",
-          "status": {
-            "source": "verified",
-            "arabicTranscription": "corrected",
-            "frenchTranslation": "integrated",
-            "comparison": "two Arabic witnesses concordant",
-            "validation": "specialist review pending",
-            "integration": "committed",
-            "tests": "pending"
+          "source": "Al Bourda.docx, transcription native Al-Mudariyya; comparaison avec Mashraba (41 vers), Qasida Collection (texte arabe) et récitation arabe Dr Mohamed Alawady.",
+          "arabicTranscription": "8/8 clés existantes comparées; aucune modification arabe.",
+          "frenchTranslation": "8/8 revues; clés 11,12,15,16,17,18 affinées et intégrées; clés 13–14 conservées après relecture.",
+          "comparison": "DOCX primaire et deux recensions arabes indépendantes. Traduction anglaise de Qasida Collection non utilisée comme source française.",
+          "validation": "Validation spécialisée en attente. Réserves : المأمور (v12), suffixe مقداره (v14), portée أو يذروا (v16), الفَرْشِ (v17), rattachement صلاة دواماً (v18).",
+          "applicationIntegration": "Dictionnaire français mis à jour; dictionnaire arabe inchangé. Rendu Original/Français non testé.",
+          "tests": "Non exécutés sur ce HEAD.",
+          "documentation": "docs/corpus/mudariyya/verses-011-018-three-witness-collation-2026-12-12.md",
+          "commits": {
+            "french": "d8a473ba303bed405d525f1a123e1ccf0834a3dc",
+            "documentation": "c473a462c33b6ef83b20e2de4606db6d5ac627fe"
+          },
+          "correctedReadings": {
+            "verse15": "الصُّوَرُ = les formes/images; ne pas traduire par « la Trompe ».",
+            "verse16": "أَوْ يَذَرُوا = ou cessent de cligner (traduction provisoire).",
+            "verse17": "الفَرْشِ = étendue de la terre selon les deux témoins, arabe conservé en note."
           }
         },
         "latestSourceReview2and4": {
