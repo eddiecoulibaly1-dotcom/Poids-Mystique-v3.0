@@ -107,6 +107,26 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     74: 'Comme un nuage, elle le suivait partout où il allait et le protégeait de la chaleur brûlante de la canicule.',
     // Traduction de travail depuis l’arabe ; collation textuelle et validation en cours.
     75: 'Je jure par la lune fendue : elle entretient avec son cœur un lien véridique, digne d’un serment accompli.',
+    // Traduction de travail depuis l’arabe ; réserves consignées dans le registre.
+    76: 'La grotte abritait tant de bien et de noblesse, tandis que tous les regards des mécréants demeuraient aveugles à son sujet.',
+    // Traduction de travail depuis l’arabe ; réserves consignées dans le registre.
+    77: 'Le Véridique et Abū Bakr, le très véridique, demeurèrent dans la grotte sans la quitter, tandis que les autres disaient : « Il n’y a personne dans la grotte. »',
+    // Traduction de travail depuis l’arabe ; réserves consignées dans le registre.
+    78: 'Ils crurent que la colombe et l’araignée n’avaient ni tissé leur toile ni tournoyé autour du Meilleur des créatures.',
+    // Traduction de travail depuis l’arabe ; réserves consignées dans le registre.
+    79: 'La protection de Dieu les dispensa de superposer les cuirasses et de se retrancher dans une forteresse élevée.',
+    // Traduction de travail depuis l’arabe ; réserves consignées dans le registre.
+    80: 'Jamais le temps ne m’a infligé une injustice sans que je cherche refuge auprès de lui ; j’ai alors obtenu de lui une protection qui ne fut pas violée.',
+    // Traduction de travail depuis l’arabe ; réserves consignées dans le registre.
+    81: 'Chaque fois que j’ai recherché de sa main la richesse des deux demeures, j’ai reçu la générosité du meilleur de ceux auprès de qui l’on peut la solliciter.',
+    // Traduction de travail depuis l’arabe ; réserves consignées dans le registre.
+    82: 'Ne nie pas la révélation à travers ses visions : il possède un cœur qui ne dort pas lorsque ses deux yeux s’endorment.',
+    // Traduction de travail depuis l’arabe ; réserves consignées dans le registre.
+    83: 'Cela relève de la maturité de sa prophétie ; son état ne saurait être assimilé à celui d’un dormeur ordinaire.',
+    // Traduction de travail depuis l’arabe ; réserves consignées dans le registre.
+    84: 'Gloire à Dieu ! La révélation n’est pas acquise par apprentissage, et aucun prophète n’est suspect au sujet de l’invisible.',
+    // Traduction de travail depuis l’arabe ; réserves consignées dans le registre.
+    85: 'Combien de malades sa paume a-t-elle guéris par le toucher, et combien de personnes affligées d’un trouble a-t-elle délivrées de leurs entraves ! [Le sens précis de أَرِبًا et اللَّمَم reste à confirmer.]',
   },
   // Traduction de travail des sept vers additionnels présents dans certaines copies.
   'burda-additional': {
