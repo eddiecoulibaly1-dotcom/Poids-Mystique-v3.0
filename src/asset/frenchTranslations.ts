@@ -57,6 +57,36 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     48: "Les créatures sont demeurées impuissantes à saisir le sens de sa réalité ; qu’on le considère de près ou de loin, nul ne parvient à le cerner.",
     49: "Il est comme le soleil qui, vu de loin, paraît petit aux yeux, tandis que sa contemplation fatigue le regard.",
     50: "Comment les hommes pourraient-ils saisir sa réalité en ce monde, eux qui dorment et se consolent de lui par des rêves ?",
+    // Traduction de travail depuis l’arabe ; comparaison au fac-similé et validation éditoriale en attente.
+    51: 'La limite du savoir que l’on peut atteindre à son sujet est de reconnaître qu’il est un être humain et le meilleur de toute la création de Dieu.',
+    // Traduction de travail depuis l’arabe ; comparaison au fac-similé et validation éditoriale en attente.
+    52: 'Tous les signes apportés par les nobles messagers leur sont parvenus par un lien avec sa lumière.',
+    // Traduction de travail depuis l’arabe ; comparaison au fac-similé et validation éditoriale en attente.
+    53: 'Il est le soleil de la grâce ; les autres sont ses astres, qui font paraître sa lumière aux hommes au milieu des ténèbres.',
+    // Traduction de travail depuis l’arabe ; comparaison au fac-similé et validation éditoriale en attente.
+    54: 'Quelle admirable apparence que celle d’un Prophète qu’un noble caractère embellit : il est enveloppé de beauté et marqué par un visage accueillant.',
+    // Traduction de travail depuis l’arabe ; comparaison au fac-similé et validation éditoriale en attente.
+    55: 'Il est comme la fleur dans sa délicatesse, la pleine lune dans sa noblesse, la mer dans sa générosité et le temps dans l’élévation de ses aspirations.',
+    // Traduction de travail depuis l’arabe ; comparaison au fac-similé et validation éditoriale en attente.
+    56: 'Bien qu’il soit seul, sa majesté donne l’impression qu’il est entouré d’une armée et d’une suite lorsqu’on le rencontre.',
+    // Traduction de travail depuis l’arabe ; comparaison au fac-similé et validation éditoriale en attente.
+    57: 'On dirait des perles préservées dans leurs coquilles : de deux sources procèdent chez lui la parole et le sourire.',
+    // Traduction de travail depuis l’arabe ; comparaison au fac-similé et validation éditoriale en attente.
+    58: 'Aucun parfum n’égale la terre qui renferme ses ossements. Heureux celui qui en respire le parfum et qui la baise.',
+    // Traduction de travail depuis l’arabe ; comparaison au fac-similé et validation éditoriale en attente.
+    59: 'Sa naissance révéla la pureté de son origine : quelle excellence dans son commencement comme dans son terme !',
+    // Traduction de travail depuis l’arabe ; comparaison au fac-similé et validation éditoriale en attente.
+    60: 'Ce fut le jour où les Perses pressentirent qu’ils avaient été avertis de l’arrivée du malheur et des châtiments.',
+    // Traduction de travail depuis l’arabe ; comparaison au fac-similé et validation éditoriale en attente.
+    61: 'Le palais d’Iwān de Kisrā passa la nuit fissuré, comme le groupe des partisans de Kisrā, désormais disloqué et incapable de se réunir.',
+    // Traduction de travail depuis l’arabe ; comparaison au fac-similé et validation éditoriale en attente.
+    62: 'Le feu avait ses souffles éteints de chagrin à son sujet, et le fleuve avait le regard absent sous l’effet de la tristesse.',
+    // Traduction de travail depuis l’arabe ; comparaison au fac-similé et validation éditoriale en attente.
+    63: 'Sāwa fut affligée lorsque son lac se retira ; celui qui venait y chercher de l’eau repartit irrité, alors qu’il était assoiffé.',
+    // Traduction de travail depuis l’arabe ; comparaison au fac-similé et validation éditoriale en attente.
+    64: 'Comme si, sous l’effet du chagrin, le feu avait reçu l’humidité de l’eau, et l’eau l’ardeur brûlante du feu.',
+    // Traduction de travail depuis l’arabe ; comparaison au fac-similé et validation éditoriale en attente.
+    65: 'Les djinns proclamaient l’événement, les lumières resplendissaient, et la vérité se manifestait à travers des signes de sens et des paroles.',
   },
   // Traduction de travail des sept vers additionnels présents dans certaines copies.
   'burda-additional': {
