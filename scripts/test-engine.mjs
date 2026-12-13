@@ -344,27 +344,27 @@ console.log('OK — Al-Burda verses 11–20: Arabic, French and paragraph mappin
 
 
  // Al-Burda verses 41–75: both language dictionaries must expose all canonical keys; source-label offsets are checked below.
- const burdaArabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
- const burdaFrench = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
+ const burdaArabicSource = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
+ const burdaFrenchSource = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
  for (const verse of Array.from({ length: 55 }, (_, index) => index + 41)) {
-   assert.match(burdaArabic, new RegExp('\\n\\s*' + verse + ':'));
-   assert.match(burdaFrench, new RegExp('\\n\\s*' + verse + ':'));
+   assert.match(burdaArabicSource, new RegExp('\\n\\s*' + verse + ':'));
+   assert.match(burdaFrenchSource, new RegExp('\\n\\s*' + verse + ':'));
  }
- assert.match(burdaArabic, /41: 'فَهْوَ الَّذِي تَمَّ مَعْنَاهُ/);
- assert.match(burdaFrench, /50: "Comment les hommes pourraient-ils saisir sa réalité/);
+ assert.match(burdaArabicSource, /41: 'فَهْوَ الَّذِي تَمَّ مَعْنَاهُ/);
+ assert.match(burdaFrenchSource, /50: "Comment les hommes pourraient-ils saisir sa réalité/);
 
-assert.match(burdaArabic, /51: 'فَمَبْلَغُ الْعِلْمِ/);
-assert.match(burdaArabic, /66: 'عَمُوا وَصَمُّوا/);
-assert.match(burdaFrench, /75: 'Je jure par la lune fendue/);
-assert.match(burdaArabic, /76: 'وَمَا حَوَى الْغَارُ/);
-assert.match(burdaArabic, /85: 'كَمْ أَبْرَأَتْ وَصَبًا/);
-assert.match(burdaFrench, /85: 'Combien de malades/);
+assert.match(burdaArabicSource, /51: 'فَمَبْلَغُ الْعِلْمِ/);
+assert.match(burdaArabicSource, /66: 'عَمُوا وَصَمُّوا/);
+assert.match(burdaFrenchSource, /75: 'Je jure par la lune fendue/);
+assert.match(burdaArabicSource, /76: 'وَمَا حَوَى الْغَارُ/);
+assert.match(burdaArabicSource, /85: 'كَمْ أَبْرَأَتْ وَصَبًا/);
+assert.match(burdaFrenchSource, /85: 'Combien de malades/);
 assert.ok(pageRegisterAudit.books.find(b => b.id === 'burda').parts.find(p => p.id === 'al-burda').verseEntries.some(v => v.verse === 85 && v.sourceParagraph === 102 && v.sourceDocxLabel === 86));
 assert.ok(pageRegisterAudit.books.find(b => b.id === 'burda').parts.find(p => p.id === 'al-burda').verseEntries.some(v => v.verse === 66 && v.sourceParagraph === 83 && v.sourceDocxLabel === 67));
 assert.ok(pageRegisterAudit.books.find(b => b.id === 'burda').parts.find(p => p.id === 'al-burda').verseEntries.some(v => v.verse === 75 && v.sourceParagraph === 92 && v.sourceDocxLabel === 76));
 
 // Al-Burda verses 86–95: source-page mapping and both reader languages.
-assert.match(burdaArabic, /86: 'وَأَحْيَتِ السَّنَةَ/);
-assert.match(burdaArabic, /95: 'مَا حُورِبَتْ قَطُّ/);
-assert.match(burdaFrench, /95: 'Chaque fois qu’on les a combattus/);
+assert.match(burdaArabicSource, /86: 'وَأَحْيَتِ السَّنَةَ/);
+assert.match(burdaArabicSource, /95: 'مَا حُورِبَتْ قَطُّ/);
+assert.match(burdaFrenchSource, /95: 'Chaque fois qu’on les a combattus/);
 assert.ok(pageRegisterAudit.books.find(b => b.id === 'burda').parts.find(p => p.id === 'al-burda').verseEntries.some(v => v.verse === 95 && v.sourceParagraph === 112 && v.sourceDocxLabel === 96));
