@@ -46,6 +46,17 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     38: "Il a surpassé les prophètes par sa constitution et son caractère ; ils ne l’ont égalé ni en science ni en générosité.",
     39: "Tous sollicitent auprès du Messager de Dieu une poignée de la mer ou une gorgée des pluies continues.",
     40: "Ils se tiennent tous devant lui à la limite de leur rang : ils n’en atteignent qu’un point de science ou un signe diacritique de sagesse.",
+    // Vers 41–50 : traduction de travail établie depuis l’arabe ; comparaison textuelle, scan à contrôler.
+    41: "Il est celui dont le sens et la forme furent portés à leur perfection, puis que le Créateur des êtres choisit comme Bien-Aimé.",
+    42: "Il est exempt de tout associé dans ses qualités éminentes : l’essence de la beauté en lui ne se divise pas.",
+    43: "Laisse ce que les chrétiens ont prétendu au sujet de leur prophète ; prononce sur lui l’éloge que tu souhaites et juge comme il te semble.",
+    44: "Attribue à sa personne toute noblesse que tu souhaites, et à son rang toute grandeur que tu peux concevoir.",
+    45: "La faveur du Messager de Dieu n’a pas de limite qu’un orateur puisse exprimer de sa bouche.",
+    46: "Si ses signes avaient été à la mesure de son rang en grandeur, ils auraient rendu la vie aux ossements effacés lorsque son nom est invoqué.",
+    47: "Par sollicitude envers nous, il ne nous a pas soumis à ce qui accable l’intelligence ; ainsi nous n’avons ni douté ni erré.",
+    48: "Les créatures sont demeurées impuissantes à saisir le sens de sa réalité ; qu’on le considère de près ou de loin, nul ne parvient à le cerner.",
+    49: "Il est comme le soleil qui, vu de loin, paraît petit aux yeux, tandis que sa contemplation fatigue le regard.",
+    50: "Comment les hommes pourraient-ils saisir sa réalité en ce monde, eux qui dorment et se consolent de lui par des rêves ?",
   },
   // Traduction de travail des sept vers additionnels présents dans certaines copies.
   'burda-additional': {
