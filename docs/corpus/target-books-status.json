@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:52:55Z",
-  "branch": "dev/corpus-integrity-2026-12-07",
+  "updatedAt": "2026-12-13T05:47:00Z",
+  "branch": "dev/burda-verse-099-source-correction-2026-12-13",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -180,7 +180,8 @@
         "catalog": "bb33b039e11b008e782361f5117ac5e3018ab748",
         "documentation": "4694ca30c1b671a6fa0ee0eb55834c9ca87b29f7",
         "additionalFrench": "8f3bbc35719f226c693d188404ecb474fc6f6b5d",
-        "additionalCollation": "16651660f77435353327a57912ab4d7cec927995"
+        "additionalCollation": "16651660f77435353327a57912ab4d7cec927995",
+        "burdaVerse99Correction": "80a189e8fb1cfe4a734d36c08185b13c51b48219"
       },
       "ci": "Non exécutée dans ce cycle.",
       "preview": "Non vérifiée; aucun déploiement déclenché.",
@@ -189,7 +190,23 @@
       "solution18572": "Exact Library file Livre solution 18572.pdf verified; num_pages=150; requested title/author retained.",
       "registryCommit": "c332a43c5e5fbe68ac5cdfafd3617e4898aa65af",
       "branchHeadAfterContentChanges": "16651660f77435353327a57912ab4d7cec927995",
-      "branchHeadAfterCorpusChanges": "5662f04d8e1eb7e672270c73a44c63900294fcb5"
+      "branchHeadAfterCorpusChanges": "5662f04d8e1eb7e672270c73a44c63900294fcb5",
+      "burdaVerse99Correction": {
+        "source": "Al Bourda.docx, page 5, verse 99; OCR reads an uncertain form. Cross-checked against the Arabic printed text in the Shamela corpus PDF and the independent al-Burda commentary witness.",
+        "verse": 99,
+        "previousArabic": "فَلَا تُعَدُّ وَلَا تُحْصَى عَجَائِبُهَا وَلَا تُسَامُ عَلَى الْإِكْثَارِ بِالسَّأَمِ",
+        "correctedArabic": "فَمَا تُعَدُّ وَلَا تُحْصَى عَجَائِبُهَا وَلَا تُسَامُ عَلَى الْإِكْثَارِ بِالسَّأَمِ",
+        "frenchTranslation": "Elles ne se comptent ni ne se dénombrent ; leurs merveilles sont innombrables et leur fréquentation ne lasse pas par sa répétition.",
+        "sourceStatus": "found",
+        "arabicTranscriptionStatus": "corrected_by_textual_collation",
+        "frenchTranslationStatus": "existing_translation_retained",
+        "comparisonStatus": "textual_cross_check_complete; facsimile_visual_check_pending",
+        "validationStatus": "editorial_review_pending",
+        "integrationStatus": "arabic_dictionary_updated; french_dictionary_unchanged",
+        "testsStatus": "not_run",
+        "evidence": "https://shamela.org/gen/3d811b89ea413d34482b97150222ca9c_gen.pdf#page=80 ; https://najafdesertlibrary.com/book/العمدة-في-إعراب-البردة-قصيدة-البوصيري/v/1/p/144",
+        "note": "The DOCX OCR line is degraded. The corrected reading فَمَا is supported by an independent Arabic text witness; no unverified visual claim is made."
+      }
     }
   },
   "works": [
