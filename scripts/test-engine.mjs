@@ -108,6 +108,10 @@ for (const [verse, arabic, french] of [
 const burdaSourceRegister = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8'));
 const burdaSourcePart = burdaSourceRegister.books.find(b=>b.id==='burda').parts.find(p=>p.id==='al-burda');
 assert.deepEqual(burdaSourcePart.verseEntries.filter(v=>v.verse>=21&&v.verse<=30).map(v=>v.verse), [21,22,23,24,25,26,27,28,29,30]);
+const muhammadiyyaFrench = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
+assert.ok(muhammadiyyaFrench.includes('nous professons notre foi'), 'Al-Muhammadiyya verse 8 must not translate نَدِينُ بِهِ as worship');
+const muhammadiyyaPart = burdaSourceRegister.books.find(b=>b.id==='burda').parts.find(p=>p.id==='al-muhammadiyya');
+assert.equal(muhammadiyyaPart.verseEntries.find(v=>v.verse===8).sourcePdfPage, 82);
 assert.ok(burdaSourcePart.verseEntries.filter(v=>v.verse>=21&&v.verse<=30).every(v=>v.validation==='not_validated' && v.integration==='reader_original_french'));
 
 console.log('OK — catalogue et sources manquantes');
