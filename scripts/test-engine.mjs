@@ -341,3 +341,14 @@ for (let verse=11; verse<=20; verse++) {
  assert.ok(pageRegisterAudit.books.find(b=>b.id==='burda').parts.find(p=>p.id==='al-burda').verseEntries.some(v=>v.verse===verse && v.sourceParagraph===verse+16));
 }
 console.log('OK — Al-Burda verses 11–20: Arabic, French and paragraph mapping');
+
+
+ // Al-Burda verses 41–50: both language dictionaries must expose all ten canonical keys.
+ const burdaArabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
+ const burdaFrench = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
+ for (const verse of [41,42,43,44,45,46,47,48,49,50]) {
+   assert.match(burdaArabic, new RegExp('\\n\\s*' + verse + ':'));
+   assert.match(burdaFrench, new RegExp('\\n\\s*' + verse + ':'));
+ }
+ assert.match(burdaArabic, /41: 'فَهْوَ الَّذِي تَمَّ مَعْنَاهُ/);
+ assert.match(burdaFrench, /50: "Comment les hommes pourraient-ils saisir sa réalité/);
