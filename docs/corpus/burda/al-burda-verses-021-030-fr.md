@@ -1,10 +1,11 @@
 # Al-Burda — vers 21 à 30 : transcription et traduction française
 
 ## Source et méthode
-- Source reçue : `Al Bourda.docx`, paragraphes Word 37–46 (numéros de vers 21–30).
+- Source de transcription : `Al Bourda.docx`, paragraphes Word 37–46 (numéros de vers 21–30).
+- Fac-similé arabe retrouvé dans Library : `AL-Bourda_Cheikh Samba Diagne.pdf`, 87 pages physiques. Vérification visuelle : vers 21–23 sur PDF p.12 (imprimée p.9), 24–26 sur PDF p.13 (imprimée p.10), 27–28 sur PDF p.14 (imprimée p.11), 29–30 sur PDF p.15 (imprimée p.12).
 - Témoin arabe indépendant : Markaz al-Fuhum, texte arabe de la Burda, vers 21–30 : https://markazulfuhum.app/qasidas/244
-- Le texte OCR du DOCX présente des glyphes RTL déplacés. La leçon arabe ci-dessous est établie en recoupant le passage source avec le témoin Markaz. Aucun fac-similé de l'édition imprimée n'a été inspecté dans ce lot.
-- Statut : transcription candidate recoupée textuellement ; traduction de travail ; validation philologique et comparaison visuelle en attente.
+- Le texte OCR du DOCX présente des glyphes RTL déplacés. Les dix leçons arabes ont été confrontées aux images du fac-similé et au témoin Markaz ; elles concordent.
+- Statut : transcription arabe visuellement contrôlée ; traduction française de travail ; validation éditoriale de la traduction en attente.
 
 | Vers | Texte arabe | Traduction française |
 |---:|---|---|
