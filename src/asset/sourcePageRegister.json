@@ -788,11 +788,13 @@
             {
               "verse": 8,
               "sourceParagraph": 236,
-              "arabic": "transcribed_candidate",
+              "arabic": "transcribed_from_scan_visually_checked",
               "french": "working_translation",
-              "comparison": "not_compared_to_printed_scan",
-              "validation": "not_validated",
-              "integration": "reader_original_french"
+              "comparison": "visually_compared_to_scan_pdf_page_82_and_markaz_arabic_witness",
+              "validation": "arabic_reading_visually_confirmed_french_second_hemistich_editorial_review_pending",
+              "integration": "reader_original_french",
+              "sourcePdfPage": 82,
+              "printedPage": 79
             },
             {
               "verse": 9,
@@ -893,7 +895,7 @@
       ],
       "scanSourceFile": "AL-Bourda_Cheikh Samba Diagne.pdf",
       "scanPhysicalPages": 87,
-      "scanPageMappingNote": "PDF arabe inspecté visuellement : les vers 21–23 sont sur la page physique 12 (pagination imprimée 9), les vers 24–26 sur la page physique 13 (imprimée 10), les vers 27–28 sur la page physique 14 (imprimée 11), les vers 29–30 sur la page physique 15 (imprimée 12). Le PDF contient également la Qasîda Al-Muhammadiyya à partir de la page physique 80 ; il ne fournit pas le commentaire al-Bājūrī dans les pages inspectées."
+      "scanPageMappingNote": "Al-Muhammadiyya vers 8 visible sur la page PDF physique 82, pagination imprimée 79 ; les pages PDF 80–83 ont été inspectées visuellement."
     },
     {
       "id": "ajnass",
