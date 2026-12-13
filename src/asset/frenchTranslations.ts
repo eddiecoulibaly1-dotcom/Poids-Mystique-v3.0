@@ -25,6 +25,17 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     18: 'Ne cherche donc pas à briser son appétit par les péchés : la nourriture ne fait qu’accroître l’appétit du glouton.',
     19: 'L’âme est comme un enfant : si tu le laisses sans discipline, il grandit en aimant la tétée ; si tu le sevrer, il se laisse sevrer.',
     20: 'Détourne donc son désir et prends garde à ne pas lui en confier la conduite : le désir, lorsqu’il domine, rend sourd ou déshonore. [Le double emploi de يُصِمْ / يَصِمِ est à confirmer.]'
+    // Vers 21–30 : traduction de travail établie depuis l'arabe ; contrôle du fac-similé imprimé en attente.
+    21: "Combien de fois un plaisir a-t-il paru délicieux à l’homme, alors qu’il était mortel, sans qu’il sache que le poison se cache dans le mets gras !",
+    22: "Méfie-toi des pièges de la faim comme de ceux de la satiété : il arrive qu’une faim prolongée soit moins mauvaise que l’excès qui provoque l’indigestion.",
+    23: "Fais couler les larmes d’un œil que les choses interdites ont rempli, et observe la discipline du repentir.",
+    24: "Oppose-toi à ton âme et à Satan, désobéis-leur tous deux ; même s’ils te prodiguent un conseil parfaitement sincère, tiens-les pour suspects.",
+    25: "Ne leur obéis ni comme à un adversaire ni comme à un juge : tu connais la ruse de l’adversaire comme celle du juge.",
+    26: "Je demande pardon à Dieu pour une parole dépourvue d’acte : par elle, j’ai attribué une descendance à celui qui est stérile. [Image métaphorique à éclaircir dans le commentaire.]",
+    27: "Je t’ai ordonné le bien, mais je ne l’ai pas pratiqué ; je ne suis pas resté droit : comment ma parole pourrait-elle te dire « Sois droit » ?",
+    28: "Je ne me suis pas constitué, avant la mort, de provisions en actes surérogatoires ; je n’ai prié que les prières obligatoires et je n’ai pas jeûné.",
+    29: "J’ai manqué à la Sunna de celui qui veillait dans les ténèbres jusqu’à ce que ses pieds se plaignent de douleur et d’enflure.",
+    30: "Sous l’effet de la faim, il serrait ses entrailles et repliait son flanc sous les pierres, lui dont la peau était délicate.",
   },
   'al-mudariyya': {
     1: "Ô Seigneur, répands Tes bénédictions sur l’Élu issu de Muḍar, sur les prophètes et sur tous les messagers, aussi longtemps qu’ils sont évoqués.",
