@@ -60,7 +60,7 @@ for (const id of ['ajnass', 'toukhi', 'solution18572']) {
  if (id === 'ajnass') { assert.equal(book.pages, 200); assert.ok(book.source.includes('150 pages')); assert.equal(book.french, 'pdf_pages_5_to_6_working_translations_with_uncertainties'); assert.equal(book.validation, 'pending_second_review'); } else { assert.equal(book.french, 'not_started'); assert.equal(book.validation, 'not_validated'); }
 }
 const catalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
-for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi', 'Majarrabāt al-Dayrabī al-Kabīr']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
+for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi', 'Livre Solution 18572']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
 assert.ok(catalogue.includes('page PDF 108'), 'Jawshan catalogue progress must match integrated pages');
 const arabicJawshan = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const frenchJawshan = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
