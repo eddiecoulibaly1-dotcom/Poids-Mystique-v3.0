@@ -1,0 +1,183 @@
+{
+  "book": "Al-Burda",
+  "canonical_verses": {
+    "from": 126,
+    "to": 135
+  },
+  "source": {
+    "file": "Al Bourda.docx",
+    "library_file_id": "file_0000000046fc8210abec17c5acd51bc3",
+    "physical_page": 6,
+    "ocr_labels": {
+      "from": 127,
+      "to": 136
+    },
+    "numbering_offset": 1,
+    "visual_page_check": "pending"
+  },
+  "witnesses": [
+    "Siraj Munir Arabic Burda",
+    "Al-Umda fi I'rab al-Burda (secondary grammatical commentary)"
+  ],
+  "statuses": {
+    "source": "identified",
+    "arabic_transcription": "textually_collated_visual_validation_pending",
+    "french_translation": "working_translation_complete",
+    "comparison": "independent_arabic_witness_comparison_done_visual_pending",
+    "validation": "pending_independent_review",
+    "integration": "documentation_only_reader_integration_pending",
+    "tests": "not_run"
+  },
+  "verses": [
+    {
+      "verse": 126,
+      "arabic": "مَكْفُولَةً أَبَدًا مِنْهُمْ بِخَيْرِ أَبٍ وَخَيْرِ بَعْلٍ فَلَمْ تَيْتَمْ وَلَمْ تَئِمِ",
+      "french": "Elle fut à jamais protégée par eux, grâce au meilleur des pères et au meilleur des époux : elle ne demeura ni orpheline ni veuve.",
+      "note": "« Elle » reprend la communauté de l’islam personnifiée ; تَئِمِ est compris comme devenir veuve.",
+      "source_page": 6,
+      "source_docx_label": 127,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "textual_witnesses_compared_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 127,
+      "arabic": "هُمُ الْجِبَالُ فَسَلْ عَنْهُمْ مُصَادِمَهُمْ مَاذَا رَأَى مِنْهُمْ فِي كُلِّ مُصْطَدَمِ",
+      "french": "Ils sont des montagnes : interroge donc ceux qui les ont affrontés sur ce qu’ils ont vu d’eux dans chaque rencontre.",
+      "note": "مصادمهم désigne ceux qui les ont heurtés/combattus ; image de fermeté.",
+      "source_page": 6,
+      "source_docx_label": 128,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "textual_witnesses_compared_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 128,
+      "arabic": "وَسَلْ حُنَيْنًا وَسَلْ بَدْرًا وَسَلْ أُحُدًا فُصُولَ حَتْفٍ لَهُمْ أَدْهَى مِنَ الْوَخَمِ",
+      "french": "Interroge Ḥunayn, interroge Badr, interroge Uḥud : ces épisodes furent pour leurs adversaires des chapitres de mort, plus redoutables encore qu’un mal pernicieux.",
+      "note": "الوخم : malaise ou maladie pénible ; nuance exacte à confirmer dans le commentaire de l’édition.",
+      "source_page": 6,
+      "source_docx_label": 129,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "textual_witnesses_compared_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 129,
+      "arabic": "الْمُصْدِرِي الْبِيضَ حُمْرًا بَعْدَ مَا وَرَدَتْ مِنَ الْعِدَا كُلَّ مُسْوَدٍّ مِنَ اللِّمَمِ",
+      "french": "Ils en revenaient, faisant rougir les lames blanches après qu’elles eurent atteint, parmi les ennemis, toute tête aux cheveux sombres.",
+      "note": "Lecture vocale et construction du premier mot à vérifier sur fac-similé ; texte consonantique confronté aux témoins.",
+      "source_page": 6,
+      "source_docx_label": 130,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "textual_witnesses_compared_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 130,
+      "arabic": "وَالْكَاتِبِينَ بِسُمْرِ الْخَطِّ مَا تَرَكَتْ أَقْلَامُهُمْ حَرْفَ جِسْمٍ غَيْرَ مُنْعَجِمِ",
+      "french": "Et ceux qui, avec leurs lances brunes, inscrivaient des caractères : leurs pointes ne laissaient aucun corps sans marque lisible.",
+      "note": "Métaphore des lances comme calames ; جِسْمٍ et مُنْعَجِمِ portent une image poétique, traduction littérale prudente.",
+      "source_page": 6,
+      "source_docx_label": 131,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "textual_witnesses_compared_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 131,
+      "arabic": "شَاكِي السِّلَاحِ لَهُمْ سِيمَا تُمَيِّزُهُمْ وَالْوَرْدُ يَمْتَازُ بِالسِّيمَا عَنِ السَّلَمِ",
+      "french": "Leurs armes acérées les distinguent par un signe propre, comme la rose se distingue, par son apparence, de l’arbre salām.",
+      "note": "السلم : nom d’arbre ; identification botanique à ne pas surinterpréter.",
+      "source_page": 6,
+      "source_docx_label": 132,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "textual_witnesses_compared_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 132,
+      "arabic": "تُهْدِي إِلَيْكَ رِيَاحُ النَّصْرِ نَشْرَهُمْ فَتَحْسَبُ الزَّهْرَ فِي الْأَكْمَامِ كُلَّ كَمِي",
+      "french": "Les vents de la victoire portent jusqu’à toi leur parfum ; tu croirais alors que chaque héros est une fleur encore enfermée dans son bouton.",
+      "note": "نشرهم : parfum/diffusion de leur renommée ; كمي : combattant valeureux.",
+      "source_page": 6,
+      "source_docx_label": 133,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "textual_witnesses_compared_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 133,
+      "arabic": "كَأَنَّهُمْ فِي ظُهُورِ الْخَيْلِ نَبْتُ رُبًا مِنْ شِدَّةِ الْحَزْمِ لَا مِنْ شِدَّةِ الْحُزُمِ",
+      "french": "Sur le dos des chevaux, ils semblent être une végétation de collines : effet de leur vigueur et de leur résolution, non de la force des sangles.",
+      "note": "Jeu de mots الحزم / الحزم : résolution/fermeté versus sangles ou courroies de selle.",
+      "source_page": 6,
+      "source_docx_label": 134,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "textual_witnesses_compared_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 134,
+      "arabic": "طَارَتْ قُلُوبُ الْعِدَا مِنْ بَأْسِهِمْ فَرَقًا فَمَا تُفَرِّقُ بَيْنَ الْبَهْمِ وَالْبُهَمِ",
+      "french": "Les cœurs des ennemis s’envolaient d’effroi devant leur puissance ; ils ne distinguaient plus les jeunes guerriers des héros aguerris.",
+      "note": "البهم / البهم : variantes lexicales et vocalisation à contrôler ; traduction provisoire.",
+      "source_page": 6,
+      "source_docx_label": 135,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "textual_witnesses_compared_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 135,
+      "arabic": "وَمَنْ تَكُنْ بِرَسُولِ اللَّهِ نُصْرَتُهُ إِنْ تَلْقَهُ الْأُسْدُ فِي آجَامِهَا تَجِمِ",
+      "french": "Celui dont le soutien vient du Messager de Dieu, même les lions, s’il les rencontrait dans leurs repaires, se figeraient devant lui.",
+      "note": "La syntaxe et l’antécédent du pronom sont à relire avec le commentaire ; traduction de travail.",
+      "source_page": 6,
+      "source_docx_label": 136,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "textual_witnesses_compared_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    }
+  ]
+}
