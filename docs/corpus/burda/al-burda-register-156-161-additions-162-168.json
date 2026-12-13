@@ -1,0 +1,176 @@
+{
+  "book": "Al-Burda",
+  "source": {
+    "file": "Al Bourda.docx",
+    "surface": "Library",
+    "page": 7,
+    "total_pages": 10,
+    "locator": "extraction de page 7/10"
+  },
+  "segments": [
+    {
+      "segment": "verse-156",
+      "canonical_verse": 156,
+      "source": "available",
+      "arabic_transcription": "transcribed_from_extraction_vocalization_unverified",
+      "french_translation": "draft_complete",
+      "comparison": "textual_only",
+      "validation": "pending_visual_and_independent_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run",
+      "notes": "vocalization requires facsimile review"
+    },
+    {
+      "segment": "verse-157",
+      "canonical_verse": 157,
+      "source": "available",
+      "arabic_transcription": "transcribed_from_extraction_vocalization_unverified",
+      "french_translation": "draft_complete",
+      "comparison": "textual_only",
+      "validation": "pending_visual_and_independent_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run",
+      "notes": "syntax/reading requires facsimile review"
+    },
+    {
+      "segment": "verse-158",
+      "canonical_verse": 158,
+      "source": "available",
+      "arabic_transcription": "transcribed_from_extraction_vocalization_unverified",
+      "french_translation": "draft_complete",
+      "comparison": "textual_only",
+      "validation": "pending_visual_and_independent_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run",
+      "notes": "vocalization requires facsimile review"
+    },
+    {
+      "segment": "verse-159",
+      "canonical_verse": 159,
+      "source": "available",
+      "arabic_transcription": "transcribed_from_extraction_vocalization_unverified",
+      "french_translation": "draft_complete",
+      "comparison": "textual_only",
+      "validation": "pending_visual_and_independent_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run",
+      "notes": "syntax/reading requires facsimile review"
+    },
+    {
+      "segment": "verse-160",
+      "canonical_verse": 160,
+      "source": "available",
+      "arabic_transcription": "transcribed_from_extraction_vocalization_unverified",
+      "french_translation": "draft_complete",
+      "comparison": "textual_only",
+      "validation": "pending_visual_and_independent_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run",
+      "notes": "vocalization and image require review"
+    },
+    {
+      "segment": "verse-161",
+      "canonical_verse": 161,
+      "source": "available",
+      "arabic_transcription": "transcribed_from_extraction_vocalization_unverified",
+      "french_translation": "draft_complete",
+      "comparison": "textual_only",
+      "validation": "pending_visual_and_independent_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run",
+      "notes": "syntax/reading requires facsimile review"
+    },
+    {
+      "segment": "addition-1",
+      "source": "available_in_some_copies_heading",
+      "arabic_transcription": "transcribed_from_extraction_vocalization_unverified",
+      "french_translation": "draft_complete",
+      "comparison": "textual_only",
+      "validation": "pending_facsimile_and_variant_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run",
+      "notes": "addition kept separate from canonical poem"
+    },
+    {
+      "segment": "addition-2",
+      "source": "available_in_some_copies_heading",
+      "arabic_transcription": "transcribed_from_extraction_vocalization_unverified",
+      "french_translation": "draft_complete",
+      "comparison": "textual_only",
+      "validation": "pending_facsimile_and_variant_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run",
+      "notes": "addition kept separate from canonical poem"
+    },
+    {
+      "segment": "addition-3",
+      "source": "available_in_some_copies_heading",
+      "arabic_transcription": "transcribed_from_extraction_vocalization_unverified",
+      "french_translation": "draft_complete",
+      "comparison": "textual_only",
+      "validation": "pending_facsimile_and_variant_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run",
+      "notes": "addition kept separate from canonical poem"
+    },
+    {
+      "segment": "addition-4",
+      "source": "available_in_some_copies_heading",
+      "arabic_transcription": "transcribed_from_extraction_vocalization_unverified",
+      "french_translation": "draft_complete",
+      "comparison": "textual_only",
+      "validation": "pending_syntax_and_facsimile",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run",
+      "notes": "addition kept separate from canonical poem"
+    },
+    {
+      "segment": "addition-5",
+      "source": "available_in_some_copies_heading",
+      "arabic_transcription": "transcribed_from_extraction_vocalization_unverified",
+      "french_translation": "draft_complete",
+      "comparison": "textual_only",
+      "validation": "pending_facsimile_and_variant_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run",
+      "notes": "addition kept separate from canonical poem"
+    },
+    {
+      "segment": "addition-6",
+      "source": "available_in_some_copies_heading",
+      "arabic_transcription": "transcribed_from_extraction_vocalization_unverified",
+      "french_translation": "draft_complete",
+      "comparison": "textual_only",
+      "validation": "pending_facsimile_and_variant_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run",
+      "notes": "addition kept separate from canonical poem"
+    },
+    {
+      "segment": "addition-7",
+      "source": "available_in_some_copies_heading",
+      "arabic_transcription": "transcribed_from_extraction_vocalization_unverified",
+      "french_translation": "draft_complete",
+      "comparison": "textual_only",
+      "validation": "pending_facsimile_and_variant_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run",
+      "notes": "source count says 160; discrepancy with canonical 161 plus additions retained"
+    }
+  ],
+  "editorial": {
+    "canonical_verses_covered_in_this_lot": "156-161",
+    "additional_verses": "7",
+    "no_silent_reconciliation_of_count": true,
+    "commentary_al_bajuri": "not available in consulted extraction"
+  },
+  "totals": {
+    "canonical_verses_transcribed": 6,
+    "canonical_french_drafts": 6,
+    "additions_transcribed": 7,
+    "addition_french_drafts": 7,
+    "validated": 0,
+    "integrated": 0,
+    "tests_passed": 0
+  }
+}
