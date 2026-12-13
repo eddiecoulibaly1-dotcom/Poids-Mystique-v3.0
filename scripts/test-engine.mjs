@@ -343,7 +343,7 @@ for (let verse=11; verse<=20; verse++) {
 console.log('OK — Al-Burda verses 11–20: Arabic, French and paragraph mapping');
 
 
- // Al-Burda verses 41–50: both language dictionaries must expose all ten canonical keys.
+ // Al-Burda verses 41–75: both language dictionaries must expose all canonical keys; source-label offsets are checked below.
  const burdaArabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
  const burdaFrench = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
  for (const verse of Array.from({ length: 35 }, (_, index) => index + 41)) {
