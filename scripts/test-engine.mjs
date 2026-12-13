@@ -32,7 +32,7 @@ assert.deepEqual(burda.parts.map(part => part.expectedVerses), [161, 41, 16]);
 assert.equal(burda.parts.find(part => part.id === 'al-burda').french, 'vers_1_to_30_working_translation');
 assert.equal(burda.parts.find(part => part.id === 'al-burda').integration, 'reader_verses_1_to_30');
 assert.equal(burda.parts.find(part => part.id === 'al-burda').integrationStatus, 'reader_verses_1_to_30');
-assert.equal(burda.parts.find(part => part.id === 'al-burda').comparison, 'independent_arabic_witness_textually_compared');
+assert.equal(burda.parts.find(part => part.id === 'al-burda').comparison, 'partial_visual_comparison_verses_21_to_30_plus_independent_arabic_witness');
 const arabicCorpusForBurda = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const normalizeArabicForComparison = value => value.normalize('NFD').replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '').replace(/\s+/g, ' ').trim();
 for (const [verse, arabic] of Object.entries({
