@@ -127,6 +127,26 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     84: 'Gloire à Dieu ! La révélation n’est pas acquise par apprentissage, et aucun prophète n’est suspect au sujet de l’invisible.',
     // Traduction de travail depuis l’arabe ; réserves consignées dans le registre.
     85: 'Combien de malades sa paume a-t-elle guéris par le toucher, et combien de personnes affligées d’un trouble a-t-elle délivrées de leurs entraves ! [Le sens précis de أَرِبًا et اللَّمَم reste à confirmer.]',
+    // Traduction de travail depuis l’arabe ; commentaire et validation indépendante à compléter.
+    86: 'Son invocation fit revivre l’année de sécheresse, au point qu’elle devint comme une blancheur lumineuse au milieu des âges sombres.',
+    // Traduction de travail depuis l’arabe ; commentaire et validation indépendante à compléter.
+    87: 'Par une nuée généreuse, on aurait cru que les plaines recevaient un flot venu de la mer ou un torrent débordant du barrage d’al-ʿArim.',
+    // Traduction de travail depuis l’arabe ; commentaire et validation indépendante à compléter.
+    88: 'Laisse-moi décrire les signes qui lui sont apparus, éclatants comme le feu de l’hospitalité allumé la nuit sur une hauteur.',
+    // Traduction de travail depuis l’arabe ; commentaire et validation indépendante à compléter.
+    89: 'La perle augmente en beauté lorsqu’elle est bien enfilée ; elle ne perd de sa valeur que lorsqu’elle n’est pas montée.',
+    // Traduction de travail depuis l’arabe ; commentaire et validation indépendante à compléter.
+    90: 'Les aspirations des panégyristes ne sauraient atteindre ce qu’il possède de noblesse de caractère et de vertus.',
+    // Traduction de travail depuis l’arabe ; commentaire et validation indépendante à compléter.
+    91: 'Ce sont des signes de vérité venant du Tout-Miséricordieux, advenus dans le temps, tandis que la qualité de Celui qu’ils décrivent est éternelle.',
+    // Traduction de travail depuis l’arabe ; commentaire et validation indépendante à compléter.
+    92: 'Ils ne sont liés à aucune époque, alors qu’ils nous renseignent sur la Résurrection, sur ʿĀd et sur Iram.',
+    // Traduction de travail depuis l’arabe ; commentaire et validation indépendante à compléter.
+    93: 'Ils demeurent parmi nous et surpassent tout miracle apporté par les prophètes, car les leurs sont venus puis ont cessé.',
+    // Traduction de travail depuis l’arabe ; commentaire et validation indépendante à compléter.
+    94: 'Ce sont des énoncés fermes : ils ne laissent subsister aucun doute chez celui qui s’oppose et ne réclament aucun arbitre.',
+    // Traduction de travail depuis l’arabe ; commentaire et validation indépendante à compléter.
+    95: 'Chaque fois qu’on les a combattus, le plus acharné de leurs adversaires est revenu de ce combat en déposant les armes.',
   },
   // Traduction de travail des sept vers additionnels présents dans certaines copies.
   'burda-additional': {
