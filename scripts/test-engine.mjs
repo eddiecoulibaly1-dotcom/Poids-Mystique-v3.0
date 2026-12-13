@@ -89,7 +89,7 @@ assert.equal(ajnassSource.titlePage.authorReadingStatus, 'visual_text_confirmed_
 const jawshanSource = sourceRegister.books.find(b=>b.id==='jawshan');
 for (const page of [68,69,70]) assert.ok(jawshanSource.pageUpdates.some(p=>p.pdfPage===page && p.validation==='pending_editorial_review'), 'Missing Jawshan source-page record '+page);
 
-const burdaFrench = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
+const burdaFrenchNewVerses = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
 for (const [verse, arabic, french] of [
  [21, "كَمْ حَسَّنَتْ لَذَّةً لِلْمَرْءِ قَاتِلَةً مِنْ حَيْثُ لَمْ يَدْرِ أَنَّ السُّمَّ فِي الدَّسَمِ", "Combien de fois un plaisir a-t-il paru délicieux à l’homme, alors qu’il était mortel, sans qu’il sache que le poison se cache dans le mets gras !"],
  [22, "وَاخْشَ الدَّسَائِسَ مِنْ جُوعٍ وَمِنْ شِبَعٍ فَرُبَّ مَخْمَصَةٍ شَرٌّ مِنَ التُّخَمِ", "Méfie-toi des pièges de la faim comme de ceux de la satiété : il arrive qu’une faim prolongée soit moins mauvaise que l’excès qui provoque l’indigestion."],
@@ -103,7 +103,7 @@ for (const [verse, arabic, french] of [
  [30, "وَشَدَّ مِنْ سَغَبٍ أَحْشَاءَهُ وَطَوَى تَحْتَ الْحِجَارَةِ كَشْحًا مُتْرَفَ الْأَدَمِ", "Sous l’effet de la faim, il serrait ses entrailles et repliait son flanc sous les pierres, lui dont la peau était délicate."]
 ]) {
  assert.ok(arabicCorpusForBurda.includes(arabic), 'Missing Al-Burda Arabic verse '+verse);
- assert.ok(burdaFrench.includes(french), 'Missing Al-Burda French verse '+verse);
+ assert.ok(burdaFrenchNewVerses.includes(french), 'Missing Al-Burda French verse '+verse);
 }
 const burdaSourceRegister = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8'));
 const burdaSourcePart = burdaSourceRegister.books.find(b=>b.id==='burda').parts.find(p=>p.id==='al-burda');
