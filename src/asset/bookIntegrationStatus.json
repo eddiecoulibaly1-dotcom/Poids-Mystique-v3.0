@@ -580,7 +580,7 @@
     },
     {
       "id": "solution18572",
-      "title": "Majarrabāt al-Dayrabī al-Kabīr — identification candidate",
+      "title": "Livre Solution 18572 — titre officiel conservé",
       "sourceStatus": "received_candidate",
       "source": "Library: Livre solution 18572.pdf",
       "pages": 150,
@@ -589,7 +589,7 @@
       "comparison": "cover_inspected_title_author_unresolved",
       "validation": "not_validated",
       "integration": "catalog_only",
-      "sourceAssessment": "PDF scanné de 150 pages. Page de titre PDF 1 inspectée : lecture candidate du titre مجربات الديربي الكبير et de l'attribution تأليف العلامة الشيخ أحمد الديربي. À confirmer par les pages liminaires. Corps non transcrit/traduit. Pages PDF 4–5 consultées visuellement le 2026-12-07 : introduction arabe dense, cadre/tableau de sommaire et texte marginal. La couverture PDF 1 montre aussi une mention d'un autre nom dans le bloc d'attribution ; la lecture exacte de l'auteur principal et des mentions secondaires reste à confirmer. Réexamen visuel haute résolution de la page de titre PDF 1 : la ligne principale تأليف العالم العلامة الشيخ أحمد الديربي est lisible. Une mention biographique/secondaire au-dessous reste à déchiffrer séparément. Page de titre PDF 1 réexaminée à haute résolution : la ligne principale d'attribution est confirmée ; mention secondaire non résolue.",
+      "sourceAssessment": "PDF scanné de 150 pages. Page de titre PDF 1 inspectée : lecture candidate du titre مجربات الديربي الكبير et de l'attribution تأليف العلامة الشيخ أحمد الديربي. À confirmer par les pages liminaires. Corps non transcrit/traduit. Pages PDF 4–5 consultées visuellement le 2026-12-07 : introduction arabe dense, cadre/tableau de sommaire et texte marginal. La couverture PDF 1 montre aussi une mention d'un autre nom dans le bloc d'attribution ; la lecture exacte de l'auteur principal et des mentions secondaires reste à confirmer. Réexamen visuel haute résolution de la page de titre PDF 1 : la ligne principale تأليف العالم العلامة الشيخ أحمد الديربي est lisible. Une mention biographique/secondaire au-dessous reste à déchiffrer séparément. Page de titre PDF 1 réexaminée à haute résolution : la ligne principale d'attribution est confirmée ; mention secondaire non résolue. Contrainte éditoriale de l'utilisateur : conserver le titre affiché exactement « Livre Solution 18572 » et l'auteur « Inconnu ». La lecture candidate de couverture مجربات الديربي الكبير et la ligne d'attribution restent des observations de source, non adoptées comme titre ou auteur du catalogue.",
       "blocker": "Confirmer la lecture du titre et de l'auteur sur la couverture et les pages liminaires ; aucune transcription/traduction du corps.",
       "titleArabicCandidate": "مجربات الديربي الكبير",
       "subtitleCandidate": "المسمى بفتح الملك المجيد المؤلف لنفع العبيد",
