@@ -87,6 +87,26 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     64: 'Comme si, sous l’effet du chagrin, le feu avait reçu l’humidité de l’eau, et l’eau l’ardeur brûlante du feu.',
     // Traduction de travail depuis l’arabe ; comparaison au fac-similé et validation éditoriale en attente.
     65: 'Les djinns proclamaient l’événement, les lumières resplendissaient, et la vérité se manifestait à travers des signes de sens et des paroles.',
+    // Traduction de travail depuis l’arabe ; collation textuelle et validation en cours.
+    66: 'Ils furent aveuglés et rendus sourds : l’annonce des bonnes nouvelles ne fut pas entendue, et le présage de l’avertissement ne fut pas perçu.',
+    // Traduction de travail depuis l’arabe ; collation textuelle et validation en cours.
+    67: 'Après que leur devin eut averti les peuples que leur religion dévoyée ne tiendrait pas.',
+    // Traduction de travail depuis l’arabe ; collation textuelle et validation en cours.
+    68: 'Et après qu’ils eurent vu à l’horizon des étoiles filantes, en correspondance avec les idoles qui se trouvaient sur terre.',
+    // Traduction de travail depuis l’arabe ; collation textuelle et validation en cours.
+    69: 'Jusqu’à ce que les démons, chassés de la voie de la révélation, s’enfuient, chacun suivant les traces d’un autre fugitif.',
+    // Traduction de travail depuis l’arabe ; collation textuelle et validation en cours.
+    70: 'Dans leur fuite, ils ressemblaient aux guerriers d’Abraha, ou à une armée contre laquelle des cailloux auraient été lancés depuis ses deux paumes.',
+    // Traduction de travail depuis l’arabe ; collation textuelle et validation en cours.
+    71: 'Il les rejeta après que les deux paumes eurent glorifié Dieu, comme est rejeté celui qui glorifie Dieu hors des entrailles de celui qui l’a englouti.',
+    // Traduction de travail depuis l’arabe ; collation textuelle et validation en cours.
+    72: 'À son appel, les arbres vinrent à lui en prosternation, avançant vers lui sur leurs troncs, sans pieds.',
+    // Traduction de travail depuis l’arabe ; collation textuelle et validation en cours.
+    73: 'On aurait dit qu’elles avaient tracé une ligne : leurs branches écrivaient sur le sol une écriture d’une beauté merveilleuse. [Le dernier mot « باللقم » reste à éclaircir.]',
+    // Traduction de travail depuis l’arabe ; collation textuelle et validation en cours.
+    74: 'Comme un nuage, elle le suivait partout où il allait et le protégeait de la chaleur brûlante de la canicule.',
+    // Traduction de travail depuis l’arabe ; collation textuelle et validation en cours.
+    75: 'Je jure par la lune fendue : elle entretient avec son cœur un lien véridique, digne d’un serment accompli.',
   },
   // Traduction de travail des sept vers additionnels présents dans certaines copies.
   'burda-additional': {
