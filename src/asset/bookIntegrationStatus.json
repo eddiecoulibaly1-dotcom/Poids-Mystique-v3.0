@@ -78,7 +78,7 @@
           "expectedVerses": 16,
           "arabic": "verses_1_to_16_transcribed_candidate",
           "french": "verses_1_to_16_working_translation",
-          "comparison": "not_compared",
+          "comparison": "partial_visual_comparison_verse_8_plus_independent_arabic_witness",
           "validation": "not_validated",
           "integration": "reader_verses_1_to_16",
           "sourceParagraphRange": [
@@ -92,7 +92,25 @@
           "visualComparisonStatus": "not_compared",
           "pageValidationStatus": "not_validated",
           "integrationStatus": "reader_verses_1_to_16",
-          "sourceAssessment": "16 vers extraits des paragraphes Word 229–244 du DOCX ; transcription arabe et traduction française de travail alignées vers par vers. Aucun fac-similé imprimé comparé ; validation éditoriale non acquise."
+          "sourceAssessment": "16 vers extraits des paragraphes Word 229–244 du DOCX ; transcription arabe et traduction française de travail alignées vers par vers. Aucun fac-similé imprimé comparé ; validation éditoriale non acquise. Fac-similé arabe consulté visuellement aux pages PDF 80–83 ; le vers 8 est lisible sur la page PDF 82 (pagination imprimée 79) et confirme la leçon مُحَمَّدٌ دِينُهُ حَقٌّ نَدِينُ بِهِ / مُحَمَّدٌ مُجْمَلًا حَقًّا عَلَى عَلَمِ. La traduction du premier hémistiche est corrigée (« nous professons notre foi ») ; le second reste provisoire.",
+          "comparisonRanges": [
+            {
+              "verses": [
+                8,
+                8
+              ],
+              "pdfPages": [
+                82,
+                82
+              ],
+              "printedPages": [
+                79,
+                79
+              ],
+              "status": "arabic_text_visually_compared_to_scan_and_markaz",
+              "french": "first_hemistich_corrected_second_hemistich_editorial_review_pending"
+            }
+          ]
         }
       ],
       "blocker": "Aucun scan de l'édition imprimée n'est joint ; comparaison des signes, variantes et vocalisation encore nécessaire avant validation.",
