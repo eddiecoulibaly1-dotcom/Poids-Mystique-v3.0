@@ -12,7 +12,7 @@
           "id": "al-burda",
           "pages": [],
           "status": "candidate_unverified",
-          "note": "DOCX Al Bourda.docx reçu et lu directement. Vers 1–20 : transcription arabe candidate ajoutée dans arabicTranscriptions.ts et traduction française de travail déjà alignée dans frenchTranslations.ts. Les paragraphes Word présentent des glyphes/diacritiques RTL déplacés ; la vocalisation, les variantes et la comparaison avec le scan imprimé restent non validées. Numéros = vers, pas pages imprimées. Vérification du lecteur : les vers 6–10 (paragraphes Word 22–26) sont également présents dans les deux fichiers linguistiques ; le registre est aligné sur les dix vers candidats effectivement intégrés. Vers 11–20 extraits des paragraphes Word 27–36 et traduits en français de travail ; les vers 16 et 20 portent des notes d'incertitude lexicale. Vers 21–30 ajoutés au lecteur depuis la séquence arabe du DOCX recoupée avec le témoin indépendant Markaz al-Fuhum ; paragraphes Word 37–46. Le texte OCR du DOCX est altéré par la disposition RTL ; la comparaison est textuelle avec Markaz, pas visuelle avec un fac-similé imprimé. Traduction française de travail ; validation éditoriale en attente. Vers 31–40 : paragraphes Word 47–56, DOCX page 3 ; transcription arabe candidate confrontée à Markaz al-Fuhum et Mashraba. Variante du vers 34 documentée : لَمْ تُخْرَجِ dans le DOCX/Mashraba contre لَمْ تَخْرَجِ dans Markaz. Traductions françaises de travail intégrées ; comparaison au scan imprimé et validation éditoriale en attente.",
+          "note": "DOCX Al Bourda.docx reçu et lu directement. Vers 1–20 : transcription arabe candidate ajoutée dans arabicTranscriptions.ts et traduction française de travail déjà alignée dans frenchTranslations.ts. Les paragraphes Word présentent des glyphes/diacritiques RTL déplacés ; la vocalisation, les variantes et la comparaison avec le scan imprimé restent non validées. Numéros = vers, pas pages imprimées. Vérification du lecteur : les vers 6–10 (paragraphes Word 22–26) sont également présents dans les deux fichiers linguistiques ; le registre est aligné sur les dix vers candidats effectivement intégrés. Vers 11–20 extraits des paragraphes Word 27–36 et traduits en français de travail ; les vers 16 et 20 portent des notes d'incertitude lexicale. Vers 21–30 ajoutés au lecteur depuis la séquence arabe du DOCX recoupée avec le témoin indépendant Markaz al-Fuhum ; paragraphes Word 37–46. Le texte OCR du DOCX est altéré par la disposition RTL ; la comparaison est textuelle avec Markaz, pas visuelle avec un fac-similé imprimé. Traduction française de travail ; validation éditoriale en attente. Vers 31–40 : paragraphes Word 47–56, DOCX page 3 ; transcription arabe candidate confrontée à Markaz al-Fuhum et Mashraba. Variante du vers 34 documentée : لَمْ تُخْرَجِ dans le DOCX/Mashraba contre لَمْ تَخْرَجِ dans Markaz. Traductions françaises de travail intégrées ; comparaison au scan imprimé et validation éditoriale en attente. Correction d'alignement : le paragraphe Word 47 (vers DOCX 31) répète la leçon « وَشَدَّ مِنْ سَغَبٍ », déjà intégrée en clé canonique 30 ; les vers canoniques 31–40 correspondent aux paragraphes Word 48–57. La différence de numérotation est conservée, sans doublon dans le lecteur.",
           "sourceParagraphRange": [
             17,
             177
@@ -317,15 +317,6 @@
             },
             {
               "verse": 31,
-              "sourceParagraph": 47,
-              "arabic": "transcribed_candidate",
-              "french": "working_translation",
-              "comparison": "textually_compared_with_markaz_and_mashraba_not_compared_to_printed_scan",
-              "validation": "not_validated",
-              "integration": "reader_original_french"
-            },
-            {
-              "verse": 32,
               "sourceParagraph": 48,
               "arabic": "transcribed_candidate",
               "french": "working_translation",
@@ -334,7 +325,7 @@
               "integration": "reader_original_french"
             },
             {
-              "verse": 33,
+              "verse": 32,
               "sourceParagraph": 49,
               "arabic": "transcribed_candidate",
               "french": "working_translation",
@@ -343,7 +334,7 @@
               "integration": "reader_original_french"
             },
             {
-              "verse": 34,
+              "verse": 33,
               "sourceParagraph": 50,
               "arabic": "transcribed_candidate",
               "french": "working_translation",
@@ -352,7 +343,7 @@
               "integration": "reader_original_french"
             },
             {
-              "verse": 35,
+              "verse": 34,
               "sourceParagraph": 51,
               "arabic": "transcribed_candidate",
               "french": "working_translation",
@@ -361,7 +352,7 @@
               "integration": "reader_original_french"
             },
             {
-              "verse": 36,
+              "verse": 35,
               "sourceParagraph": 52,
               "arabic": "transcribed_candidate",
               "french": "working_translation",
@@ -370,7 +361,7 @@
               "integration": "reader_original_french"
             },
             {
-              "verse": 37,
+              "verse": 36,
               "sourceParagraph": 53,
               "arabic": "transcribed_candidate",
               "french": "working_translation",
@@ -379,7 +370,7 @@
               "integration": "reader_original_french"
             },
             {
-              "verse": 38,
+              "verse": 37,
               "sourceParagraph": 54,
               "arabic": "transcribed_candidate",
               "french": "working_translation",
@@ -388,7 +379,7 @@
               "integration": "reader_original_french"
             },
             {
-              "verse": 39,
+              "verse": 38,
               "sourceParagraph": 55,
               "arabic": "transcribed_candidate",
               "french": "working_translation",
@@ -397,8 +388,17 @@
               "integration": "reader_original_french"
             },
             {
-              "verse": 40,
+              "verse": 39,
               "sourceParagraph": 56,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "textually_compared_with_markaz_and_mashraba_not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 40,
+              "sourceParagraph": 57,
               "arabic": "transcribed_candidate",
               "french": "working_translation",
               "comparison": "textually_compared_with_markaz_and_mashraba_not_compared_to_printed_scan",
