@@ -346,7 +346,7 @@ console.log('OK — Al-Burda verses 11–20: Arabic, French and paragraph mappin
  // Al-Burda verses 41–75: both language dictionaries must expose all canonical keys; source-label offsets are checked below.
  const burdaArabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
  const burdaFrench = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
- for (const verse of Array.from({ length: 45 }, (_, index) => index + 41)) {
+ for (const verse of Array.from({ length: 55 }, (_, index) => index + 41)) {
    assert.match(burdaArabic, new RegExp('\\n\\s*' + verse + ':'));
    assert.match(burdaFrench, new RegExp('\\n\\s*' + verse + ':'));
  }
@@ -362,3 +362,9 @@ assert.match(burdaFrench, /85: 'Combien de malades/);
 assert.ok(pageRegisterAudit.books.find(b => b.id === 'burda').parts.find(p => p.id === 'al-burda').verseEntries.some(v => v.verse === 85 && v.sourceParagraph === 102 && v.sourceDocxLabel === 86));
 assert.ok(pageRegisterAudit.books.find(b => b.id === 'burda').parts.find(p => p.id === 'al-burda').verseEntries.some(v => v.verse === 66 && v.sourceParagraph === 83 && v.sourceDocxLabel === 67));
 assert.ok(pageRegisterAudit.books.find(b => b.id === 'burda').parts.find(p => p.id === 'al-burda').verseEntries.some(v => v.verse === 75 && v.sourceParagraph === 92 && v.sourceDocxLabel === 76));
+
+// Al-Burda verses 86–95: source-page mapping and both reader languages.
+assert.match(burdaArabic, /86: 'وَأَحْيَتِ السَّنَةَ/);
+assert.match(burdaArabic, /95: 'مَا حُورِبَتْ قَطُّ/);
+assert.match(burdaFrench, /95: 'Chaque fois qu’on les a combattus/);
+assert.ok(pageRegisterAudit.books.find(b => b.id === 'burda').parts.find(p => p.id === 'al-burda').verseEntries.some(v => v.verse === 95 && v.sourceParagraph === 112 && v.sourceDocxLabel === 96));
