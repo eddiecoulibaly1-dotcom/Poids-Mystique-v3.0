@@ -29,9 +29,9 @@ const register = JSON.parse(await readFile(new URL('../src/asset/bookIntegration
 assert.equal(register.books.length, 5);
 const burda = register.books.find(book => book.id === 'burda');
 assert.deepEqual(burda.parts.map(part => part.expectedVerses), [161, 41, 16]);
-assert.equal(burda.parts.find(part => part.id === 'al-burda').french, 'vers_1_to_30_working_translation');
-assert.equal(burda.parts.find(part => part.id === 'al-burda').integration, 'reader_verses_1_to_30');
-assert.equal(burda.parts.find(part => part.id === 'al-burda').integrationStatus, 'reader_verses_1_to_30');
+assert.equal(burda.parts.find(part => part.id === 'al-burda').french, 'vers_1_to_40_working_translation');
+assert.equal(burda.parts.find(part => part.id === 'al-burda').integration, 'reader_verses_1_to_40');
+assert.equal(burda.parts.find(part => part.id === 'al-burda').integrationStatus, 'reader_verses_1_to_40');
 assert.equal(burda.parts.find(part => part.id === 'al-burda').comparison, 'partial_visual_comparison_verses_21_to_30_plus_independent_arabic_witness');
 const arabicCorpusForBurda = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const normalizeArabicForComparison = value => value.normalize('NFD').replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '').replace(/\s+/g, ' ').trim();
@@ -42,13 +42,18 @@ for (const [verse, arabic] of Object.entries({
   4: 'أيحسب الصب أن الحب منكتم ما بين منسجم منه ومضطرم',
   5: 'لولا الهوى لم ترق دمعا على طلل ولا أرقت لذكر البان والعلم'
 })) assert.ok(normalizeArabicForComparison(arabicCorpusForBurda).includes(normalizeArabicForComparison(arabic)), `Missing Al-Burda Arabic candidate verse ${verse}`);
+
+const burda31to40 = {"31":"وَشَدَّ مِنْ سَغَبٍ أَحْشَاءَهُ وَطَوَى تَحْتَ الْحِجَارَةِ كَشْحًا مُتْرَفَ الْأَدَمِ","32":"وَرَاوَدَتْهُ الْجِبَالُ الشُّمُّ مِنْ ذَهَبٍ عَنْ نَفْسِهِ فَأَرَاهَا أَيَّمَا شَمَمِ","33":"وَأَكَّدَتْ زُهْدَهُ فِيهَا ضَرُورَتُهُ إِنَّ الضَّرُورَةَ لَا تَعْدُو عَلَى الْعِصَمِ","34":"وَكَيْفَ تَدْعُو إِلَى الدُّنْيَا ضَرُورَةُ مَنْ لَوْلَاهُ لَمْ تُخْرَجِ الدُّنْيَا مِنَ الْعَدَمِ","35":"مُحَمَّدٌ سَيِّدُ الْكَوْنَيْنِ وَالثَّقَلَيْنِ وَالْفَرِيقَيْنِ مِنْ عُرْبٍ وَمِنْ عَجَمِ","36":"نَبِيُّنَا الْآمِرُ النَّاهِي فَلَا أَحَدٌ أَبَرُّ فِي قَوْلِ لَا مِنْهُ وَلَا نَعَمِ","37":"هُوَ الْحَبِيبُ الَّذِي تُرْجَى شَفَاعَتُهُ لِكُلِّ هَوْلٍ مِنَ الْأَهْوَالِ مُقْتَحَمِ","38":"دَعَا إِلَى اللَّهِ فَالْمُسْتَمْسِكُونَ بِهِ مُسْتَمْسِكُونَ بِحَبْلٍ غَيْرِ مُنْفَصِمِ","39":"فَاقَ النَّبِيِّينَ فِي خَلْقٍ وَفِي خُلُقٍ وَلَمْ يُدَانُوهُ فِي عِلْمٍ وَلَا كَرَمِ","40":"وَكُلُّهُمْ مِنْ رَسُولِ اللَّهِ مُلْتَمِسٌ غَرْفًا مِنَ الْبَحْرِ أَوْ رَشْفًا مِنَ الدِّيَمِ"};
+for (const [verse, arabic] of Object.entries(burda31to40)) assert.ok(normalizeArabicForComparison(arabicCorpusForBurda).includes(normalizeArabicForComparison(arabic)), `Missing Al-Burda Arabic candidate verse ${verse}`);
+const frenchCorpusForBurda = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
+for (const [verse, french] of Object.entries({"31":"Sous l’effet de la faim, il serrait ses entrailles et repliait son flanc sous les pierres, lui dont la peau était délicate.","32":"Les hautes montagnes d’or le sollicitèrent à renoncer à son dépouillement ; il leur montra alors une hauteur d’âme incomparable.","33":"Sa nécessité même confirma son renoncement à ces biens : la nécessité ne franchit pas les limites des protections sacrées.","34":"Comment la nécessité pourrait-elle pousser vers les biens de ce monde celui sans lequel le monde ne serait pas sorti du néant ?","35":"Muhammad est le maître des deux mondes, des deux catégories d’êtres et des deux peuples, Arabes et non-Arabes.","36":"Notre Prophète est celui qui commande et interdit ; nul n’est plus fidèle à la vérité dans ses paroles, qu’il dise « non » ou « oui ».","37":"Il est le Bien-Aimé dont on espère l’intercession face à toute terreur parmi les épreuves redoutables.","38":"Il a appelé à Dieu ; ceux qui s’attachent à lui tiennent fermement une corde qui ne se rompt pas.","39":"Il a surpassé les prophètes par sa constitution et son caractère ; ils ne l’ont égalé ni en science ni en générosité.","40":"Tous sollicitent auprès du Messager de Dieu une poignée de la mer ou une gorgée des pluies continues."})) assert.ok(frenchCorpusForBurda.includes(french), `Missing Al-Burda French working translation verse ${verse}`);
 assert.equal(burda.parts.find(part => part.id === 'al-mudariyya').french, 'verses_1_to_41_working_translation');
 assert.equal(burda.parts.find(part => part.id === 'al-muhammadiyya').french, 'verses_1_to_16_working_translation');
 assert.ok(burda.parts.every(part => part.validation === 'not_validated'));
 assert.equal(burda.additionalVerses.count, 7);
 assert.deepEqual(burda.parts.map(part => part.sourceParagraphRange), [[17,177],[187,227],[229,244]]);
 assert.ok(burda.parts.every(part => part.arabicSourceStatus === 'candidate_unverified' && part.visualComparisonStatus === 'not_compared' && part.pageValidationStatus === 'not_validated'));
-assert.equal(burda.parts.find(part => part.id === 'al-burda').frenchTranslationStatus, 'verses_1_to_30_working_translation');
+assert.equal(burda.parts.find(part => part.id === 'al-burda').frenchTranslationStatus, 'verses_1_to_40_working_translation');
 assert.equal(burda.parts.find(part => part.id === 'al-mudariyya').frenchTranslationStatus, 'verses_1_to_41_working_translation');
 assert.equal(burda.parts.find(part => part.id === 'al-muhammadiyya').frenchTranslationStatus, 'verses_1_to_16_working_translation');
 assert.deepEqual(burda.additionalVerses.sourceParagraphs, [179,180,181,182,183,184,185]);
@@ -193,7 +198,7 @@ for (let i=0;i<5;i++) {
 const status = JSON.parse(await readFile(new URL('../src/asset/bookIntegrationStatus.json', import.meta.url), 'utf8'));
 const burdaPart = status.books.find(b=>b.id==='burda').parts.find(p=>p.id==='al-burda');
 assert.equal(burdaPart.arabic, 'vers_1_to_30_transcribed_candidate');
-assert.equal(burdaPart.french, 'vers_1_to_30_working_translation');
+assert.equal(burdaPart.french, 'vers_1_to_40_working_translation');
 console.log('OK — Al-Burda vers 1–20 présents en arabe/français, statut candidat explicite');
 
 for (const [page, ar, fr] of [
