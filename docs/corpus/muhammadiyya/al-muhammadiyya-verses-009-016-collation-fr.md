@@ -59,15 +59,15 @@
 
 ## Vers 13
 
-**Arabe du dictionnaire**
+**Arabe retenu après collation**
 
 `مُحَمَّدٌ ضَاحِكٌ لِلضَّيْفِ مُكْرِمُهُ مُحَمَّدٌ جَارُهُ وَاللَّهِ لَمْ يُضَمِ`
 
-**Français provisoire**
+**Français révisé**
 
-« Muhammad accueille l'hôte avec un visage souriant et l'honore ; par Dieu, son voisin n'est jamais lésé. »
+« Muhammad accueille son hôte avec le sourire et l'honore ; par Dieu, son voisin n'est jamais lésé. »
 
-**Réserve majeure** : la fin `لَمْ يُضَمِ` est une lecture incertaine dans l'extraction OCR. La traduction « n'est jamais lésé » est suspendue à la vérification du fac-similé et d'un témoin arabe indépendant. Ne pas normaliser cette forme silencieusement.
+**Arbitrage des variantes :** l'OCR de *Al Bourda.docx* donne `مكرمه` et `لم يضم` sans vocalisation fiable. Mashraba donne `مَكْرُمَةً` dans le premier hémistiche et `لَمْ يُضَمِ` dans le second ; Markaz al-Fuhum et Siraj Munir donnent `مُكْرِمُهُ` et `لَمْ يُضَمِ`. Le second hémistiche est donc concordant entre trois témoins : `جَارُهُ وَاللَّهِ لَمْ يُضَمِ`. Le verbe passif `يُضَمِ` est compris ici au sens de subir une injustice/atteinte ; « son voisin n'est jamais lésé » rend ce sens sans ajouter de sujet absent. Pour le premier hémistiche, la leçon `مُكْرِمُهُ` (celui qui honore son hôte) est retenue, tandis que `مَكْرُمَةً` reste consignée comme variante. La page imprimée n'ayant pas été inspectée en image, la validation paléographique reste ouverte.
 
 ## Vers 14
 
@@ -113,7 +113,7 @@
 | 10 | présente, OCR | repris | révisé | source OCR seulement | en attente | déjà présent, dictionnaire inchangé |
 | 11 | présente, OCR | repris | révisé | source OCR seulement | en attente | déjà présent, dictionnaire inchangé |
 | 12 | présente, OCR | repris | révisé | source OCR seulement | en attente | déjà présent, dictionnaire inchangé |
-| 13 | lecture OCR incertaine | conservé sans correction | provisoire | non résolue | en attente | déjà présent, dictionnaire inchangé |
+| 13 | OCR + Mashraba + Markaz + Siraj Munir | leçon `مُكْرِمُهُ ... لَمْ يُضَمِ` retenue; variante `مَكْرُمَةً` conservée | révisé depuis l'arabe | second hémistiche concordant; variante du premier hémistiche documentée | validation textuelle renforcée; image en attente | clé déjà présente, aucun doublon |
 | 14 | présente, OCR | repris | révisé | source OCR seulement | en attente | déjà présent, dictionnaire inchangé |
 | 15 | présente, OCR | repris | révisé | source OCR seulement | en attente | déjà présent, dictionnaire inchangé |
 | 16 | présente, OCR | repris | révisé | source OCR seulement | en attente | déjà présent, dictionnaire inchangé |
@@ -123,5 +123,5 @@
 1. La page 9/10 est une transcription OCR extraite du DOCX ; les images du fac-similé imprimé n'ont pas été établies pour ce lot.
 2. Aucun commentaire d'al-Bājūrī n'est disponible dans les pages effectivement extraites du DOCX.
 3. Les huit entrées sont déjà présentes dans les dictionnaires ; ce commit est documentaire et ne prétend pas intégrer une seconde version au lecteur.
-4. Les clés françaises 9–12 et 14–16 ont ensuite été révisées dans `src/asset/frenchTranslations.ts` sur la même branche ; la clé 13 reste inchangée tant que sa lecture arabe n'est pas résolue. Aucun doublon de clé n'a été ajouté.
-5. Tests TypeScript, Abjad, RTL, navigation, sélecteur et régression : non exécutés localement ; le workflow GitHub déclenché par les commits d'intégration doit être contrôlé séparément.
+4. Le vers 13 a été arbitré textuellement à partir de trois témoins indépendants (Mashraba, Markaz al-Fuhum, Siraj Munir). La leçon `مُكْرِمُهُ` est retenue dans le dossier ; `مَكْرُمَةً` reste une variante. Le dictionnaire applicatif contenait déjà une traduction sémantiquement concordante ; aucune clé supplémentaire n'a été créée.
+5. La vocalisation du fac-similé imprimé reste à contrôler sur image. Tests TypeScript, Abjad, RTL, navigation, sélecteur et régression : non exécutés dans ce lot.
