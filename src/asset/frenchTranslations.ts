@@ -184,7 +184,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     138: "Il a placé sa communauté à l’abri, dans la forteresse de sa religion, comme un lion demeure dans son repaire auprès de ses petits.",
     139: "Combien de querelleurs les paroles de Dieu ont-elles réduits au silence en cette matière ! Et combien d’adversaires la preuve décisive a-t-elle réfutés !",
     140: "Le savoir d’un homme qui ne reçut pas d’enseignement livresque suffit comme miracle, au milieu de l’ignorance ; son éducation, alors qu’il était orphelin, en est un autre signe.",
-    141: "Je l’ai servi par cet éloge, espérant qu’il m’obtiendrait le pardon des péchés d’une vie passée dans la poésie et au service des puissants.",
+    141: "Je l’ai servi par cet éloge, espérant qu’il m’obtiendrait le pardon des péchés d’une vie passée dans la poésie et le service.",
     142: "Car la poésie et le service m’ont chargé d’un fardeau dont je redoute les conséquences ; à cause d’eux, je suis comme une bête de sacrifice choisie parmi les troupeaux.",
     143: "Dans ces deux occupations, j’ai suivi l’égarement de la jeunesse ; je n’en ai recueilli que des péchés et des regrets.",
     144: "Quel désastre pour une âme dans son commerce : elle n’a ni acquis la religion en échange de ce monde, ni même enchéri pour l’obtenir.",
