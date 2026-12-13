@@ -29,7 +29,7 @@ const register = JSON.parse(await readFile(new URL('../src/asset/bookIntegration
 assert.equal(register.books.length, 5);
 const burda = register.books.find(book => book.id === 'burda');
 assert.deepEqual(burda.parts.map(part => part.expectedVerses), [161, 41, 16]);
-assert.equal(burda.parts.find(part => part.id === 'al-burda').french, 'vers_1_to_20_working_translation');
+assert.equal(burda.parts.find(part => part.id === 'al-burda').french, 'vers_1_to_30_working_translation');
 const arabicCorpusForBurda = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const normalizeArabicForComparison = value => value.normalize('NFD').replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '').replace(/\s+/g, ' ').trim();
 for (const [verse, arabic] of Object.entries({
@@ -45,7 +45,7 @@ assert.ok(burda.parts.every(part => part.validation === 'not_validated'));
 assert.equal(burda.additionalVerses.count, 7);
 assert.deepEqual(burda.parts.map(part => part.sourceParagraphRange), [[17,177],[187,227],[229,244]]);
 assert.ok(burda.parts.every(part => part.arabicSourceStatus === 'candidate_unverified' && part.visualComparisonStatus === 'not_compared' && part.pageValidationStatus === 'not_validated'));
-assert.equal(burda.parts.find(part => part.id === 'al-burda').frenchTranslationStatus, 'verses_1_to_20_working_translation');
+assert.equal(burda.parts.find(part => part.id === 'al-burda').frenchTranslationStatus, 'verses_1_to_30_working_translation');
 assert.equal(burda.parts.find(part => part.id === 'al-mudariyya').frenchTranslationStatus, 'verses_1_to_41_working_translation');
 assert.equal(burda.parts.find(part => part.id === 'al-muhammadiyya').frenchTranslationStatus, 'verses_1_to_16_working_translation');
 assert.deepEqual(burda.additionalVerses.sourceParagraphs, [179,180,181,182,183,184,185]);
@@ -84,6 +84,28 @@ assert.equal(ajnassSource.titlePage.arabicTitle, 'كتاب الأجناس');
 assert.equal(ajnassSource.titlePage.authorReadingStatus, 'visual_text_confirmed_authorship_not_established');
 const jawshanSource = sourceRegister.books.find(b=>b.id==='jawshan');
 for (const page of [68,69,70]) assert.ok(jawshanSource.pageUpdates.some(p=>p.pdfPage===page && p.validation==='pending_editorial_review'), 'Missing Jawshan source-page record '+page);
+
+const burdaFrench = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
+for (const [verse, arabic, french] of [
+ [21, "كَمْ حَسَّنَتْ لَذَّةً لِلْمَرْءِ قَاتِلَةً مِنْ حَيْثُ لَمْ يَدْرِ أَنَّ السُّمَّ فِي الدَّسَمِ", "Combien de fois un plaisir a-t-il paru délicieux à l’homme, alors qu’il était mortel, sans qu’il sache que le poison se cache dans le mets gras !"],
+ [22, "وَاخْشَ الدَّسَائِسَ مِنْ جُوعٍ وَمِنْ شِبَعٍ فَرُبَّ مَخْمَصَةٍ شَرٌّ مِنَ التُّخَمِ", "Méfie-toi des pièges de la faim comme de ceux de la satiété : il arrive qu’une faim prolongée soit moins mauvaise que l’excès qui provoque l’indigestion."],
+ [23, "وَاسْتَفْرِغِ الدَّمْعَ مِنْ عَيْنٍ قَدِ امْتَلَأَتْ مِنَ الْمَحَارِمِ وَالْزَمْ حِمْيَةَ النَّدَمِ", "Fais couler les larmes d’un œil que les choses interdites ont rempli, et observe la discipline du repentir."],
+ [24, "وَخَالِفِ النَّفْسَ وَالشَّيْطَانَ وَاعْصِهِمَا وَإِنْ هُمَا مَحَّضَاكَ النُّصْحَ فَاتَّهِمِ", "Oppose-toi à ton âme et à Satan, désobéis-leur tous deux ; même s’ils te prodiguent un conseil parfaitement sincère, tiens-les pour suspects."],
+ [25, "وَلَا تُطِعْ مِنْهُمَا خَصْمًا وَلَا حَكَمًا فَأَنْتَ تَعْرِفُ كَيْدَ الْخَصْمِ وَالْحَكَمِ", "Ne leur obéis ni comme à un adversaire ni comme à un juge : tu connais la ruse de l’adversaire comme celle du juge."],
+ [26, "أَسْتَغْفِرُ اللَّهَ مِنْ قَوْلٍ بِلَا عَمَلٍ لَقَدْ نَسَبْتُ بِهِ نَسْلًا لِذِي عُقُمِ", "Je demande pardon à Dieu pour une parole dépourvue d’acte : par elle, j’ai attribué une descendance à celui qui est stérile. [Image métaphorique à éclaircir dans le commentaire.]"],
+ [27, "أَمَرْتُكَ الْخَيْرَ لَكِنْ مَا ائْتَمَرْتُ بِهِ وَمَا اسْتَقَمْتُ فَمَا قَوْلِي لَكَ اسْتَقِمِ", "Je t’ai ordonné le bien, mais je ne l’ai pas pratiqué ; je ne suis pas resté droit : comment ma parole pourrait-elle te dire « Sois droit » ?"],
+ [28, "وَلَا تَزَوَّدْتُ قَبْلَ الْمَوْتِ نَافِلَةً وَلَمْ أُصَلِّ سِوَى فَرْضٍ وَلَمْ أَصُمِ", "Je ne me suis pas constitué, avant la mort, de provisions en actes surérogatoires ; je n’ai prié que les prières obligatoires et je n’ai pas jeûné."],
+ [29, "ظَلَمْتُ سُنَّةَ مَنْ أَحْيَا الظَّلَامَ إِلَى أَنْ اشْتَكَتْ قَدَمَاهُ الضُّرَّ مِنْ وَرَمِ", "J’ai manqué à la Sunna de celui qui veillait dans les ténèbres jusqu’à ce que ses pieds se plaignent de douleur et d’enflure."],
+ [30, "وَشَدَّ مِنْ سَغَبٍ أَحْشَاءَهُ وَطَوَى تَحْتَ الْحِجَارَةِ كَشْحًا مُتْرَفَ الْأَدَمِ", "Sous l’effet de la faim, il serrait ses entrailles et repliait son flanc sous les pierres, lui dont la peau était délicate."]
+]) {
+ assert.ok(arabicCorpusForBurda.includes(arabic), 'Missing Al-Burda Arabic verse '+verse);
+ assert.ok(burdaFrench.includes(french), 'Missing Al-Burda French verse '+verse);
+}
+const burdaSourceRegister = JSON.parse(await readFile(new URL('../src/asset/sourcePageRegister.json', import.meta.url), 'utf8'));
+const burdaSourcePart = burdaSourceRegister.books.find(b=>b.id==='burda').parts.find(p=>p.id==='al-burda');
+assert.deepEqual(burdaSourcePart.verseEntries.filter(v=>v.verse>=21&&v.verse<=30).map(v=>v.verse), [21,22,23,24,25,26,27,28,29,30]);
+assert.ok(burdaSourcePart.verseEntries.filter(v=>v.verse>=21&&v.verse<=30).every(v=>v.validation==='not_validated' && v.integration==='reader_original_french'));
+
 console.log('OK — catalogue et sources manquantes');
 const jawshan = register.books.find(book => book.id === 'jawshan');
 assert.equal(jawshan.pages, 566);
