@@ -13,7 +13,7 @@ export type CorpusPart = {
 };
 
 export type CorpusBook = {
-  id: 'quran' | 'dalail' | 'burda' | 'al-mudariyya' | 'al-muhammadiyya' | 'ajnass' | 'jawshan' | 'toukhi' | 'barhout' | 'idrisiyya' | 'solution18572';
+  id: 'quran' | 'dalail' | 'burda' | 'burda-additional' | 'al-mudariyya' | 'al-muhammadiyya' | 'ajnass' | 'jawshan' | 'toukhi' | 'barhout' | 'idrisiyya' | 'solution18572';
   title: string;
   subtitle: string;
   pages: number | null;
@@ -36,6 +36,11 @@ export const CORPUS: CorpusBook[] = [
       { id: 'al-mudariyya', title: 'Qasîda Al-Mudariyya', originalLanguage: 'ar', frenchLanguage: 'fr', expectedVerses: 41, sourceStatus: 'received_candidate', transcriptionStatus: 'candidate_unverified', translationStatus: 'partial_working_translation', comparisonStatus: 'not_compared', validationStatus: 'not_validated', integrationStatus: 'reader_partial' },
       { id: 'al-muhammadiyya', title: 'Qasîda Al-Muhammadiyya', originalLanguage: 'ar', frenchLanguage: 'fr', expectedVerses: 16, sourceStatus: 'received_candidate', transcriptionStatus: 'candidate_unverified', translationStatus: 'partial_working_translation', comparisonStatus: 'not_compared', validationStatus: 'not_validated', integrationStatus: 'reader_partial' }
     ]
+  },
+  {
+    id: 'burda-additional', title: 'Al-Burda — vers additionnels', subtitle: 'الأبيات الملحقة في بعض النسخ', pages: 7,
+    source: 'Al Bourda.docx, page 7, paragraphes Word 179–185. Sept vers signalés comme présents dans certaines copies ; transcription arabe et traduction française de travail affichées séparément. Comparaison à un témoin indépendant et validation éditoriale en attente.',
+    file: 'Al Bourda.docx', available: false, sourceStatus: 'received_candidate'
   },
   {
     id: 'al-mudariyya', title: 'Qasîda Al-Mudariyya', subtitle: 'القصيدة المضرية في الصلاة على خير البرية', pages: 41,

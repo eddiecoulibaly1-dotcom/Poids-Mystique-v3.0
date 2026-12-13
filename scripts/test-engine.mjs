@@ -57,15 +57,23 @@ assert.equal(burda.parts.find(part => part.id === 'al-burda').frenchTranslationS
 assert.equal(burda.parts.find(part => part.id === 'al-mudariyya').frenchTranslationStatus, 'verses_1_to_41_working_translation');
 assert.equal(burda.parts.find(part => part.id === 'al-muhammadiyya').frenchTranslationStatus, 'verses_1_to_16_working_translation');
 assert.deepEqual(burda.additionalVerses.sourceParagraphs, [179,180,181,182,183,184,185]);
-assert.equal(burda.additionalVerses.integration, 'not_integrated');
+assert.equal(burda.additionalVerses.integration, 'separate_reader_entry_burda_additional');
+assert.equal(burda.additionalVerses.arabic, 'transcribed_from_docx_native_paragraphs_179_to_185');
+assert.equal(burda.additionalVerses.french, 'verses_1_to_7_working_translation');
 assert.equal(burda.additionalVerses.validation, 'not_validated');
+assert.equal(burda.additionalVerses.verseEntries.length, 7);
+const additionalArabicCorpus = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
+for (const [verse, arabic] of Object.entries({"1":"ثُمَّ الرِّضَا عَنْ أَبِي بَكْرٍ وَعَنْ عُمَرٍ وَعَنْ عَلِيٍّ وَعَنْ عُثْمَانَ ذِي الكَرَمِ","2":"وَالآلِ وَالصَّحْبِ ثُمَّ التَّابِعِينَ فَهُمْ أَهْلُ التُّقَى وَالنَّقَا وَالحِلْمِ وَالكَرَمِ","3":"يَا رَبِّ بِالمُصْطَفَى بَلِّغْ مَقَاصِدَنَا وَاغْفِرْ لَنَا مَا مَضَى يَا وَاسِعَ الكَرَمِ","4":"وَاغْفِرْ إِلَهِي لِكُلِّ المُسْلِمِينَ بِمَا يَتْلُونَ فِي المَسْجِدِ الأَقْصَى وَفِي الحَرَمِ","5":"بِجَاهِ مَنْ بَيْتُهُ فِي طَيْبَةٍ حَرَمٌ وَاسْمُهُ قَسَمٌ مِنْ أَعْظَمِ القَسَمِ","6":"وَهَذِهِ بُرْدَةُ المُخْتَارِ قَدْ خُتِمَتْ وَالحَمْدُ لِلَّهِ فِي بَدْءٍ وَفِي خَتَمِ","7":"أَبْيَاتُهَا قَدْ أَتَتْ سِتِّينَ مَعَ مِائَةٍ فَرِّجْ بِهَا كَرْبَنَا يَا وَاسِعَ الكَرَمِ"})) assert.ok(normalizeArabicForComparison(additionalArabicCorpus).includes(normalizeArabicForComparison(arabic)), 'Missing Al-Burda additional Arabic verse ' + verse);
+const additionalFrenchCorpus = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
+for (const [verse, french] of Object.entries({"1":"Puis que l’agrément soit accordé à Abū Bakr, à ʿUmar, à ʿAlī et à ʿUthmān, l’homme généreux.","2":"Ainsi qu’à la Famille, aux Compagnons et aux Successeurs : ils sont les gens de piété, de pureté, de mansuétude et de générosité.","3":"Ô Seigneur, par l’Élu, fais-nous atteindre nos desseins et pardonne-nous ce qui est passé, ô Toi dont la générosité est immense.","4":"Et pardonne, mon Dieu, à tous les musulmans, à la faveur de ce qu’ils récitent dans la mosquée al-Aqṣā et dans le Sanctuaire.","5":"Par la dignité de celui dont la demeure à Ṭayba est un sanctuaire, et dont le nom constitue l’un des serments les plus solennels.","6":"Voici achevée la Burda de l’Élu ; louange à Dieu au commencement comme à l’achèvement.","7":"Ses vers sont au nombre de cent soixante ; dissipe par elle notre détresse, ô Toi dont la générosité est immense."})) assert.ok(additionalFrenchCorpus.includes(french), 'Missing Al-Burda additional French verse ' + verse);
+
 for (const id of ['ajnass', 'toukhi', 'solution18572']) {
  const book = register.books.find(item => item.id === id);
  assert.equal(book.sourceStatus, 'received_candidate'); assert.ok(book.source);
  if (id === 'ajnass') { assert.equal(book.pages, 200); assert.ok(book.source.includes('150 pages')); assert.equal(book.french, 'pdf_pages_5_to_6_working_translations_with_uncertainties'); assert.equal(book.validation, 'pending_second_review'); } else { assert.equal(book.french, 'not_started'); assert.equal(book.validation, 'not_validated'); }
 }
 const catalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
-for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi', 'Livre Solution 18572']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
+for (const title of ['Al-Burda — vers additionnels', 'Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi', 'Livre Solution 18572']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
 assert.ok(catalogue.includes("title: 'Livre Solution 18572', subtitle: 'Auteur : Inconnu'"), 'Le titre officiel Livre Solution 18572 et l’auteur Inconnu doivent rester inchangés');
 assert.ok(catalogue.includes('page PDF 116'), 'Jawshan catalogue progress must match integrated pages');
 const arabicJawshan = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
@@ -77,6 +85,7 @@ for (const [page, ar, fr] of [
 const appSource = await readFile(new URL('../App.tsx', import.meta.url), 'utf8');
 assert.ok(appSource.includes('page >= 15 && page <= 58'), 'Reader comparison marker must cover the visually checked excerpt range');
 assert.ok(appSource.includes('page >= 15 && page <= 58'), 'Reader must show page-specific visual review status');
+assert.ok(appSource.includes('burda-additional'), 'Reader must expose the seven additional Burda verses as a separate entry');
 
 const ajnassArabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const ajnassFrench = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');

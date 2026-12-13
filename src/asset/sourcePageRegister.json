@@ -961,7 +961,7 @@
           ]
         }
       ],
-      "note": "Audit DOCX affiné : 248 paragraphes. Al-Burda vers 1–161 aux paragraphes Word 17–177 ; sept vers additionnels explicitement présents aux paragraphes 179–185 (en-tête au paragraphe 178) ; Al-Mudariyya vers 1–41 aux paragraphes 187–227 ; Al-Muhammadiyya vers 1–16 aux paragraphes 229–244. Les vers additionnels sont une séquence distincte, pas un supplément implicite au décompte canonique. Aucun scan de l'édition imprimée n'est joint : aucune comparaison visuelle de ces poèmes n'est attestée. Les 41 vers d'Al-Mudariyya et les 16 vers d'Al-Muhammadiyya sont désormais transcrits et traduits en français de travail depuis les paragraphes source du DOCX ; comparaison au fac-similé imprimé non effectuée. DOCX page 3 / paragraphes Word 47–56 : vers 31–40 transcrits et traduits ; recoupement textuel Markaz + Mashraba, sans comparaison visuelle au fac-similé imprimé.",
+      "note": "Audit DOCX affiné : 248 paragraphes. Al-Burda vers 1–161 aux paragraphes Word 17–177 ; sept vers additionnels explicitement présents aux paragraphes 179–185 (en-tête au paragraphe 178) ; Al-Mudariyya vers 1–41 aux paragraphes 187–227 ; Al-Muhammadiyya vers 1–16 aux paragraphes 229–244. Les vers additionnels sont une séquence distincte, pas un supplément implicite au décompte canonique. Aucun scan de l'édition imprimée n'est joint : aucune comparaison visuelle de ces poèmes n'est attestée. Les 41 vers d'Al-Mudariyya et les 16 vers d'Al-Muhammadiyya sont désormais transcrits et traduits en français de travail depuis les paragraphes source du DOCX ; comparaison au fac-similé imprimé non effectuée. DOCX page 3 / paragraphes Word 47–56 : vers 31–40 transcrits et traduits ; recoupement textuel Markaz + Mashraba, sans comparaison visuelle au fac-similé imprimé. Les sept vers additionnels (paragraphes 179–185) sont désormais traduits et intégrés dans un onglet distinct ; le décompte de 160 indiqué par le dernier vers est signalé comme divergent des 161 vers principaux.",
       "addenda": [
         {
           "id": "al-burda-additional-verses",
@@ -975,12 +975,78 @@
             185
           ],
           "count": 7,
-          "arabic": "candidate_unverified",
-          "french": "not_started",
-          "comparison": "not_compared",
+          "arabic": "transcribed_from_docx_native_paragraphs_179_to_185",
+          "french": "verses_1_to_7_working_translation",
+          "comparison": "not_compared_to_independent_witness_or_scan",
           "validation": "not_validated",
-          "integration": "not_integrated",
-          "note": "Sept paragraphes arabes distincts retrouvés après le vers 161 dans Al Bourda.docx ; l'en-tête est au paragraphe Word 178. Ne pas les fusionner au décompte principal de 161 vers ni leur attribuer une page imprimée sans correspondance source."
+          "integration": "reader_original_french_burda_additional",
+          "note": "Sept paragraphes arabes natifs (179–185), sous l'en-tête « الأبيات الملحقة في بعض النسخ ». Transcription et traduction de travail exposées dans une entrée distincte du lecteur. Aucun fac-similé ni témoin indépendant comparé. Le dernier vers compte explicitement 160 vers, alors que le corps principal du DOCX numérote 161 vers ; contradiction conservée.",
+          "sourcePageMapping": "DOCX page 7 of 10; printed edition page not established",
+          "verseEntries": [
+            {
+              "verse": 1,
+              "sourceParagraph": 179,
+              "arabic": "transcribed_from_docx_native_paragraph",
+              "french": "working_translation",
+              "comparison": "not_compared_to_independent_witness_or_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french_burda_additional"
+            },
+            {
+              "verse": 2,
+              "sourceParagraph": 180,
+              "arabic": "transcribed_from_docx_native_paragraph",
+              "french": "working_translation",
+              "comparison": "not_compared_to_independent_witness_or_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french_burda_additional"
+            },
+            {
+              "verse": 3,
+              "sourceParagraph": 181,
+              "arabic": "transcribed_from_docx_native_paragraph",
+              "french": "working_translation",
+              "comparison": "not_compared_to_independent_witness_or_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french_burda_additional"
+            },
+            {
+              "verse": 4,
+              "sourceParagraph": 182,
+              "arabic": "transcribed_from_docx_native_paragraph",
+              "french": "working_translation",
+              "comparison": "not_compared_to_independent_witness_or_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french_burda_additional"
+            },
+            {
+              "verse": 5,
+              "sourceParagraph": 183,
+              "arabic": "transcribed_from_docx_native_paragraph",
+              "french": "working_translation",
+              "comparison": "not_compared_to_independent_witness_or_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french_burda_additional"
+            },
+            {
+              "verse": 6,
+              "sourceParagraph": 184,
+              "arabic": "transcribed_from_docx_native_paragraph",
+              "french": "working_translation",
+              "comparison": "not_compared_to_independent_witness_or_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french_burda_additional"
+            },
+            {
+              "verse": 7,
+              "sourceParagraph": 185,
+              "arabic": "transcribed_from_docx_native_paragraph",
+              "french": "working_translation",
+              "comparison": "not_compared_to_independent_witness_or_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french_burda_additional"
+            }
+          ]
         }
       ],
       "scanSourceFile": "AL-Bourda_Cheikh Samba Diagne.pdf",

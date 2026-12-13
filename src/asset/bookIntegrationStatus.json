@@ -8,7 +8,7 @@
       "title": "Al-Burda et deux qasidas",
       "sourceStatus": "received_candidate",
       "source": "Library: Al Bourda.docx; fac-similé arabe AL-Bourda_Cheikh Samba Diagne.pdf (87 pages).",
-      "sourceAssessment": "Inspection directe du DOCX : 161 vers numérotés d'Al-Burda, sept vers additionnels distincts, 41 vers d'Al-Mudariyya et 16 vers d'Al-Muhammadiyya sont présents. Les séquences arabes sont extraites comme candidats, mais l'extraction textuelle présente des glyphes/diacritiques déplacés et aucune image de l'édition imprimée n'est jointe pour comparer les poèmes. Les sept vers additionnels sont localisés aux paragraphes Word 179–185, après l'en-tête du paragraphe 178. Cycle du 2026-12-07 : transcription arabe et traduction française de travail ajoutées pour les 41 vers d'Al-Mudariyya et les 16 vers d'Al-Muhammadiyya ; les lectures incertaines sont balisées dans le français. Fac-similé arabe retrouvé dans Library : AL-Bourda_Cheikh Samba Diagne.pdf (87 pages). Contrôle visuel des vers 21–30 sur les pages PDF 12–15, correspondant aux pages imprimées 9–12 ; les dix leçons arabes du dictionnaire concordent avec les images. Le témoin Markaz al-Fuhum confirme la même séquence. La traduction française reste une version de travail à relire éditorialement. Le PDF consulté contient les qasidas ; les pages examinées ne montrent pas le corps du commentaire al-Bājūrī. Cycle du 13-12-2026 : les vers 31–40 sont désormais transcrits depuis les paragraphes Word 47–56, traduits en français de travail et recoupés avec deux témoins arabes indépendants (Markaz al-Fuhum et Mashraba). La variante de négation au vers 34 est documentée ; la lecture du DOCX/Mashraba est conservée. Le scan imprimé n'a pas été retrouvé dans Library durant ce cycle, donc aucune comparaison visuelle n'est déclarée.",
+      "sourceAssessment": "Inspection directe du DOCX : 161 vers numérotés d'Al-Burda, sept vers additionnels distincts, 41 vers d'Al-Mudariyya et 16 vers d'Al-Muhammadiyya sont présents. Les séquences arabes sont extraites comme candidats, mais l'extraction textuelle présente des glyphes/diacritiques déplacés et aucune image de l'édition imprimée n'est jointe pour comparer les poèmes. Les sept vers additionnels sont localisés aux paragraphes Word 179–185, après l'en-tête du paragraphe 178. Cycle du 2026-12-07 : transcription arabe et traduction française de travail ajoutées pour les 41 vers d'Al-Mudariyya et les 16 vers d'Al-Muhammadiyya ; les lectures incertaines sont balisées dans le français. Fac-similé arabe retrouvé dans Library : AL-Bourda_Cheikh Samba Diagne.pdf (87 pages). Contrôle visuel des vers 21–30 sur les pages PDF 12–15, correspondant aux pages imprimées 9–12 ; les dix leçons arabes du dictionnaire concordent avec les images. Le témoin Markaz al-Fuhum confirme la même séquence. La traduction française reste une version de travail à relire éditorialement. Le PDF consulté contient les qasidas ; les pages examinées ne montrent pas le corps du commentaire al-Bājūrī. Cycle du 13-12-2026 : les vers 31–40 sont désormais transcrits depuis les paragraphes Word 47–56, traduits en français de travail et recoupés avec deux témoins arabes indépendants (Markaz al-Fuhum et Mashraba). La variante de négation au vers 34 est documentée ; la lecture du DOCX/Mashraba est conservée. Le scan imprimé n'a pas été retrouvé dans Library durant ce cycle, donc aucune comparaison visuelle n'est déclarée. Les sept vers additionnels des paragraphes Word 179–185 ont été transcrits et traduits dans une entrée séparée « Al-Burda — vers additionnels ». Le titre de section source indique qu'ils figurent dans certaines copies. Le décompte du dernier vers (160) diverge des 161 vers principaux numérotés dans le DOCX ; cette divergence n'est pas corrigée silencieusement.",
       "parts": [
         {
           "id": "al-burda",
@@ -146,15 +146,81 @@
           185
         ],
         "sourceHeadingParagraph": 178,
-        "arabic": "candidate_unverified",
-        "french": "not_started",
-        "comparison": "not_compared",
+        "arabic": "transcribed_from_docx_native_paragraphs_179_to_185",
+        "french": "verses_1_to_7_working_translation",
+        "comparison": "docx_native_text_transcribed_no_independent_witness_or_scan_comparison",
         "validation": "not_validated",
-        "integration": "not_integrated",
-        "note": "Sept vers explicitement présents dans le DOCX après les 161 vers principaux. À conserver dans un bloc distinct ; page mapping non établi.",
+        "integration": "separate_reader_entry_burda_additional",
+        "note": "Sept vers additionnels explicitement introduits par « الأبيات الملحقة في بعض النسخ » (vers ajoutés dans certaines copies), paragraphes Word 179–185. Transcription extraite des paragraphes natifs et traduction française de travail intégrées dans une entrée de lecteur distincte. Aucun témoin indépendant ni fac-similé comparé. Le dernier vers annonce 160 vers, alors que le DOCX numérote 161 vers principaux : contradiction conservée et signalée.",
         "sourceParagraphRange": [
           179,
           185
+        ],
+        "sourcePageMapping": "DOCX page 7 of 10; printed edition page not established",
+        "verseEntries": [
+          {
+            "verse": 1,
+            "sourceParagraph": 179,
+            "arabic": "transcribed_from_docx_native_paragraph",
+            "french": "working_translation",
+            "comparison": "not_compared_to_independent_witness_or_scan",
+            "validation": "not_validated",
+            "integration": "reader_original_french_burda_additional"
+          },
+          {
+            "verse": 2,
+            "sourceParagraph": 180,
+            "arabic": "transcribed_from_docx_native_paragraph",
+            "french": "working_translation",
+            "comparison": "not_compared_to_independent_witness_or_scan",
+            "validation": "not_validated",
+            "integration": "reader_original_french_burda_additional"
+          },
+          {
+            "verse": 3,
+            "sourceParagraph": 181,
+            "arabic": "transcribed_from_docx_native_paragraph",
+            "french": "working_translation",
+            "comparison": "not_compared_to_independent_witness_or_scan",
+            "validation": "not_validated",
+            "integration": "reader_original_french_burda_additional"
+          },
+          {
+            "verse": 4,
+            "sourceParagraph": 182,
+            "arabic": "transcribed_from_docx_native_paragraph",
+            "french": "working_translation",
+            "comparison": "not_compared_to_independent_witness_or_scan",
+            "validation": "not_validated",
+            "integration": "reader_original_french_burda_additional"
+          },
+          {
+            "verse": 5,
+            "sourceParagraph": 183,
+            "arabic": "transcribed_from_docx_native_paragraph",
+            "french": "working_translation",
+            "comparison": "not_compared_to_independent_witness_or_scan",
+            "validation": "not_validated",
+            "integration": "reader_original_french_burda_additional"
+          },
+          {
+            "verse": 6,
+            "sourceParagraph": 184,
+            "arabic": "transcribed_from_docx_native_paragraph",
+            "french": "working_translation",
+            "comparison": "not_compared_to_independent_witness_or_scan",
+            "validation": "not_validated",
+            "integration": "reader_original_french_burda_additional"
+          },
+          {
+            "verse": 7,
+            "sourceParagraph": 185,
+            "arabic": "transcribed_from_docx_native_paragraph",
+            "french": "working_translation",
+            "comparison": "not_compared_to_independent_witness_or_scan",
+            "validation": "not_validated",
+            "integration": "reader_original_french_burda_additional"
+          }
         ]
       },
       "lastUpdate": "2026-12-13"

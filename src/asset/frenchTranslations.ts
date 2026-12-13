@@ -47,6 +47,16 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     39: "Tous sollicitent auprès du Messager de Dieu une poignée de la mer ou une gorgée des pluies continues.",
     40: "Ils se tiennent tous devant lui à la limite de leur rang : ils n’en atteignent qu’un point de science ou un signe diacritique de sagesse.",
   },
+  // Traduction de travail des sept vers additionnels présents dans certaines copies.
+  'burda-additional': {
+    1: "Puis que l’agrément soit accordé à Abū Bakr, à ʿUmar, à ʿAlī et à ʿUthmān, l’homme généreux.",
+    2: "Ainsi qu’à la Famille, aux Compagnons et aux Successeurs : ils sont les gens de piété, de pureté, de mansuétude et de générosité.",
+    3: "Ô Seigneur, par l’Élu, fais-nous atteindre nos desseins et pardonne-nous ce qui est passé, ô Toi dont la générosité est immense.",
+    4: "Et pardonne, mon Dieu, à tous les musulmans, à la faveur de ce qu’ils récitent dans la mosquée al-Aqṣā et dans le Sanctuaire.",
+    5: "Par la dignité de celui dont la demeure à Ṭayba est un sanctuaire, et dont le nom constitue l’un des serments les plus solennels.",
+    6: "Voici achevée la Burda de l’Élu ; louange à Dieu au commencement comme à l’achèvement.",
+    7: "Ses vers sont au nombre de cent soixante ; dissipe par elle notre détresse, ô Toi dont la générosité est immense.",
+  },
   'al-mudariyya': {
     1: "Ô Seigneur, répands Tes bénédictions sur l’Élu issu de Muḍar, sur les prophètes et sur tous les messagers, aussi longtemps qu’ils sont évoqués.",
     2: "Et bénis, Seigneur, le Guide, sa communauté et ses compagnons, ceux qui ont diffusé les plis de la religion. [Lecture de « لِطَيِّ الدِّينِ » à confirmer.]",
