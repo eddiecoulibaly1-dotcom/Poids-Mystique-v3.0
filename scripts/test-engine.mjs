@@ -62,7 +62,7 @@ for (const id of ['ajnass', 'toukhi', 'solution18572']) {
 const catalogue = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
 for (const title of ['Al-Burda et deux qasidas', 'Kitāb al-Ajnās', 'Jawshan al-Kabīr', 'Toukhi', 'Livre Solution 18572']) assert.ok(catalogue.includes(title), 'Catalogue entry missing: '+title);
 assert.ok(catalogue.includes("title: 'Livre Solution 18572', subtitle: 'Auteur : Inconnu'"), 'Le titre officiel Livre Solution 18572 et l’auteur Inconnu doivent rester inchangés');
-assert.ok(catalogue.includes('page PDF 108'), 'Jawshan catalogue progress must match integrated pages');
+assert.ok(catalogue.includes('page PDF 116'), 'Jawshan catalogue progress must match integrated pages');
 const arabicJawshan = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
 const frenchJawshan = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
 for (const [page, ar, fr] of [
