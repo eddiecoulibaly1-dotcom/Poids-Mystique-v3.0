@@ -1,0 +1,188 @@
+{
+  "book": "Al-Burda",
+  "canonical_verses": {
+    "from": 96,
+    "to": 105
+  },
+  "source": {
+    "file": "Al Bourda.docx",
+    "library_ref": "turn6file0",
+    "physical_page": 5,
+    "docx_labels": {
+      "96": 97,
+      "97": 98,
+      "98": 99,
+      "99": 100,
+      "100": 101,
+      "101": 102,
+      "102": 103,
+      "103": 104,
+      "104": 105,
+      "105": 106
+    },
+    "note": "DOCX labels 97–106 correspond to canonical verses 96–105; OCR text has damaged diacritics and some lexical readings."
+  },
+  "statuses": {
+    "source": "identified",
+    "arabic_transcription": "collated_with_multiple_text_witnesses_visual_scan_pending",
+    "french_translation": "working_translation_complete",
+    "comparison": "textual_comparison_complete_visual_pending",
+    "validation": "pending_independent_review",
+    "integration": "documentation_only_reader_integration_pending",
+    "tests": "not_run_reader_module_not_yet_integrated"
+  },
+  "verses": [
+    {
+      "verse": 96,
+      "arabic": "مَا حُورِبَتْ قَطُّ إِلَّا عَادَ مِنْ حَرْبٍ أَعْدَى الْأَعَادِي إِلَيْهَا مُلْقِيَ السَّلَمِ",
+      "french": "Jamais on ne l'a combattue sans que, de ce combat, le plus acharné de ses adversaires ne revienne en déposant les armes.",
+      "source_page": 5,
+      "source_docx_label": 97,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_text_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 97,
+      "arabic": "رَدَّتْ بَلَاغَتُهَا دَعْوَى مُعَارِضِهَا رَدَّ الْغَيُورِ يَدَ الْجَانِي عَنِ الْحُرَمِ",
+      "french": "Son éloquence a réfuté la prétention de celui qui lui oppose un discours rival, comme un homme jaloux de l'honneur écarte la main de l'agresseur loin de ce qui lui est sacré.",
+      "source_page": 5,
+      "source_docx_label": 98,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_text_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 98,
+      "arabic": "لَهَا مَعَانٍ كَمَوْجِ الْبَحْرِ فِي مَدَدٍ وَفَوْقَ جَوْهَرِهِ فِي الْحُسْنِ وَالْقِيَمِ",
+      "french": "Ses significations sont comme les vagues de la mer dans leur abondance ; elles surpassent même les joyaux de cette mer par leur beauté et leur valeur.",
+      "source_page": 5,
+      "source_docx_label": 99,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_text_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 99,
+      "arabic": "فَمَا تُعَدُّ وَلَا تُحْصَى عَجَائِبُهَا وَلَا تُسَامُ عَلَى الْإِكْثَارِ بِالسَّأَمِ",
+      "french": "Ses merveilles ne se comptent ni ne se dénombrent, et sa récitation répétée ne suscite jamais de lassitude.",
+      "source_page": 5,
+      "source_docx_label": 100,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_text_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 100,
+      "arabic": "قَرَّتْ بِهَا عَيْنُ قَارِيهَا فَقُلْتُ لَهُ لَقَدْ ظَفَرْتَ بِحَبْلِ اللَّهِ فَاعْتَصِمِ",
+      "french": "L'œil de celui qui la récite en trouve un profond apaisement. Je lui dis alors : « Tu as assurément saisi la corde de Dieu ; attache-toi fermement à elle. »",
+      "source_page": 5,
+      "source_docx_label": 101,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_text_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 101,
+      "arabic": "إِنْ تَتْلُهَا خِيفَةً مِنْ حَرِّ نَارِ لَظَى أَطْفَأْتَ حَرَّ لَظَى مِنْ وِرْدِهَا الشَّبِمِ",
+      "french": "Si tu la récites par crainte de l'ardeur du feu de Laẓā, tu éteins cette ardeur grâce à la fraîcheur de sa récitation.",
+      "source_page": 5,
+      "source_docx_label": 102,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_text_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 102,
+      "arabic": "كَأَنَّهَا الْحَوْضُ تَبْيَضُّ الْوُجُوهُ بِهِ مِنَ الْعُصَاةِ وَقَدْ جَاؤُوهُ كَالْحُمَمِ",
+      "french": "Elle est comme le Bassin auprès duquel les visages des pécheurs deviennent lumineux, alors qu'ils y étaient venus noirs comme des charbons.",
+      "source_page": 5,
+      "source_docx_label": 103,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_text_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 103,
+      "arabic": "وَكَالصِّرَاطِ وَكَالْمِيزَانِ مَعْدِلَةً فَالْقِسْطُ مِنْ غَيْرِهَا فِي النَّاسِ لَمْ يَقُمِ",
+      "french": "Elle est aussi semblable au Pont et à la Balance par son équité : sans elle, la justice ne pourrait s'établir parmi les hommes.",
+      "source_page": 5,
+      "source_docx_label": 104,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_text_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 104,
+      "arabic": "لَا تَعْجَبَنْ لِحَسُودٍ رَاحَ يُنْكِرُهَا تَجَاهُلًا وَهْوَ عَيْنُ الْحَاذِقِ الْفَهِمِ",
+      "french": "Ne t'étonne pas qu'un envieux se mette à la nier par feinte ignorance, alors qu'il est lui-même perspicace et parfaitement averti.",
+      "source_page": 5,
+      "source_docx_label": 105,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_text_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 105,
+      "arabic": "قَدْ تُنْكِرُ الْعَيْنُ ضَوْءَ الشَّمْسِ مِنْ رَمَدٍ وَيُنْكِرُ الْفَمُ طَعْمَ الْمَاءِ مِنْ سَقَمِ",
+      "french": "L'œil peut nier l'éclat du soleil à cause d'une affection qui l'irrite ; de même, la bouche peut méconnaître le goût de l'eau sous l'effet de la maladie.",
+      "source_page": 5,
+      "source_docx_label": 106,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_text_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    }
+  ],
+  "variants": [
+    {
+      "verse": 101,
+      "field": "second hemistich",
+      "readings": [
+        "أَطْفَأْتَ حَرَّ لَظَى",
+        "أَطْفَأْتَ نَارَ لَظَى"
+      ],
+      "selected": "أَطْفَأْتَ حَرَّ لَظَى",
+      "reason": "Salawat reading; DOCX OCR cannot resolve the reading; retain alternative in apparatus."
+    }
+  ]
+}
