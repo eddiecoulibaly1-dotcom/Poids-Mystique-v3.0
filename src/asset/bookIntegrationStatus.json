@@ -148,10 +148,10 @@
         "sourceHeadingParagraph": 178,
         "arabic": "transcribed_from_docx_native_paragraphs_179_to_185",
         "french": "verses_1_to_7_working_translation",
-        "comparison": "docx_native_text_transcribed_no_independent_witness_or_scan_comparison",
+        "comparison": "textually_compared_with_bajuri_and_salawat_no_scan",
         "validation": "not_validated",
         "integration": "separate_reader_entry_burda_additional",
-        "note": "Sept vers additionnels explicitement introduits par « الأبيات الملحقة في بعض النسخ » (vers ajoutés dans certaines copies), paragraphes Word 179–185. Transcription extraite des paragraphes natifs et traduction française de travail intégrées dans une entrée de lecteur distincte. Aucun témoin indépendant ni fac-similé comparé. Le dernier vers annonce 160 vers, alors que le DOCX numérote 161 vers principaux : contradiction conservée et signalée.",
+        "note": "Sept vers additionnels introduits dans le DOCX par « الأبيات الملحقة في بعض النسخ ». Le commentaire d'al-Bājūrī les signale dans certaines copies et précise qu'aucun commentateur ne les a expliqués ; Salawat les présente comme ajoutés ultérieurement et non issus du noyau original. Les textes concordent globalement avec le DOCX ; traduction de travail intégrée séparément. Aucun fac-similé de la source Library comparé. Le dernier vers annonce 160 vers alors que le DOCX numérote 161 vers principaux : divergence conservée, sans conclusion sur la recension.",
         "sourceParagraphRange": [
           179,
           185
@@ -163,7 +163,7 @@
             "sourceParagraph": 179,
             "arabic": "transcribed_from_docx_native_paragraph",
             "french": "working_translation",
-            "comparison": "not_compared_to_independent_witness_or_scan",
+            "comparison": "textually_compared_with_bajuri_and_salawat_no_scan",
             "validation": "not_validated",
             "integration": "reader_original_french_burda_additional"
           },
@@ -172,7 +172,7 @@
             "sourceParagraph": 180,
             "arabic": "transcribed_from_docx_native_paragraph",
             "french": "working_translation",
-            "comparison": "not_compared_to_independent_witness_or_scan",
+            "comparison": "textually_compared_with_bajuri_and_salawat_no_scan",
             "validation": "not_validated",
             "integration": "reader_original_french_burda_additional"
           },
@@ -181,7 +181,7 @@
             "sourceParagraph": 181,
             "arabic": "transcribed_from_docx_native_paragraph",
             "french": "working_translation",
-            "comparison": "not_compared_to_independent_witness_or_scan",
+            "comparison": "textually_compared_with_bajuri_and_salawat_no_scan",
             "validation": "not_validated",
             "integration": "reader_original_french_burda_additional"
           },
@@ -190,7 +190,7 @@
             "sourceParagraph": 182,
             "arabic": "transcribed_from_docx_native_paragraph",
             "french": "working_translation",
-            "comparison": "not_compared_to_independent_witness_or_scan",
+            "comparison": "textually_compared_with_bajuri_and_salawat_no_scan",
             "validation": "not_validated",
             "integration": "reader_original_french_burda_additional"
           },
@@ -199,7 +199,7 @@
             "sourceParagraph": 183,
             "arabic": "transcribed_from_docx_native_paragraph",
             "french": "working_translation",
-            "comparison": "not_compared_to_independent_witness_or_scan",
+            "comparison": "textually_compared_with_bajuri_and_salawat_no_scan",
             "validation": "not_validated",
             "integration": "reader_original_french_burda_additional"
           },
@@ -208,7 +208,7 @@
             "sourceParagraph": 184,
             "arabic": "transcribed_from_docx_native_paragraph",
             "french": "working_translation",
-            "comparison": "not_compared_to_independent_witness_or_scan",
+            "comparison": "textually_compared_with_bajuri_and_salawat_no_scan",
             "validation": "not_validated",
             "integration": "reader_original_french_burda_additional"
           },
@@ -217,7 +217,7 @@
             "sourceParagraph": 185,
             "arabic": "transcribed_from_docx_native_paragraph",
             "french": "working_translation",
-            "comparison": "not_compared_to_independent_witness_or_scan",
+            "comparison": "textually_compared_with_bajuri_and_salawat_no_scan",
             "validation": "not_validated",
             "integration": "reader_original_french_burda_additional"
           }

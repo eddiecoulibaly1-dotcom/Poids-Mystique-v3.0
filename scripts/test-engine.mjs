@@ -60,6 +60,7 @@ assert.deepEqual(burda.additionalVerses.sourceParagraphs, [179,180,181,182,183,1
 assert.equal(burda.additionalVerses.integration, 'separate_reader_entry_burda_additional');
 assert.equal(burda.additionalVerses.arabic, 'transcribed_from_docx_native_paragraphs_179_to_185');
 assert.equal(burda.additionalVerses.french, 'verses_1_to_7_working_translation');
+assert.equal(burda.additionalVerses.comparison, 'textually_compared_with_bajuri_and_salawat_no_scan');
 assert.equal(burda.additionalVerses.validation, 'not_validated');
 assert.equal(burda.additionalVerses.verseEntries.length, 7);
 const additionalArabicCorpus = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');

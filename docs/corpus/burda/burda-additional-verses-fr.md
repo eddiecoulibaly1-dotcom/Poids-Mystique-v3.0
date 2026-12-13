@@ -28,10 +28,16 @@ Voici achevée la Burda de l’Élu ; louange à Dieu au commencement comme à l
 7. **أَبْيَاتُهَا قَدْ أَتَتْ سِتِّينَ مَعَ مِائَةٍ فَرِّجْ بِهَا كَرْبَنَا يَا وَاسِعَ الكَرَمِ**  
 Ses vers sont au nombre de cent soixante ; dissipe par elle notre détresse, ô Toi dont la générosité est immense.
 
+## Témoins textuels et réserves
+
+- Le commentaire d'al-Bājūrī indique que ces vers se trouvent dans certaines copies et qu'aucun des commentateurs ne les a expliqués. [Témoin al-Bājūrī](https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=71).
+- Salawat les décrit explicitement comme sept vers ajoutés ultérieurement et ne faisant pas partie du texte original de l'Imam al-Būṣīrī. [Témoin Salawat](https://salawat.com/ar/قصيدة-البردة/).
+- Le texte du DOCX concorde globalement avec ces témoins ; les variantes de formulation restent à contrôler dans une édition critique.
+
 ## Réserves et divergences
 
 - Le dernier vers indique explicitement **سِتِّينَ مَعَ مِائَةٍ** (« cent soixante »), alors que le corps principal du même DOCX comporte 161 vers numérotés. La divergence est conservée ; aucun décompte n'est corrigé silencieusement.
-- Les sept vers sont transcrits depuis les paragraphes Word natifs. Ils n'ont pas encore été comparés à un fac-similé indépendant ni à une autre recension.
+- Les sept vers sont transcrits depuis les paragraphes Word natifs et comparés textuellement aux témoins al-Bājūrī et Salawat. Ils n'ont pas été comparés visuellement au fac-similé Library ; la validation philologique indépendante reste en attente.
 - La traduction est une version de travail ; validation philologique indépendante en attente.
 - Le vers 5 emploie Ṭayba comme désignation de Médine ; cette identification est conservée sans ajouter d'explication dans le texte traduit.
 

@@ -39,7 +39,7 @@ export const CORPUS: CorpusBook[] = [
   },
   {
     id: 'burda-additional', title: 'Al-Burda — vers additionnels', subtitle: 'الأبيات الملحقة في بعض النسخ', pages: 7,
-    source: 'Al Bourda.docx, page 7, paragraphes Word 179–185. Sept vers signalés comme présents dans certaines copies ; transcription arabe et traduction française de travail affichées séparément. Comparaison à un témoin indépendant et validation éditoriale en attente.',
+    source: 'Al Bourda.docx, page 7, paragraphes Word 179–185. Al-Bājūrī les signale dans certaines copies ; Salawat les présente comme ajouts postérieurs, hors du texte original. Sept vers affichés séparément en arabe et en français de travail ; validation éditoriale et comparaison au fac-similé en attente. Le dernier vers annonce 160 vers, contre 161 numérotés dans le corps principal du DOCX.',
     file: 'Al Bourda.docx', available: false, sourceStatus: 'received_candidate'
   },
   {
