@@ -123,4 +123,5 @@
 1. La page 9/10 est une transcription OCR extraite du DOCX ; les images du fac-similé imprimé n'ont pas été établies pour ce lot.
 2. Aucun commentaire d'al-Bājūrī n'est disponible dans les pages effectivement extraites du DOCX.
 3. Les huit entrées sont déjà présentes dans les dictionnaires ; ce commit est documentaire et ne prétend pas intégrer une seconde version au lecteur.
-4. Tests TypeScript, Abjad, RTL, navigation, sélecteur et régression : non exécutés pour ce lot.
+4. Les clés françaises 9–12 et 14–16 ont ensuite été révisées dans `src/asset/frenchTranslations.ts` sur la même branche ; la clé 13 reste inchangée tant que sa lecture arabe n'est pas résolue. Aucun doublon de clé n'a été ajouté.
+5. Tests TypeScript, Abjad, RTL, navigation, sélecteur et régression : non exécutés localement ; le workflow GitHub déclenché par les commits d'intégration doit être contrôlé séparément.
