@@ -1,0 +1,168 @@
+{
+  "book": "Al-Burda",
+  "canonical_verses": {
+    "from": 116,
+    "to": 125
+  },
+  "source": {
+    "file": "Al Bourda.docx",
+    "library_file_id": "file_0000000046fc8210abec17c5acd51bc3",
+    "physical_page": 6,
+    "ocr_labels": {
+      "from": 117,
+      "to": 126
+    },
+    "note": "OCR numbering is offset +1; canonical numbering follows Arabic witnesses."
+  },
+  "statuses": {
+    "source": "identified",
+    "arabic_transcription": "collated_against_multiple_arabic_witnesses_visual_validation_pending",
+    "french_translation": "working_translation_complete",
+    "comparison": "textual_comparison_complete_visual_and_original_commentary_pending",
+    "validation": "pending_independent_review",
+    "integration": "documentation_only_reader_integration_pending",
+    "tests": "not_run"
+  },
+  "verses": [
+    {
+      "verse": 116,
+      "arabic": "بُشْرَى لَنَا مَعْشَرَ الْإِسْلَامِ إِنَّ لَنَا مِنَ الْعِنَايَةِ رُكْنًا غَيْرَ مُنْهَدِمِ",
+      "french": "Bonne nouvelle pour nous, communauté de l'islam : nous avons, par la sollicitude divine, un appui qui ne saurait s'effondrer.",
+      "source_page": 6,
+      "source_docx_label": 117,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_arabic_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 117,
+      "arabic": "لَمَّا دَعَا اللَّهُ دَاعِينَا لِطَاعَتِهِ بِأَكْرَمِ الرُّسُلِ كُنَّا أَكْرَمَ الْأُمَمِ",
+      "french": "Lorsque Dieu nous appela à Lui obéir par l'intermédiaire du plus noble des messagers, nous devînmes la plus noble des communautés.",
+      "source_page": 6,
+      "source_docx_label": 118,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_arabic_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 118,
+      "arabic": "رَاعَتْ قُلُوبَ الْعِدَا أَنْبَاءُ بِعْثَتِهِ كَنَبْأَةٍ أَجْفَلَتْ غُفْلًا مِنَ الْغَنَمِ",
+      "french": "Les nouvelles de sa mission épouvantèrent les cœurs de ses ennemis, comme un cri soudain effraie un troupeau de moutons inattentifs.",
+      "source_page": 6,
+      "source_docx_label": 119,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_arabic_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 119,
+      "arabic": "مَا زَالَ يَلْقَاهُمْ فِي كُلِّ مُعْتَرَكٍ حَتَّى حَكَوْا بِالْقَنَا لَحْمًا عَلَى وَضَمِ",
+      "french": "Il les affronta sans relâche dans chaque rencontre, jusqu'à ce que les lances les eussent réduits à l'état de chair déposée sur une claie de boucher.",
+      "source_page": 6,
+      "source_docx_label": 120,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_arabic_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 120,
+      "arabic": "وَدُّوا الْفِرَارَ فَكَادُوا يَغْبِطُونَ بِهِ أَشْلَاءَ شَالَتْ مَعَ الْعِقْبَانِ وَالرَّخَمِ",
+      "french": "Ils auraient voulu fuir ; ils en vinrent presque à envier les dépouilles emportées dans les airs par les aigles et les vautours.",
+      "source_page": 6,
+      "source_docx_label": 121,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_arabic_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 121,
+      "arabic": "تَمْضِي اللَّيَالِي وَلَا يَدْرُونَ عِدَّتَهَا مَا لَمْ تَكُنْ مِنْ لَيَالِي الْأَشْهُرِ الْحُرُمِ",
+      "french": "Les nuits passaient sans qu'ils en sachent le nombre, sauf lorsqu'il s'agissait des nuits des mois sacrés.",
+      "source_page": 6,
+      "source_docx_label": 122,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_arabic_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 122,
+      "arabic": "كَأَنَّمَا الدِّينُ ضَيْفٌ حَلَّ سَاحَتَهُمْ بِكُلِّ قَرْمٍ إِلَى لَحْمِ الْعِدَا قَرِمِ",
+      "french": "On aurait dit que la religion était un hôte venu séjourner chez eux, accueilli par chaque noble guerrier ardent à combattre l'ennemi.",
+      "source_page": 6,
+      "source_docx_label": 123,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_arabic_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 123,
+      "arabic": "يَجُرُّ بَحْرَ خَمِيسٍ فَوْقَ سَابِحَةٍ يَرْمِي بِمَوْجٍ مِنَ الْأَبْطَالِ مُلْتَطِمِ",
+      "french": "Il entraînait une véritable mer d'armée sur une monture rapide, qui déferlait en lançant des vagues de héros se heurtant les uns aux autres.",
+      "source_page": 6,
+      "source_docx_label": 124,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_arabic_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 124,
+      "arabic": "مِنْ كُلِّ مُنْتَدِبٍ لِلَّهِ مُحْتَسِبٍ يَسْطُو بِمُسْتَأْصِلٍ لِلْكُفْرِ مُصْطَلِمِ",
+      "french": "Chacun s'était engagé pour Dieu, espérant Sa récompense ; il frappait avec une force qui déracinait l'impiété et en extirpait les racines.",
+      "source_page": 6,
+      "source_docx_label": 125,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_arabic_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 125,
+      "arabic": "حَتَّى غَدَتْ مِلَّةُ الْإِسْلَامِ وَهْيَ بِهِمْ مِنْ بَعْدِ غُرْبَتِهَا مَوْصُولَةَ الرَّحِمِ",
+      "french": "Ainsi la communauté de l'islam, grâce à eux, après son étrangeté et son isolement, retrouva des liens de parenté et de solidarité.",
+      "source_page": 6,
+      "source_docx_label": 126,
+      "source_status": "identified",
+      "transcription_status": "textually_collated_visual_pending",
+      "translation_status": "working_translation_complete",
+      "comparison_status": "multiple_arabic_witnesses_visual_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "documentation_only",
+      "tests_status": "not_run"
+    }
+  ]
+}
