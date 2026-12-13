@@ -108,6 +108,26 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     74: 'مِثْلَ الْغَمَامَةِ أَنَّى سَارَ سَائِرَةً تَقِيهِ حَرَّ وَطِيسٍ لِلْهَجِيرِ حَمِي',
     // Al-Burda, vers canonique 75; DOCX page 4, étiquette DOCX 76.
     75: 'أَقْسَمْتُ بِالْقَمَرِ الْمُنْشَقِّ إِنَّ لَهُ مِنْ قَلْبِهِ نِسْبَةً مَبْرُورَةَ الْقَسَمِ',
+    // Al-Burda, vers canonique 76; DOCX page 4, étiquette DOCX 77.
+    76: 'وَمَا حَوَى الْغَارُ مِنْ خَيْرٍ وَمِنْ كَرَمٍ وَكُلُّ طَرْفٍ مِنَ الْكُفَّارِ عَنْهُ عَمِي',
+    // Al-Burda, vers canonique 77; DOCX page 4, étiquette DOCX 78.
+    77: 'فَالصِّدْقُ فِي الْغَارِ وَالصِّدِّيقُ لَمْ يَرِمَا وَهُمْ يَقُولُونَ مَا بِالْغَارِ مِنْ أَرِمِ',
+    // Al-Burda, vers canonique 78; DOCX page 4, étiquette DOCX 79.
+    78: 'ظَنُّوا الْحَمَامَ وَظَنُّوا الْعَنْكَبُوتَ عَلَى خَيْرِ الْبَرِيَّةِ لَمْ تَنْسُجْ وَلَمْ تَحُمِ',
+    // Al-Burda, vers canonique 79; DOCX page 4, étiquette DOCX 80.
+    79: 'وِقَايَةُ اللَّهِ أَغْنَتْ عَنْ مُضَاعَفَةٍ مِنَ الدُّرُوعِ وَعَنْ عَالٍ مِنَ الْأُطُمِ',
+    // Al-Burda, vers canonique 80; DOCX page 4, étiquette DOCX 81.
+    80: 'مَا سَامَنِي الدَّهْرُ ضَيْمًا وَاسْتَجَرْتُ بِهِ إِلَّا وَنِلْتُ جِوَارًا مِنْهُ لَمْ يُضَمِ',
+    // Al-Burda, vers canonique 81; DOCX page 4, étiquette DOCX 82.
+    81: 'وَلَا الْتَمَسْتُ غِنَى الدَّارَيْنِ مِنْ يَدِهِ إِلَّا اسْتَلَمْتُ النَّدَى مِنْ خَيْرِ مُسْتَلَمِ',
+    // Al-Burda, vers canonique 82; DOCX page 4, étiquette DOCX 83.
+    82: 'لَا تُنْكِرِ الْوَحْيَ مِنْ رُؤْيَاهُ إِنَّ لَهُ قَلْبًا إِذَا نَامَتِ الْعَيْنَانِ لَمْ يَنَمِ',
+    // Al-Burda, vers canonique 83; DOCX page 4, étiquette DOCX 84.
+    83: 'وَذَاكَ حِينَ بُلُوغٍ مِنْ نُبُوَّتِهِ فَلَيْسَ يُنْكَرُ فِيهِ حَالُ مُحْتَلِمِ',
+    // Al-Burda, vers canonique 84; DOCX page 4, étiquette DOCX 85.
+    84: 'تَبَارَكَ اللَّهُ مَا وَحْيٌ بِمُكْتَسَبٍ وَلَا نَبِيٌّ عَلَى غَيْبٍ بِمُتَّهَمِ',
+    // Al-Burda, vers canonique 85; DOCX page 5, étiquette DOCX 86.
+    85: 'كَمْ أَبْرَأَتْ وَصَبًا بِاللَّمْسِ رَاحَتُهُ وَأَطْلَقَتْ أَرِبًا مِنْ رِبْقَةِ اللَّمَمِ',
   },
   // Sept vers additionnels conservés séparément des 161 vers principaux.
   'burda-additional': {
