@@ -88,6 +88,26 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     64: 'كَأَنَّ بِالنَّارِ مَا بِالْمَاءِ مِنْ بَلَلٍ حُزْنًا وَبِالْمَاءِ مَا بِالنَّارِ مِنْ ضَرَمِ',
     // Al-Burda, vers canonique 65; DOCX page 3–4 (numérotation imprimée du DOCX décalée de +1).
     65: 'وَالْجِنُّ تَهْتِفُ وَالْأَنْوَارُ سَاطِعَةٌ وَالْحَقُّ يَظْهَرُ مِنْ مَعْنًى وَمِنْ كَلِمِ',
+    // Al-Burda, vers canonique 66; DOCX page 4, étiquette DOCX 67.
+    66: 'عَمُوا وَصَمُّوا فَإِعْلَانُ الْبَشَائِرِ لَمْ تُسْمَعْ وَبَارِقَةُ الْإِنْذَارِ لَمْ تُشَمِ',
+    // Al-Burda, vers canonique 67; DOCX page 4, étiquette DOCX 68.
+    67: 'مِنْ بَعْدِ مَا أَخْبَرَ الْأَقْوَامَ كَاهِنُهُمْ بِأَنَّ دِينَهُمُ الْمُعْوَجَّ لَمْ يَقُمِ',
+    // Al-Burda, vers canonique 68; DOCX page 4, étiquette DOCX 69.
+    68: 'وَبَعْدَ مَا عَايَنُوا فِي الْأُفْقِ مِنْ شُهُبٍ مُنْقَضَّةٍ وَفْقَ مَا فِي الْأَرْضِ مِنْ صَنَمِ',
+    // Al-Burda, vers canonique 69; DOCX page 4, étiquette DOCX 70.
+    69: 'حَتَّى غَدَا عَنْ طَرِيقِ الْوَحْيِ مُنْهَزِمٌ مِنَ الشَّيَاطِينِ يَقْفُو إِثْرَ مُنْهَزِمِ',
+    // Al-Burda, vers canonique 70; DOCX page 4, étiquette DOCX 71.
+    70: 'كَأَنَّهُمْ هَرَبًا أَبْطَالُ أَبْرَهَةٍ أَوْ عَسْكَرٌ بِالْحَصَى مِنْ رَاحَتَيْهِ رُمِي',
+    // Al-Burda, vers canonique 71; DOCX page 4, étiquette DOCX 72.
+    71: 'نَبْذًا بِهِ بَعْدَ تَسْبِيحٍ بِبَطْنِهِمَا نَبْذَ الْمُسَبِّحِ مِنْ أَحْشَاءِ مُلْتَقِمِ',
+    // Al-Burda, vers canonique 72; DOCX page 4, étiquette DOCX 73.
+    72: 'جَاءَتْ لِدَعْوَتِهِ الْأَشْجَارُ سَاجِدَةً تَمْشِي إِلَيْهِ عَلَى سَاقٍ بِلَا قَدَمِ',
+    // Al-Burda, vers canonique 73; DOCX page 4, étiquette DOCX 74.
+    73: 'كَأَنَّمَا سَطَرَتْ سَطْرًا لِمَا كَتَبَتْ فُرُوعُهَا مِنْ بَدِيعِ الْخَطِّ بِاللَّقَمِ',
+    // Al-Burda, vers canonique 74; DOCX page 4, étiquette DOCX 75.
+    74: 'مِثْلَ الْغَمَامَةِ أَنَّى سَارَ سَائِرَةً تَقِيهِ حَرَّ وَطِيسٍ لِلْهَجِيرِ حَمِي',
+    // Al-Burda, vers canonique 75; DOCX page 4, étiquette DOCX 76.
+    75: 'أَقْسَمْتُ بِالْقَمَرِ الْمُنْشَقِّ إِنَّ لَهُ مِنْ قَلْبِهِ نِسْبَةً مَبْرُورَةَ الْقَسَمِ',
   },
   // Sept vers additionnels conservés séparément des 161 vers principaux.
   'burda-additional': {
