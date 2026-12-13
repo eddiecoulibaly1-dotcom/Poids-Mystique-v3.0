@@ -24,7 +24,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     17: 'Qui donc pourra retenir son élan lorsqu’elle s’égare, comme on retient l’élan des chevaux au moyen des rênes ?',
     18: 'Ne cherche donc pas à briser son appétit par les péchés : la nourriture ne fait qu’accroître l’appétit du glouton.',
     19: 'L’âme est comme un enfant : si tu le laisses sans discipline, il grandit en aimant la tétée ; si tu le sevrer, il se laisse sevrer.',
-    20: 'Détourne donc son désir et prends garde à ne pas lui en confier la conduite : le désir, lorsqu’il domine, rend sourd ou déshonore. [Le double emploi de يُصِمْ / يَصِمِ est à confirmer.]'
+    20: 'Détourne donc son désir et prends garde à ne pas lui en confier la conduite : le désir, lorsqu’il domine, rend sourd ou déshonore. [Le double emploi de يُصِمْ / يَصِمِ est à confirmer.]',
     // Vers 21–30 : traduction de travail établie depuis l'arabe ; contrôle du fac-similé imprimé en attente.
     21: "Combien de fois un plaisir a-t-il paru délicieux à l’homme, alors qu’il était mortel, sans qu’il sache que le poison se cache dans le mets gras !",
     22: "Méfie-toi des pièges de la faim comme de ceux de la satiété : il arrive qu’une faim prolongée soit moins mauvaise que l’excès qui provoque l’indigestion.",
