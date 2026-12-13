@@ -1,10 +1,10 @@
-# Al-Burda — vers 51 à 56 : transcription arabe et traduction française de travail
+# Al-Burda — étiquettes DOCX 51 à 56 (vers canoniques 50 à 55)
 
 ## Provenance et méthode
 
 Source Library : **Al Bourda.docx**, page 3/10, section « Burdat al-madih ». Le texte extrait de cette page présente des signes diacritiques et des caractères déformés par l'OCR. La transcription ci-dessous est normalisée à partir de la lecture des mots reconnaissables et de la leçon poétique usuelle ; elle doit encore être collationnée visuellement avec le fac-similé arabe indépendant avant validation définitive.
 
-Pagination : page 3 du DOCX ; vers canoniques 51–56. Aucun numéro de page imprimé du manuscrit n'est inféré.
+Correction importante : les numéros 51–56 imprimés dans le DOCX sont des étiquettes locales décalées de +1. Ils correspondent aux vers canoniques 50–55. Le premier (DOCX 51 : « وكيف يدرك في الدنيا... ») est le vers canonique 50 déjà intégré sous la clé 50 ; il ne doit pas être dupliqué. Les DOCX 52–56 correspondent aux canoniques 51–55. La pagination imprimée du fac-similé n'est pas inférée.
 
 ## 51
 
@@ -91,4 +91,4 @@ Il est comparable à la fleur dans sa délicatesse, à la pleine lune dans sa no
 | Intégration dans les dictionnaires du lecteur | Non effectuée dans ce lot |
 | Tests applicatifs | Non exécutés |
 
-Ce document est un lot documentaire préparatoire. Il ne doit pas être comptabilisé comme intégré dans les vues Original/Français avant collation du fac-similé et modification vérifiée des fichiers applicatifs.
+Ce document historique décrit le lot documentaire préparatoire. Depuis, les vers canoniques 51–55 ont été ajoutés aux dictionnaires du lecteur dans le lot de consolidation 51–65 ; le vers DOCX 51 reste le vers canonique 50 déjà présent. La comparaison visuelle et la validation indépendante demeurent en attente.
