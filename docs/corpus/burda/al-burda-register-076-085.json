@@ -1,0 +1,179 @@
+{
+  "book": "Al-Burda",
+  "canonical_verses": {
+    "from": 76,
+    "to": 85
+  },
+  "source": {
+    "file": "Al Bourda.docx",
+    "library_ref": "turn4file0",
+    "pages": [
+      4,
+      5
+    ],
+    "docx_labels": {
+      "76": 77,
+      "77": 78,
+      "78": 79,
+      "79": 80,
+      "80": 81,
+      "81": 82,
+      "82": 83,
+      "83": 84,
+      "84": 85,
+      "85": 86
+    },
+    "note": "DOCX labels 77–86 correspond to canonical verses 76–85."
+  },
+  "statuses": {
+    "source": "identified",
+    "arabic_transcription": "integrated_normalized_from_ocr",
+    "french_translation": "integrated_working_translation",
+    "comparison": "secondary_textual_witnesses_and_commentary_partial_visual_scan_pending",
+    "validation": "pending_independent_review",
+    "integration": "reader_dictionaries_original_french",
+    "tests": "assertions_added_ci_pending"
+  },
+  "verses": [
+    {
+      "verse": 76,
+      "arabic": "وَمَا حَوَى الْغَارُ مِنْ خَيْرٍ وَمِنْ كَرَمٍ وَكُلُّ طَرْفٍ مِنَ الْكُفَّارِ عَنْهُ عَمِي",
+      "french": "La grotte abritait tant de bien et de noblesse, tandis que tous les regards des mécréants demeuraient aveugles à son sujet.",
+      "source_page": 4,
+      "source_docx_label": 77,
+      "source_status": "identified",
+      "transcription_status": "normalized_candidate_integrated",
+      "translation_status": "working_translation_integrated",
+      "comparison_status": "secondary_textual_partial_visual_pending",
+      "validation_status": "not_validated",
+      "integration_status": "reader_dictionaries",
+      "tests_status": "assertions_added_not_run"
+    },
+    {
+      "verse": 77,
+      "arabic": "فَالصِّدْقُ فِي الْغَارِ وَالصِّدِّيقُ لَمْ يَرِمَا وَهُمْ يَقُولُونَ مَا بِالْغَارِ مِنْ أَرِمِ",
+      "french": "Le Véridique et Abū Bakr, le très véridique, demeurèrent dans la grotte sans la quitter, tandis que les autres disaient : « Il n’y a personne dans la grotte. »",
+      "source_page": 4,
+      "source_docx_label": 78,
+      "source_status": "identified",
+      "transcription_status": "normalized_candidate_integrated",
+      "translation_status": "working_translation_integrated",
+      "comparison_status": "secondary_textual_partial_visual_pending",
+      "validation_status": "not_validated",
+      "integration_status": "reader_dictionaries",
+      "tests_status": "assertions_added_not_run"
+    },
+    {
+      "verse": 78,
+      "arabic": "ظَنُّوا الْحَمَامَ وَظَنُّوا الْعَنْكَبُوتَ عَلَى خَيْرِ الْبَرِيَّةِ لَمْ تَنْسُجْ وَلَمْ تَحُمِ",
+      "french": "Ils crurent que la colombe et l’araignée n’avaient ni tissé leur toile ni tournoyé autour du Meilleur des créatures.",
+      "source_page": 4,
+      "source_docx_label": 79,
+      "source_status": "identified",
+      "transcription_status": "normalized_candidate_integrated",
+      "translation_status": "working_translation_integrated",
+      "comparison_status": "secondary_textual_partial_visual_pending",
+      "validation_status": "not_validated",
+      "integration_status": "reader_dictionaries",
+      "tests_status": "assertions_added_not_run"
+    },
+    {
+      "verse": 79,
+      "arabic": "وِقَايَةُ اللَّهِ أَغْنَتْ عَنْ مُضَاعَفَةٍ مِنَ الدُّرُوعِ وَعَنْ عَالٍ مِنَ الْأُطُمِ",
+      "french": "La protection de Dieu les dispensa de superposer les cuirasses et de se retrancher dans une forteresse élevée.",
+      "source_page": 4,
+      "source_docx_label": 80,
+      "source_status": "identified",
+      "transcription_status": "normalized_candidate_integrated",
+      "translation_status": "working_translation_integrated",
+      "comparison_status": "secondary_textual_partial_visual_pending",
+      "validation_status": "not_validated",
+      "integration_status": "reader_dictionaries",
+      "tests_status": "assertions_added_not_run"
+    },
+    {
+      "verse": 80,
+      "arabic": "مَا سَامَنِي الدَّهْرُ ضَيْمًا وَاسْتَجَرْتُ بِهِ إِلَّا وَنِلْتُ جِوَارًا مِنْهُ لَمْ يُضَمِ",
+      "french": "Jamais le temps ne m’a infligé une injustice sans que je cherche refuge auprès de lui ; j’ai alors obtenu de lui une protection qui ne fut pas violée.",
+      "source_page": 4,
+      "source_docx_label": 81,
+      "source_status": "identified",
+      "transcription_status": "normalized_candidate_integrated",
+      "translation_status": "working_translation_integrated",
+      "comparison_status": "secondary_textual_partial_visual_pending",
+      "validation_status": "not_validated",
+      "integration_status": "reader_dictionaries",
+      "tests_status": "assertions_added_not_run"
+    },
+    {
+      "verse": 81,
+      "arabic": "وَلَا الْتَمَسْتُ غِنَى الدَّارَيْنِ مِنْ يَدِهِ إِلَّا اسْتَلَمْتُ النَّدَى مِنْ خَيْرِ مُسْتَلَمِ",
+      "french": "Chaque fois que j’ai recherché de sa main la richesse des deux demeures, j’ai reçu la générosité du meilleur de ceux auprès de qui l’on peut la solliciter.",
+      "source_page": 4,
+      "source_docx_label": 82,
+      "source_status": "identified",
+      "transcription_status": "normalized_candidate_integrated",
+      "translation_status": "working_translation_integrated",
+      "comparison_status": "secondary_textual_partial_visual_pending",
+      "validation_status": "not_validated",
+      "integration_status": "reader_dictionaries",
+      "tests_status": "assertions_added_not_run"
+    },
+    {
+      "verse": 82,
+      "arabic": "لَا تُنْكِرِ الْوَحْيَ مِنْ رُؤْيَاهُ إِنَّ لَهُ قَلْبًا إِذَا نَامَتِ الْعَيْنَانِ لَمْ يَنَمِ",
+      "french": "Ne nie pas la révélation à travers ses visions : il possède un cœur qui ne dort pas lorsque ses deux yeux s’endorment.",
+      "source_page": 4,
+      "source_docx_label": 83,
+      "source_status": "identified",
+      "transcription_status": "normalized_candidate_integrated",
+      "translation_status": "working_translation_integrated",
+      "comparison_status": "secondary_textual_partial_visual_pending",
+      "validation_status": "not_validated",
+      "integration_status": "reader_dictionaries",
+      "tests_status": "assertions_added_not_run"
+    },
+    {
+      "verse": 83,
+      "arabic": "وَذَاكَ حِينَ بُلُوغٍ مِنْ نُبُوَّتِهِ فَلَيْسَ يُنْكَرُ فِيهِ حَالُ مُحْتَلِمِ",
+      "french": "Cela relève de la maturité de sa prophétie ; son état ne saurait être assimilé à celui d’un dormeur ordinaire.",
+      "source_page": 4,
+      "source_docx_label": 84,
+      "source_status": "identified",
+      "transcription_status": "normalized_candidate_integrated",
+      "translation_status": "working_translation_integrated",
+      "comparison_status": "secondary_textual_partial_visual_pending",
+      "validation_status": "not_validated",
+      "integration_status": "reader_dictionaries",
+      "tests_status": "assertions_added_not_run"
+    },
+    {
+      "verse": 84,
+      "arabic": "تَبَارَكَ اللَّهُ مَا وَحْيٌ بِمُكْتَسَبٍ وَلَا نَبِيٌّ عَلَى غَيْبٍ بِمُتَّهَمِ",
+      "french": "Gloire à Dieu ! La révélation n’est pas acquise par apprentissage, et aucun prophète n’est suspect au sujet de l’invisible.",
+      "source_page": 4,
+      "source_docx_label": 85,
+      "source_status": "identified",
+      "transcription_status": "normalized_candidate_integrated",
+      "translation_status": "working_translation_integrated",
+      "comparison_status": "secondary_textual_partial_visual_pending",
+      "validation_status": "not_validated",
+      "integration_status": "reader_dictionaries",
+      "tests_status": "assertions_added_not_run"
+    },
+    {
+      "verse": 85,
+      "arabic": "كَمْ أَبْرَأَتْ وَصَبًا بِاللَّمْسِ رَاحَتُهُ وَأَطْلَقَتْ أَرِبًا مِنْ رِبْقَةِ اللَّمَمِ",
+      "french": "Combien de malades sa paume a-t-elle guéris par le toucher, et combien de personnes affligées d’un trouble a-t-elle délivrées de leurs entraves ! [Le sens précis de أَرِبًا et اللَّمَم reste à confirmer.]",
+      "source_page": 5,
+      "source_docx_label": 86,
+      "source_status": "identified",
+      "transcription_status": "normalized_candidate_integrated",
+      "translation_status": "working_translation_integrated",
+      "comparison_status": "secondary_textual_partial_visual_pending",
+      "validation_status": "not_validated",
+      "integration_status": "reader_dictionaries",
+      "tests_status": "assertions_added_not_run"
+    }
+  ]
+}
