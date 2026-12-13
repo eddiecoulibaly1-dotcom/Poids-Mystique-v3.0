@@ -128,6 +128,26 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     84: 'تَبَارَكَ اللَّهُ مَا وَحْيٌ بِمُكْتَسَبٍ وَلَا نَبِيٌّ عَلَى غَيْبٍ بِمُتَّهَمِ',
     // Al-Burda, vers canonique 85; DOCX page 5, étiquette DOCX 86.
     85: 'كَمْ أَبْرَأَتْ وَصَبًا بِاللَّمْسِ رَاحَتُهُ وَأَطْلَقَتْ أَرِبًا مِنْ رِبْقَةِ اللَّمَمِ',
+    // Al-Burda, vers canonique 86; DOCX page 5, étiquette DOCX 87.
+    86: 'وَأَحْيَتِ السَّنَةَ الشَّهْبَاءَ دَعْوَتُهُ حَتَّى حَكَتْ غُرَّةً فِي الْأَعْصُرِ الدُّهُمِ',
+    // Al-Burda, vers canonique 87; DOCX page 5, étiquette DOCX 88.
+    87: 'بِعَارِضٍ جَادَ أَوْ خِلْتَ الْبِطَاحَ بِهَا سَيْبٌ مِنَ الْيَمِّ أَوْ سَيْلٌ مِنَ الْعَرِمِ',
+    // Al-Burda, vers canonique 88; DOCX page 5, étiquette DOCX 89.
+    88: 'دَعْنِي وَوَصْفِيَ آيَاتٍ لَهُ ظَهَرَتْ ظُهُورَ نَارِ الْقِرَى لَيْلًا عَلَى عَلَمِ',
+    // Al-Burda, vers canonique 89; DOCX page 5, étiquette DOCX 90.
+    89: 'فَالدُّرُّ يَزْدَادُ حُسْنًا وَهْوَ مُنْتَظِمٌ وَلَيْسَ يَنْقُصُ قَدْرًا غَيْرَ مُنْتَظِمِ',
+    // Al-Burda, vers canonique 90; DOCX page 5, étiquette DOCX 91.
+    90: 'فَمَا تَطَاوُلُ آمَالِ الْمَدِيحِ إِلَى مَا فِيهِ مِنْ كَرَمِ الْأَخْلَاقِ وَالشِّيَمِ',
+    // Al-Burda, vers canonique 91; DOCX page 5, étiquette DOCX 92.
+    91: 'آيَاتُ حَقٍّ مِنَ الرَّحْمَنِ مُحْدَثَةٌ قَدِيمَةٌ صِفَةُ الْمَوْصُوفِ بِالْقِدَمِ',
+    // Al-Burda, vers canonique 92; DOCX page 5, étiquette DOCX 93.
+    92: 'لَمْ تَقْتَرِنْ بِزَمَانٍ وَهْيَ تُخْبِرُنَا عَنِ الْمَعَادِ وَعَنْ عَادٍ وَعَنْ إِرَمِ',
+    // Al-Burda, vers canonique 93; DOCX page 5, étiquette DOCX 94.
+    93: 'دَامَتْ لَدَيْنَا فَفَاقَتْ كُلَّ مُعْجِزَةٍ مِنَ النَّبِيِّينَ إِذْ جَاءَتْ وَلَمْ تَدُمِ',
+    // Al-Burda, vers canonique 94; DOCX page 5, étiquette DOCX 95.
+    94: 'مُحَكَّمَاتٌ فَمَا يُبْقِينَ مِنْ شُبَهٍ لِذِي شِقَاقٍ وَمَا يَبْغِينَ مِنْ حَكَمِ',
+    // Al-Burda, vers canonique 95; DOCX page 5, étiquette DOCX 96.
+    95: 'مَا حُورِبَتْ قَطُّ إِلَّا عَادَ مِنْ حَرْبٍ أَعْدَى الْأَعَادِي إِلَيْهَا مُلْقِيَ السَّلَمِ',
   },
   // Sept vers additionnels conservés séparément des 161 vers principaux.
   'burda-additional': {
