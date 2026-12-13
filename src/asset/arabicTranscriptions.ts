@@ -58,6 +58,36 @@ export const ARABIC_TRANSCRIPTIONS: Record<string, Record<number, string>> = {
     48: 'أَعْيَا الْوَرَى فَهْمُ مَعْنَاهُ فَلَيْسَ يُرَى فِي الْقُرْبِ وَالْبُعْدِ فِيهِ غَيْرُ مُنْفَحِمِ',
     49: 'كَالشَّمْسِ تَظْهَرُ لِلْعَيْنَيْنِ مِنْ بُعْدٍ صَغِيرَةً وَتُكِلُّ الطَّرْفَ مِنْ أَمَمِ',
     50: 'وَكَيْفَ يُدْرِكُ فِي الدُّنْيَا حَقِيقَتَهُ قَوْمٌ نِيَامٌ تَسَلَّوْا عَنْهُ بِالْحُلُمِ',
+    // Al-Burda, vers canonique 51; DOCX page 3–4 (numérotation imprimée du DOCX décalée de +1).
+    51: 'فَمَبْلَغُ الْعِلْمِ فِيهِ أَنَّهُ بَشَرٌ وَأَنَّهُ خَيْرُ خَلْقِ اللَّهِ كُلِّهِمِ',
+    // Al-Burda, vers canonique 52; DOCX page 3–4 (numérotation imprimée du DOCX décalée de +1).
+    52: 'وَكُلُّ آيٍ أَتَى الرُّسُلُ الْكِرَامُ بِهَا فَإِنَّمَا اتَّصَلَتْ مِنْ نُورِهِ بِهِمِ',
+    // Al-Burda, vers canonique 53; DOCX page 3–4 (numérotation imprimée du DOCX décalée de +1).
+    53: 'فَإِنَّهُ شَمْسُ فَضْلٍ هُمْ كَوَاكِبُهَا يُظْهِرْنَ أَنْوَارَهَا لِلنَّاسِ فِي الظُّلَمِ',
+    // Al-Burda, vers canonique 54; DOCX page 3–4 (numérotation imprimée du DOCX décalée de +1).
+    54: 'أَكْرِمْ بِخَلْقِ نَبِيٍّ زَانَهُ خُلُقٌ بِالْحُسْنِ مُشْتَمِلٌ بِالْبِشْرِ مُتَّسِمِ',
+    // Al-Burda, vers canonique 55; DOCX page 3–4 (numérotation imprimée du DOCX décalée de +1).
+    55: 'كَالزَّهْرِ فِي تَرَفٍ وَالْبَدْرِ فِي شَرَفٍ وَالْبَحْرِ فِي كَرَمٍ وَالدَّهْرِ فِي هِمَمِ',
+    // Al-Burda, vers canonique 56; DOCX page 3–4 (numérotation imprimée du DOCX décalée de +1).
+    56: 'كَأَنَّهُ وَهْوَ فَرْدٌ مِنْ جَلَالَتِهِ فِي عَسْكَرٍ حِينَ تَلْقَاهُ وَفِي حَشَمِ',
+    // Al-Burda, vers canonique 57; DOCX page 3–4 (numérotation imprimée du DOCX décalée de +1).
+    57: 'كَأَنَّمَا اللُّؤْلُؤُ الْمَكْنُونُ فِي صَدَفٍ مِنْ مَعْدِنَيْ مَنْطِقٍ مِنْهُ وَمُبْتَسَمِ',
+    // Al-Burda, vers canonique 58; DOCX page 3–4 (numérotation imprimée du DOCX décalée de +1).
+    58: 'لَا طِيبَ يَعْدِلُ تُرْبًا ضَمَّ أَعْظُمَهُ طُوبَى لِمُنْتَشِقٍ مِنْهُ وَمُلْتَثِمِ',
+    // Al-Burda, vers canonique 59; DOCX page 3–4 (numérotation imprimée du DOCX décalée de +1).
+    59: 'أَبَانَ مَوْلِدُهُ عَنْ طِيبِ عُنْصُرِهِ يَا طِيبَ مُبْتَدَإٍ مِنْهُ وَمُخْتَتَمِ',
+    // Al-Burda, vers canonique 60; DOCX page 3–4 (numérotation imprimée du DOCX décalée de +1).
+    60: 'يَوْمَ تَفَرَّسَ فِيهِ الْفُرْسُ أَنَّهُمُ قَدْ أُنْذِرُوا بِحُلُولِ الْبُؤْسِ وَالنِّقَمِ',
+    // Al-Burda, vers canonique 61; DOCX page 3–4 (numérotation imprimée du DOCX décalée de +1).
+    61: 'وَبَاتَ إِيوَانُ كِسْرَى وَهْوَ مُنْصَدِعٌ كَشَمْلِ أَصْحَابِ كِسْرَى غَيْرَ مُلْتَئِمِ',
+    // Al-Burda, vers canonique 62; DOCX page 3–4 (numérotation imprimée du DOCX décalée de +1).
+    62: 'وَالنَّارُ خَامِدَةُ الْأَنْفَاسِ مِنْ أَسَفٍ عَلَيْهِ وَالنَّهْرُ سَاهِي الْعَيْنِ مِنْ سَدَمِ',
+    // Al-Burda, vers canonique 63; DOCX page 3–4 (numérotation imprimée du DOCX décalée de +1).
+    63: 'وَسَاءَ سَاوَةَ أَنْ غَاضَتْ بُحَيْرَتُهَا وَرُدَّ وَارِدُهَا بِالْغَيْظِ حِينَ ظَمِي',
+    // Al-Burda, vers canonique 64; DOCX page 3–4 (numérotation imprimée du DOCX décalée de +1).
+    64: 'كَأَنَّ بِالنَّارِ مَا بِالْمَاءِ مِنْ بَلَلٍ حُزْنًا وَبِالْمَاءِ مَا بِالنَّارِ مِنْ ضَرَمِ',
+    // Al-Burda, vers canonique 65; DOCX page 3–4 (numérotation imprimée du DOCX décalée de +1).
+    65: 'وَالْجِنُّ تَهْتِفُ وَالْأَنْوَارُ سَاطِعَةٌ وَالْحَقُّ يَظْهَرُ مِنْ مَعْنًى وَمِنْ كَلِمِ',
   },
   // Sept vers additionnels conservés séparément des 161 vers principaux.
   'burda-additional': {
