@@ -88,7 +88,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     5: "Muḥammad, son argile fut abreuvée de lumière ; Muḥammad n’a jamais cessé d’être une lumière depuis l’éternité.",
     6: "Muḥammad juge avec justice et noblesse ; Muḥammad est la source des bienfaits et des sagesses.",
     7: "Muḥammad est le meilleur de la création de Dieu issue de Muḍar ; Muḥammad est le meilleur de tous les messagers de Dieu.",
-    8: "Muḥammad, sa religion est vérité et c’est par elle que nous adorons ; Muḥammad est, dans son ensemble, une vérité établie avec certitude. [La construction « مُجْمَلًا حَقًّا عَلَى عَلَمِ » demande une vérification.]",
+    8: "Muḥammad : sa religion est vérité et c’est par elle que nous professons notre foi ; Muḥammad, en résumé, est une vérité qui s’impose comme un repère. [La nuance de مُجْمَلًا et la construction عَلَى عَلَمِ restent à éclaircir.]",
     9: "Muḥammad, son souvenir est une âme pour nos êtres ; Muḥammad, la gratitude envers lui est un devoir pour les communautés.",
     10: "Muḥammad est l’ornement et la joie du monde ; Muḥammad dissipe les détresses et les ténèbres.",
     11: "Muḥammad est un maître dont les mérites sont excellents ; Muḥammad fut façonné par le Tout-Miséricordieux au moyen des bienfaits.",
