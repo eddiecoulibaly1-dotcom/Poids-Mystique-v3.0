@@ -1,0 +1,21 @@
+{
+  "work": "Al-Burda",
+  "section": "additional_verses_in_some_copies",
+  "source_file": "Al Bourda.docx",
+  "source_location": "Extraction textuelle, section الأبيات الملحقة في بعض النسخ, après le vers 161",
+  "units": [
+    {"id":"A","sequence":1,"source":"available_docx_extraction","arabic_transcription":"complete_from_extracted_text","french_translation":"draft_complete","comparison":"pending","validation":"provisional_no_facsimile","integration":"documentation_only","tests":"not_run"},
+    {"id":"B","sequence":2,"source":"available_docx_extraction","arabic_transcription":"complete_from_extracted_text","french_translation":"draft_complete","comparison":"pending","validation":"provisional_no_facsimile","integration":"documentation_only","tests":"not_run"},
+    {"id":"C","sequence":3,"source":"available_docx_extraction","arabic_transcription":"complete_from_extracted_text","french_translation":"draft_complete","comparison":"pending","validation":"provisional_no_facsimile","integration":"documentation_only","tests":"not_run"},
+    {"id":"D","sequence":4,"source":"available_docx_extraction","arabic_transcription":"complete_from_extracted_text","french_translation":"draft_complete","comparison":"pending","validation":"provisional_no_facsimile","integration":"documentation_only","tests":"not_run"},
+    {"id":"E","sequence":5,"source":"available_docx_extraction","arabic_transcription":"complete_from_extracted_text","french_translation":"draft_complete","comparison":"pending","validation":"provisional_no_facsimile","integration":"documentation_only","tests":"not_run"},
+    {"id":"F","sequence":6,"source":"available_docx_extraction","arabic_transcription":"complete_from_extracted_text","french_translation":"draft_complete","comparison":"pending","validation":"provisional_no_facsimile","integration":"documentation_only","tests":"not_run"},
+    {"id":"G","sequence":7,"source":"available_docx_extraction","arabic_transcription":"complete_from_extracted_text","french_translation":"draft_complete","comparison":"pending","validation":"provisional_no_facsimile","integration":"documentation_only","tests":"not_run"}
+  ],
+  "notes": [
+    "La source signale explicitement des vers additionnels dans certaines copies.",
+    "Le décompte ستين مع مائة est traduit littéralement par cent soixante et n'est pas harmonisé.",
+    "L'extraction disponible ne fournit pas de fac-similé permettant une validation paléographique.",
+    "Aucune intégration applicative n'est revendiquée."
+  ]
+}
