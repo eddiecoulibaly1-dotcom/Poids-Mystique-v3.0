@@ -118,3 +118,10 @@ La page consultée ne donne pas la suite du commentaire du vers 150 : aucune con
 | Début vers suivant | Page partielle | Partiel | Partiel | Partielle | En attente | Non |
 
 **Source numérique secondaire :** *al-ʿUmda fī Iʿrāb al-Burda*, pages 184–186, bibliothèque numérique Ṣaḥrāʾ al-Najaf. Consultation le 14 décembre 2026.
+
+
+## Récupération de l’édition abrégée d’al-Bājūrī — état du blocage
+
+Une notice bibliographique correspondant à l’édition décrite dans la préface Library a été retrouvée : *al-Burda li-l-Imām al-Būṣīrī — Sharḥ al-Bājūrī*, Maktabat al-Ṣafā, Le Caire, 1998, un volume, 73 pages, 2,99 Mo. La page de notice fournit le lien Archive.org suivant : [lis_qd5322.pdf](https://archive.org/download/lis_qd53/lis_qd5322.pdf).
+
+La notice confirme les métadonnées, mais le téléchargement du PDF et l’accès à la transcription DjVu ont échoué dans l’environnement de cette exécution. Aucune page du commentaire d’al-Bājūrī n’a donc été transcrite à partir de cette référence. La source est localisée bibliographiquement, mais son contenu reste bloqué; le commentaire grammatical secondaire ci-dessus ne la remplace pas.
