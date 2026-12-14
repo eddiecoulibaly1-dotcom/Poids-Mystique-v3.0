@@ -141,7 +141,7 @@ function Corpus({ onBack }: { onBack: () => void }) {
       {selected !== 'barhout' && selected !== 'muhammadiyya' ? <Card>
         <Text style={styles.cardTitle}>Traduction française</Text>
         <Text style={styles.translation}>{french ?? 'Aucune traduction française vérifiée n’est embarquée pour cette page. Le texte source est conservé sans transcription ni traduction inventée.'}</Text>
-      </Card> : <Text style={styles.muted}>Traduction française du texte turc de l’édition fournie. Le document original reste consultable à tout moment.</Text>}
+      </Card> : selected === 'barhout' ? <Text style={styles.muted}>Traduction française du texte turc de l’édition fournie. Le document original reste consultable à tout moment.</Text> : null}
     </ScrollView>
   );
 }
