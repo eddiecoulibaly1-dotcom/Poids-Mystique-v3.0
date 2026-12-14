@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T14:50:43Z",
+  "updatedAt": "2026-12-14T14:56:10Z",
   "branch": "dev/burda-external-grammar-commentary-147-149-ar-fr-2026-12-14-1450",
   "policy": {
     "production": "untouched",
@@ -1359,7 +1359,14 @@
     "comparison": "Three verses compared with the Library DOCX and the secondary grammatical commentary; variant active/passive reading of yuḥrim, minhu/fi-hi variant, and vocalization of multazam recorded.",
     "validation": "Supplementary grammatical collation complete; independent final editorial validation pending. This is not the al-Bājūrī abridged commentary.",
     "integration": "French key 149 updated in FRENCH_TRANSLATIONS.burda; commentary preserved in a separate editorial document, not yet exposed as an in-app commentary panel.",
-    "tests": "TypeScript, test:engine, RTL, navigation, selector and regression not run in this tool environment.",
+    "tests": {
+      "typecheck": "PASS on GitHub Actions run 213, after correcting missing comma after Burda verse 161 and unescaped apostrophe in Jawshan catalogue source string.",
+      "engine": "PASS on GitHub Actions run 213.",
+      "expoAndroidExport": "PASS on GitHub Actions run 213.",
+      "previewBuild": "FAILED before build submission because the Expo account exhausted its Android builds on the Free plan; quota resets in 17 days (2027-01-01).",
+      "apkDownload": "Skipped; no EAS build was created.",
+      "rtlNavigationSelectorRegression": "No dedicated UI/RTL tests configured or executed in this workflow."
+    },
     "documentation": "docs/corpus/burda/al-burda-external-grammar-commentary-verses-147-149-ar-fr.md",
     "frenchCommit": "77e573ee38909ec9ba164ac060b9d985e962a7cd",
     "documentationCommit": "210b8113ad20e91d7ab8a24808045f8f34ebac98",
@@ -1374,6 +1381,20 @@
       "archivePdf": "https://archive.org/download/lis_qd53/lis_qd5322.pdf",
       "status": "Bibliographic source identified; PDF and DjVu OCR endpoints inaccessible during this run. No al-Bajuri commentary page transcribed from this source.",
       "consequence": "Continue with other verifiable priority-one collation; do not substitute the secondary grammatical commentary for al-Bajuri."
+    },
+    "workflow": {
+      "run": 213,
+      "runId": 49314765802,
+      "url": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/49314765802",
+      "head": "b8dffc5839bfa980edc513fa17bd78f64b172f73",
+      "conclusion": "failure",
+      "failureReason": "Expo free-plan monthly Android build quota exhausted; resets 2027-01-01.",
+      "earlierRun": {
+        "run": 211,
+        "runId": 49314492021,
+        "conclusion": "failure",
+        "reason": "TypeScript syntax errors; corrected in the later branch commits."
+      }
     }
   }
 }
