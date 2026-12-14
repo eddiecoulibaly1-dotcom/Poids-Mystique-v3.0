@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "work": "jawshan",
+  "sourceFile": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "sourcePages": 566,
+  "processedPages": [
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153
+  ],
+  "method": "Arabic page images are primary; English and transliteration columns were not used as translation source.",
+  "entries": [
+    {
+      "pdfPage": 146,
+      "source": "identified",
+      "arabicTranscription": "completed_from_page_image",
+      "frenchTranslation": "translated_from_arabic",
+      "comparison": "image_checked; independent_second_witness_pending",
+      "validation": "editorial_validation_pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.jawshan and FRENCH_TRANSLATIONS.jawshan",
+      "tests": "typecheck_and_app_tests_not_run"
+    },
+    {
+      "pdfPage": 147,
+      "source": "identified",
+      "arabicTranscription": "completed_from_page_image",
+      "frenchTranslation": "translated_from_arabic",
+      "comparison": "image_checked; independent_second_witness_pending",
+      "validation": "editorial_validation_pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.jawshan and FRENCH_TRANSLATIONS.jawshan",
+      "tests": "typecheck_and_app_tests_not_run"
+    },
+    {
+      "pdfPage": 148,
+      "source": "identified",
+      "arabicTranscription": "completed_from_page_image",
+      "frenchTranslation": "translated_from_arabic",
+      "comparison": "image_checked; independent_second_witness_pending",
+      "validation": "editorial_validation_pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.jawshan and FRENCH_TRANSLATIONS.jawshan",
+      "tests": "typecheck_and_app_tests_not_run"
+    },
+    {
+      "pdfPage": 149,
+      "source": "identified",
+      "arabicTranscription": "completed_from_page_image",
+      "frenchTranslation": "translated_from_arabic",
+      "comparison": "image_checked; independent_second_witness_pending",
+      "validation": "editorial_validation_pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.jawshan and FRENCH_TRANSLATIONS.jawshan",
+      "tests": "typecheck_and_app_tests_not_run"
+    },
+    {
+      "pdfPage": 150,
+      "source": "identified",
+      "arabicTranscription": "completed_from_page_image",
+      "frenchTranslation": "translated_from_arabic",
+      "comparison": "image_checked; independent_second_witness_pending",
+      "validation": "editorial_validation_pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.jawshan and FRENCH_TRANSLATIONS.jawshan",
+      "tests": "typecheck_and_app_tests_not_run"
+    },
+    {
+      "pdfPage": 151,
+      "source": "identified",
+      "arabicTranscription": "completed_from_page_image",
+      "frenchTranslation": "translated_from_arabic",
+      "comparison": "image_checked; independent_second_witness_pending",
+      "validation": "editorial_validation_pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.jawshan and FRENCH_TRANSLATIONS.jawshan",
+      "tests": "typecheck_and_app_tests_not_run"
+    },
+    {
+      "pdfPage": 152,
+      "source": "identified",
+      "arabicTranscription": "completed_from_page_image",
+      "frenchTranslation": "translated_from_arabic",
+      "comparison": "image_checked; independent_second_witness_pending",
+      "validation": "editorial_validation_pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.jawshan and FRENCH_TRANSLATIONS.jawshan",
+      "tests": "typecheck_and_app_tests_not_run"
+    },
+    {
+      "pdfPage": 153,
+      "source": "identified",
+      "arabicTranscription": "completed_from_page_image",
+      "frenchTranslation": "translated_from_arabic",
+      "comparison": "image_checked; independent_second_witness_pending",
+      "validation": "editorial_validation_pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.jawshan and FRENCH_TRANSLATIONS.jawshan",
+      "tests": "typecheck_and_app_tests_not_run"
+    }
+  ],
+  "application": {
+    "catalogue": "pages=566; available=false because the complete corpus is not embedded",
+    "arabicKeys": 89,
+    "frenchKeys": 89,
+    "matchingKeys": true
+  },
+  "limits": [
+    "No independent second Arabic edition was consulted for this lot.",
+    "No full application build or UI test was run.",
+    "No Preview deployment or APK build."
+  ],
+  "next": "PDF pages 154–161, after confirming that no intervening commit has added them."
+}
