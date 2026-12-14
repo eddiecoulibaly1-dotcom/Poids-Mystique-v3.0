@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:52:55Z",
-  "branch": "dev/corpus-integrity-2026-12-07",
+  "updatedAt": "2026-12-14T14:50:43Z",
+  "branch": "dev/burda-external-grammar-commentary-147-149-ar-fr-2026-12-14-1450",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -204,9 +204,9 @@
       "sourceStatus": "Library source found: Al Bourda.docx (libfile_fc1ba2e8df8c81919875a3a4a3aa5d95)",
       "arabicTranscription": "161/161 vers principaux et 7/7 vers additionnels présents (168 clés au total) dans le dictionnaire arabe.",
       "frenchTranslation": "161/161 vers principaux et 7/7 vers additionnels présents (168 clés au total) dans le dictionnaire français.",
-      "comparison": "Vers additionnels 162–168 collationnés avec la section الأبيات الملحقة في بعض النسخ du DOCX; clé 164 révisée. Validation indépendante des variantes encore en attente.",
-      "validation": "Validation éditoriale indépendante des 161 vers en attente; ne pas confondre intégration dictionnaire et validation finale.",
-      "applicationIntegration": "168 paires de clés arabes/françaises présentes dans les dictionnaires; 7 variantes restent distinctes du corps principal. Rendu Original/Français et tests restent à vérifier.",
+      "comparison": "Vers 148–150 de la numérotation DOCX collationnés avec le commentaire grammatical secondaire, dont la numérotation est 147–149; écart d’une unité conservé et origine non établie. Le commentaire abrégé d’al-Bājūrī reste à récupérer.",
+      "validation": "Collation grammaticale secondaire effectuée pour 3 vers; validation éditoriale indépendante finale en attente.",
+      "applicationIntegration": "Clés arabes 148–150 déjà présentes; clé française 149 révisée. Le commentaire secondaire est documenté séparément et n’est pas encore rendu dans le lecteur.",
       "tests": "Typecheck/CI à confirmer sur le run Android Preview #79; RTL, navigation, sélecteur et régression non vérifiés.",
       "sourceContents": "Source DOCX full text read; 161 principal verses plus 7 additional verses explicitly marked as variant copies. Current branch dictionaries contain 161/161 Arabic/French. Independent comparison and validation pending.",
       "latestBatch": {
@@ -453,6 +453,39 @@
         "documentationCommit": "16651660f77435353327a57912ab4d7cec927995",
         "tests": "TypeScript, tests moteur, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
         "countedAsValidated": false
+      },
+      "latestSupplementaryCommentary": {
+        "source": "al-ʿUmda fī Iʿrāb al-Burda, digital pages 184–186, Najaf Desert Library; secondary grammatical commentary, not al-Bājūrī.",
+        "sourcePages": [
+          184,
+          185,
+          186
+        ],
+        "docxLibraryVerseNumbers": [
+          148,
+          149,
+          150
+        ],
+        "secondaryCommentaryVerseNumbers": [
+          147,
+          148,
+          149
+        ],
+        "numberingNote": "The DOCX Library numbering is one higher for this run of verses. Texts match; origin of offset not established. Preserve source numbering.",
+        "arabic": "Source poems already present in ARABIC_TRANSCRIPTIONS.burda; no duplicate keys added.",
+        "french": "Existing French keys 148–150 reviewed; key 149 refined to preserve the literal neighbor/protection sense.",
+        "comparison": "Three verses compared with the Library DOCX and the secondary grammatical commentary; variant active/passive reading of yuḥrim, minhu/fi-hi variant, and vocalization of multazam recorded.",
+        "validation": "Supplementary grammatical collation complete; independent final editorial validation pending. This is not the al-Bājūrī abridged commentary.",
+        "integration": "French key 149 updated in FRENCH_TRANSLATIONS.burda; commentary preserved in a separate editorial document, not yet exposed as an in-app commentary panel.",
+        "tests": "TypeScript, test:engine, RTL, navigation, selector and regression not run in this tool environment.",
+        "documentation": "docs/corpus/burda/al-burda-external-grammar-commentary-verses-147-149-ar-fr.md",
+        "frenchCommit": "77e573ee38909ec9ba164ac060b9d985e962a7cd",
+        "documentationCommit": "210b8113ad20e91d7ab8a24808045f8f34ebac98",
+        "sourceLinks": [
+          "https://najafdesertlibrary.com/book/العمدة-في-إعراب-البردة-قصيدة-البوصيري/v/1/p/184",
+          "https://najafdesertlibrary.com/book/العمدة-في-إعراب-البردة-قصيدة-البوصيري/v/1/p/185",
+          "https://najafdesertlibrary.com/book/العمدة-في-إعراب-البردة-قصيدة-البوصيري/v/1/p/186"
+        ]
       }
     },
     {
@@ -1302,5 +1335,38 @@
     "apk": "Indisponible; no build/download/integrity verification.",
     "production": "untouched"
   },
-  "latestRegistryCommit": "pending"
+  "latestRegistryCommit": "pending",
+  "latestSupplementaryGrammarCollation": {
+    "source": "al-ʿUmda fī Iʿrāb al-Burda, digital pages 184–186, Najaf Desert Library; secondary grammatical commentary, not al-Bājūrī.",
+    "sourcePages": [
+      184,
+      185,
+      186
+    ],
+    "docxLibraryVerseNumbers": [
+      148,
+      149,
+      150
+    ],
+    "secondaryCommentaryVerseNumbers": [
+      147,
+      148,
+      149
+    ],
+    "numberingNote": "The DOCX Library numbering is one higher for this run of verses. Texts match; origin of offset not established. Preserve source numbering.",
+    "arabic": "Source poems already present in ARABIC_TRANSCRIPTIONS.burda; no duplicate keys added.",
+    "french": "Existing French keys 148–150 reviewed; key 149 refined to preserve the literal neighbor/protection sense.",
+    "comparison": "Three verses compared with the Library DOCX and the secondary grammatical commentary; variant active/passive reading of yuḥrim, minhu/fi-hi variant, and vocalization of multazam recorded.",
+    "validation": "Supplementary grammatical collation complete; independent final editorial validation pending. This is not the al-Bājūrī abridged commentary.",
+    "integration": "French key 149 updated in FRENCH_TRANSLATIONS.burda; commentary preserved in a separate editorial document, not yet exposed as an in-app commentary panel.",
+    "tests": "TypeScript, test:engine, RTL, navigation, selector and regression not run in this tool environment.",
+    "documentation": "docs/corpus/burda/al-burda-external-grammar-commentary-verses-147-149-ar-fr.md",
+    "frenchCommit": "77e573ee38909ec9ba164ac060b9d985e962a7cd",
+    "documentationCommit": "210b8113ad20e91d7ab8a24808045f8f34ebac98",
+    "sourceLinks": [
+      "https://najafdesertlibrary.com/book/العمدة-في-إعراب-البردة-قصيدة-البوصيري/v/1/p/184",
+      "https://najafdesertlibrary.com/book/العمدة-في-إعراب-البردة-قصيدة-البوصيري/v/1/p/185",
+      "https://najafdesertlibrary.com/book/العمدة-في-إعراب-البردة-قصيدة-البوصيري/v/1/p/186"
+    ]
+  }
 }
