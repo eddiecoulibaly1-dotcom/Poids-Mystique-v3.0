@@ -1545,7 +1545,13 @@
       "p.12 term عمد retained as printed; sense uncertain.",
       "p.12 final sentence truncated by page boundary."
     ],
-    "commits": {},
+    "commits": {
+      "arabic": "ac178f58a6f6598954d1f4355ae9972bfd20bf0a",
+      "french": "51c6e3746a73fd6168ce6d94481594d50ce73b2c",
+      "catalog": "a9b5901d1f071d002e5d39e3b1f76654b04e3775",
+      "register": "56d41b7ae10ec210923352a1f25f10821bdd0050",
+      "documentation": "ee2c8c015db0fa87d34418c8d5ea6614fd580dbe"
+    },
     "production": "untouched; main and release untouched",
     "preview": "not deployed",
     "apk": "indisponible"
