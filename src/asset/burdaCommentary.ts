@@ -170,7 +170,7 @@ export const BURDA_COMMENTARY_061_093: Record<number, BurdaCommentaryEntry> = {
     arabic: "قوله «بعارض» أي أحيت السنة الشهباء دعوته بعارض، والمراد بالعارض السحاب. وقوله «جاد» أي جاد بالمطر الكثير، وقوله «أو خلت» أي أو ظننت، وأو بمعنى إلى. «البطاح» جمع أبطح: وهو الوادي المتسع الذي فيه دقاق الحصى، و«السيب» الجري، واليم: البحر، والعرم: بفتح العين وكسر الراء في الأصل: اسم لما يمسك الماء من بناء وغيره. وهو أيضاً اسم لواد. فالناظر يتشكشك في الماء الكثير الكائن على سطح الأرض، هل هو سيب من البحر أو سيل من السد الذي تحطم.",
     french: "« Par un nuage chargé » : le commentateur comprend que l’invocation fit reverdir l’année de sécheresse par l’intermédiaire d’un nuage; le mot عارض désigne ici un nuage apparaissant à l’horizon. جاد signifie qu’il apporta une pluie abondante. « Ou tu aurais cru » : خلت signifie ici « tu as pensé » ou « tu as cru »; la conjonction أو est interprétée dans le sens de « jusqu’à ». البطاح est le pluriel de أبطح : une large vallée dont le sol contient de petits galets. السيب désigne un écoulement ou un courant; اليم signifie la mer. العَرِم, avec fatḥa sur le ʿayn et kasra sur le rāʾ, désigne à l’origine une construction ou un ouvrage retenant l’eau; c’est également le nom d’une vallée. Ainsi, devant l’abondance de l’eau répandue à la surface du sol, l’observateur hésite : s’agit-il d’un flot venu de la mer ou d’une crue provenant de la digue qui s’est rompue ?",
     uncertainty: "La dernière phrase décrit l'image poétique du débordement; العرم reçoit deux explications dans la glose (ouvrage retenant l'eau et nom de vallée). Les deux sont conservées."
-  },,
+  },
 
   90: {
     sourceVerse: 89,
