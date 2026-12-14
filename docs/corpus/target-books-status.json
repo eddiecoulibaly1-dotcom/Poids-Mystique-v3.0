@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T05:54:00+00:00",
-  "branch": "dev/ajnas-pages-005-006-translation-2026-12-12",
+  "updatedAt": "2026-12-14T08:44:00Z",
+  "branch": "dev/ajnas-pages-007-008-ar-fr-2026-12-14-0844",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -1484,5 +1484,35 @@
       "french": "db6ad8e3767cbe5f650d96ab788bd422ab394548",
       "collation": "65a725d61b9d37f37bf78af54d2b927d3b928ce5"
     }
+  },
+  "latestAjnasPages7to8": {
+    "source": "کتاب_الاجناس__arbic.pdf; Library ID libfile_8b6724c08c848191982e5e995cd2258d; 200 PDF pages confirmed.",
+    "priorPages5to6": "Already transcribed, translated and integrated in base branch; not duplicated.",
+    "pages3to4": "Rendered images inspected; graphical marks/unclear non-continuous text; no transcription or translation claimed.",
+    "pages": [
+      7,
+      8
+    ],
+    "arabicTranscription": "2/2 pages transcribed from 300-dpi original page renders; uncertainty markers retained.",
+    "frenchTranslation": "2/2 pages translated directly from Arabic transcription, not English.",
+    "comparison": "Visual source-image to transcription comparison performed; no independent second edition compared.",
+    "validation": "Independent philological validation pending.",
+    "integration": "Keys 7 and 8 added to ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas.",
+    "tests": "TypeScript, test:engine, RTL, navigation, Original/French selector and regression not run.",
+    "reservations": [
+      "Page 7 opening word and المذهب uncertain.",
+      "Page 7 names and phrases أسماء النصاب / أسماء القتل ليمون unresolved.",
+      "Page 8 البلاطة transliterated, not normalized.",
+      "Page 8 phrase فلا يستطيع أمر بدني لا انقسامها left unresolved."
+    ],
+    "commits": {
+      "arabic": "18364c7a0eb8cd1d86b2c05472d460ba19832a2a",
+      "french": "88cb016daa0e001f87ab162295632d7015c7bc77",
+      "documentation": "bb7a4b3f0a11032ffb38644fc87a768698eb71f1",
+      "register": "2274a5d5788254557bfd611e46ffbd54e745ef0b"
+    },
+    "production": "untouched; main and release untouched",
+    "preview": "not deployed",
+    "apk": "indisponible"
   }
 }
