@@ -13,7 +13,7 @@
       "traduction_francaise": "rédigée depuis l'arabe",
       "comparaison": "Library/Mashraba",
       "validation": "textuelle; visuelle en attente",
-      "integration": "non vérifiée",
+      "integration": "absente de src/asset/frenchTranslations.ts dans la base applicative vérifiée; non intégrée au lecteur",
       "tests": "non exécutés"
     },
     "35": {
@@ -22,7 +22,7 @@
       "traduction_francaise": "rédigée depuis l'arabe",
       "comparaison": "Library/Mashraba/Markaz",
       "validation": "textuelle; visuelle en attente",
-      "integration": "non vérifiée",
+      "integration": "absente de src/asset/frenchTranslations.ts dans la base applicative vérifiée; non intégrée au lecteur",
       "tests": "non exécutés"
     },
     "36": {
@@ -31,7 +31,7 @@
       "traduction_francaise": "rédigée depuis l'arabe",
       "comparaison": "Library/Mashraba/Markaz",
       "validation": "textuelle; visuelle en attente",
-      "integration": "non vérifiée",
+      "integration": "absente de src/asset/frenchTranslations.ts dans la base applicative vérifiée; non intégrée au lecteur",
       "tests": "non exécutés"
     },
     "37": {
@@ -40,7 +40,7 @@
       "traduction_francaise": "rédigée depuis l'arabe",
       "comparaison": "Library/Mashraba",
       "validation": "textuelle; syntaxe relue; visuelle en attente",
-      "integration": "non vérifiée",
+      "integration": "absente de src/asset/frenchTranslations.ts dans la base applicative vérifiée; non intégrée au lecteur",
       "tests": "non exécutés"
     },
     "38": {
@@ -49,7 +49,7 @@
       "traduction_francaise": "rédigée depuis l'arabe",
       "comparaison": "Library/Mashraba/Markaz",
       "validation": "textuelle; visuelle en attente",
-      "integration": "non vérifiée",
+      "integration": "absente de src/asset/frenchTranslations.ts dans la base applicative vérifiée; non intégrée au lecteur",
       "tests": "non exécutés"
     },
     "39": {
@@ -58,7 +58,7 @@
       "traduction_francaise": "rédigée en conservant l'ordre sans filiation conjecturale",
       "comparaison": "Library/Mashraba/Markaz",
       "validation": "différée sur la segmentation",
-      "integration": "non vérifiée",
+      "integration": "absente de src/asset/frenchTranslations.ts dans la base applicative vérifiée; non intégrée au lecteur",
       "tests": "non exécutés"
     },
     "40": {
@@ -67,7 +67,7 @@
       "traduction_francaise": "rédigée depuis la leçon imprimée زانت",
       "comparaison": "divergence explicitement consignée",
       "validation": "leçon imprimée retenue provisoirement; visuelle sur la Library en attente",
-      "integration": "non vérifiée",
+      "integration": "absente de src/asset/frenchTranslations.ts dans la base applicative vérifiée; non intégrée au lecteur",
       "tests": "non exécutés"
     },
     "41": {
@@ -76,7 +76,7 @@
       "traduction_francaise": "rédigée depuis l'arabe",
       "comparaison": "Library/Mashraba/Markaz",
       "validation": "textuelle; visuelle en attente",
-      "integration": "non vérifiée",
+      "integration": "absente de src/asset/frenchTranslations.ts dans la base applicative vérifiée; non intégrée au lecteur",
       "tests": "non exécutés"
     }
   },
@@ -86,7 +86,7 @@
     "traduction_francaise": "8/8",
     "comparaison": "8/8; variante v40 documentée",
     "validation": "0/8 paléographiquement définitif",
-    "integration": "0/8 nouvelle intégration applicative",
+    "integration": "0/8; audit direct du dictionnaire confirme l'absence de clés Al-Muḍariyya dans src/asset/frenchTranslations.ts",
     "tests": "non exécutés"
   },
   "variantes": {
@@ -102,6 +102,7 @@
   "limites": [
     "Images de la page 9 du DOCX non rendues par Files.",
     "Commentaire d'al-Bājūrī non consulté pour ces vers.",
-    "Aucun test applicatif ni intégration Original/Français exécutés."
+    "Aucun test applicatif ni intégration Original/Français exécutés.",
+    "Correction issue de l'audit du code : les statuts antérieurs indiquant que les clés 34–41 seraient déjà présentes dans le dictionnaire ne sont pas corroborés par le fichier réel src/asset/frenchTranslations.ts; ce lot demeure documentaire, non intégré."
   ]
 }
