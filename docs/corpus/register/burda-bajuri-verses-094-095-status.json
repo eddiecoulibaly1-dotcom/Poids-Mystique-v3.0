@@ -1,0 +1,39 @@
+{
+  "book": "Al-Burda",
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_1.pdf",
+    "host": "data.nur.nu",
+    "pdf_pages_zero_indexed": [
+      105,
+      106
+    ],
+    "printed_pages": [
+      90,
+      91
+    ],
+    "method": "page images inspected; translation directly from Arabic"
+  },
+  "entries": [
+    {
+      "verse": 94,
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "page image inspected",
+      "validation": "independent review pending",
+      "integration": "documentation only",
+      "tests": "not run"
+    },
+    {
+      "verse": 95,
+      "source": "identified",
+      "arabic_transcription": "partial",
+      "french_translation": "partial",
+      "comparison": "pages 91-92; continuation pending",
+      "validation": "pending",
+      "integration": "documentation only",
+      "tests": "not run"
+    }
+  ],
+  "next": "Continue page printed 92 to complete verse 95 commentary; then printed verses 96-98."
+}
