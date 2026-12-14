@@ -1,0 +1,16 @@
+{
+  "work": "Al-Muḍariyya",
+  "segment": {"verses": [31, 32, 33], "source_document": "Al Bourda.docx", "source_extraction_page": 9},
+  "items": [
+    {"verse":31,"source":"present","arabic_transcription":"transcribed_from_library_text","french_translation":"draft_complete","comparison":"compared_with_Mashraba_Naseem_alSham_QasidaCollection","validation":"textual_only_facsimile_pending","integration":"not_integrated","tests":"not_run","uncertainty":"elliptical construction laha al-akhlaqu daiqah"},
+    {"verse":32,"source":"present","arabic_transcription":"transcribed_from_library_text","french_translation":"draft_complete","comparison":"compared_with_Mashraba_Naseem_alSham","validation":"textual_only_facsimile_pending","integration":"not_integrated","tests":"not_run","uncertainty":null},
+    {"verse":33,"source":"present","arabic_transcription":"transcribed_from_library_text","french_translation":"draft_complete","comparison":"compared_with_Mashraba_Naseem_alSham_QasidaCollection","validation":"textual_only_facsimile_pending","integration":"not_integrated","tests":"not_run","uncertainty":"syntax and punctuation of wa-man jalalatan require printed witness"}
+  ],
+  "branch": "dev/mudariyya-verses-031-033-ar-fr-collation-2026-12-14-0449",
+  "base_branch": "dev/mudariyya-verses-034-041-ar-fr-print-collation-2026-12-14-0346",
+  "notes": [
+    "This segment fills the documentary gap between the 21-30 and 34-41 segments on this continuation branch.",
+    "No facsimile validation is claimed.",
+    "No TypeScript integration or app tests were performed."
+  ]
+}
