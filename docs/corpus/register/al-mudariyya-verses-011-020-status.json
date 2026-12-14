@@ -1,0 +1,119 @@
+{
+  "work": "Al-Mudariyya",
+  "source": {
+    "file": "Al Bourda.docx",
+    "library_page": 8,
+    "section": "القصيدة المضرية في الصلاة على خير البرية",
+    "source_ref": "turn4file0"
+  },
+  "verses": [
+    {
+      "verse": 11,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_source_and_collated",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "variant_requires_facsimile",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 12,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_source_and_collated",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "variant_requires_facsimile",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 13,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_source_and_collated",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "textual_review_done_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 14,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_source_and_collated",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "open_lexical_or_syntactic_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 15,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_source_and_collated",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "eschatological_term_requires_commentary",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 16,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_source_and_collated",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "open_lexical_or_syntactic_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 17,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_source_and_collated",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "open_lexical_or_syntactic_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 18,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_source_and_collated",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "textual_review_done_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 19,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_source_and_collated",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "open_lexical_or_syntactic_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 20,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_source_and_collated",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "textual_review_done_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Source DOCX page 8 was read directly; page-image rendering unavailable.",
+    "Verse 11 variant: الرياش / الأرياش.",
+    "Verse 12 variant: المأمور / المأمون.",
+    "Verses 14, 16, 17 and 19 retain lexical or syntactic reservations.",
+    "No English translation used as source.",
+    "Original al-Bajuri commentary segment for verses 11-20 not yet extracted; no secondary commentary attributed to him."
+  ]
+}
