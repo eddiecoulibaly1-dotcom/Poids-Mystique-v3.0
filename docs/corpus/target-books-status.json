@@ -1567,13 +1567,48 @@
       "userExpectedPages": 150,
       "discrepancy": "PDF inspected with pdfinfo: 200 pages; do not truncate to 150 without edition evidence.",
       "lastProcessedPages": [
-        9,
-        10,
-        11,
-        12
+        13,
+        14,
+        15,
+        16
       ],
-      "nextPage": 13,
+      "nextPage": 17,
       "available": false
     }
+  },
+  "latestAjnasPages13to16": {
+    "source": "کتاب_الاجناس__arbic.pdf; Library file libfile_8b6724c08c848191982e5e995cd2258d; 200 pages confirmed. Pages 13–16 rendered from original PDF at 300 dpi; OCR Arabic used as aid and corrected by visual inspection of full pages and enlarged crops.",
+    "pages": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "arabicTranscription": "4/4 pages transcribed. Foreign-name strings on pp.13–16 retained as printed; uncertain strings and words explicitly marked. Page-boundary continuations preserved.",
+    "frenchTranslation": "4/4 pages translated directly from Arabic. Claims about spirits, angels and ritual effects attributed to the source author rather than endorsed.",
+    "comparison": "Tesseract Arabic OCR compared against 300-dpi scans; names and difficult readings visually inspected with enlarged crops. No independent second edition collated.",
+    "validation": "Independent philological validation pending.",
+    "integration": "ARABIC_TRANSCRIPTIONS.ajnas[13..16] and FRENCH_TRANSLATIONS.ajnas[13..16] added; visual reader verification pending.",
+    "tests": "TypeScript, test:engine, RTL, navigation, Original/French selector and regression not run.",
+    "reservations": [
+      "p.13 foreign-name sequence شها شوين کنوفش لونيم کیلیم یعطیش باله is preserved without language identification.",
+      "p.13 seven names attributed to ʿAzrāʾīl remain graphically uncertain.",
+      "p.13 phrase هذه [أخبر/أسرار] السرادقات is unresolved; alternatives preserved.",
+      "p.14 term الرفيع and phrase صرع لجميع الأرواح are translated literally; terminology needs review.",
+      "p.15 the twenty foreign names are retained in print form; some glyphs remain uncertain.",
+      "p.16 two terms النَّهْك and البَعْج are retained with uncertainty markers.",
+      "p.16 twelve foreign names taught to Moses are retained as printed; language and vocalization not established.",
+      "Page-boundary continuations p.13→14, p.14→15 and p.15→16 preserved."
+    ],
+    "commits": {
+      "arabic": "pending",
+      "french": "pending",
+      "catalog": "pending",
+      "register": "pending",
+      "documentation": "pending"
+    },
+    "preview": "not deployed",
+    "apk": "indisponible",
+    "production": "untouched"
   }
 }
