@@ -12,7 +12,7 @@ Méthode : traduction depuis l'arabe. Aucun texte anglais n'a servi de source.
 **Français**
 Aussi nombreux que les minuscules créatures, les fourmis et les amas de grains ; que les cheveux, la laine, les plumes et le poil.
 
-**Note de variante :** la source Library donne « الرياش » ; plusieurs témoins imprimés ou en ligne lisent « الأرياش ». La variante est conservée dans l'apparat ; la leçon de la source n'est pas silencieusement remplacée.
+**Note de variante :** l'extraction Library lit « الرياش ». Le témoin imprimé cité par Mashraba lit « الأرياش » (graphie qui explicite le pluriel attendu, « plumage / parure de plumes »). La transcription diplomatique de Library reste inchangée ; « الأرياش » est enregistrée comme variante imprimée forte. La traduction « plumage » reste provisoire.
 
 ### 12
 **Arabe — leçon de la source**
@@ -21,7 +21,7 @@ Aussi nombreux que les minuscules créatures, les fourmis et les amas de grains 
 **Français**
 Et autant que tout ce qu'embrasse la science qui englobe toute chose, et que ce que consignent le Calame soumis à l'ordre divin et le Décret.
 
-**Note de variante :** Library/OCR donne « المأمور » ; plusieurs témoins donnent « المأمون ». La traduction suit provisoirement la leçon de Library (« soumis à l'ordre »), en attente de l'image de l'édition et du commentaire.
+**Note de variante :** Library/OCR et le témoin imprimé cité par Mashraba donnent « المأمور » (le Calame auquel l'ordre a été donné) ; Wikisource donne « المأمون » (le Calame digne de confiance). La traduction suit « المأمور » ; la variante « المأمون » reste dans l'apparat.
 
 ### 13
 **Arabe**
