@@ -41,7 +41,25 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     33: "En raison de son rang sublime, mentionne-le au début de chacun de tes souhaits et prends-le comme intercesseur, afin d’être délivré de l’injustice et de la transgression. Ô mon Dieu ! Accorde Tes bénédictions, chaque jour, à chaque instant et chaque fois que souffle le vent, à cet élu, Mustafa. Accorde Tes bénédictions à Muhammad l’Élu (que la paix et les bénédictions soient sur lui) et à toute sa famille, aussi nombreuses que les plantes de la terre et que les vents qui souffleront jusqu’au Jour de la Résurrection.",
     34: "Accorde Tes bénédictions aussi nombreuses que les pluies qui tombent des nuages accompagnées d’éclairs étincelants, et en quantité suffisante pour remplir la terre et le ciel ! Il te suffit de savoir que Dieu Lui-même et Ses anges prient sur lui et lui adressent leurs salutations — ce qui manifeste sa grandeur. Toi aussi, alors, tant que les années et les jours se succèdent et que le soleil continue de répandre sa lumière, prie constamment sur lui en sollicitant son intercession. Accorde Tes salutations aux purs descendants de Hāshim, aussi nombreuses que les fois où les pèlerins visitent la Kaaba et la saluent ! Ô mon Dieu ! Agrée Abū Bakr et ʿUmar, ʿUthmān et le ferme Haydar (le Lion de Dieu, ʿAlī). Agrée également toute la famille du Prophète, ses compagnons, les saints, les vertueux et tous ceux qui les suivent. Ces paroles sont attribuées à ʿAlī, cousin paternel de Muhammad (que la paix et les bénédictions soient sur lui). Elles rassemblent, pour les créatures, l’essence et le secret des sciences."
   },
-  idrisiyya: {}
+  idrisiyya: {},
+  muhammadiyya: {
+    1: "Muhammad est le plus noble des Arabes et des non-Arabes ; Muhammad est le meilleur de ceux qui marchent sur leurs pieds.",
+    2: "Muhammad répand largement le bien ; Muhammad est le compagnon de la bienfaisance et de la générosité.",
+    3: "Muhammad est la couronne de tous les messagers de Dieu ; Muhammad est véridique dans ses paroles et ses propos.",
+    4: "Muhammad est ferme dans l'alliance et la préserve ; Muhammad possède un excellent caractère et une conduite vertueuse.",
+    5: "La substance de Muhammad fut gardée dans la lumière ; Muhammad n'a jamais cessé d'être lumière depuis l'origine. Variante signalée : certaines copies portent « رُوِّيَتْ » (« fut abreuvée ») au lieu de « خُبِيَتْ » (« fut gardée en secret »).",
+    6: "Muhammad juge avec justice et noblesse ; Muhammad est une source de bienfaits et de sagesses.",
+    7: "Muhammad est le meilleur des créatures de Dieu issu de Muḍar ; Muhammad est le meilleur de tous les messagers de Dieu.",
+    8: "Le texte arabe de ce vers est obscur : « محمدٌ دِينُهُ حَقٌّ النَّذِيرُ بِهِ / محمدٌ مُجْمَلٌ حَقًّا عَلَى عَلَمِ ». Traduction provisoire : « Muhammad : sa religion est vérité, et il est l'avertisseur par elle ; Muhammad est, en vérité, une synthèse dressée comme un signe éminent. » Sens à confirmer ; aucune paraphrase n'est présentée comme définitive.",
+    9: "L'évocation de Muhammad est une vie pour nos âmes ; témoigner de la gratitude envers Muhammad est un devoir pour les nations.",
+    10: "Muhammad est l'ornement de ce monde et sa joie ; Muhammad dissipe les afflictions et les ténèbres.",
+    11: "Muhammad est un maître dont les mérites sont excellents ; le Tout-Miséricordieux l'a façonné en le comblant de bienfaits.",
+    12: "Muhammad est l'élu du Créateur et Son choix ; Muhammad est pur de toutes les accusations.",
+    13: "Muhammad sourit à son hôte par générosité ; par Dieu, le voisin de Muhammad n'a jamais été lésé.",
+    14: "Le monde a été rendu meilleur par la mission de Muhammad ; Muhammad est venu avec les signes et les sagesses.",
+    15: "Au jour où les hommes seront ressuscités, Muhammad sera notre intercesseur ; sa lumière guide hors des ténèbres.",
+    16: "Muhammad se tient au service de Dieu, animé d'une haute résolution ; Muhammad est le sceau de tous les messagers."
+  }
 };
 
 export function getFrenchTranslation(bookId: string, page: number): string | undefined {
