@@ -1,0 +1,106 @@
+{
+  "work": "Du'a al-Jawshan al-Kabir",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "source_pages_total": 566,
+  "lot": {
+    "pdf_pages": [
+      4,
+      12
+    ],
+    "sections": [
+      1,
+      2
+    ],
+    "items": 9
+  },
+  "method": "Arabic page images are the source; English translation and transliteration are not used as translation source.",
+  "pages": {
+    "4": {
+      "source": "available",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated_from_arabic",
+      "comparison": "not_yet",
+      "validation": "not_independent",
+      "integration": "documentation_only",
+      "tests": "not_applicable"
+    },
+    "5": {
+      "source": "available",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated_from_arabic",
+      "comparison": "not_yet",
+      "validation": "not_independent",
+      "integration": "documentation_only",
+      "tests": "not_applicable"
+    },
+    "6": {
+      "source": "available",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated_from_arabic",
+      "comparison": "not_yet",
+      "validation": "not_independent",
+      "integration": "documentation_only",
+      "tests": "not_applicable"
+    },
+    "7": {
+      "source": "available",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated_from_arabic",
+      "comparison": "not_yet",
+      "validation": "not_independent",
+      "integration": "documentation_only",
+      "tests": "not_applicable"
+    },
+    "8": {
+      "source": "available",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated_from_arabic",
+      "comparison": "not_yet",
+      "validation": "not_independent",
+      "integration": "documentation_only",
+      "tests": "not_applicable"
+    },
+    "9": {
+      "source": "available",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated_from_arabic",
+      "comparison": "not_yet",
+      "validation": "not_independent",
+      "integration": "documentation_only",
+      "tests": "not_applicable"
+    },
+    "10": {
+      "source": "available",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated_from_arabic",
+      "comparison": "not_yet",
+      "validation": "not_independent",
+      "integration": "documentation_only",
+      "tests": "not_applicable"
+    },
+    "11": {
+      "source": "available",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated_from_arabic",
+      "comparison": "not_yet",
+      "validation": "not_independent",
+      "integration": "documentation_only",
+      "tests": "not_applicable"
+    },
+    "12": {
+      "source": "available",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated_from_arabic",
+      "comparison": "not_yet",
+      "validation": "not_independent",
+      "integration": "documentation_only",
+      "tests": "not_applicable"
+    }
+  },
+  "unresolved": [
+    "Complete Arabic collation against an independent edition",
+    "Continue section 2 after PDF page 12",
+    "Confirm whether source has a separate Arabic title for section 2"
+  ],
+  "status": "partial_lot_documented_not_validated_or_app_integrated"
+}
