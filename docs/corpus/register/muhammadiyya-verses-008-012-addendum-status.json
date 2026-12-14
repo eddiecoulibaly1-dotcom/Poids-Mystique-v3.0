@@ -1,0 +1,31 @@
+{
+  "book": "Al-Muḥammadiyya",
+  "source": "Al Bourda.docx, page physique 9/10",
+  "verses": {
+    "8": {
+      "source": "present",
+      "arabic_transcription": "present",
+      "french_translation": "present_provisional",
+      "comparison": "3 web witnesses + Library text compared",
+      "validation": "pending_due_lexical_ambiguity",
+      "integration": "already_present_on_base_branch; unchanged",
+      "tests": "not_run"
+    },
+    "12": {
+      "source": "present",
+      "arabic_transcription": "present",
+      "french_translation": "present",
+      "comparison": "variant documented: مِنْ سَائِرِ التُّهَمِ / سَاتِرُ التُّهَمِ",
+      "validation": "pending_facsimile",
+      "integration": "already_present_on_base_branch; unchanged",
+      "tests": "not_run"
+    }
+  },
+  "overall": {
+    "verses_1_16": "existing on base branch; no duplicate entries created",
+    "facsimile_comparison": "pending",
+    "reader_integration": "present on base branch only; not on main",
+    "typecheck": "not run",
+    "rtl_navigation_selector_regression": "not run"
+  }
+}
