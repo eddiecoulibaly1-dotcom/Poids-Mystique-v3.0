@@ -1,0 +1,47 @@
+{
+  "book": "Al-Burda",
+  "segment": "vers additionnels 162–168; remarque éditoriale et glose lexicale attachée au second vers",
+  "witness": "البردة مع الشرح, transcription web secondaire, Scribd, lignes 1236–1284",
+  "source": {
+    "status": "secondary_witness_accessible",
+    "primary_73_page_edition": "not_retrieved"
+  },
+  "verses": [
+    {
+      "id": "addition-162-168",
+      "source": "present_in_Library_DOCX",
+      "arabic_transcription": "existing_separate_record",
+      "french_translation": "existing_separate_record",
+      "comparison": "secondary_note_collated",
+      "validation": "pending_primary_witness",
+      "integration": "documentation_only",
+      "tests": "not_applicable"
+    },
+    {
+      "id": "addition-163-gloss",
+      "source": "secondary_witness",
+      "arabic_transcription": "verified_from_visible_text",
+      "french_translation": "completed",
+      "comparison": "single_secondary_witness",
+      "validation": "provisional",
+      "integration": "documentation_only",
+      "tests": "not_run"
+    }
+  ],
+  "alBajuriAttribution": {
+    "arabic": "قال الشيخ الباجوري: ويوجد في بعض النسخ أبيات لم يشرح عليها أحد الشارحين، لكن لا بأس بها.",
+    "french": "Le cheikh al-Bājūrī a dit : « On trouve dans certaines copies des vers sur lesquels aucun des commentateurs n'a donné d'explication ; cela ne pose toutefois pas de problème. »",
+    "scope": "only this explicit statement; adjacent vocabulary glosses are not attributed to al-Bajuri"
+  },
+  "editorialCount": {
+    "reported_main_poem_verses": 160,
+    "additional_verses": 7,
+    "status": "secondary_report_not_final_arbitration"
+  },
+  "blockers": [
+    "Primary Maktabat al-Safa 73-page scan not yet retrieved",
+    "No full commentary text from pages 34–71 in Library extraction"
+  ],
+  "branch": "dev/burda-additional-verses-commentary-collation-2026-12-14-1845",
+  "base_commit": "15cf2a98d53d048e457d3864a91e40cbe07230ed"
+}
