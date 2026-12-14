@@ -1603,8 +1603,8 @@
     "commits": {
       "arabic": "eae52107027be172035fe19baf61f90b06faf376",
       "french": "ff0107e175d9ca4880ee79be5965059caf446c54",
-      "catalog": "c556790bb93fcc264c792422b9d92b2f7ff7e52b",
-      "register": "pending-final",
+      "catalog": "569571f65e400bef75d22910d4b4e0b396d9e8db",
+      "register": "Recorded in this registry update; commit SHA reported separately.",
       "documentation": "456d0972dc96d74432a33fec0b72f0f91fa7a265"
     },
     "preview": "not deployed",
