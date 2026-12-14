@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T08:44:00Z",
+  "updatedAt": "2026-12-14T08:44:01Z",
   "branch": "dev/ajnas-pages-007-008-ar-fr-2026-12-14-0844",
   "policy": {
     "production": "untouched",
@@ -579,13 +579,13 @@
       "coverPage": 2,
       "coverReading": "كتاب الأجناس",
       "authorReadingCandidate": "لاصف بن برخيا",
-      "sourceStatus": "Library source verified: کتاب_الاجناس__arbic.pdf, 200 pages (contrary to the initially reported 150). PDF p.2 cover examined; printed attribution to Āṣif ibn Barkhiyā not authenticated.",
-      "arabicTranscription": "PDF p.2 cover transcription integrated; p.5 partial transcription only; p.6 image examined but not transcribed.",
-      "frenchTranslation": "PDF p.2 cover translation integrated; p.5 partial working translation not integrated; interior translation incomplete.",
-      "comparison": "Primary visual comparison performed for cover p.2; partial reading of p.5; no independent witness review.",
-      "validation": "Cover transcription checked against image; attribution unverified. Pages 5–6 not validated.",
-      "applicationIntegration": "Page 2 key added to ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas; catalog page count corrected to 200; available=false.",
-      "tests": "TypeScript, RTL, navigation, Original/French selector and regression tests not run.",
+      "sourceStatus": "Source Library exacte retrouvée : کتاب_الاجناس__arbic.pdf; 200 pages réelles confirmées.",
+      "arabicTranscription": "Pages PDF 2, 5, 6, 7 et 8 présentes dans le dictionnaire arabe; pages 5–8 transcrites depuis les scans; réserves de lecture explicites.",
+      "frenchTranslation": "Pages PDF 2, 5, 6, 7 et 8 présentes dans le dictionnaire français; pages 5–8 traduites directement depuis l'arabe.",
+      "comparison": "Pages 5–8 confrontées aux images source; validation indépendante et comparaison à une seconde édition en attente.",
+      "validation": "Non validé définitivement; incertitudes pages 5–8 conservées.",
+      "applicationIntegration": "Clés 2,5,6,7,8 dans les dictionnaires; catalogue maintenu available=false tant que l'ensemble du corpus de 200 pages n'est pas intégré et testé.",
+      "tests": "TypeScript, test:engine, RTL, navigation, sélecteur et régression non exécutés.",
       "note": "Do not mark source missing; preserve the 150-page user-specified edition separately from any other pagination.",
       "sourceFileLibrary": "کتاب_الاجناس__arbic(1).pdf",
       "lastInspectedPdfPages": [
@@ -595,29 +595,35 @@
       ],
       "pages": 200,
       "latestBatch": {
+        "source": "کتاب_الاجناس__arbic.pdf; Library ID libfile_8b6724c08c848191982e5e995cd2258d; 200 PDF pages confirmed.",
+        "priorPages5to6": "Already transcribed, translated and integrated in base branch; not duplicated.",
+        "pages3to4": "Rendered images inspected; graphical marks/unclear non-continuous text; no transcription or translation claimed.",
         "pages": [
-          5,
-          6
+          7,
+          8
         ],
-        "source": "کتاب_الاجناس__arbic.pdf, PDF pages 5–6; original PDF rendered at 220 dpi and visually inspected.",
-        "arabicTranscription": "2/2 pages transcribed for all visible text; uncertainties explicitly retained for عاردا, ما لفظت المتقدمون, المثلة, التي هي أبو العالم and المنوية; proper names ميططرون and رقيائيل preserved as printed.",
-        "frenchTranslation": "2/2 pages translated directly from Arabic and refined to preserve source ambiguities; no uncertain wording silently resolved.",
-        "comparison": "Visual comparison against high-resolution page images; OCR not treated as authoritative.",
-        "validation": "Independent philological validation pending; no second edition consulted.",
-        "integration": "Keys 5 and 6 added to ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas; catalog notes actual PDF length 200 and keeps available=false.",
-        "tests": "TypeScript, engine, RTL, navigation, selector and regression not run in this lot.",
-        "documentation": "docs/corpus/ajnas/pages-005-006-collation-traduction-fr.md",
+        "arabicTranscription": "2/2 pages transcribed from 300-dpi original page renders; uncertainty markers retained.",
+        "frenchTranslation": "2/2 pages translated directly from Arabic transcription, not English.",
+        "comparison": "Visual source-image to transcription comparison performed; no independent second edition compared.",
+        "validation": "Independent philological validation pending.",
+        "integration": "Keys 7 and 8 added to ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas.",
+        "tests": "TypeScript, test:engine, RTL, navigation, Original/French selector and regression not run.",
+        "reservations": [
+          "Page 7 opening word and المذهب uncertain.",
+          "Page 7 names and phrases أسماء النصاب / أسماء القتل ليمون unresolved.",
+          "Page 8 البلاطة transliterated, not normalized.",
+          "Page 8 phrase فلا يستطيع أمر بدني لا انقسامها left unresolved."
+        ],
         "commits": {
-          "arabic": "12ef997a3c84ffbccd04a166681accb4526b01ed",
-          "french": "b28e13672acbdc21f31f268c088e7f89340ace33",
-          "catalog": "c2b0e0ce7a3ccec9aa15bbce1439e413e121fd28",
-          "documentation": "b1ae48f5a9a37e7ea143557889157ba92408a64e",
-          "reviewDocument": "5abf442cd06f9b0bddcaf69d5cd52eba36a18227",
-          "frenchRefinement": "21653d4500b249acf7f4647e455669a1a764b6a1",
-          "documentationRefinement": "f42237c93e77dafa0c67b99b9d7c47cec6a32007",
-          "arabicBoundary": "614c52f2b951991416358d4b6226469ee16a5096",
-          "documentationBoundary": "a0533988c34c1772806ba202f3e2ab6d7f54a203"
-        }
+          "arabic": "18364c7a0eb8cd1d86b2c05472d460ba19832a2a",
+          "french": "88cb016daa0e001f87ab162295632d7015c7bc77",
+          "documentation": "bb7a4b3f0a11032ffb38644fc87a768698eb71f1",
+          "register": "2274a5d5788254557bfd611e46ffbd54e745ef0b",
+          "catalog": "b416d6946ae735ce17f9be5cb011d65ebda33afd"
+        },
+        "production": "untouched; main and release untouched",
+        "preview": "not deployed",
+        "apk": "indisponible"
       }
     },
     {
@@ -1509,7 +1515,8 @@
       "arabic": "18364c7a0eb8cd1d86b2c05472d460ba19832a2a",
       "french": "88cb016daa0e001f87ab162295632d7015c7bc77",
       "documentation": "bb7a4b3f0a11032ffb38644fc87a768698eb71f1",
-      "register": "2274a5d5788254557bfd611e46ffbd54e745ef0b"
+      "register": "2274a5d5788254557bfd611e46ffbd54e745ef0b",
+      "catalog": "b416d6946ae735ce17f9be5cb011d65ebda33afd"
     },
     "production": "untouched; main and release untouched",
     "preview": "not deployed",
