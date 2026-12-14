@@ -1,0 +1,120 @@
+{
+  "work": "Al-Mudariyya",
+  "source": {
+    "file": "Al Bourda.docx",
+    "library_page": 8,
+    "section": "القصيدة المضرية في الصلاة على خير البرية",
+    "source_ref": "turn4file0"
+  },
+  "verses": [
+    {
+      "verse": 21,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_arabic_source",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "textual_review_done_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 22,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_arabic_source",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "textual_review_done_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 23,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_arabic_source",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "textual_review_done_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 24,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_arabic_source",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "linguistic_reservation_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 25,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_arabic_source",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "textual_review_done_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 26,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_arabic_source",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "linguistic_reservation_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 27,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_arabic_source",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "textual_review_done_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 28,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_arabic_source",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "linguistic_reservation_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 29,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_arabic_source",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "linguistic_reservation_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 30,
+      "source": "identified_library_docx_page_8",
+      "arabic_transcription": "transcribed_from_arabic_source",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "multi_witness_textual_comparison",
+      "validation": "textual_review_done_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Page 8 was read with include_images=true; no image asset was returned.",
+    "Verse 24 OCR normalization: إن قالوا corrected to إن قلوا, supported by the Arabic witness.",
+    "Verse 26 Library reading وجيرتنا retained; variant وأحبابنا recorded.",
+    "Verse 28 third-person verb أتى retained in Arabic; French renders the poetic first-person subject.",
+    "Verse 29 بجاه rendered as par la considération; lexical nuance remains open.",
+    "No English translation used as source.",
+    "Original source commentary for this section not included in the extracted page; no commentary invented."
+  ]
+}
