@@ -44,9 +44,9 @@ Et autant que la mesure de son rang sublime, par lequel les prophètes et les an
 وَعَدَّ مَا كَانَ فِي الْأَكْوَانِ يَا سَنَدِي ۝ وَمَا يَكُونُ إِلَى أَنْ تُبْعَثَ الصُّوَرُ
 
 **Français**
-Et autant que tout ce qui a existé dans les mondes, ô mon Soutien, et tout ce qui existera jusqu'à ce que retentisse l'appel de la Résurrection.
+Et autant que tout ce qui a existé dans les mondes, ô mon Soutien, et tout ce qui existera jusqu'à ce que les formes soient ressuscitées.
 
-**Note :** « تُبْعَثَ الصُّوَرُ » est conservé selon la leçon de la source ; le sens eschatologique précis de « الصور » doit être confirmé par le commentaire.
+**Note :** « تُبْعَثَ الصُّوَرُ » est conservé selon la leçon de la source ; le référent exact de « الصور » doit être confirmé par le commentaire ; la traduction reste volontairement littérale.
 
 ### 16
 **Arabe**
