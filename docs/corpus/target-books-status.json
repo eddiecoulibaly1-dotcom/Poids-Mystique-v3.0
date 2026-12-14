@@ -1601,11 +1601,11 @@
       "Page-boundary continuations p.13→14, p.14→15 and p.15→16 preserved."
     ],
     "commits": {
-      "arabic": "pending",
-      "french": "pending",
-      "catalog": "pending",
-      "register": "pending",
-      "documentation": "pending"
+      "arabic": "eae52107027be172035fe19baf61f90b06faf376",
+      "french": "ff0107e175d9ca4880ee79be5965059caf446c54",
+      "catalog": "c556790bb93fcc264c792422b9d92b2f7ff7e52b",
+      "register": "pending-final",
+      "documentation": "456d0972dc96d74432a33fec0b72f0f91fa7a265"
     },
     "preview": "not deployed",
     "apk": "indisponible",
