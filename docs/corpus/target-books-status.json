@@ -645,11 +645,11 @@
         "testsStatus": "Assertions de régression ajoutées; TypeScript et test:engine non exécutés; RTL/navigation/sélecteur/régression non exécutés.",
         "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-089-093-fr.md",
         "commits": {
-          "module": "pending",
-          "catalog": "pending",
-          "documentation": "pending",
-          "registry": "pending",
-          "tests": "pending"
+          "module": "fd0a7075ed0e2d8709c829bf1d13b0b222f5fa2d",
+          "catalog": "f0d4b4e12c406895d8e7406b38e1883faedb4850",
+          "tests": "b600d3a031ff244cbd865c686ba39d97deab0663",
+          "documentation": "b459e4c784aea73596ea5684383093e04e54bc6f",
+          "registry": "updated in the final registry commit"
         },
         "ci": "Non exécutée.",
         "preview": "Non déployée.",
@@ -1693,11 +1693,11 @@
     "testsStatus": "Assertions de régression ajoutées; TypeScript et test:engine non exécutés; RTL/navigation/sélecteur/régression non exécutés.",
     "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-089-093-fr.md",
     "commits": {
-      "module": "pending",
-      "catalog": "pending",
-      "documentation": "pending",
-      "registry": "pending",
-      "tests": "pending"
+      "module": "fd0a7075ed0e2d8709c829bf1d13b0b222f5fa2d",
+      "catalog": "f0d4b4e12c406895d8e7406b38e1883faedb4850",
+      "tests": "b600d3a031ff244cbd865c686ba39d97deab0663",
+      "documentation": "b459e4c784aea73596ea5684383093e04e54bc6f",
+      "registry": "updated in the final registry commit"
     },
     "ci": "Non exécutée.",
     "preview": "Non déployée.",
