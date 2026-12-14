@@ -1,0 +1,78 @@
+{
+  "book": "Al-Burda",
+  "commentary": "Mukhtaṣar Sharḥ al-Burda — Ibrāhīm al-Bājūrī",
+  "source": "Bajuri_Sharh-alBurda_2.pdf",
+  "pdf_page": 58,
+  "printed_page": 56,
+  "units": [
+    {
+      "verse": 101,
+      "source": "available",
+      "arabic_transcription": "done-from-indexed-Arabic-PDF",
+      "french_translation": "done-from-Arabic",
+      "comparison": "same-witness-checked",
+      "validation": "pending-image-and-independent-collation",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "verse": 102,
+      "source": "available",
+      "arabic_transcription": "done-from-indexed-Arabic-PDF",
+      "french_translation": "done-from-Arabic",
+      "comparison": "same-witness-checked",
+      "validation": "pending-image-and-independent-collation",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "verse": 103,
+      "source": "available",
+      "arabic_transcription": "done-from-indexed-Arabic-PDF",
+      "french_translation": "done-from-Arabic",
+      "comparison": "same-witness-checked",
+      "validation": "pending-image-and-independent-collation",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "verse": 104,
+      "source": "available",
+      "arabic_transcription": "done-from-indexed-Arabic-PDF",
+      "french_translation": "done-from-Arabic",
+      "comparison": "same-witness-checked",
+      "validation": "pending-image-and-independent-collation",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "verse": 105,
+      "source": "available",
+      "arabic_transcription": "done-from-indexed-Arabic-PDF",
+      "french_translation": "done-from-Arabic",
+      "comparison": "same-witness-checked",
+      "validation": "pending-image-and-independent-collation",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "verse": 106,
+      "source": "available",
+      "arabic_transcription": "done-from-indexed-Arabic-PDF",
+      "french_translation": "done-from-Arabic",
+      "comparison": "same-witness-checked",
+      "validation": "pending-image-and-independent-collation",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    }
+  ],
+  "notes": [
+    "Reprise immédiatement après le vers 100 ; aucun doublon des vers 98–100.",
+    "Traduction faite depuis l'arabe ; aucune traduction anglaise utilisée.",
+    "Pour le vers 102, distinction entre les versets et le Bassin conservée selon le commentaire.",
+    "Pour le vers 103, les deux sens proposés pour al-sirat sont conservés.",
+    "Pour le vers 106, la morphologie de aynuq reste à collationner indépendamment.",
+    "Transcription indexée ; contrôle paléographique haute résolution encore nécessaire."
+  ],
+  "branch": "dev/burda-bajuri-commentary-verses-101-106-ar-fr-2026-12-14-2244"
+}
