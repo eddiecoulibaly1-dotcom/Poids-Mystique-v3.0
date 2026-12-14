@@ -1,0 +1,225 @@
+{
+  "work": "Al-Qaṣīda al-Muḥammadiyya",
+  "source": {
+    "library_file": "Al Bourda.docx",
+    "physical_page": 9,
+    "library_extraction_page": 9,
+    "source_status": "identified_text_extraction",
+    "image_validation": "pending_no_rendered_facsimile"
+  },
+  "witnesses": [
+    {
+      "name": "Mashraba",
+      "url": "https://www.mashraba.org/read/muhammadiyya",
+      "status": "collated_16_verses"
+    },
+    {
+      "name": "Siraj Munir",
+      "url": "https://sirajmunir.net/ar/madih/muhammadiyya/",
+      "status": "collated_text"
+    },
+    {
+      "name": "Al Bourda.docx",
+      "status": "library_source"
+    }
+  ],
+  "attribution": {
+    "status": "traditional_modern_editions_not_confirmed_by_early_manuscript",
+    "note": "Mashraba reports that the attribution is that of tradition and modern editors; no early manuscript witness was found by that editor."
+  },
+  "verses": [
+    {
+      "verse": 1,
+      "source": "identified",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_translated",
+      "comparison": "two_online_witnesses_plus_library",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_and_french_views_added",
+      "tests": "pending"
+    },
+    {
+      "verse": 2,
+      "source": "identified",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_translated",
+      "comparison": "two_online_witnesses_plus_library",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_and_french_views_added",
+      "tests": "pending"
+    },
+    {
+      "verse": 3,
+      "source": "identified",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_translated",
+      "comparison": "two_online_witnesses_plus_library",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_and_french_views_added",
+      "tests": "pending"
+    },
+    {
+      "verse": 4,
+      "source": "identified",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_translated",
+      "comparison": "two_online_witnesses_plus_library",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_and_french_views_added",
+      "tests": "pending"
+    },
+    {
+      "verse": 5,
+      "source": "identified",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_translated",
+      "comparison": "two_online_witnesses_plus_library",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_and_french_views_added",
+      "tests": "pending"
+    },
+    {
+      "verse": 6,
+      "source": "identified",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_translated",
+      "comparison": "two_online_witnesses_plus_library",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_and_french_views_added",
+      "tests": "pending"
+    },
+    {
+      "verse": 7,
+      "source": "identified",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_translated",
+      "comparison": "two_online_witnesses_plus_library",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_and_french_views_added",
+      "tests": "pending"
+    },
+    {
+      "verse": 8,
+      "source": "identified",
+      "arabic_transcription": "collated",
+      "french_translation": "provisional_uncertain_meaning",
+      "comparison": "two_online_witnesses_plus_library",
+      "validation": "pending_semantic_review",
+      "integration": "reader_original_and_french_views_added",
+      "tests": "pending"
+    },
+    {
+      "verse": 9,
+      "source": "identified",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_translated",
+      "comparison": "two_online_witnesses_plus_library",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_and_french_views_added",
+      "tests": "pending"
+    },
+    {
+      "verse": 10,
+      "source": "identified",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_translated",
+      "comparison": "two_online_witnesses_plus_library",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_and_french_views_added",
+      "tests": "pending"
+    },
+    {
+      "verse": 11,
+      "source": "identified",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_translated",
+      "comparison": "two_online_witnesses_plus_library",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_and_french_views_added",
+      "tests": "pending"
+    },
+    {
+      "verse": 12,
+      "source": "identified",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_translated",
+      "comparison": "two_online_witnesses_plus_library",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_and_french_views_added",
+      "tests": "pending"
+    },
+    {
+      "verse": 13,
+      "source": "identified",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_translated",
+      "comparison": "two_online_witnesses_plus_library",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_and_french_views_added",
+      "tests": "pending"
+    },
+    {
+      "verse": 14,
+      "source": "identified",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_translated",
+      "comparison": "two_online_witnesses_plus_library",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_and_french_views_added",
+      "tests": "pending"
+    },
+    {
+      "verse": 15,
+      "source": "identified",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_translated",
+      "comparison": "two_online_witnesses_plus_library",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_and_french_views_added",
+      "tests": "pending"
+    },
+    {
+      "verse": 16,
+      "source": "identified",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_translated",
+      "comparison": "two_online_witnesses_plus_library",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_and_french_views_added",
+      "tests": "pending"
+    }
+  ],
+  "variants": [
+    {
+      "verse": 5,
+      "retained": "خُبِيَتْ",
+      "variant": "رُوِّيَتْ",
+      "note": "Retained Mashraba/printed-diwān reading; modern copies sometimes use ruwiyat."
+    },
+    {
+      "verse": 8,
+      "retained": "النَّذِيرُ بِهِ / مُجْمَلٌ حَقًّا عَلَى عَلَمِ",
+      "note": "Meaning uncertain; provisional translation only."
+    },
+    {
+      "verse": 9,
+      "retained": "رُوحٌ",
+      "variant": "رَوْحٌ",
+      "note": "Printed reading selected; alternative has sense of relief/rest."
+    },
+    {
+      "verse": 12,
+      "retained": "طَاهِرٌ مِنْ سَائِرِ التُّهَمِ",
+      "variant": "طَاهِرٌ سَاتِرُ التُّهَمِ",
+      "note": "Mashraba notes a printed witness variant; retained open-text reading."
+    }
+  ],
+  "integration": {
+    "frenchTranslations": "added",
+    "arabicSourceModule": "added",
+    "corpusCatalogue": "added_available_true",
+    "appOriginalView": "added",
+    "appFrenchView": "added",
+    "navigationLabel": "verse"
+  }
+}
