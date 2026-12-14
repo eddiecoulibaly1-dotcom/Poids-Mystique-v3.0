@@ -1,3 +1,4 @@
+import { readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 
 const ABJAD = {ا:1,ب:2,ج:3,د:4,ه:5,و:6,ز:7,ح:8,ط:9,ي:10,ك:20,ل:30,م:40,ن:50,ص:60,ع:70,ف:80,ض:90,ق:100,ر:200,س:300,ت:400,ث:500,خ:600,ذ:700,ظ:800,غ:900,ش:1000};
@@ -56,3 +57,10 @@ assert.equal(allLetters.total, Object.values(ABJAD).reduce((a,b)=>a+b,0));
 assert.equal(Object.values(allLetters.by).reduce((a,b)=>a+b,0), allLetters.total);
 
 console.log('OK — contrôles Abjad : 28 valeurs, répartition élémentaire, shadda, normalisation et réduction.');
+
+// Al-Bājūrī commentary: printed verses 89–93 map to internal reader keys 90–94.
+const commentarySource = await readFile(new URL('../src/asset/burdaCommentary.ts', import.meta.url), 'utf8');
+assert.ok(commentarySource.includes('BURDA_COMMENTARY_061_093'), 'Commentary range must be extended through printed verse 93');
+for (const key of [90,91,92,93,94]) assert.ok(new RegExp('\\n\\s*'+key+': \\{').test(commentarySource), 'Missing commentary internal key '+key);
+assert.ok(commentarySource.includes('sourceVerse: 93'), 'Printed verse 93 must be mapped');
+console.log('OK — gloses al-Bājūrī 89–93 présentes dans le module Original/Français.');
