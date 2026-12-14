@@ -1,0 +1,45 @@
+{
+  "book": "Al-Burda",
+  "source": "Bajuri_Sharh-alBurda_2.pdf",
+  "printed_pages": [
+    55
+  ],
+  "units": [
+    {
+      "verse": 98,
+      "source": "available",
+      "arabic_transcription": "done",
+      "french_translation": "done",
+      "comparison": "same-witness-checked",
+      "validation": "pending-independent-collation",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "verse": 99,
+      "source": "available",
+      "arabic_transcription": "done",
+      "french_translation": "done",
+      "comparison": "same-witness-checked",
+      "validation": "pending-independent-collation",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "verse": 100,
+      "source": "available",
+      "arabic_transcription": "done",
+      "french_translation": "done",
+      "comparison": "same-witness-checked",
+      "validation": "pending-independent-collation",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    }
+  ],
+  "notes": [
+    "Traduction faite depuis l'arabe, sans utiliser l'anglais.",
+    "Les nombres 24 800 et 60 000 sont rapportés comme opinions attribuées à certains, non comme faits vérifiés.",
+    "Deux explications de قرّت sont conservées."
+  ],
+  "branch": "dev/burda-bajuri-commentary-verses-098-100-ar-fr-2026-12-14-2152"
+}
