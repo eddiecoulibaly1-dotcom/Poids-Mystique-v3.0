@@ -1543,7 +1543,8 @@
       "p.11 third latifa name sequence not securely readable.",
       "p.12 fourth latifa name sequence not securely readable.",
       "p.12 term عمد retained as printed; sense uncertain.",
-      "p.12 final sentence truncated by page boundary."
+      "p.12 final sentence truncated by page boundary.",
+      "Correction page 12 : le début de la cinquième section a été rétabli depuis le scan : sept noms attribués à Mīkāʾīl et aux anges du septième degré entre la Table et le Trône."
     ],
     "commits": {
       "arabic": "ac178f58a6f6598954d1f4355ae9972bfd20bf0a",
