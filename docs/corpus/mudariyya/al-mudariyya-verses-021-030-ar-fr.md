@@ -62,7 +62,7 @@
 ### 29
 **Arabe :** أَرْجُوكَ يَا رَبِّ فِي الدَّارَيْنِ تَرْحَمُنَا ۝ بِجَاهِ مَنْ فِي يَدَيْهِ سَبَّحَ الْحَجَرُ
 
-**Français :** Je T'implore, Seigneur, d'avoir pitié de nous dans les deux demeures, par la considération de Celui dont les mains ont vu la pierre glorifier Dieu.
+**Français :** Je T'implore, Seigneur, d'avoir pitié de nous dans les deux demeures, par la considération de Celui entre les mains duquel la pierre glorifia Dieu.
 
 ### 30
 **Arabe :** يَا رَبِّ أَعْظِمْ لَنَا أَجْرًا وَمَغْفِرَةً ۝ فَإِنَّ جُودَكَ بَحْرٌ لَيْسَ يَنْحَصِرُ
