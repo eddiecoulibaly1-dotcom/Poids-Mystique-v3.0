@@ -1,0 +1,107 @@
+{
+  "ouvrage": "Al-Muḍariyya",
+  "segment": {
+    "vers_debut": 34,
+    "vers_fin": 41,
+    "source": "Al Bourda.docx, page rendue 9/10",
+    "date": "2026-12-14"
+  },
+  "statuts": {
+    "34": {
+      "source": "identifiée",
+      "transcription_arabe": "reprise et contrôlée",
+      "traduction_francaise": "rédigée depuis l'arabe",
+      "comparaison": "Library/Mashraba",
+      "validation": "textuelle; visuelle en attente",
+      "integration": "non vérifiée",
+      "tests": "non exécutés"
+    },
+    "35": {
+      "source": "identifiée",
+      "transcription_arabe": "reprise et contrôlée",
+      "traduction_francaise": "rédigée depuis l'arabe",
+      "comparaison": "Library/Mashraba/Markaz",
+      "validation": "textuelle; visuelle en attente",
+      "integration": "non vérifiée",
+      "tests": "non exécutés"
+    },
+    "36": {
+      "source": "identifiée",
+      "transcription_arabe": "reprise et contrôlée",
+      "traduction_francaise": "rédigée depuis l'arabe",
+      "comparaison": "Library/Mashraba/Markaz",
+      "validation": "textuelle; visuelle en attente",
+      "integration": "non vérifiée",
+      "tests": "non exécutés"
+    },
+    "37": {
+      "source": "identifiée",
+      "transcription_arabe": "reprise et contrôlée",
+      "traduction_francaise": "rédigée depuis l'arabe",
+      "comparaison": "Library/Mashraba",
+      "validation": "textuelle; syntaxe relue; visuelle en attente",
+      "integration": "non vérifiée",
+      "tests": "non exécutés"
+    },
+    "38": {
+      "source": "identifiée",
+      "transcription_arabe": "reprise et contrôlée",
+      "traduction_francaise": "rédigée depuis l'arabe",
+      "comparaison": "Library/Mashraba/Markaz",
+      "validation": "textuelle; visuelle en attente",
+      "integration": "non vérifiée",
+      "tests": "non exécutés"
+    },
+    "39": {
+      "source": "identifiée",
+      "transcription_arabe": "reprise; segmentation des noms incertaine",
+      "traduction_francaise": "rédigée en conservant l'ordre sans filiation conjecturale",
+      "comparaison": "Library/Mashraba/Markaz",
+      "validation": "différée sur la segmentation",
+      "integration": "non vérifiée",
+      "tests": "non exécutés"
+    },
+    "40": {
+      "source": "identifiée",
+      "transcription_arabe": "variante Library زالت / témoin imprimé زانت",
+      "traduction_francaise": "rédigée depuis la leçon imprimée زانت",
+      "comparaison": "divergence explicitement consignée",
+      "validation": "leçon imprimée retenue provisoirement; visuelle sur la Library en attente",
+      "integration": "non vérifiée",
+      "tests": "non exécutés"
+    },
+    "41": {
+      "source": "identifiée",
+      "transcription_arabe": "reprise et contrôlée",
+      "traduction_francaise": "rédigée depuis l'arabe",
+      "comparaison": "Library/Mashraba/Markaz",
+      "validation": "textuelle; visuelle en attente",
+      "integration": "non vérifiée",
+      "tests": "non exécutés"
+    }
+  },
+  "bilan": {
+    "source": "8/8",
+    "transcription_arabe": "8/8",
+    "traduction_francaise": "8/8",
+    "comparaison": "8/8; variante v40 documentée",
+    "validation": "0/8 paléographiquement définitif",
+    "integration": "0/8 nouvelle intégration applicative",
+    "tests": "non exécutés"
+  },
+  "variantes": {
+    "vers40": {
+      "library": "زَالَتْ بِهِ الْغِيَرُ",
+      "temoin_imprime": "زَانَتْ بِهِ الْغِيَرُ",
+      "decision": "retenir زَانَتْ au texte principal; conserver زَالَتْ comme variante"
+    },
+    "vers39": {
+      "decision": "segmentation des noms à confirmer; ne pas ajouter de filiation"
+    }
+  },
+  "limites": [
+    "Images de la page 9 du DOCX non rendues par Files.",
+    "Commentaire d'al-Bājūrī non consulté pour ces vers.",
+    "Aucun test applicatif ni intégration Original/Français exécutés."
+  ]
+}
