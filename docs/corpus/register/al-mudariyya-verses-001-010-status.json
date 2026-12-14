@@ -1,0 +1,111 @@
+{
+  "work": "Al-Mudariyya",
+  "verses": [
+    {
+      "verse": 1,
+      "source": "Library Al Bourda.docx p.7-8; Arabic witnesses checked",
+      "arabic_transcription": "collated_text",
+      "french_translation": "draft_complete",
+      "comparison": "textual_multi_witness",
+      "validation": "textual_review_done_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 2,
+      "source": "Library Al Bourda.docx p.7-8; Arabic witnesses checked",
+      "arabic_transcription": "collated_text",
+      "french_translation": "draft_complete",
+      "comparison": "textual_multi_witness",
+      "validation": "textual_review_done_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 3,
+      "source": "Library Al Bourda.docx p.7-8; Arabic witnesses checked",
+      "arabic_transcription": "collated_text",
+      "french_translation": "draft_complete",
+      "comparison": "textual_multi_witness",
+      "validation": "textual_review_done_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 4,
+      "source": "Library Al Bourda.docx p.7-8; Arabic witnesses checked",
+      "arabic_transcription": "collated_text",
+      "french_translation": "draft_complete",
+      "comparison": "textual_multi_witness",
+      "validation": "open_lexical_or_syntactic_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 5,
+      "source": "Library Al Bourda.docx p.7-8; Arabic witnesses checked",
+      "arabic_transcription": "collated_text",
+      "french_translation": "draft_complete",
+      "comparison": "textual_multi_witness",
+      "validation": "textual_review_done_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 6,
+      "source": "Library Al Bourda.docx p.7-8; Arabic witnesses checked",
+      "arabic_transcription": "collated_text",
+      "french_translation": "draft_complete",
+      "comparison": "textual_multi_witness",
+      "validation": "textual_review_done_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 7,
+      "source": "Library Al Bourda.docx p.7-8; Arabic witnesses checked",
+      "arabic_transcription": "collated_text",
+      "french_translation": "draft_complete",
+      "comparison": "textual_multi_witness",
+      "validation": "open_lexical_or_syntactic_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 8,
+      "source": "Library Al Bourda.docx p.7-8; Arabic witnesses checked",
+      "arabic_transcription": "collated_text",
+      "french_translation": "draft_complete",
+      "comparison": "textual_multi_witness",
+      "validation": "open_lexical_or_syntactic_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 9,
+      "source": "Library Al Bourda.docx p.7-8; Arabic witnesses checked",
+      "arabic_transcription": "collated_text",
+      "french_translation": "draft_complete",
+      "comparison": "textual_multi_witness",
+      "validation": "textual_review_done_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 10,
+      "source": "Library Al Bourda.docx p.7-8; Arabic witnesses checked",
+      "arabic_transcription": "collated_text",
+      "french_translation": "draft_complete",
+      "comparison": "textual_multi_witness",
+      "validation": "textual_review_done_visual_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "No page image returned; paleographic validation pending.",
+    "Verses 4, 7, 8 retain explicit reservations.",
+    "Verse 6 OCR reading normalized against Arabic witnesses.",
+    "No English translation used as source."
+  ]
+}
