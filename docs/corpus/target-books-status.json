@@ -1589,7 +1589,7 @@
     "comparison": "Tesseract Arabic OCR compared against 300-dpi scans; names and difficult readings visually inspected with enlarged crops. No independent second edition collated.",
     "validation": "Independent philological validation pending.",
     "integration": "ARABIC_TRANSCRIPTIONS.ajnas[13..16] and FRENCH_TRANSLATIONS.ajnas[13..16] added; visual reader verification pending.",
-    "tests": "TypeScript, test:engine, RTL, navigation, Original/French selector and regression not run.",
+    "tests": "JSON registry parse and static TypeScript delimiter scan passed. TypeScript compiler, test:engine, RTL, navigation, Original/French selector and regression not run because repository checkout/network access unavailable.",
     "reservations": [
       "p.13 foreign-name sequence شها شوين کنوفش لونيم کیلیم یعطیش باله is preserved without language identification.",
       "p.13 seven names attributed to ʿAzrāʾīl remain graphically uncertain.",
@@ -1601,14 +1601,15 @@
       "Page-boundary continuations p.13→14, p.14→15 and p.15→16 preserved."
     ],
     "commits": {
-      "arabic": "eae52107027be172035fe19baf61f90b06faf376",
-      "french": "ff0107e175d9ca4880ee79be5965059caf446c54",
+      "arabic": "74affd32330e6a9651dc733c649e5ede87c419d3",
+      "french": "6a33e6b2b79edd862298f22c3a794a76eb1da4d4",
       "catalog": "569571f65e400bef75d22910d4b4e0b396d9e8db",
-      "register": "Recorded in this registry update; commit SHA reported separately.",
-      "documentation": "456d0972dc96d74432a33fec0b72f0f91fa7a265"
+      "documentation": "456d0972dc96d74432a33fec0b72f0f91fa7a265",
+      "registry": "Final registry commit reported separately."
     },
     "preview": "not deployed",
     "apk": "indisponible",
-    "production": "untouched"
+    "production": "untouched",
+    "syntaxCorrection": "Both dictionaries had an unbalanced outer object in the base branch; closing braces were corrected on this development branch. Static delimiter scan now passes for arabicTranscriptions.ts, frenchTranslations.ts and corpus.ts."
   }
 }
