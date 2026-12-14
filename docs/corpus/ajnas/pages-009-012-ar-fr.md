@@ -94,10 +94,10 @@ L’auteur affirme que ces noms, s’ils sont prononcés, feraient trembler la t
 تفسيرها بالعربية:
 سبحانك يا حي، سبحانك يا قيوم، سبحانك يا عمد، سبحانك يا من لم يلد ولم يولد ولم يكن له كفواً أحد. لا إله إلا أنت، ولا قادر غيرك، ولا معبود سواك.
 
-وهي طاعة على جميع الملائكة، متى دعوتهم بها أجابوا، يتصرفون في البر والتقوى.
+وهي طاعة على جميع الملائكة، متى دعوتهم بها أجابوا يتصرفون في البر والتقوى.
 
 اللطيفة الخامسة:
-[تبدأ الصفحة بعرض متصل لعبارة سابقة؛ عنوان اللطيفة الخامسة ظاهر، لكن أول جملتها مقطوع في الصفحة التالية.] والعرش تخدمها ملائكة من النور، وهم أهل النصرة لجميع الأنبياء، بأيديهم حراب من النور تذهب اشتعالاً على من عصى من الملائكة الروحانيين والأرضيين. متى دعوتهم بها أجابوا، يتصرفون في كل... [بقية الجملة خارج الصفحة].
+وهي سبعة أسماء، علمها الله تعالى ميكائيل عليه السلام، يسبح بها هو وجميع الملائكة الواقفين على الرفيع السابع، بين اللوح والعرش. تخدمها ملائكة من النور، وهم أهل النصرة لجميع الأنبياء، بأيديهم حراب من النور تذهب اشتعالاً على من عصى من الملائكة الروحانيين والأرضيين. متى دعوتهم بها أجابوا، يتصرفون في كل... [بقية الجملة خارج الصفحة].
 ```
 
 ### Traduction française
@@ -112,7 +112,7 @@ L’explication donnée est : « Gloire à Toi, ô Vivant ; gloire à Toi, ô Ce
 
 Le texte affirme que tous les anges obéissent à ces noms et répondent lorsqu’ils sont invoqués, en agissant dans le bien et la piété.
 
-**La cinquième section subtile (al-laṭīfa al-khāmisa).** Le fragment visible mentionne le Trône et des anges de lumière qui le servent. L’auteur les présente comme les auxiliaires des prophètes, munis de lances de lumière qui s’embraseraient contre les anges spirituels ou terrestres désobéissants. Il affirme qu’ils répondent à l’invocation et agissent dans divers domaines. La phrase finale est coupée par la fin de la page ; sa suite n’est pas complétée.
+**La cinquième section subtile (al-laṭīfa al-khāmisa).** Le texte précise qu’il s’agit de sept noms que Dieu aurait enseignés à Mīkāʾīl. Celui-ci et tous les anges qui se tiennent au septième degré élevé, entre la Table et le Trône, glorifieraient Dieu au moyen de ces noms. Des anges de lumière les servent ; le texte les présente comme les auxiliaires des prophètes, munis de lances de lumière qui s’embraseraient contre les anges spirituels ou terrestres désobéissants. L’auteur affirme qu’ils répondent à l’invocation et agissent dans divers domaines. La phrase finale est coupée par la fin de la page ; sa suite n’est pas complétée.
 
 ## Réserves éditoriales
 
