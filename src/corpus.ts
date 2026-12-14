@@ -1,5 +1,5 @@
 export type CorpusBook = {
-  id: 'barhout' | 'idrisiyya' | 'burda' | 'ajnas' | 'jawshan' | 'toukhi';
+  id: 'barhout' | 'idrisiyya' | 'burda' | 'ajnas' | 'jawshan' | 'toukhi' | 'muhammadiyya';
   title: string;
   subtitle: string;
   pages: number | null;
@@ -39,6 +39,14 @@ export const CORPUS: CorpusBook[] = [
     pages: 87,
     source: '87 images de pages repérées dans le dépôt Miftah-al-huruf. Leur transfert dans Poids Mystique reste à effectuer.',
     available: false
+  },
+  {
+    id: 'muhammadiyya',
+    title: 'Al-Muḥammadiyya',
+    subtitle: 'القصيدة المحمدية — 16 vers',
+    pages: 16,
+    source: 'Texte arabe et traduction française embarqués vers par vers ; transcription collationnée avec le document Library et deux témoins en ligne.',
+    available: true
   },
   {
     id: 'ajnas',
