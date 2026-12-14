@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T11:52:00Z",
+  "updatedAt": "2026-12-14T11:52:28Z",
   "branch": "dev/ajnas-pages-007-008-ar-fr-2026-12-14-0844",
   "policy": {
     "production": "untouched",
@@ -631,7 +631,7 @@
       "title": "Dua Jawshan al-Kabir",
       "sourceFilename": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
       "sourcePages": 566,
-      "sourceStatus": "PDF Library retrouvé (566 pages); images PDF 121–124 examinées directement.",
+      "sourceStatus": "PDF Library identifié; pages 146–153 rendues et inspectées.",
       "examinedPdfPages": [
         19,
         20,
@@ -707,12 +707,12 @@
         140,
         141
       ],
-      "arabicTranscription": "77 entrées de pages/segments arabes présentes après restauration des clés 134–137 et intégration des pages PDF 138–141; couverture discontinue.",
-      "frenchTranslation": "77 entrées de pages/segments françaises présentes; couverture discontinue.",
-      "comparison": "Pages PDF 138–141 examinées par images; p.138 refrain, pp.139–141 section 25. Translittération/anglais imprimés utilisés uniquement comme contrôle secondaire. Relecture indépendante requise.",
-      "validation": "En attente de validation philologique indépendante.",
-      "applicationIntegration": "Clés 134–141 présentes dans les deux dictionnaires; défaut de virgule après 133 corrigé et doublons supprimés sans perte des clés 134–137.",
-      "tests": "Tests TypeScript, RTL, navigation, sélecteur Original/Français et régression non exécutés après ces modifications.",
+      "arabicTranscription": "89 clés communes arabe/français disponibles sur cette branche après ajout des pages 146–153; couverture discontinue.",
+      "frenchTranslation": "89 clés communes arabe/français disponibles sur cette branche après ajout des pages 146–153; traductions des pages 146–153 établies depuis l'arabe.",
+      "comparison": "Pages 146–153 confrontées aux images originales du PDF; second témoin arabe indépendant non consulté.",
+      "validation": "Validation éditoriale indépendante en attente; réserve lexicale sur الحِلّ page 146.",
+      "applicationIntegration": "Clés 146–153 ajoutées aux dictionnaires ARABIC_TRANSCRIPTIONS.jawshan et FRENCH_TRANSLATIONS.jawshan; catalogue mis à jour. available=false car corpus complet non embarqué.",
+      "tests": "TypeScript, moteur, RTL, navigation, sélecteur et régression non exécutés.",
       "sourceReview121to124": "Résolu par inspection directe des images PDF 121–124 : l’OCR arabe est corrompu mais les quatre lignes ont été transcrites depuis les scans, traduites en français et intégrées aux dictionnaires. Relecture indépendante et tests applicatifs encore requis.",
       "latestEditorialLot": {
         "pages": [
@@ -767,15 +767,23 @@
       },
       "latestBatch": {
         "pdfPages": [
-          129
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153
         ],
-        "source": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf, PDF page 129 image visually inspected.",
-        "arabicTranscription": "1/1 transcrite depuis l'image : يَا ذَا الْقُدْرَةِ الْكَامِلَةِ يَا ذَا الْحُجَّةِ الْقَاطِعَةِ.",
-        "frenchTranslation": "1/1 intégrée : « Ô Détenteur de la puissance parfaite ! Ô Détenteur de la preuve décisive ! ».",
-        "comparison": "Arabe comparé à la translittération imprimée « ya dhal-qud-ratil-kamilah ya dhal-huj-jatil-qatia'h » et au sens anglais imprimé. Seconde édition indépendante non consultée.",
-        "validation": "Relecture éditoriale indépendante en attente.",
-        "applicationIntegration": "Clé 129 ajoutée aux dictionnaires ARABIC_TRANSCRIPTIONS.jawshan et FRENCH_TRANSLATIONS.jawshan.",
-        "tests": "Typecheck, test:engine, RTL, navigation, sélecteur et régression non exécutés."
+        "arabicTranscription": "8/8 pages transcrites depuis les images arabes.",
+        "frenchTranslation": "8/8 pages traduites directement depuis l'arabe; page 148 est le refrain.",
+        "comparison": "Inspection visuelle de chaque image PDF; comparaison avec un second témoin en attente.",
+        "validation": "Non définitive.",
+        "applicationIntegration": "8 nouvelles paires de clés intégrées; total de clés communes 89.",
+        "tests": "Non exécutés.",
+        "documentation": "docs/corpus/jawshan/jawshan-pages-146-153-ar-fr.md",
+        "register": "docs/corpus/register/jawshan-pages-146-153-status.json"
       },
       "latestBatch134to137": {
         "pdfPages": [
