@@ -192,7 +192,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     146: "Quand bien même je commettrais un péché, mon pacte avec le Prophète ne serait pas rompu et mon lien avec lui ne serait pas tranché.",
     147: "Car un engagement me lie à lui du fait que je porte le nom de Muhammad ; et lui est le plus fidèle des êtres à ses engagements.",
     148: "S’il ne me prend pas par la main, par pure grâce, au Jour du retour, alors dis : quelle chute, quelle faute irréparable !",
-    149: "Loin de lui l’idée de priver de ses bienfaits celui qui espère en lui, ou de laisser repartir son protégé sans honneur.",
+    149: "Il est inconcevable qu’il refuse ses largesses à celui qui les espère, ou qu’il laisse repartir sans honneur celui qui s’est placé sous sa protection.",
     150: "Depuis que j’ai consacré mes pensées à célébrer ses louanges, je l’ai trouvé le meilleur garant de mon salut.",
     151: "Même si la richesse venant de lui échappait à une main, celle-ci serait réduite à la pauvreté : la pluie fait pousser les fleurs sur les hauteurs.",
     152: "Je ne recherche pas la fleur de ce bas monde que les deux mains de Zuhayr ont cueillie par les éloges qu’il adressa à Haram.",
