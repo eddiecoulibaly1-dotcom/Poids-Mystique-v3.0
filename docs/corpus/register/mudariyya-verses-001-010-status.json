@@ -1,0 +1,119 @@
+{
+  "work": "Al-Qaṣīda al-Muḍariyya",
+  "segment": {
+    "verses": [
+      1,
+      10
+    ]
+  },
+  "per_verse": {
+    "1": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "textual-collation-with-variants-recorded",
+      "validation": "pending-independent-review",
+      "integration": "not-integrated",
+      "tests": "not-applicable-document-only"
+    },
+    "2": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "textual-collation-with-variants-recorded",
+      "validation": "pending-independent-review",
+      "integration": "not-integrated",
+      "tests": "not-applicable-document-only"
+    },
+    "3": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "textual-collation-with-variants-recorded",
+      "validation": "pending-independent-review",
+      "integration": "not-integrated",
+      "tests": "not-applicable-document-only"
+    },
+    "4": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "textual-collation-with-variants-recorded",
+      "validation": "pending-independent-review",
+      "integration": "not-integrated",
+      "tests": "not-applicable-document-only"
+    },
+    "5": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "textual-collation-with-variants-recorded",
+      "validation": "pending-independent-review",
+      "integration": "not-integrated",
+      "tests": "not-applicable-document-only"
+    },
+    "6": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "textual-collation-with-variants-recorded",
+      "validation": "pending-independent-review",
+      "integration": "not-integrated",
+      "tests": "not-applicable-document-only"
+    },
+    "7": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "textual-comparison",
+      "validation": "pending-independent-review",
+      "integration": "not-integrated",
+      "tests": "not-applicable-document-only"
+    },
+    "8": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "textual-comparison",
+      "validation": "pending-independent-review",
+      "integration": "not-integrated",
+      "tests": "not-applicable-document-only"
+    },
+    "9": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "textual-comparison",
+      "validation": "pending-independent-review",
+      "integration": "not-integrated",
+      "tests": "not-applicable-document-only"
+    },
+    "10": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "textual-comparison",
+      "validation": "pending-independent-review",
+      "integration": "not-integrated",
+      "tests": "not-applicable-document-only"
+    }
+  },
+  "source_notes": {
+    "library": "Al Bourda.docx, extraction pages 8–9",
+    "mashraba": "https://www.mashraba.org/read/mudariyya",
+    "print_edition": "Cairo, al-Maṭbaʿa al-Ḥusayniyya al-Miṣriyya, pp. 38–39 (PDF pp. 41–42)",
+    "scan_image_check": "pending"
+  },
+  "variants": {
+    "2": [
+      "شِيعَتِهِ (base) / عِتْرَتِهِ (some sung recitations)",
+      "لِطَيِّ الدِّينِ: meaning uncertain"
+    ],
+    "4": [
+      "فَانْتَصَرُوا (printed) / وَانْتَصَرُوا (open text)"
+    ],
+    "6": [
+      "مَعْبُوقَةً بِعَبِيقِ الْمِسْكِ (printed) / OCR-corrupted alternative in Library extraction"
+    ]
+  }
+}
