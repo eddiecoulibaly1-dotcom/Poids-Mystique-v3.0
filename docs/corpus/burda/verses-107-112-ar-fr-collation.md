@@ -27,7 +27,7 @@ Et tu poursuivis ton ascension jusqu'à atteindre une station située à la dist
 وَالرُّسْلِ تَقْدِيمَ مَخْدُومٍ عَلَى خَدَمِ
 
 ### Français
-Tous les prophètes et les messagers te précédèrent dans cette étape, à la manière d'un maître honoré que précèdent ceux qui le servent.
+Tous les prophètes et les messagers te placèrent en tête dans cette étape, comme on place celui qui est servi devant ceux qui le servent.
 
 **Note :** « مخدوم » signifie celui au service duquel on se tient ; l'image sociale est rendue sans lui ajouter de détail.
 
