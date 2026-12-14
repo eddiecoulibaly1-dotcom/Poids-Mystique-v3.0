@@ -1,0 +1,72 @@
+{
+  "book": "Al-Burda",
+  "unit_type": "poem_verses",
+  "verses": [
+    {
+      "verse": 107,
+      "source": "Library Al Bourda.docx + independent Arabic witness Dawate Islami page 304",
+      "arabic_transcription": "done",
+      "french_translation": "done-from-Arabic",
+      "comparison": "text-compared-across-two-witnesses",
+      "validation": "pending-image-and-independent-linguistic-review",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "verse": 108,
+      "source": "Library Al Bourda.docx + independent Arabic witness Dawate Islami page 304",
+      "arabic_transcription": "done",
+      "french_translation": "done-from-Arabic",
+      "comparison": "text-compared-across-two-witnesses",
+      "validation": "pending-image-and-independent-linguistic-review",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "verse": 109,
+      "source": "Library Al Bourda.docx + independent Arabic witness Dawate Islami page 304",
+      "arabic_transcription": "done",
+      "french_translation": "done-from-Arabic",
+      "comparison": "text-compared-across-two-witnesses",
+      "validation": "pending-image-and-independent-linguistic-review",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "verse": 110,
+      "source": "Library Al Bourda.docx + independent Arabic witness Dawate Islami page 304",
+      "arabic_transcription": "done",
+      "french_translation": "done-from-Arabic",
+      "comparison": "text-compared-across-two-witnesses",
+      "validation": "pending-image-and-independent-linguistic-review",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "verse": 111,
+      "source": "Library Al Bourda.docx + independent Arabic witness Dawate Islami page 304",
+      "arabic_transcription": "done",
+      "french_translation": "done-from-Arabic",
+      "comparison": "text-compared-across-two-witnesses",
+      "validation": "pending-image-and-independent-linguistic-review",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "verse": 112,
+      "source": "Library Al Bourda.docx + independent Arabic witness Dawate Islami page 304",
+      "arabic_transcription": "done",
+      "french_translation": "done-from-Arabic",
+      "comparison": "text-compared-across-two-witnesses",
+      "validation": "pending-image-and-independent-linguistic-review",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    }
+  ],
+  "notes": [
+    "Lot limité aux vers du poème ; ne pas le présenter comme commentaire d'al-Bājūrī.",
+    "Décalage de numérotation entre la transcription Library (161 vers) et le témoin web explicitement conservé.",
+    "PDF al-Bājūrī vol. 2 : téléchargement et capture de page ont échoué ; commentaire après glose 106 non traité."
+  ],
+  "branch": "dev/burda-verses-107-112-ar-fr-collation-2026-12-14-2349"
+}
