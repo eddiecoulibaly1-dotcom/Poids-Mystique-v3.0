@@ -1,0 +1,36 @@
+{
+  "book": "Al-Burda",
+  "commentary": "Mukhtaṣar Sharḥ al-Burda — Ibrāhīm al-Bājūrī",
+  "source_file": "Bajuri_Sharh-alBurda_2.pdf",
+  "source_url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=56",
+  "pdf_page": 56,
+  "printed_page": 55,
+  "units": [
+    {
+      "verse": 96,
+      "source": "retrieved",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "text-extraction comparison completed; facsimile check pending",
+      "validation": "pending independent review",
+      "integration": "documentation only; reader not updated",
+      "tests": "not run"
+    },
+    {
+      "verse": 97,
+      "source": "retrieved",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "text-extraction comparison completed; facsimile check pending",
+      "validation": "pending independent review",
+      "integration": "documentation only; reader not updated",
+      "tests": "not run"
+    }
+  ],
+  "caveats": [
+    "Arabic source transcription taken from page text extraction; high-resolution image collation pending",
+    "Hadith and historical citations not independently authenticated",
+    "No TypeScript/application files changed"
+  ],
+  "updated_at": "2026-12-14T20:44:36Z"
+}
