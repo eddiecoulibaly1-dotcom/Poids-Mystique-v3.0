@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T23:46:26+00:00",
-  "branch": "dev/burda-commentary-verses-086-088-2026-12-12-2346",
+  "updatedAt": "2026-12-14T05:50:55+00:00",
+  "branch": "dev/burda-commentary-verses-089-093-ar-fr-2026-12-14-0550",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -620,38 +620,43 @@
         "documentation": "docs/corpus/burda/commentary-source-recovery-additional-verses-2026-12-12.md"
       },
       "latestCommentaryBatch": {
-        "timestamp": "2026-12-12T23:46:26Z",
-        "source": "Mukhtasar Sharh al-Burda, PDF arabe 73 pages, page PDF 54 (pagination imprimée 53), extraction textuelle du témoin https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=54",
+        "timestamp": "2026-12-14T05:50:55Z",
+        "source": "Mukhtaṣar Sharḥ al-Burda, PDF arabe 73 pages, page PDF 54 (pagination imprimée 53), extraction textuelle, lignes 1198–1204 et continuation 1213.",
         "printedVerses": [
-          86,
-          87,
-          88
+          89,
+          90,
+          91,
+          92,
+          93
         ],
         "internalKeys": [
-          87,
-          88,
-          89
+          90,
+          91,
+          92,
+          93,
+          94
         ],
-        "sourceStatus": "Glose arabe extraite pour 3/3 vers; page image non inspectée.",
-        "arabicTranscriptionStatus": "3/3 intégrées dans src/asset/burdaCommentary.ts; la séquence فشع نعمة et le terme يتشكشك restent signalés pour vérification OCR.",
-        "frenchTranslationStatus": "3/3 traductions françaises réalisées depuis l'arabe et intégrées; récits rapportés explicitement comme propos de la source.",
-        "comparisonStatus": "Alignement avec les vers cités; lexique (وصباً، أرباً، الشهباء، الأعصر، البطاح، العرم) explicité.",
-        "validationStatus": "Validation philologique indépendante en attente; variantes du récit d'Anas et lecture de فشع نعمة à vérifier.",
-        "integrationStatus": "Clés internes 87–89 ajoutées; table BURDA_COMMENTARY_061_088 et getter alignés; catalogue mis à jour. Rendu visuel non vérifié.",
-        "testsStatus": "Contrôle statique après commit à effectuer; TypeScript, moteur, RTL, navigation, sélecteur et régression non exécutés.",
-        "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-086-088-fr.md",
+        "sourceStatus": "Glose arabe retrouvée pour 5/5 vers; page image non inspectée.",
+        "arabicTranscriptionStatus": "5/5 transcrites et intégrées dans src/asset/burdaCommentary.ts; lecture « حال/أحال كونه » conservée comme incertitude.",
+        "frenchTranslationStatus": "5/5 traductions françaises réalisées depuis l'arabe, y compris le développement théologique du vers 92 et le récit d'Iram du vers 93.",
+        "comparisonStatus": "Chaque glose alignée avec son vers; citation coranique de al-Shuʿarāʾ 26:5 conservée; variantes et récits attribués à la source.",
+        "validationStatus": "Validation indépendante en attente; contrôle visuel de la page PDF 54 non effectué.",
+        "integrationStatus": "Clés internes 90–94 ajoutées; table renommée BURDA_COMMENTARY_061_093 et getter existant conservé.",
+        "testsStatus": "Assertions de régression ajoutées; TypeScript et test:engine non exécutés; RTL/navigation/sélecteur/régression non exécutés.",
+        "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-089-093-fr.md",
         "commits": {
-          "commentary": "710bcf529876a4cb40ed4d039a2824cf89797b25",
-          "rangeAndGetterFix": "af9715f634157e0a1a0d5d90ee5644468b36a48a",
-          "catalog": "d8ba206913267966f1978dbbfee1b80f35e28228",
-          "documentation": "043bc7ff8b5d49bd0dc07df494c8983b78348bcb"
+          "module": "pending",
+          "catalog": "pending",
+          "documentation": "pending",
+          "registry": "pending",
+          "tests": "pending"
         },
-        "ci": "En attente de vérification du workflow après commit du registre.",
+        "ci": "Non exécutée.",
         "preview": "Non déployée.",
-        "apk": "Indisponible; aucun APK compilé, téléchargé ou vérifié.",
+        "apk": "Indisponible.",
         "production": "main, release et Production non modifiés."
       },
-      "commentaryCoverage": "Gloses al-Bājūrī transcrites/traduites pour les vers imprimés 60–88 (clés internes 61–89); validation indépendante et inspection des images restent en attente."
+      "commentaryCoverage": "Gloses al-Bājūrī transcrites/traduites pour les vers imprimés 60–93 (clés internes 61–94); validation indépendante et inspection des images restent en attente."
     },
     {
       "id": "ajnas",
@@ -1023,40 +1028,14 @@
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
-    "branch": "dev/mudariyya-verses-002-004-witness-collation-2026-12-12",
-    "baseHead": "c7d637b63d1ba2818436df1709c9e19f384fa9d8",
-    "sourceLibraryAudit": {
-      "burda": "Al Bourda.docx materialized from Library; 248 paragraphs. Introductory paragraph claims 73 pages, but accessible body contains title/introduction and poems, ending with a prompt to continue al-Bajuri commentary; actual commentary pages 34–71 are absent.",
-      "ajnas": "کتاب_الاجناس__arbic.pdf previously documented as 200 pages; do not relabel as 150 without a separate edition.",
-      "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf found in Library; Arabic is the translation source.",
-      "toukhi": "Toukhi utilisation des lettres et guerisons .(1).pdf, 36 pages, prior registry entry.",
-      "solution18572": "Livre solution 18572.pdf, 150 pages; exact title and author Inconnu retained."
-    },
-    "work": "Al-Mudariyya verses 2 and 4 collation. Existing Arabic keys compared against primary DOCX and three Arabic witnesses; two French translations refined. Recension difference (41 vs 44 verses) documented; no unverified additional verses imported.",
-    "ci": "Not yet run on resulting HEAD.",
-    "preview": "Not deployed.",
-    "apk": "Indisponible; no build, download or integrity verification in this run.",
-    "production": "untouched; main and release unchanged.",
-    "workingBranch": "dev/burda-commentary-verses-071-082-2026-12-12",
-    "baseCommit": "9e3b75cc3e1a090a8b029d70b4a939906a0034fb",
-    "commentaryBatch": {
-      "source": "Bajuri_Sharh-alBurda_2.pdf, PDF text layer, printed pages 48–51, gloses 71–82 and transition after 70",
-      "arabicTranscription": "13 gloses intégrées dans src/asset/burdaCommentary.ts, clés internes 71–83; une variante OCR يقفو أثر / يقذفوا إثر et l’identification المسيح=Yunus sont explicitement signalées.",
-      "frenchTranslation": "13 entrées de commentaire traduites en français depuis l’arabe.",
-      "comparison": "Chaque glose a été confrontée au vers cité et au contexte immédiat de l’édition.",
-      "validation": "Validation spécialisée en attente; les lignes OCR signalées nécessitent contrôle sur image imprimée.",
-      "applicationIntegration": "Existing App.tsx getter integration retained; module extended through key 83; src/corpus.ts catalogue description updated to keys 61–83.",
-      "tests": "No GitHub Actions run or status check was returned for the final branch head; TypeScript, engine, RTL, navigation, selector and regression remain unexecuted.",
-      "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-071-082-fr.md",
-      "commits": {
-        "module": "21382ff90d0d59473c3830a485af3785f80e7e42",
-        "documentation": "eef8821f7e168c9a86154130c8fe15a0d61b300f",
-        "getter": "2caf39fc103d809f1fa02f2fe4f370973f3db808",
-        "catalogue": "86cead3abb761c14f132f3b8643f51d77427697e",
-        "mappingHeader": "58d2505f85eb38df8fb3d1c13978270ae0736bc5",
-        "sourceRangeHeader": "8142784d40d19ac96c971b0d33180b923632e01e"
-      }
-    }
+    "branch": "dev/burda-commentary-verses-089-093-ar-fr-2026-12-14-0550",
+    "baseHead": "8d6747077fd6e107b5813fbb57492b9bc88a1e48",
+    "sourceAudit": "Le dépôt a été repris depuis le dernier commit documentaire vérifié. Le catalogue et le module burdaCommentary.ts ont été relus. Al Bourda.docx Library ne contient que 10 pages d’extraction et n’inclut pas le commentaire; le PDF abrégé al-Bājūrī de 73 pages est accessible par extraction textuelle web. La page PDF 54 (pagination imprimée 53) contient les gloses 89–93.",
+    "work": "Transcription arabe et traduction française des gloses al-Bājūrī des vers imprimés 89–93; clés internes 90–94 ajoutées.",
+    "ci": "Tests locaux non exécutés dans cet environnement; assertions statiques ajoutées à test-engine.mjs.",
+    "preview": "Non déployée.",
+    "apk": "Indisponible; aucune compilation, aucun téléchargement ni vérification d’intégrité dans ce cycle.",
+    "production": "main, release et Production non modifiés."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
@@ -1527,14 +1506,14 @@
   },
   "next": {
     "book": "burda",
-    "part": "Poursuivre les gloses al-Bājūrī des vers imprimés 89–93 depuis la page PDF suivante; vérifier visuellement les pages 54–55 et résoudre les lectures OCR incertaines des gloses 86–88.",
-    "source": "Mukhtasar Sharh al-Burda, PDF arabe 73 pages, page PDF suivante après la page 54; Al Bourda.docx pour les vers du poème.",
-    "arabicTranscription": "Transcrire les gloses 89–93 depuis l'arabe et signaler toute incertitude OCR.",
-    "frenchTranslation": "Traduire les gloses intégralement en français, sans compléter les passages manquants.",
-    "comparison": "Aligner chaque glose avec son vers et vérifier les citations coraniques/hadiths.",
+    "part": "Poursuivre les gloses al-Bājūrī des vers imprimés 94–98 depuis la page PDF suivante; vérifier l'image de la page 54 pour la réserve « حال/أحال كونه ».",
+    "source": "Mukhtaṣar Sharḥ al-Burda, PDF arabe de 73 pages, page suivante après la page PDF 54.",
+    "arabicTranscription": "Transcrire intégralement les gloses 94–98 depuis l'arabe, sans utiliser de traduction anglaise.",
+    "frenchTranslation": "Traduire chaque glose en français et conserver les citations et réserves de la source.",
+    "comparison": "Comparer les gloses avec les vers imprimés correspondants et contrôler les citations coraniques.",
     "independentReview": "En attente.",
-    "readerIntegration": "Clés de commentaires 90–94 à ajouter après contrôle des plages; vérifier le rendu Original/Français.",
-    "automatedTests": "npm run typecheck; npm run test:engine; RTL, navigation, sélecteur et régression si environnement disponible."
+    "readerIntegration": "Clés internes 95–99 à ajouter au getter existant; vérifier Original/Français.",
+    "automatedTests": "npm run typecheck; npm run test:engine; tests RTL, navigation, sélecteur et régression si l'environnement le permet."
   },
   "latestBurdaVerses071to080": {
     "timestamp": "2026-12-12T01:44:25Z",
@@ -1686,6 +1665,43 @@
     "ci": "En attente de vérification du workflow après commit du registre.",
     "preview": "Non déployée.",
     "apk": "Indisponible; aucun APK compilé, téléchargé ou vérifié.",
+    "production": "main, release et Production non modifiés."
+  },
+  "latestBurdaCommentary089to093": {
+    "timestamp": "2026-12-14T05:50:55Z",
+    "source": "Mukhtaṣar Sharḥ al-Burda, PDF arabe 73 pages, page PDF 54 (pagination imprimée 53), extraction textuelle, lignes 1198–1204 et continuation 1213.",
+    "printedVerses": [
+      89,
+      90,
+      91,
+      92,
+      93
+    ],
+    "internalKeys": [
+      90,
+      91,
+      92,
+      93,
+      94
+    ],
+    "sourceStatus": "Glose arabe retrouvée pour 5/5 vers; page image non inspectée.",
+    "arabicTranscriptionStatus": "5/5 transcrites et intégrées dans src/asset/burdaCommentary.ts; lecture « حال/أحال كونه » conservée comme incertitude.",
+    "frenchTranslationStatus": "5/5 traductions françaises réalisées depuis l'arabe, y compris le développement théologique du vers 92 et le récit d'Iram du vers 93.",
+    "comparisonStatus": "Chaque glose alignée avec son vers; citation coranique de al-Shuʿarāʾ 26:5 conservée; variantes et récits attribués à la source.",
+    "validationStatus": "Validation indépendante en attente; contrôle visuel de la page PDF 54 non effectué.",
+    "integrationStatus": "Clés internes 90–94 ajoutées; table renommée BURDA_COMMENTARY_061_093 et getter existant conservé.",
+    "testsStatus": "Assertions de régression ajoutées; TypeScript et test:engine non exécutés; RTL/navigation/sélecteur/régression non exécutés.",
+    "documentation": "docs/corpus/burda/al-bajuri-commentary-verses-089-093-fr.md",
+    "commits": {
+      "module": "pending",
+      "catalog": "pending",
+      "documentation": "pending",
+      "registry": "pending",
+      "tests": "pending"
+    },
+    "ci": "Non exécutée.",
+    "preview": "Non déployée.",
+    "apk": "Indisponible.",
     "production": "main, release et Production non modifiés."
   }
 }
