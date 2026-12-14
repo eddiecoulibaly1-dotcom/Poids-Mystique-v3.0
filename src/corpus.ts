@@ -41,7 +41,7 @@ export const CORPUS: CorpusBook[] = [
     pages: 73,
     entries: 168,
     unit: 'verse',
-    source: 'Al Bourda.docx — Al-Burda, 161 vers principaux et 7 vers additionnels. Dictionnaires arabe/français présents; glose abrégée attribuée à al-Bājūrī transcrite/traduite pour les clés internes 61–89 (vers imprimés 60–88). Les gloses 86–88 viennent de la page PDF 54 (page imprimée 53), extraction arabe; la ligne « فشع نعمة » reste incertaine et signalée. Corpus complet, variantes et Ḥāshiya originale encore à valider.',
+    source: 'Al Bourda.docx — Al-Burda, 161 vers principaux et 7 vers additionnels. Dictionnaires arabe/français présents; glose abrégée attribuée à al-Bājūrī transcrite/traduite pour les clés internes 61–94 (vers imprimés 60–93). Les gloses imprimées 86–93 sont extraites de la page PDF 54 (page imprimée 53); les réserves OCR antérieures et la lecture « حال/أحال كونه » au vers 90 restent signalées. Corpus complet, variantes et Ḥāshiya originale encore à valider.',
     file: 'Al Bourda.docx',
     available: false
   },
