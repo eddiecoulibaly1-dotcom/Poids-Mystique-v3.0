@@ -1367,6 +1367,13 @@
       "https://najafdesertlibrary.com/book/العمدة-في-إعراب-البردة-قصيدة-البوصيري/v/1/p/184",
       "https://najafdesertlibrary.com/book/العمدة-في-إعراب-البردة-قصيدة-البوصيري/v/1/p/185",
       "https://najafdesertlibrary.com/book/العمدة-في-إعراب-البردة-قصيدة-البوصيري/v/1/p/186"
-    ]
+    ],
+    "bajuriSourceRecovery": {
+      "bibliographicMatch": "Al-Burda li-l-Imam al-Busiri — Sharh al-Bajuri, Maktabat al-Safa, Cairo, 1998, one volume, 73 pages, 2.99 MB.",
+      "notice": "https://trath.lisanarb.com/2019/09/pdf_137.html",
+      "archivePdf": "https://archive.org/download/lis_qd53/lis_qd5322.pdf",
+      "status": "Bibliographic source identified; PDF and DjVu OCR endpoints inaccessible during this run. No al-Bajuri commentary page transcribed from this source.",
+      "consequence": "Continue with other verifiable priority-one collation; do not substitute the secondary grammatical commentary for al-Bajuri."
+    }
   }
 }
