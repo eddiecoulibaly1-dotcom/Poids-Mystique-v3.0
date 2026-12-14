@@ -72,7 +72,7 @@ export const CORPUS: CorpusBook[] = [
     title: 'Kitāb al-Ajnās',
     subtitle: 'كتاب الأجناس — attribution de couverture à confirmer',
     pages: 200,
-    source: 'Source Library retrouvée: کتاب_الاجناس__arbic.pdf. Le lecteur Files confirme 200 pages (et non 150). Couverture PDF p.2 transcrite/traduite. Pages PDF 5–12 transcrites depuis les scans haute définition et traduites en français; incertitudes عاردا, المنوية, premier mot p.7, المذهب, noms propres p.7, البلاطة et une séquence grammaticale p.8 conservées. Pages 3–4 examinées (marques graphiques sans texte arabe continu lisible); pages 13–200 encore à traiter.',
+    source: 'Source Library retrouvée: کتاب_الاجناس__arbic.pdf. Le lecteur Files confirme 200 pages (et non 150). Couverture PDF p.2 transcrite/traduite. Pages PDF 5–16 transcrites depuis les scans haute définition et traduites en français; incertitudes عاردا, المنوية, premier mot p.7, المذهب, noms propres p.7, البلاطة et une séquence grammaticale p.8 conservées. Pages 3–4 examinées (marques graphiques sans texte arabe continu lisible); pages 13–200 encore à traiter.',
     file: 'کتاب_الاجناس__arbic.pdf',
     available: false
   },
