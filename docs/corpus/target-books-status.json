@@ -1551,7 +1551,10 @@
       "french": "51c6e3746a73fd6168ce6d94481594d50ce73b2c",
       "catalog": "a9b5901d1f071d002e5d39e3b1f76654b04e3775",
       "register": "56d41b7ae10ec210923352a1f25f10821bdd0050",
-      "documentation": "ee2c8c015db0fa87d34418c8d5ea6614fd580dbe"
+      "documentation": "ee2c8c015db0fa87d34418c8d5ea6614fd580dbe",
+      "page12ArabicCorrection": "fdc4f8ace84048dfd4af8676f08705dfe67c6a8a",
+      "page12FrenchCorrection": "20557cfc3fbc1403ce4cc5f7210640921fba0a5f",
+      "documentationCorrection": "e7cef9de0b011d4f254b1c077ce3a26d2b2c7c68"
     },
     "production": "untouched; main and release untouched",
     "preview": "not deployed",
