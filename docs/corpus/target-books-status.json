@@ -1318,7 +1318,8 @@
     "branchRead": "dev/jawshan-pages-146-153-ar-fr-2026-12-14-1152",
     "branchHeadAfterCycle": "pending-after-registry-commit",
     "findings": [
-      "Jawshan PDF pages 146–153 transcribed from page images and translated directly from Arabic; refrain at PDF page 148 preserved as its own page entry."
+      "Jawshan PDF pages 146–153 transcribed from page images and translated directly from Arabic; refrain at PDF page 148 preserved as its own page entry.",
+      "Post-write structural audit detected that Arabic keys 146–153 had initially landed under the adjacent Ajnas object; this was corrected in commit 69754f85. Both Arabic and French dictionaries now contain exactly 89 Jawshan keys with 146–153 present and no duplicate keys; Ajnas has no 146–153 entries."
     ],
     "ci": "Not run in this cycle."
   },
