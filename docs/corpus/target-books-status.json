@@ -1521,5 +1521,49 @@
     "production": "untouched; main and release untouched",
     "preview": "not deployed",
     "apk": "indisponible"
+  },
+  "latestAjnasPages9to12": {
+    "source": "کتاب_الاجناس__arbic.pdf; Library ID libfile_8b6724c08c848191982e5e995cd2258d; 200 pages confirmed by pdfinfo. Original scans pages 9–12 rendered at 220 dpi and visually inspected; Arabic OCR used as aid and corrected against images.",
+    "pages": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "arabicTranscription": "Pages 9–12 transcribed from scanned page images. Foreign-name strings on p.10 top and pp.11–12 marked unreadable/uncertain rather than reconstructed. Page 9 foreign-name sequence preserved as printed; language/vocalization unresolved.",
+    "frenchTranslation": "4/4 page passages translated directly from Arabic; ritual claims attributed to the author, not endorsed as facts.",
+    "comparison": "Arabic OCR compared with 220-dpi images; visual corrections made. No independent second edition collated.",
+    "validation": "Independent philological validation pending.",
+    "integration": "ARABIC_TRANSCRIPTIONS.ajnas[9..12] and FRENCH_TRANSLATIONS.ajnas[9..12] added. Runtime UI not tested.",
+    "tests": "TypeScript, test:engine, RTL, navigation, Original/French selector and regression not run.",
+    "reservations": [
+      "p.9 final phrase تعاليت فلا ترى requires lexical review.",
+      "p.9 foreign-name sequence retained in Arabic script; no language identification.",
+      "p.10 top foreign glyph string illegible; omitted and explicitly marked.",
+      "p.11 third latifa name sequence not securely readable.",
+      "p.12 fourth latifa name sequence not securely readable.",
+      "p.12 term عمد retained as printed; sense uncertain.",
+      "p.12 final sentence truncated by page boundary."
+    ],
+    "commits": {},
+    "production": "untouched; main and release untouched",
+    "preview": "not deployed",
+    "apk": "indisponible"
+  },
+  "corpus": {
+    "ajnas": {
+      "source": "کتاب_الاجناس__arbic.pdf",
+      "physicalPages": 200,
+      "userExpectedPages": 150,
+      "discrepancy": "PDF inspected with pdfinfo: 200 pages; do not truncate to 150 without edition evidence.",
+      "lastProcessedPages": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "nextPage": 13,
+      "available": false
+    }
   }
 }
