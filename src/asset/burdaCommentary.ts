@@ -3,8 +3,8 @@
  * Source : مختصر شرح الشيخ إبراهيم الباجوري على البردة,
  * édition numérisée, pages imprimées 46–54.
  *
- * Les clés 61–89 sont les clés internes du lecteur. Elles correspondent
- * aux vers 60–88 dans la numérotation imprimée de cette édition.
+ * Les clés 61–94 sont les clés internes du lecteur. Elles correspondent
+ * aux vers 60–93 dans la numérotation imprimée de cette édition.
  */
 export type BurdaCommentaryEntry = {
   sourceVerse: number;
@@ -13,7 +13,7 @@ export type BurdaCommentaryEntry = {
   uncertainty?: string;
 };
 
-export const BURDA_COMMENTARY_061_088: Record<number, BurdaCommentaryEntry> = {
+export const BURDA_COMMENTARY_061_093: Record<number, BurdaCommentaryEntry> = {
   61: {
     sourceVerse: 60,
     arabic: "تفرس فيه الفرس: أي ظهر لهم بطريق الفراسة بكسر الفاء، وهي قوة يدرك بها الإنسان المعاني اللطيفة بسبب المخايل الظاهرة. والفرس: بضم الفاء والراء أهل مملكة فارس، وكانوا يتجسسون بعبدان النار بعد رفع كتابهم حين بدلوه، وإنما سموا فرساً لأنه ولد لأبيهم بضعة عشر رجلاً، كل منهم شجاع فارس، فسموا الفرس لذلك. وقوله: «أنهموا» بالإشباع، وقوله: «قد أنذروا» أي أعلموا بالبناء للمجهول، وقوله: «بحلول البؤس والنقم» أي بنزول البؤس والغم بهم، والبؤس هو الشدة المؤثرة في القلب الهم والحزن، والغم جمع غمة وهي العقبة.",
@@ -170,9 +170,40 @@ export const BURDA_COMMENTARY_061_088: Record<number, BurdaCommentaryEntry> = {
     arabic: "قوله «بعارض» أي أحيت السنة الشهباء دعوته بعارض، والمراد بالعارض السحاب. وقوله «جاد» أي جاد بالمطر الكثير، وقوله «أو خلت» أي أو ظننت، وأو بمعنى إلى. «البطاح» جمع أبطح: وهو الوادي المتسع الذي فيه دقاق الحصى، و«السيب» الجري، واليم: البحر، والعرم: بفتح العين وكسر الراء في الأصل: اسم لما يمسك الماء من بناء وغيره. وهو أيضاً اسم لواد. فالناظر يتشكشك في الماء الكثير الكائن على سطح الأرض، هل هو سيب من البحر أو سيل من السد الذي تحطم.",
     french: "« Par un nuage chargé » : le commentateur comprend que l’invocation fit reverdir l’année de sécheresse par l’intermédiaire d’un nuage; le mot عارض désigne ici un nuage apparaissant à l’horizon. جاد signifie qu’il apporta une pluie abondante. « Ou tu aurais cru » : خلت signifie ici « tu as pensé » ou « tu as cru »; la conjonction أو est interprétée dans le sens de « jusqu’à ». البطاح est le pluriel de أبطح : une large vallée dont le sol contient de petits galets. السيب désigne un écoulement ou un courant; اليم signifie la mer. العَرِم, avec fatḥa sur le ʿayn et kasra sur le rāʾ, désigne à l’origine une construction ou un ouvrage retenant l’eau; c’est également le nom d’une vallée. Ainsi, devant l’abondance de l’eau répandue à la surface du sol, l’observateur hésite : s’agit-il d’un flot venu de la mer ou d’une crue provenant de la digue qui s’est rompue ?",
     uncertainty: "La dernière phrase décrit l'image poétique du débordement; العرم reçoit deux explications dans la glose (ouvrage retenant l'eau et nom de vallée). Les deux sont conservées."
+  },,
+
+  90: {
+    sourceVerse: 89,
+    arabic: "أي اتركني وذكرى آيات، والمراد بالآيات المعجزات الدالة على نبوته ﷺ، وقوله «له» أي آيات كانت له ﷺ، ظهور نار القرى: أي ظهرت ظهوراً مثل ظهور نار القرى بكسر القاف الذي هو الضيافة. وقوله «على علم» أي على جبل، وقد جرت عادة الكرام من العرب بإيقاد تلك النار على الجبل، ليهتدي الضيفان إلى منازلهم.",
+    french: "Le commentateur explique : « Laisse-moi décrire les signes qui lui sont apparus ». Par ces signes, il entend les miracles qui attestent sa prophétie ﷺ. « Qui lui appartenaient » signifie qu’il s’agissait de signes propres au Prophète ﷺ. L’expression « apparaître comme le feu d’hospitalité » évoque le feu allumé pour accueillir les voyageurs. « Sur une hauteur » signifie sur une montagne. Les Arabes généreux avaient coutume d’allumer ce feu au sommet d’une montagne afin que les hôtes puissent trouver leur demeure.",
+    uncertainty: "نار القرى est expliqué comme le feu allumé pour l'accueil des hôtes; علم est interprété comme une montagne. La traduction conserve cette explication du commentateur."
+  },
+  91: {
+    sourceVerse: 90,
+    arabic: "«فالدر» وهو اللؤلؤ يزداد حسناً والحال أنه منتظم في السلك لترتيبه وتنزيله في المنازل المناسبة، وليس ينقص قدراً حال كونه غير منتظم؛ لأن حسنه ذاتي له.",
+    french: "« La perle » désigne la perle fine : elle gagne en beauté lorsqu’elle est enfilée, grâce à son agencement et à la place convenable qui lui est assignée. Pourtant, sa valeur ne diminue pas lorsqu’elle n’est pas enfilée, car sa beauté lui est intrinsèque.",
+    uncertainty: "L’extraction porte « أحال كونه »; la lecture grammaticale « حال كونه » est retenue provisoirement. La variante OCR reste à vérifier sur l’image de la page."
+  },
+  92: {
+    sourceVerse: 91,
+    arabic: "قوله «فما تطاول» إلخ «ما» نافية، والتطاول في الأصل مد العنق، والآمال جمع أمل، وهو الرجاء، والمديح هو الثناء الحسن، وقوله «إلى ما فيه» أي إلى استقصاء ما فيه ﷺ، والأخلاق جمع خلق بضم الخاء، وهو الطبيعة، والشيم: جمع شيمة، وهي الخلق بضمتين.",
+    french: "Dans l’expression « les aspirations de l’éloge ne s’élèvent pas jusqu’à… », le commentateur précise que ما est négatif. Le mot التطاول désigne à l’origine le fait d’étendre le cou; il évoque ici l’effort pour atteindre ou embrasser quelque chose. الآمال est le pluriel de أمل, l’espérance. Le مدح est la louange élogieuse. « Ce qu’il comporte » signifie : tout ce qu’il y a en lui ﷺ, jusqu’à en faire l’inventaire complet. الأخلاق est le pluriel de خُلُق, le tempérament ou la disposition naturelle; الشيم est le pluriel de شيمة, une qualité de caractère.",
+    uncertainty: "La glose explique les termes lexicaux et la portée de l’expression sans prétendre que l’éloge puisse épuiser les qualités évoquées."
+  },
+  93: {
+    sourceVerse: 92,
+    arabic: "قوله «آيات حق» أي من معجزاته ﷺ آيات حق، أي آيات موصوفة بأنها حق، هي القرآن. وقوله «من الرحمن» أي من عند الرحمن لا من عند محمد، كما زعمه كفار قريش. وقوله محدثة أي أحدثها الله تعالى، قال تعالى: ﴿وما يأتيهم من ذكر من الرحمن محدث إلا كانوا عنه معرضين﴾ [الشعراء: ٥]، وقوله «قديمة» استشكل بأنه ينافي قوله محدثة، وأجيب بأنها محدثة باعتبار الألفاظ، قديمة باعتبار المعاني، وبهذا كله ظهر قوله «الصفة الموصوف بالقدم» فليس المراد أن الألفاظ التي نقرؤها صفة للموصوف بالقدم، الذي هو الله تعالى، لأنها حادثة، بل المراد أن معناها صفة له تعالى.",
+    french: "« Des signes véritables » : le commentateur les identifie aux miracles du Prophète ﷺ, et plus précisément au Coran, qualifié de vérité. « Provenant du Tout-Miséricordieux » signifie qu’ils viennent de Dieu, non de Muhammad, contrairement à ce que prétendaient les mécréants de Quraysh. Le terme « produits dans le temps » est expliqué comme désignant ce que Dieu a fait advenir. Le commentateur cite le verset : « Aucun rappel nouveau ne leur vient du Tout-Miséricordieux sans qu’ils s’en détournent » (Coran, al-Shuʿarāʾ, 26:5). Il relève ensuite une difficulté : comment le texte peut-il dire à la fois « advenus » et « anciens » ? La réponse qu’il rapporte distingue les mots, qui sont advenus, et les significations, qu’il qualifie d’éternelles. Ainsi, lorsque le vers parle de l’attribut de Celui qui est décrit par l’éternité, il ne faut pas comprendre que les mots que nous récitons seraient eux-mêmes un attribut de Dieu : ces mots sont produits dans le temps. Selon l’explication du commentateur, c’est leur signification qui est rapportée à Lui.",
+    uncertainty: "Cette entrée expose une distinction théologique formulée par le commentateur entre les expressions récitées et leurs significations. Elle est traduite comme position de la source, sans la transformer en conclusion doctrinale indépendante."
+  },
+  94: {
+    sourceVerse: 93,
+    arabic: "«لم تقترن بزمان» أي لأنها قديمة من حيث معناها، والزمان حادث، وقوله «وهي» أي هذه الآيات، وقوله «تخبرنا عن المعاد» أي عن عود الخلق بعد انعدامهم، وقوله «وعن عاد» أي وتخبرنا عن قبيلة عاد التي بعث إليها هود عليه الصلاة والسلام، ويقال لهم أيضاً إرم، تسمية باسم جدهم إرم، وقيل إن إرم اسم أرضهم وبلدتهم، وقيل: إنها مدينة بناها شداد بن عاد لبنة من فضة وأخرى من ذهب، في صحن عدن، وجعل فيها أنهاراً مطردة، وأصنافاً من الشجر، وأتم بناءها في ثمانمائة سنة، وعند كمالها ارتحل إليها بأهل مملكته؛ فلما كان منها على مسيرة يوم وليلة، بعث الله عليهم صيحة من السماء، فأهلكتهم. وقوله «وعن إرم» بكسر الهمزة تسمى عاداً الأخرى.",
+    french: "« Elles ne sont pas liées à un temps » : le commentateur l’explique par le fait que leurs significations sont dites anciennes, tandis que le temps est créé. Le pronom « elles » renvoie à ces signes. « Elles nous renseignent sur le retour » signifie : sur le retour des créatures après leur disparition. « Et sur ʿĀd » désigne la tribu à laquelle fut envoyé Hūd — paix sur lui —, également appelée Iram, d’après le nom de son ancêtre. Selon d’autres explications rapportées, Iram serait le nom de leur territoire ou de leur cité. Le commentateur rapporte ensuite le récit selon lequel Shaddād ibn ʿĀd aurait construit une ville dans la région d’Aden, avec des briques d’argent et d’or, des cours d’eau abondants et différentes sortes d’arbres. Il aurait achevé sa construction en huit cents ans. Lorsqu’il se mit en route avec les gens de son royaume et qu’il ne fut plus qu’à une journée et une nuit de marche de la ville, Dieu leur envoya un cri venu du ciel et les fit périr. Enfin, le commentateur précise que le nom Iram, avec kasra sur le hamza, désigne aussi l’autre peuple de ʿĀd.",
+    uncertainty: "Le récit de la cité de Shaddād est rapporté comme tradition présente dans le commentaire; son historicité n’est pas validée ici. La glose s’interrompt après cette explication et n’est pas prolongée."
   },
 };
 
 export function getBurdaCommentary(key: number): BurdaCommentaryEntry | undefined {
-  return BURDA_COMMENTARY_061_088[key];
+  return BURDA_COMMENTARY_061_093[key];
 }
