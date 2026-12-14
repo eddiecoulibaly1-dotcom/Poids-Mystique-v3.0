@@ -109,9 +109,9 @@
     }
   ],
   "notes": [
-    "Source DOCX page 8 was read directly; page-image rendering unavailable.",
-    "Verse 11 variant: الرياش / الأرياش.",
-    "Verse 12 variant: المأمور / المأمون.",
+    "Source DOCX page 8 was read directly; include_images=true returned no page image asset.",
+    "Verse 11: Library text extraction reads الرياش; Mashraba's cited printed witness reads الأرياش. Keep the Library diplomatic reading in the source transcription; record الأرياش as a strong print variant. French plume/plumage sense is retained provisionally.",
+    "Verse 12: Library extraction and Mashraba printed witness read المأمور (the commanded Pen); Wikisource reads المأمون (the trusted Pen). Translation follows المأمور; the variant is not erased.",
     "Verses 14, 16, 17 and 19 retain lexical or syntactic reservations.",
     "No English translation used as source.",
     "Original al-Bajuri commentary segment for verses 11-20 not yet extracted; no secondary commentary attributed to him."
