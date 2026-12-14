@@ -1,0 +1,113 @@
+{
+  "work": "Al-Qaṣīda al-Muḍariyya",
+  "segment": {
+    "verses": [
+      11,
+      20
+    ]
+  },
+  "source": {
+    "library": "Al Bourda.docx",
+    "page": 8,
+    "mashraba": "https://www.mashraba.org/read/mudariyya",
+    "printed_reference": "Cairo, al-Maṭbaʿa al-Ḥusayniyya al-Miṣriyya, p. 40 (PDF p. 43) for verses 13–14"
+  },
+  "per_verse": {
+    "11": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed_from_library_and_collated_with_vocalized_witness",
+      "french_translation": "translated_from_arabic",
+      "comparison": "textual_collation_completed; visual_print_scan_pending",
+      "validation": "pending_independent_review",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_applicable_document_only"
+    },
+    "12": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed_from_library_and_collated_with_vocalized_witness",
+      "french_translation": "translated_from_arabic",
+      "comparison": "textual_collation_completed; visual_print_scan_pending",
+      "validation": "pending_independent_review",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_applicable_document_only"
+    },
+    "13": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed_from_library_and_collated_with_vocalized_witness",
+      "french_translation": "translated_from_arabic",
+      "comparison": "textual_collation_completed; visual_print_scan_pending",
+      "validation": "pending_independent_review",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_applicable_document_only"
+    },
+    "14": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed_from_library_and_collated_with_vocalized_witness",
+      "french_translation": "translated_from_arabic",
+      "comparison": "textual_collation_completed; visual_print_scan_pending",
+      "validation": "pending_independent_review",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_applicable_document_only"
+    },
+    "15": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed_from_library_and_collated_with_vocalized_witness",
+      "french_translation": "translated_from_arabic",
+      "comparison": "textual_collation_completed; visual_print_scan_pending",
+      "validation": "pending_independent_review",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_applicable_document_only"
+    },
+    "16": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed_from_library_and_collated_with_vocalized_witness",
+      "french_translation": "translated_from_arabic",
+      "comparison": "textual_collation_completed; visual_print_scan_pending",
+      "validation": "pending_independent_review",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_applicable_document_only"
+    },
+    "17": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed_from_library_and_collated_with_vocalized_witness",
+      "french_translation": "translated_from_arabic",
+      "comparison": "textual_collation_completed; visual_print_scan_pending",
+      "validation": "pending_independent_review",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_applicable_document_only"
+    },
+    "18": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed_from_library_and_collated_with_vocalized_witness",
+      "french_translation": "translated_from_arabic",
+      "comparison": "textual_collation_completed; visual_print_scan_pending",
+      "validation": "pending_independent_review",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_applicable_document_only"
+    },
+    "19": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed_from_library_and_collated_with_vocalized_witness",
+      "french_translation": "translated_from_arabic",
+      "comparison": "textual_collation_completed; visual_print_scan_pending",
+      "validation": "pending_independent_review",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_applicable_document_only"
+    },
+    "20": {
+      "source": "retrieved",
+      "arabic_transcription": "transcribed_from_library_and_collated_with_vocalized_witness",
+      "french_translation": "translated_from_arabic",
+      "comparison": "textual_collation_completed; visual_print_scan_pending",
+      "validation": "pending_independent_review",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_applicable_document_only"
+    }
+  },
+  "uncertainties": {
+    "15": "الصُّوَر interpreted in eschatological context; exact semantic nuance remains open",
+    "16": "elliptical ending أو يذروا",
+    "17": "الفرش lexical range uncertain",
+    "18": "syntax and enjambment difficult; translation provisional"
+  }
+}
