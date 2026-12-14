@@ -1,0 +1,22 @@
+{
+  "work": "Al-Burda",
+  "segment": "publisher_preface_and_commentary_presentation",
+  "source": {
+    "file": "Al Bourda.docx",
+    "library_ref": "turn4file0",
+    "location": "extracted page 1 of 10",
+    "facsimile": "not independently checked"
+  },
+  "arabic_transcription": "complete_from_available_extraction",
+  "french_translation": "complete_draft",
+  "comparison": "not_yet_independently_collated",
+  "validation": "provisional",
+  "integration": "documentation_only_not_in_app_reader",
+  "tests": "not_applicable_documentation_only",
+  "uncertainties": [
+    "Hijri birth date of al-Bajuri read provisionally as 1198 H from spaced OCR digits",
+    "Bahshim place identification unconfirmed",
+    "Preface ends with source ellipses; missing continuation not reconstructed"
+  ],
+  "next": "Obtain the full 73-page Arabic abridged commentary, especially source pages after the poems; do not infer commentary from the preface."
+}
