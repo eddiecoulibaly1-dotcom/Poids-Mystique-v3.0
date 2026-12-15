@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:52:55Z",
-  "branch": "dev/corpus-integrity-2026-12-07",
+  "updatedAt": "2026-12-15T18:55:00Z",
+  "branch": "dev/ajnas-pages-017-018-reader-integration-2026-12-15-1849",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -143,53 +143,36 @@
       }
     },
     "latestCycleAudit": {
-      "branchRead": "dev/corpus-integrity-2026-12-07",
-      "branchHeadAfterCycle": "pending",
-      "filesRead": [
-        "src/corpus.ts",
-        "src/asset/arabicTranscriptions.ts",
-        "src/asset/frenchTranslations.ts",
-        "docs/corpus/target-books-status.json"
-      ],
+      "branchRead": "dev/ajnas-pages-017-018-reader-integration-2026-12-15-1849",
+      "mainHead": "d75cbb0b77a6231efd6d5bcf0ce5685e3c9a6eb0",
       "sourceLibraryAudit": {
-        "pdfFilesListed": 26,
-        "ajnas": "کتاب_الاجناس__arbic.pdf found; 200 pages confirmed",
-        "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf found; duplicate copies also present",
-        "toukhi": "Exact Library file Toukhi utilisation des lettres et guerisons .(1).pdf verified; num_pages=36.",
-        "solution18572": "Livre solution 18572.pdf found; catalogue records 150 pages",
-        "burda": "Al Bourda.docx materialized and inspected; 248 Word paragraphs. Paragraphs 10–14 translated as editorial foreword. The full al-Bajuri commentary is not present; document ends with a prompt to continue its transcription."
+        "ajnas": "Exact file کتاب_الاجناس__arbic.pdf verified; 200 physical PDF pages, not 150. Pages 17–18 inspected at 400 dpi.",
+        "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf verified; 566 pages. Pages 73–74 already exist in candidate dictionaries; page 74 Arabic variant discrepancy قَابِلُ vs قَبِيلُ flagged.",
+        "toukhi": "Exact file Toukhi utilisation des lettres et guerisons .(1).pdf verified; 36 pages.",
+        "solution18572": "Exact file Livre solution 18572.pdf verified; 150 pages. User-facing title must remain 'Livre Solution 18572'; author 'Inconnu'.",
+        "burda": "Al Bourda.docx found; qasida dictionaries and prior commentary branches exist. Independent validation and full commentary integration remain incomplete."
       },
       "findings": [
-        "The Ajnas PDF is 200 pages, not 150; catalog corrected to actual file length.",
-        "Ajnas PDF page 2 cover translated and integrated; page 5 partial working reading; page 6 image inspected but not transcribed.",
-        "Ajnas cover attribution to Asif ibn Barkhiya is printed on the cover but not authenticated.",
-        "Jawshan pages 143–145 images inspected; not translated or integrated in this cycle because Ajnas precedes Jawshan in the user's priority order.",
-        "The three qasida dictionaries already contain the stated Arabic/French keys; outstanding work is source comparison, independent validation and reader integration/testing.",
-        "Toukhi and Livre Solution 18572 exact source files have now been located and their page counts confirmed (36 and 150 respectively); no interior translation started in this cycle.",
-        "Al-Burda editorial foreword paragraphs 10–14 translated from the native DOCX text and committed separately; not counted as verse-dictionary entries.",
-        "The available DOCX contains the editorial description of al-Bajuri's abridged commentary but not the actual commentary pages; previous assertion that this file exposes all 73 pages is not supported by its extracted content.",
-        "Audit corrigé : les dictionnaires Al-Burda contiennent 168 clés chacun (161 vers principaux + 7 vers additionnels), et non 161 clés au total. Les clés 162–168 ont été recomptées directement dans les fichiers de la branche.",
-        "Les sept vers additionnels ont été collationnés à la section source dédiée; la clé 164 a reçu une révision française. Le vers 168 annonce textuellement 160 vers; divergence avec le décompte de 161 vers principaux conservée comme réserve.",
-        "Al-Burda verses 151–161 extracted directly from Al Bourda.docx native Word paragraphs 167–177; all eleven Arabic dictionary keys compared with source.",
-        "French translations 151–161 revised and integrated; unresolved notes explicitly retained for verses 154, 155, 157 and 159.",
-        "Detected and repaired missing comma after French dictionary key 143, which had made the object literal syntactically invalid."
+        "Ajnas pages 17–18 transcribed from 400-dpi page images; OCR corrected visually; French translated from Arabic.",
+        "Ajnas pages 17–18 added to Arabic and French reader dictionaries; catalogue retains 200-page source count and available=false because corpus is incomplete.",
+        "Ajnas pages 5–16 have separate development-branch documents but are not all integrated in this reader branch; avoid re-transcription and reconcile before next pages.",
+        "Jawshan pages 73–75 already exist in the candidate dictionaries; no new translation counted. Page 74 candidate Arabic key uses قَابِلُ, while source image and independent Arabic witnesses read قَبِيلُ; correction pending.",
+        "The candidate integration history is divergent from main (372 ahead, 2 behind on this branch); no merge or production deployment.",
+        "Toukhi and Livre Solution 18572 exact files confirmed at 36 and 150 pages respectively."
       ],
       "commits": {
-        "french": "a967a0ddf773f33a24e7d86b9e7059998e8ff83a",
-        "arabic": "3fa65cfcba87dd785ea681a5de3fdb07ff5d69c5",
-        "catalog": "bb33b039e11b008e782361f5117ac5e3018ab748",
-        "documentation": "4694ca30c1b671a6fa0ee0eb55834c9ca87b29f7",
-        "additionalFrench": "8f3bbc35719f226c693d188404ecb474fc6f6b5d",
-        "additionalCollation": "16651660f77435353327a57912ab4d7cec927995"
+        "ajnasArabic": "ff0864c6136a9408c311d3fd0f54922e3b60291c",
+        "ajnasFrench": "89c5ca7d77527f9ec7fbbd2b855db554ed540523",
+        "ajnasCatalog": "f8b306ea7d959b7b31aa0998a1a2059f2e8c46ec",
+        "ajnasFrenchEscapesFix": "6d4585ea34f070f27fab8b5fef64ab67135ded44",
+        "ajnasSeparatorFix": "6902c831660b418a0a936b196fc65703c4b40a52",
+        "ajnasCatalogSyntaxFix": "d7db8d55f5435b177c8df0a153fef7b8f13df472",
+        "ajnasPageRegister": "9b793377106a28734cc5438e2efe689471c808fa"
       },
-      "ci": "Non exécutée dans ce cycle.",
-      "preview": "Non vérifiée; aucun déploiement déclenché.",
-      "apk": "Indisponible; aucun APK compilé et vérifié.",
-      "production": "intacte",
-      "solution18572": "Exact Library file Livre solution 18572.pdf verified; num_pages=150; requested title/author retained.",
-      "registryCommit": "c332a43c5e5fbe68ac5cdfafd3617e4898aa65af",
-      "branchHeadAfterContentChanges": "16651660f77435353327a57912ab4d7cec927995",
-      "branchHeadAfterCorpusChanges": "5662f04d8e1eb7e672270c73a44c63900294fcb5"
+      "ci": "Run 217 failed at typecheck: missing comma after Burda verse 161 and unescaped apostrophe in src/corpus.ts. Both errors fixed. Run 218 rerun queued; typecheck and tests not yet confirmed.",
+      "preview": "No successful Preview deployment verified; build workflow rerun pending.",
+      "apk": "Indisponible; no successful build/download/integrity verification yet.",
+      "production": "untouched"
     }
   },
   "works": [
@@ -463,43 +446,55 @@
       "coverPage": 2,
       "coverReading": "كتاب الأجناس",
       "authorReadingCandidate": "لاصف بن برخيا",
-      "sourceStatus": "Library source verified: کتاب_الاجناس__arbic.pdf, 200 pages (contrary to the initially reported 150). PDF p.2 cover examined; printed attribution to Āṣif ibn Barkhiyā not authenticated.",
-      "arabicTranscription": "PDF p.2 cover transcription integrated; p.5 partial transcription only; p.6 image examined but not transcribed.",
-      "frenchTranslation": "PDF p.2 cover translation integrated; p.5 partial working translation not integrated; interior translation incomplete.",
-      "comparison": "Primary visual comparison performed for cover p.2; partial reading of p.5; no independent witness review.",
-      "validation": "Cover transcription checked against image; attribution unverified. Pages 5–6 not validated.",
-      "applicationIntegration": "Page 2 key added to ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas; catalog page count corrected to 200; available=false.",
-      "tests": "TypeScript, RTL, navigation, Original/French selector and regression tests not run.",
+      "sourceStatus": "Library source verified: کتاب_الاجناس__arbic.pdf, 200 pages (not 150). PDF p.2 cover and pages 17–18 inspected; cover attribution to Āṣif ibn Barkhiyā remains unauthenticated.",
+      "arabicTranscription": "PDF p.2 and pages 17–18 integrated in current reader dictionaries. Pages 5–16 have separate documentary branches but are not yet all integrated in this branch; gaps remain.",
+      "frenchTranslation": "PDF p.2 and pages 17–18 integrated in current reader dictionaries. Pages 5–16 remain to be consolidated/integrated from their separate branch documents.",
+      "comparison": "Cover p.2 and pages 17–18 visually checked; OCR corrected against page images. Independent second-edition comparison pending for pages 17–18.",
+      "validation": "Page 2 cover checked, attribution unverified. Pages 17–18 pending independent philological review; foreign-name strings and page17 expression كشف المرأة والخطبة remain uncertain.",
+      "applicationIntegration": "Page 2 plus pages 17–18 present in ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas; catalog reports 200 pages; available=false remains because interior pages are incomplete.",
+      "tests": "Run 217 failed TypeScript parsing; two errors repaired (missing comma after Burda 161; unescaped apostrophe in catalog). Run 218 rerun queued. RTL/navigation/selector/regression not yet passed.",
       "note": "Do not mark source missing; preserve the 150-page user-specified edition separately from any other pagination.",
       "sourceFileLibrary": "کتاب_الاجناس__arbic(1).pdf",
       "lastInspectedPdfPages": [
         1,
         2,
-        3
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
       ],
       "pages": 200,
       "latestBatch": {
         "pages": [
-          2,
-          5,
-          6
+          17,
+          18
         ],
-        "source": "Library file file_000000008090824384ce16fdb0227291; Files reports num_pages=200. Page images 2, 5 and 6 visually inspected.",
+        "source": "Exact Library file file_000000008090824384ce16fdb0227291; num_pages=200. Images pages17–18 rendered at 400 dpi; OCR corrected visually.",
         "arabicTranscription": {
-          "page2": "complete",
-          "page5": "partial",
-          "page6": "not transcribed"
+          "page17": "complete from image; foreign-name string retained diplomatically",
+          "page18": "complete from image; foreign-name string retained diplomatically"
         },
         "frenchTranslation": {
-          "page2": "complete and integrated",
-          "page5": "partial working draft, not integrated",
-          "page6": "not started"
+          "page17": "complete from Arabic and integrated",
+          "page18": "complete from Arabic and integrated"
         },
-        "comparison": "Visual source comparison on cover p.2; partial visual reading p.5; p.6 image inspected only.",
-        "validation": "Page 2 transcription only; attribution unverified. Pages 5–6 pending.",
-        "integration": "Page 2 integrated into both dictionaries; catalog pages corrected from 150 to 200. available remains false.",
-        "tests": "Not run.",
-        "reviewDocument": "docs/corpus/ajnas/pages-002-006-source-review-fr.md"
+        "comparison": "OCR vs high-resolution image checked; second edition review pending.",
+        "validation": "Independent review pending; uncertain lexemes and foreign names explicitly marked.",
+        "integration": "Keys 17 and 18 added to both dictionaries; page count 200 recorded; available=false retained.",
+        "tests": "TypeScript run failed before fixes; syntax errors fixed; workflow rerun queued; engine tests and Android build pending.",
+        "documentation": "docs/corpus/ajnas/pages-017-018-ar-fr.md",
+        "register": "docs/corpus/register/ajnas-pages-017-018-reader-status.json"
       }
     },
     {
