@@ -1,0 +1,88 @@
+{
+  "work": "Mukhtaṣar Sharḥ al-Burda — al-Bājūrī",
+  "segment": {
+    "commentary_verses": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "count": 5,
+    "pdf_printed_pages": [
+      33,
+      34
+    ],
+    "pdf_extracted_lines": "809–817, 824–826"
+  },
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+    "source_language": "Arabic",
+    "method": "PDF extracted Arabic text",
+    "visual_facsimile": "pending"
+  },
+  "per_commentary": {
+    "6": {
+      "source": "retrieved_from_printed_pdf",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "commentary_to_corresponding_poem_verse_checked",
+      "validation": "pending_independent_review_and_visual_facsimile",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_run"
+    },
+    "7": {
+      "source": "retrieved_from_printed_pdf",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "commentary_to_corresponding_poem_verse_checked",
+      "validation": "pending_independent_review_and_visual_facsimile",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_run"
+    },
+    "8": {
+      "source": "retrieved_from_printed_pdf",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "commentary_to_corresponding_poem_verse_checked",
+      "validation": "pending_independent_review_and_visual_facsimile",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_run"
+    },
+    "9": {
+      "source": "retrieved_from_printed_pdf",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "commentary_to_corresponding_poem_verse_checked",
+      "validation": "pending_independent_review_and_visual_facsimile",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_run"
+    },
+    "10": {
+      "source": "retrieved_from_printed_pdf",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "commentary_to_corresponding_poem_verse_checked",
+      "validation": "pending_independent_review_and_visual_facsimile",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_run"
+    }
+  },
+  "uncertainties": {
+    "6": "Two colours are explained by the commentator as two kinds: tears and illness; retained literally.",
+    "7": "ʿudūl is a legal witness metaphor; no modern legal equivalence imposed.",
+    "8": "Bahār and ʿanam botanical identifications follow the commentator; botanical taxonomy not independently verified.",
+    "9": "The vocalic contrast between hawiya (love) and hawā (fall) depends on the wāw vowel and is preserved.",
+    "10": "The quoted couplet is attributed only to an unnamed poet in the source."
+  },
+  "aggregate": {
+    "source": "5/5",
+    "arabic_transcription": "5/5",
+    "french_translation": "5/5",
+    "comparison": "5/5",
+    "validation": "pending",
+    "integration": "0/5",
+    "tests": "not_run"
+  }
+}
