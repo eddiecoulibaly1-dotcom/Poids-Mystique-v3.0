@@ -1,0 +1,79 @@
+{
+  "work": "Al-Burda — vers 135–139",
+  "edition_numbering": "Arabic incipit is primary; printed counters vary by witness.",
+  "units": [
+    {
+      "verse": 135,
+      "incipit": "وَمَنْ تَكُنْ بِرَسُولِ اللَّهِ نُصْرَتُهُ",
+      "source": "two_online_arabic_witnesses",
+      "arabic_transcription": "transcribed_and_initially_collated",
+      "french_translation": "draft_translated",
+      "comparison": "initial_cross_witness",
+      "validation": "pending_independent_review",
+      "commentary": "Bajuri_gloss_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 136,
+      "incipit": "وَلَنْ تَرَى مِنْ وَلِيٍّ غَيْرَ مُنْتَصِرٍ",
+      "source": "two_online_arabic_witnesses",
+      "arabic_transcription": "transcribed_and_initially_collated",
+      "french_translation": "draft_translated",
+      "comparison": "initial_cross_witness",
+      "validation": "pending_independent_review",
+      "commentary": "Bajuri_gloss_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 137,
+      "incipit": "أَحَلَّ أُمَّتَهُ فِي حِرْزِ مِلَّتِهِ",
+      "source": "two_online_arabic_witnesses",
+      "arabic_transcription": "transcribed_and_initially_collated",
+      "french_translation": "draft_translated",
+      "comparison": "initial_cross_witness",
+      "validation": "pending_independent_review",
+      "commentary": "Bajuri_gloss_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 138,
+      "incipit": "كَمْ جَدَلَتْ كَلِمَاتُ اللَّهِ مِنْ جَدِلٍ",
+      "source": "two_online_arabic_witnesses",
+      "arabic_transcription": "transcribed_and_initially_collated",
+      "french_translation": "draft_translated",
+      "comparison": "initial_cross_witness",
+      "validation": "pending_grammar_review",
+      "commentary": "Bajuri_gloss_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 139,
+      "incipit": "كَفَاكَ بِالْعِلْمِ فِي الْأُمِّيِّ مُعْجِزَةً",
+      "source": "two_online_arabic_witnesses",
+      "arabic_transcription": "transcribed_and_initially_collated",
+      "french_translation": "draft_translated",
+      "comparison": "initial_cross_witness",
+      "validation": "pending_lexical_review",
+      "commentary": "Bajuri_gloss_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "totals": {
+    "source": 5,
+    "arabic_transcription": 5,
+    "french_translation": 5,
+    "comparison": 5,
+    "validated": 0,
+    "integrated": 0,
+    "tested": 0
+  },
+  "notes": [
+    "Do not merge different numbering systems without an explicit crosswalk.",
+    "Mashraba reports a variant for the preceding verse's final word; preserve it in the apparatus rather than silently normalizing."
+  ]
+}
