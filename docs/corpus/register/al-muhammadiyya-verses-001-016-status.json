@@ -5,7 +5,13 @@
     "physical_page": 9,
     "library_extraction_page": 9,
     "source_status": "identified_text_extraction",
-    "image_validation": "pending_no_rendered_facsimile"
+    "image_validation": "pending_no_rendered_facsimile",
+    "primary_printed_witness": {
+      "file": "Bajuri_Sharh-alBurda_2.pdf",
+      "printed_page": 22,
+      "pdf_url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=33",
+      "status": "text_extracted_and_collated"
+    }
   },
   "witnesses": [
     {
@@ -21,6 +27,11 @@
     {
       "name": "Al Bourda.docx",
       "status": "library_source"
+    },
+    {
+      "name": "Bajuri_Sharh-alBurda_2.pdf, page imprimée 22",
+      "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=33",
+      "status": "primary_printed_witness_checked"
     }
   ],
   "attribution": {
@@ -73,8 +84,8 @@
       "source": "identified",
       "arabic_transcription": "collated",
       "french_translation": "draft_translated",
-      "comparison": "two_online_witnesses_plus_library",
-      "validation": "pending_independent_review",
+      "comparison": "Library_extraction_plus_primary_printed_witness_plus_online_variant",
+      "validation": "retained_reading_ruwiyat_primary_printed_witness; khubiyat_variant_preserved",
       "integration": "reader_original_and_french_views_added",
       "tests": "pending"
     },
@@ -102,9 +113,9 @@
       "verse": 8,
       "source": "identified",
       "arabic_transcription": "collated",
-      "french_translation": "provisional_uncertain_meaning",
-      "comparison": "two_online_witnesses_plus_library",
-      "validation": "pending_semantic_review",
+      "french_translation": "partial_translation_first_hemistich_only; second_hemistich_suspended",
+      "comparison": "primary_printed_witness_confirms_tadinu_bihi_mujmalan_alima; second_hemistich_unresolved",
+      "validation": "first_hemistich_collated; second_hemistich_requires_semantic_review",
       "integration": "reader_original_and_french_views_added",
       "tests": "pending"
     },
@@ -143,8 +154,8 @@
       "source": "identified",
       "arabic_transcription": "collated",
       "french_translation": "draft_translated",
-      "comparison": "two_online_witnesses_plus_library",
-      "validation": "pending_independent_review",
+      "comparison": "primary_printed_witness_confirms_tahir_min_sair_al-tuham",
+      "validation": "retained_reading_confirmed_in_primary_printed_witness; alternative_witness_variant_preserved",
       "integration": "reader_original_and_french_views_added",
       "tests": "pending"
     },
@@ -192,16 +203,15 @@
   "variants": [
     {
       "verse": 5,
-      "retained": "خُبِيَتْ",
-      "variant": "رُوِّيَتْ",
-      "source_library_extraction_reading": "رُوِيتْ",
-      "source_library_location": "Al Bourda.docx, physical page 9, extraction page 9/10",
-      "note": "The Library DOCX text extraction reads ruwiyat; the currently retained app reading is khubiyat following Mashraba and the printed witness cited there. Since the Library facsimile image has not been visually validated, keep both readings and do not silently harmonize."
+      "retained": "رُوِّيَتْ",
+      "variant": "خُبِيَتْ",
+      "note": "Primary printed witness page 22 and Library extraction read ruwiyat; online witness reports khubiyat. Retain ruwiyat for this edition, preserve khubiyat as variant."
     },
     {
       "verse": 8,
-      "retained": "النَّذِيرُ بِهِ / مُجْمَلٌ حَقًّا عَلَى عَلَمِ",
-      "note": "Meaning uncertain; provisional translation only."
+      "retained": "دِينُهُ حَقٌّ تَدِينُ بِهِ / مُجْمَلًا حَقًّا عَلَى عِلْمِ",
+      "variant": "Earlier OCR/module read النذير به / مجمل حقا على علم",
+      "note": "Primary printed witness page 22 confirms tadīnu bihi and mujmalan ḥaqqan ʿalā ʿilm. First hemistich translated; second remains semantically unresolved."
     },
     {
       "verse": 9,
@@ -213,7 +223,7 @@
       "verse": 12,
       "retained": "طَاهِرٌ مِنْ سَائِرِ التُّهَمِ",
       "variant": "طَاهِرٌ سَاتِرُ التُّهَمِ",
-      "note": "Mashraba notes a printed witness variant; retained open-text reading."
+      "note": "Primary printed witness page 22 confirms retained reading; alternative online witness remains documented."
     }
   ],
   "integration": {
