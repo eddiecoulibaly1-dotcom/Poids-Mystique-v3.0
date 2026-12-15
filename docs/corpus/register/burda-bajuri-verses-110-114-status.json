@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "work": "Al-Burda",
+  "commentator": "Ibrahim al-Bajuri",
+  "source": "Bajuri_Sharh-alBurda_2.pdf",
+  "sourceLocation": {
+    "printedPages": [
+      58,
+      59
+    ],
+    "pdfPageAnchors": [
+      60,
+      61
+    ],
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=60"
+  },
+  "units": [
+    {
+      "verse": 110,
+      "source": "found",
+      "arabic_transcription": "transcribed_from_pdf_text",
+      "french_translation": "translated_from_arabic",
+      "comparison": "same_witness_checked",
+      "independent_validation": "pending",
+      "image_collation": "pending",
+      "reader_integration": "not_done",
+      "tests": "not_run"
+    },
+    {
+      "verse": 111,
+      "source": "found",
+      "arabic_transcription": "transcribed_from_pdf_text",
+      "french_translation": "translated_from_arabic",
+      "comparison": "same_witness_checked",
+      "independent_validation": "pending",
+      "image_collation": "pending",
+      "reader_integration": "not_done",
+      "tests": "not_run"
+    },
+    {
+      "verse": 112,
+      "source": "found",
+      "arabic_transcription": "transcribed_from_pdf_text",
+      "french_translation": "translated_from_arabic",
+      "comparison": "same_witness_checked",
+      "independent_validation": "pending",
+      "image_collation": "pending",
+      "reader_integration": "not_done",
+      "tests": "not_run"
+    },
+    {
+      "verse": 113,
+      "source": "found",
+      "arabic_transcription": "transcribed_from_pdf_text",
+      "french_translation": "translated_from_arabic",
+      "comparison": "same_witness_checked",
+      "independent_validation": "pending",
+      "image_collation": "pending",
+      "reader_integration": "not_done",
+      "tests": "not_run"
+    },
+    {
+      "verse": 114,
+      "source": "found",
+      "arabic_transcription": "transcribed_from_pdf_text",
+      "french_translation": "translated_from_arabic",
+      "comparison": "same_witness_checked",
+      "independent_validation": "pending",
+      "image_collation": "pending",
+      "reader_integration": "not_done",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Verse 112: matn reading للمستنم; commentary lexical lemma للمستتم. Preserve discrepancy pending image review.",
+    "Hadith report quoted in commentary for verse 114 not independently authenticated.",
+    "No use of English translation."
+  ],
+  "application": {
+    "typecheck": "not_run",
+    "rtl_navigation": "not_run",
+    "language_selector": "not_run",
+    "regression": "not_run",
+    "preview": "not_deployed",
+    "apk": "unavailable"
+  }
+}
