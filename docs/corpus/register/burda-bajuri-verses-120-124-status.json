@@ -1,0 +1,88 @@
+{
+  "work": "Al-Burda — Mukhtasar Sharh al-Burda by Ibrahim al-Bajuri",
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=62",
+    "printed_page": 66,
+    "pdf_page": 62,
+    "source_status": "arabic_text_extracted_and_opened",
+    "image_validation": "pending"
+  },
+  "range": {
+    "verses": [
+      120,
+      121,
+      122,
+      123,
+      124
+    ]
+  },
+  "units": [
+    {
+      "verse": 120,
+      "source": "identified_primary_facsimile",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "same_witness_checked",
+      "validation": "pending_independent_and_high_resolution_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 121,
+      "source": "identified_primary_facsimile",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "same_witness_checked",
+      "validation": "pending_independent_and_high_resolution_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 122,
+      "source": "identified_primary_facsimile",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "same_witness_checked",
+      "validation": "pending_independent_and_high_resolution_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 123,
+      "source": "identified_primary_facsimile",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "same_witness_checked",
+      "validation": "pending_independent_and_high_resolution_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 124,
+      "source": "identified_primary_facsimile",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "same_witness_checked",
+      "validation": "pending_independent_and_high_resolution_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Verse 120: al-waḍam described as butcher's board; alternative iron spit preserved.",
+    "Verse 121: ghibṭa defined as wishing for a like benefit, not wishing loss.",
+    "Verse 122: sacred months listed as Dhu al-Qada, Dhu al-Hijja, al-Muharram and Rajab.",
+    "Verse 123: qarm (brave) and qarim (ardently desirous) have distinct vocalizations.",
+    "Verse 124: khamis explained by the commentator as an army composed of five divisions."
+  ],
+  "totals": {
+    "source": 5,
+    "arabic_transcription": 5,
+    "french_translation": 5,
+    "comparison": 5,
+    "validated": 0,
+    "integrated": 0,
+    "tested": 0
+  }
+}
