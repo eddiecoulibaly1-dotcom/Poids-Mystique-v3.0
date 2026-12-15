@@ -1,0 +1,34 @@
+{
+  "work": "Duʿāʾ al-Jawshan al-Kabīr",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "total_source_pages": 566,
+  "date": "2026-12-15",
+  "method": "Arabic transcription read from page images; French translated from Arabic, not English.",
+  "units": [
+    {
+      "pdf_page": 73,
+      "source": "identified_and_page_image_inspected",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "checked_against_independent_arabic_witness",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "pdf_page": 74,
+      "source": "identified_and_page_image_inspected",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "checked_against_independent_arabic_witness",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "PDF OCR Arabic extraction is degraded; page images used.",
+    "English heading 'For Removal of Eye Pain' is editorial paratext, not part of Arabic invocation.",
+    "قَبِيلُ retained as Qabīl pending lexical review."
+  ]
+}
