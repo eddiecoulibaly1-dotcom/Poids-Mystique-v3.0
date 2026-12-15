@@ -57,5 +57,15 @@
     "All claimed effects remain attributed to the source author.",
     "Pages 19–20 transcribed from Library images. Foreign-name sequences are marked unreadable rather than reconstructed. Page 20 phrase الشموس الأربعة needs higher-resolution confirmation; تملك من تشاء retained as printed."
   ],
-  "branch": "dev/ajnas-pages-019-020-ar-fr-reader-2026-12-15-1950"
+  "branch": "dev/ajnas-pages-019-020-ar-fr-reader-2026-12-15-1950",
+  "updatedAt": "2026-12-15T19:54:00Z",
+  "latestWork": {
+    "branch": "dev/ajnas-pages-019-020-ar-fr-reader-2026-12-15-1950",
+    "commits": {
+      "arabic": "2584534636d38259c73de135f0303bd010357033",
+      "french": "7fb6de014e0ab684e3fc9516a486b49ac27f41d2",
+      "documentation": "6fa943869171876be1cff85835f70a34036a5e68"
+    },
+    "tests": "GitHub Actions run not found for latest push; typecheck and test:engine not executed for pages 19-20."
+  }
 }
