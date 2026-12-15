@@ -3,32 +3,33 @@
   "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
   "total_source_pages": 566,
   "date": "2026-12-15",
-  "method": "Arabic transcription read from page images; French translated from Arabic, not English.",
+  "method": "Page images inspected; Arabic compared against independent Arabic witnesses; no English translation used as source.",
   "units": [
     {
       "pdf_page": 73,
       "source": "identified_and_page_image_inspected",
-      "arabic_transcription": "transcribed_from_page_image",
-      "french_translation": "draft_translated_from_arabic",
-      "comparison": "checked_against_independent_arabic_witness",
+      "arabic_transcription": "transcribed_from_image; page74 candidate_branch_variant_flagged",
+      "french_translation": "already_present_in_candidate_branch",
+      "comparison": "image_and_independent_arabic_witness_checked",
       "validation": "pending_independent_review",
-      "integration": "not_integrated",
-      "tests": "not_run"
+      "integration": "present_in_dev_corpus_integrity_candidate_only; absent_from_main",
+      "tests": "not_run_on_updated_branch"
     },
     {
       "pdf_page": 74,
       "source": "identified_and_page_image_inspected",
-      "arabic_transcription": "transcribed_from_page_image",
-      "french_translation": "draft_translated_from_arabic",
-      "comparison": "checked_against_independent_arabic_witness",
+      "arabic_transcription": "transcribed_from_image; page74 candidate_branch_variant_flagged",
+      "french_translation": "already_present_but_requires_revision_after_qabil_variant",
+      "comparison": "image_and_independent_arabic_witness_checked",
       "validation": "pending_independent_review",
-      "integration": "not_integrated",
-      "tests": "not_run"
+      "integration": "present_in_dev_corpus_integrity_candidate_only; absent_from_main",
+      "tests": "not_run_on_updated_branch"
     }
   ],
   "notes": [
-    "PDF OCR Arabic extraction is degraded; page images used.",
-    "English heading 'For Removal of Eye Pain' is editorial paratext, not part of Arabic invocation.",
-    "قَبِيلُ retained as Qabīl pending lexical review."
+    "This is an audit/correction note, not a newly translated segment; pages 73-75 already exist in the candidate application dictionaries.",
+    "Candidate branch dev/corpus-integrity-2026-12-07 compares to main as 368 ahead and 2 behind; do not treat as merged or released.",
+    "Candidate Arabic dictionary page 74 has قَابِلُ; source image and independent Arabic witnesses read قَبِيلُ. Existing French translation follows qābil and requires review.",
+    "English heading 'For Removal of Eye Pain' is editorial paratext."
   ]
 }
