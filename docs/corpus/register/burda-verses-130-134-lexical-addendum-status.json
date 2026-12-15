@@ -1,0 +1,75 @@
+{
+  "work": "Al-Burda — addendum de collation lexicale, vers 130–134",
+  "units": [
+    {
+      "verse": 130,
+      "source": "two_arabic_witnesses_consulted",
+      "arabic_transcription": "existing_transcription_rechecked",
+      "french_translation": "revised_lexical_translation",
+      "comparison": "initial_cross-witness_and_lexical_collation",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "commentary": "Bajuri_gloss_not_added"
+    },
+    {
+      "verse": 131,
+      "source": "two_arabic_witnesses_consulted",
+      "arabic_transcription": "existing_transcription_rechecked",
+      "french_translation": "revised_lexical_translation",
+      "comparison": "initial_cross-witness_and_lexical_collation",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "commentary": "Bajuri_gloss_not_added"
+    },
+    {
+      "verse": 132,
+      "source": "two_arabic_witnesses_consulted",
+      "arabic_transcription": "existing_transcription_rechecked",
+      "french_translation": "revised_lexical_translation",
+      "comparison": "initial_cross-witness_and_lexical_collation",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "commentary": "Bajuri_gloss_not_added"
+    },
+    {
+      "verse": 133,
+      "source": "two_arabic_witnesses_consulted",
+      "arabic_transcription": "existing_transcription_rechecked",
+      "french_translation": "revised_lexical_translation",
+      "comparison": "initial_cross-witness_and_lexical_collation",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "commentary": "Bajuri_gloss_not_added"
+    },
+    {
+      "verse": 134,
+      "source": "two_arabic_witnesses_consulted",
+      "arabic_transcription": "existing_transcription_rechecked",
+      "french_translation": "revised_lexical_translation",
+      "comparison": "initial_cross-witness_and_lexical_collation",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "commentary": "Bajuri_gloss_not_added"
+    }
+  ],
+  "notes": [
+    "Edition numbering differs across witnesses; identify units by Arabic incipit as well as verse number.",
+    "Verse 133 distinguishes al-ḥazm (resolve) from al-ḥuzum (straps/equipment) by vocalization.",
+    "Verse 131 retains al-salam as a tree name; botanical identification remains open.",
+    "Verse 134 vocalic distinction in al-bahm/al-buham remains provisional."
+  ],
+  "totals": {
+    "source": 5,
+    "transcription_rechecked": 5,
+    "translation_revised": 5,
+    "comparison": 5,
+    "validated": 0,
+    "integrated": 0,
+    "tested": 0
+  }
+}
