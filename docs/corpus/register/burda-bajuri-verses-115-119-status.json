@@ -1,0 +1,86 @@
+{
+  "work": "Al-Burda — Mukhtasar Sharh al-Burda by Ibrahim al-Bajuri",
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=33",
+    "printed_page": 59,
+    "pdf_indexed_page": 33,
+    "source_status": "arabic_text_extracted",
+    "image_validation": "pending"
+  },
+  "range": {
+    "verses": [
+      115,
+      116,
+      117,
+      118,
+      119
+    ]
+  },
+  "units": [
+    {
+      "verse": 115,
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_from_arabic",
+      "comparison": "same_witness_checked",
+      "validation": "pending_independent_and_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 116,
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_from_arabic",
+      "comparison": "same_witness_checked",
+      "validation": "pending_independent_and_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 117,
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_from_arabic",
+      "comparison": "same_witness_checked",
+      "validation": "pending_independent_and_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 118,
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_from_arabic",
+      "comparison": "same_witness_checked",
+      "validation": "pending_independent_and_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 119,
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_from_arabic",
+      "comparison": "same_witness_checked",
+      "validation": "pending_independent_and_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Verse 117 theological interpretation is attributed to the commentator, not asserted independently.",
+    "Verse 118 preserves both interpretations; commentator says first is closer.",
+    "Verse 119 lexical phrase زائرة الأسد remains semantically uncertain; no conjectural expansion."
+  ],
+  "totals": {
+    "source": 5,
+    "arabic_transcription": 5,
+    "french_translation": 5,
+    "comparison": 5,
+    "validated": 0,
+    "integrated": 0,
+    "tested": 0
+  }
+}
