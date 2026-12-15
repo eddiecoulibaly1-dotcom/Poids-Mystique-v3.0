@@ -27,6 +27,26 @@
       "validation": "pending_independent_review",
       "integration": "integrated_in_development_reader_dictionaries",
       "tests": "typecheck:passed; test:engine:passed; expo_export:passed; EAS_preview_build:failed because free-plan monthly Android build quota is exhausted until 2027-01-01; RTL/navigation/selector/regression not run; no APK artifact."
+    },
+    {
+      "pdf_page": 19,
+      "source": "image_inspected_Library_page_19_of_200",
+      "arabic_transcription": "integrated_in_src_asset_arabicTranscriptions_ts; foreign_name_sequence_marked_unreadable",
+      "french_translation": "integrated_in_src_asset_frenchTranslations_ts; translated_from_arabic",
+      "comparison": "page image reviewed; OCR/visual collation; second witness pending",
+      "validation": "pending_independent_review",
+      "integration": "integrated_in_development_reader_dictionaries",
+      "tests": "not_run_for_this_cycle"
+    },
+    {
+      "pdf_page": 20,
+      "source": "image_inspected_Library_page_20_of_200",
+      "arabic_transcription": "integrated_in_src_asset_arabicTranscriptions_ts; foreign_name_sequence_marked_unreadable",
+      "french_translation": "integrated_in_src_asset_frenchTranslations_ts; translated_from_arabic",
+      "comparison": "page image reviewed; تملك من تشاء retained as printed; الشموس الأربعة requires higher-resolution confirmation",
+      "validation": "pending_independent_review",
+      "integration": "integrated_in_development_reader_dictionaries",
+      "tests": "not_run_for_this_cycle"
     }
   ],
   "notes": [
@@ -34,6 +54,8 @@
     "Page 17 heading: chapter four / fourth rank. Page 18: chapter five / third rank; source order preserved.",
     "Page 17 كشف المرأة والخطبة remains lexically uncertain.",
     "Pages 5-16 have separate documentary branches but are not all embedded in this integration branch; do not mark the full book available.",
-    "All claimed effects remain attributed to the source author."
-  ]
+    "All claimed effects remain attributed to the source author.",
+    "Pages 19–20 transcribed from Library images. Foreign-name sequences are marked unreadable rather than reconstructed. Page 20 phrase الشموس الأربعة needs higher-resolution confirmation; تملك من تشاء retained as printed."
+  ],
+  "branch": "dev/ajnas-pages-019-020-ar-fr-reader-2026-12-15-1950"
 }
