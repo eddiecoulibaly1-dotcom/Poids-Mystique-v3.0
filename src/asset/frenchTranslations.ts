@@ -204,7 +204,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     158: "Seigneur, fais que mon espérance auprès de Toi ne soit pas renversée, et que mon compte ne comporte aucune lacune.",
     159: "Sois plein de douceur envers Ton serviteur dans les deux demeures : il possède une patience que les terreurs, lorsqu’elles l’appellent, finissent par vaincre. [Le sujet implicite de « ينهزم » est à confirmer par le commentaire.]",
     160: "Et permets qu’un nuage de prières perpétuelles venant de Toi se déverse sur le Prophète, en pluie continue et abondante.",
-    161: "Aussi longtemps que la brise du levant fera onduler les rameaux du ban, et que le chamelier charmera les chameaux par son chant mélodieux."
+    161: "Aussi longtemps que la brise du levant fera onduler les rameaux du ban, et que le chamelier charmera les chameaux par son chant mélodieux.",
     162: "Puis agrée Abū Bakr, ainsi que ʿUmar, ʿAlī et ʿUthmān, homme de générosité.",
     163: "Ainsi que la famille, les compagnons puis les successeurs : tous gens de piété, de pureté, de longanimité et de générosité.",
     164: "Ô Seigneur, par l'Élu, fais aboutir nos desseins et pardonne-nous ce qui a précédé, ô Toi dont la générosité est sans limite.",
