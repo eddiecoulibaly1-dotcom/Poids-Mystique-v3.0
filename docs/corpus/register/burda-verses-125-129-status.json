@@ -1,0 +1,94 @@
+{
+  "work": "Al-Burda — Qasida al-Burda, verses 125–129",
+  "numbering": {
+    "scheme": "continuous_poem_verse_numbering",
+    "note": "Mashraba interface shows an offset label (125 / standard count 124); text sequence governs."
+  },
+  "sources": [
+    {
+      "kind": "arabic_primary_text",
+      "name": "Mashraba — Qasidah Burdah",
+      "url": "https://www.mashraba.org/read/burda",
+      "status": "consulted"
+    },
+    {
+      "kind": "collating_witness",
+      "name": "Markaz al-Fuhum",
+      "url": "https://markazulfuhum.app/qasidas/244",
+      "status": "consulted"
+    },
+    {
+      "kind": "commentary_facsimile",
+      "name": "Bajuri_Sharh-alBurda_2.pdf",
+      "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+      "status": "identified_commentary_not_transcribed_for_this_range"
+    }
+  ],
+  "units": [
+    {
+      "verse": 125,
+      "source": "two_arabic_text_witnesses_consulted",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "two_witness_textual_collation",
+      "validation": "pending_independent_and_facsimile_review",
+      "commentary": "not_yet_transcribed_or_translated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 126,
+      "source": "two_arabic_text_witnesses_consulted",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "two_witness_textual_collation",
+      "validation": "pending_independent_and_facsimile_review",
+      "commentary": "not_yet_transcribed_or_translated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 127,
+      "source": "two_arabic_text_witnesses_consulted",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "two_witness_textual_collation",
+      "validation": "pending_independent_and_facsimile_review",
+      "commentary": "not_yet_transcribed_or_translated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 128,
+      "source": "two_arabic_text_witnesses_consulted",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "two_witness_textual_collation",
+      "validation": "pending_independent_and_facsimile_review",
+      "commentary": "not_yet_transcribed_or_translated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 129,
+      "source": "two_arabic_text_witnesses_consulted",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "two_witness_textual_collation",
+      "validation": "pending_independent_and_facsimile_review",
+      "commentary": "not_yet_transcribed_or_translated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "totals": {
+    "source": 5,
+    "arabic_transcription": 5,
+    "french_translation": 5,
+    "comparison": 5,
+    "validated": 0,
+    "integrated": 0,
+    "tested": 0,
+    "commentary_completed": 0
+  }
+}
