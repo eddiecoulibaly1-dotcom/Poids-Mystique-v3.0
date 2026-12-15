@@ -1,0 +1,85 @@
+{
+  "work": "Mukhtaṣar Sharḥ al-Burda — al-Bājūrī",
+  "segment": {
+    "commentary_verses": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "count": 5,
+    "pdf_pages": [
+      33,
+      34
+    ]
+  },
+  "source": {
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+    "extracted_lines": "785–808",
+    "visual_facsimile": "pending"
+  },
+  "per_commentary": {
+    "1": {
+      "source": "retrieved_from_printed_pdf",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "commentary_to_corresponding_poem_verse_checked",
+      "validation": "pending_independent_review",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_run_documentary_lot"
+    },
+    "2": {
+      "source": "retrieved_from_printed_pdf",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "commentary_to_corresponding_poem_verse_checked",
+      "validation": "pending_independent_review",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_run_documentary_lot"
+    },
+    "3": {
+      "source": "retrieved_from_printed_pdf",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "commentary_to_corresponding_poem_verse_checked",
+      "validation": "pending_independent_review",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_run_documentary_lot"
+    },
+    "4": {
+      "source": "retrieved_from_printed_pdf",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "commentary_to_corresponding_poem_verse_checked",
+      "validation": "pending_independent_review",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_run_documentary_lot"
+    },
+    "5": {
+      "source": "retrieved_from_printed_pdf",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "commentary_to_corresponding_poem_verse_checked",
+      "validation": "pending_independent_review",
+      "integration": "documentary_branch_only_not_in_reader",
+      "tests": "not_run_documentary_lot"
+    }
+  },
+  "uncertainties": {
+    "1": "The author's premodern physiological/cosmological description is translated literally, not modernized.",
+    "2": "Marginal Qamus footnote attachment requires visual page confirmation.",
+    "3": "The commentator's folk etymology/definition of qalb is preserved as his explanation.",
+    "4": "Two vocalizations of yahsabu are explicitly noted by the commentator.",
+    "5": "al-ʿalam has multiple meanings (mountain, spear/standard); alternatives retained."
+  },
+  "aggregate": {
+    "source": "5/5",
+    "arabic_transcription": "5/5",
+    "french_translation": "5/5",
+    "comparison": "5/5",
+    "validation": "pending",
+    "integration": "0/5",
+    "tests": "not_run"
+  }
+}
