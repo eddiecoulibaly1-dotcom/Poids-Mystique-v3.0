@@ -1,0 +1,81 @@
+{
+  "work": "Al-Burda — vers standard 151–155",
+  "date": "2026-12-15",
+  "numbering": "Compteur standard; Mashraba affiche un compteur supérieur d'une unité à partir de certaines sections. L'incipit arabe est l'identifiant stable.",
+  "units": [
+    {
+      "verse": 151,
+      "incipit": "وَلَنْ يَفُوتَ الْغِنَى مِنْهُ يَدًا تَرِبَتْ",
+      "source": "Arabic text consulted; printed witness checked",
+      "arabic_transcription": "transcribed",
+      "french_translation": "draft_translation",
+      "comparison": "initial_source_collation",
+      "validation": "pending_lexical_review",
+      "commentary": "Bajuri_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 152,
+      "incipit": "وَلَمْ أُرِدْ زَهْرَةَ الدُّنْيَا الَّتِي اقْتَطَفَتْ",
+      "source": "Arabic text consulted; printed witness checked",
+      "arabic_transcription": "transcribed",
+      "french_translation": "draft_translation",
+      "comparison": "initial_source_collation",
+      "validation": "pending_historical_note_review",
+      "commentary": "Bajuri_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 153,
+      "incipit": "يَا أَكْرَمَ الْخَلْقِ مَا لِي مَنْ أَلُوذُ بِهِ",
+      "source": "Arabic text consulted; printed witness checked",
+      "arabic_transcription": "transcribed",
+      "french_translation": "draft_translation",
+      "comparison": "initial_source_collation",
+      "validation": "pending_doctrinal_context_review",
+      "commentary": "Bajuri_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 154,
+      "incipit": "وَلَنْ يَضِيقَ رَسُولَ اللَّهِ جَاهُكَ بِي",
+      "source": "Arabic text consulted; printed witness checked",
+      "arabic_transcription": "transcribed",
+      "french_translation": "draft_translation",
+      "comparison": "initial_source_collation",
+      "validation": "pending_grammatical_review",
+      "commentary": "Bajuri_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 155,
+      "incipit": "فَإِنَّ مِنْ جُودِكَ الدُّنْيَا وَضَرَّتَهَا",
+      "source": "Arabic text consulted; printed witness checked",
+      "arabic_transcription": "transcribed",
+      "french_translation": "draft_translation",
+      "comparison": "initial_source_collation",
+      "validation": "pending_semantic_and_doctrinal_review",
+      "commentary": "Bajuri_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "totals": {
+    "source": 5,
+    "arabic_transcription": 5,
+    "french_translation": 5,
+    "comparison": 5,
+    "validated": 0,
+    "integrated": 0,
+    "tested": 0
+  },
+  "correction": {
+    "priorFile": "verses-145-149-ar-fr.md",
+    "finding": "contains standard verses 146–150, not 145–149",
+    "action": "historical file preserved; mapping erratum added; do not silently rewrite historical commits"
+  }
+}
