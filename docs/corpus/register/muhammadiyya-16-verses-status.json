@@ -1,0 +1,185 @@
+{
+  "work": "Al-Qaṣīda al-Muḥammadiyya — 16 vers",
+  "date": "2026-12-15",
+  "source": "Library Al Bourda.docx, extraction pages 9–10; Arabic text collated verse-by-verse against Mashraba and printed Diwan pp. 173–174",
+  "method": "French translated directly from Arabic; English rendering not used as translation source",
+  "attribution": "Tradition éditoriale moderne attribue le poème à al-Busiri; ancien témoin manuscrit non établi par la source critique consultée.",
+  "units": [
+    {
+      "verse": 1,
+      "source": "arabic_witnesses_collated",
+      "arabic_transcription": "transcribed_and_collated",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "two_arabic_witnesses_checked",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 2,
+      "source": "arabic_witnesses_collated",
+      "arabic_transcription": "transcribed_and_collated",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "two_arabic_witnesses_checked",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 3,
+      "source": "arabic_witnesses_collated",
+      "arabic_transcription": "transcribed_and_collated",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "two_arabic_witnesses_checked",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 4,
+      "source": "arabic_witnesses_collated",
+      "arabic_transcription": "transcribed_and_collated",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "two_arabic_witnesses_checked",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 5,
+      "source": "arabic_witnesses_collated",
+      "arabic_transcription": "transcribed_and_collated",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "two_arabic_witnesses_checked",
+      "validation": "variant_preserved_pending_editorial_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 6,
+      "source": "arabic_witnesses_collated",
+      "arabic_transcription": "transcribed_and_collated",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "two_arabic_witnesses_checked",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 7,
+      "source": "arabic_witnesses_collated",
+      "arabic_transcription": "transcribed_and_collated",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "two_arabic_witnesses_checked",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 8,
+      "source": "arabic_witnesses_collated",
+      "arabic_transcription": "transcribed_and_collated",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "two_arabic_witnesses_checked",
+      "validation": "pending_major_lexical_and_syntactic_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 9,
+      "source": "arabic_witnesses_collated",
+      "arabic_transcription": "transcribed_and_collated",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "two_arabic_witnesses_checked",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 10,
+      "source": "arabic_witnesses_collated",
+      "arabic_transcription": "transcribed_and_collated",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "two_arabic_witnesses_checked",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 11,
+      "source": "arabic_witnesses_collated",
+      "arabic_transcription": "transcribed_and_collated",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "two_arabic_witnesses_checked",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 12,
+      "source": "arabic_witnesses_collated",
+      "arabic_transcription": "transcribed_and_collated",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "two_arabic_witnesses_checked",
+      "validation": "variant_preserved_pending_editorial_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 13,
+      "source": "arabic_witnesses_collated",
+      "arabic_transcription": "transcribed_and_collated",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "two_arabic_witnesses_checked",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 14,
+      "source": "arabic_witnesses_collated",
+      "arabic_transcription": "transcribed_and_collated",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "two_arabic_witnesses_checked",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 15,
+      "source": "arabic_witnesses_collated",
+      "arabic_transcription": "transcribed_and_collated",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "two_arabic_witnesses_checked",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 16,
+      "source": "arabic_witnesses_collated",
+      "arabic_transcription": "transcribed_and_collated",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "two_arabic_witnesses_checked",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "totals": {
+    "source": 16,
+    "arabic_transcription": 16,
+    "french_translation": 16,
+    "comparison": 16,
+    "validated": 0,
+    "integrated": 0,
+    "tested": 0
+  },
+  "notes": [
+    "Verse 5: خبيت is base reading; رويت variant retained in notes.",
+    "Verse 8: syntactically and semantically uncertain; translation explicitly provisional.",
+    "Verse 9: روح base vocalization; روح variant noted.",
+    "Verse 12: طاهر من سائر التهم retained; alternate printed reading noted.",
+    "Attribution caveat preserved; no manuscript claim."
+  ]
+}
