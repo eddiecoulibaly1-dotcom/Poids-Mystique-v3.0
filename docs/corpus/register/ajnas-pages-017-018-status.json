@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "work": "Kitāb al-Ajnās",
+  "sourceFile": "کتاب_الاجناس__arbic.pdf",
+  "sourceLibraryFileId": "file_000000008090824384ce16fdb0227291",
+  "actualPdfPages": 200,
+  "requestedPageCount": 150,
+  "pageCountDiscrepancy": "The exact Library PDF metadata reports 200 pages; use the actual 200-page pagination. The 150-page figure in the request is not supported by this file's metadata.",
+  "date": "2026-12-15",
+  "method": "Pages rendered at 400 dpi; Arabic OCR used only as aid and corrected against enlarged page images; French translated from Arabic.",
+  "units": [
+    {
+      "pdf_page": 17,
+      "source": "exact_pdf_page_image_inspected_400dpi",
+      "arabic_transcription": "transcribed_from_image_ocr_corrected_visually",
+      "french_translation": "translated_from_arabic",
+      "comparison": "ocr_vs_image_checked; second_edition_comparison_pending",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "pdf_page": 18,
+      "source": "exact_pdf_page_image_inspected_400dpi",
+      "arabic_transcription": "transcribed_from_image_ocr_corrected_visually",
+      "french_translation": "translated_from_arabic",
+      "comparison": "ocr_vs_image_checked; second_edition_comparison_pending",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Foreign-name sequences on both pages retained in Arabic script and transliterated provisionally; language/meaning unestablished.",
+    "Page 17 chapter heading says fourth chapter / fourth rank; page 18 says fifth chapter / third rank. Source order preserved.",
+    "Page 17 expression كشف المرأة والخطبة remains semantically uncertain.",
+    "All magical/operative claims are rendered as claims of the source author, not verified facts.",
+    "Pages 5-6, 7-8, 9-12 and 13-16 already have separate prior development-branch documents; not duplicated in this batch."
+  ]
+}
