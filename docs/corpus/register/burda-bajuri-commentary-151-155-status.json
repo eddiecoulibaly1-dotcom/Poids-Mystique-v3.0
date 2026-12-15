@@ -1,0 +1,71 @@
+{
+  "work": "Al-Burda — commentaire d'al-Bājūrī, vers 151–155",
+  "date": "2026-12-15",
+  "source": "Mukhtaṣar Sharḥ al-Burda, deuxième volume, pages imprimées 67–68; extraction PDF lignes 1440–1459",
+  "units": [
+    {
+      "verse": 151,
+      "source": "primary_arabic_commentary_located",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_from_arabic",
+      "comparison": "matched_to_poem_and_commentary_in_same_printed_witness",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": "No unresolved illegible phrase in the extracted passage."
+    },
+    {
+      "verse": 152,
+      "source": "primary_arabic_commentary_located",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_from_arabic",
+      "comparison": "matched_to_poem_and_commentary_in_same_printed_witness",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": "No unresolved illegible phrase in the extracted passage."
+    },
+    {
+      "verse": 153,
+      "source": "primary_arabic_commentary_located",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_from_arabic",
+      "comparison": "matched_to_poem_and_commentary_in_same_printed_witness",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": "Variant يا أكرم الخلق / يا أكرم الرسل preserved."
+    },
+    {
+      "verse": 154,
+      "source": "primary_arabic_commentary_located",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_from_arabic",
+      "comparison": "matched_to_poem_and_commentary_in_same_printed_witness",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": "No unresolved illegible phrase in the extracted passage."
+    },
+    {
+      "verse": 155,
+      "source": "primary_arabic_commentary_located",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_from_arabic",
+      "comparison": "matched_to_poem_and_commentary_in_same_printed_witness",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": "Doctrinal objection and al-Bajuri's answer translated; no adjudication."
+    }
+  ],
+  "totals": {
+    "source": 5,
+    "arabic_transcription": 5,
+    "french_translation": 5,
+    "comparison": 5,
+    "validated": 0,
+    "integrated": 0,
+    "tested": 0
+  }
+}
