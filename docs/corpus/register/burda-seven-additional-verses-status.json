@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "work": "Al-Burda — vers additionnels",
+  "sourceFile": "Al Bourda.docx",
+  "sourceSection": "الأبيات الملحقة في بعض النسخ",
+  "branch": "dev/burda-seven-additional-verses-collation-2026-12-15-2051",
+  "units": [
+    {
+      "unit": "A1",
+      "historicalDictionaryKey": 162,
+      "source": "present_in_Library_source",
+      "arabicTranscription": "transcribed_from_source",
+      "frenchTranslation": "translated_directly_from_arabic",
+      "comparison": "source_collated; independent_witness_pending",
+      "validation": "provisional_independent_review_pending",
+      "integration": "already_present_in_development_dictionaries_under_historical_keys_162_to_168; no_duplicate_added",
+      "tests": "no_new_application_tests_run"
+    },
+    {
+      "unit": "A2",
+      "historicalDictionaryKey": 163,
+      "source": "present_in_Library_source",
+      "arabicTranscription": "transcribed_from_source",
+      "frenchTranslation": "translated_directly_from_arabic",
+      "comparison": "source_collated; independent_witness_pending",
+      "validation": "provisional_independent_review_pending",
+      "integration": "already_present_in_development_dictionaries_under_historical_keys_162_to_168; no_duplicate_added",
+      "tests": "no_new_application_tests_run"
+    },
+    {
+      "unit": "A3",
+      "historicalDictionaryKey": 164,
+      "source": "present_in_Library_source",
+      "arabicTranscription": "transcribed_from_source",
+      "frenchTranslation": "translated_directly_from_arabic",
+      "comparison": "source_collated; independent_witness_pending",
+      "validation": "provisional_independent_review_pending",
+      "integration": "already_present_in_development_dictionaries_under_historical_keys_162_to_168; no_duplicate_added",
+      "tests": "no_new_application_tests_run"
+    },
+    {
+      "unit": "A4",
+      "historicalDictionaryKey": 165,
+      "source": "present_in_Library_source",
+      "arabicTranscription": "transcribed_from_source",
+      "frenchTranslation": "translated_directly_from_arabic",
+      "comparison": "source_collated; independent_witness_pending",
+      "validation": "provisional_independent_review_pending",
+      "integration": "already_present_in_development_dictionaries_under_historical_keys_162_to_168; no_duplicate_added",
+      "tests": "no_new_application_tests_run"
+    },
+    {
+      "unit": "A5",
+      "historicalDictionaryKey": 166,
+      "source": "present_in_Library_source",
+      "arabicTranscription": "transcribed_from_source",
+      "frenchTranslation": "translated_directly_from_arabic",
+      "comparison": "source_collated; independent_witness_pending",
+      "validation": "provisional_independent_review_pending",
+      "integration": "already_present_in_development_dictionaries_under_historical_keys_162_to_168; no_duplicate_added",
+      "tests": "no_new_application_tests_run"
+    },
+    {
+      "unit": "A6",
+      "historicalDictionaryKey": 167,
+      "source": "present_in_Library_source",
+      "arabicTranscription": "transcribed_from_source",
+      "frenchTranslation": "translated_directly_from_arabic",
+      "comparison": "source_collated; independent_witness_pending",
+      "validation": "provisional_independent_review_pending",
+      "integration": "already_present_in_development_dictionaries_under_historical_keys_162_to_168; no_duplicate_added",
+      "tests": "no_new_application_tests_run"
+    },
+    {
+      "unit": "A7",
+      "historicalDictionaryKey": 168,
+      "source": "present_in_Library_source",
+      "arabicTranscription": "transcribed_from_source",
+      "frenchTranslation": "translated_directly_from_arabic",
+      "comparison": "source_collated; independent_witness_pending",
+      "validation": "provisional_independent_review_pending",
+      "integration": "already_present_in_development_dictionaries_under_historical_keys_162_to_168; no_duplicate_added",
+      "tests": "no_new_application_tests_run"
+    }
+  ],
+  "notes": [
+    "Seven additions are separate from the 161 numbered main verses and must not be counted as main verses 162–168.",
+    "The source's final line states 160 verses, which conflicts with the 161 numbered main verses in this same transcription. Preserve and flag this discrepancy.",
+    "The additions are already represented by historical dictionary keys 162–168. This commit documents their editorial identity without adding duplicate dictionary entries.",
+    "No changes to main, release, or Production."
+  ]
+}
