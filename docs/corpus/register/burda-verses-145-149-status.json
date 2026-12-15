@@ -1,0 +1,81 @@
+{
+  "work": "Al-Burda — vers 145–149",
+  "date": "2026-12-15",
+  "numbering": "Compteur Salawat contrôlé avec Al-Umda; incipit arabe conservé comme identifiant stable.",
+  "units": [
+    {
+      "verse": 145,
+      "incipit": "إِنْ آتِ ذَنْبًا فَمَا عَهْدِي بِمُنْتَقِضٍ",
+      "source": "two_arabic_witnesses",
+      "arabic_transcription": "transcribed_and_initially_collated",
+      "french_translation": "draft_translation",
+      "comparison": "initial_cross_witness",
+      "validation": "pending_semantic_review",
+      "commentary": "Bajuri_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 146,
+      "incipit": "فَإِنَّ لِي ذِمَّةً مِنْهُ بِتَسْمِيَتِي",
+      "source": "two_arabic_witnesses",
+      "arabic_transcription": "transcribed_and_initially_collated",
+      "french_translation": "draft_translation",
+      "comparison": "initial_cross_witness",
+      "validation": "pending_context_review",
+      "commentary": "Bajuri_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 147,
+      "incipit": "إِنْ لَمْ يَكُنْ فِي مَعَادِي آخِذًا بِيَدِي",
+      "source": "two_arabic_witnesses",
+      "arabic_transcription": "transcribed_and_initially_collated",
+      "french_translation": "draft_translation",
+      "comparison": "initial_cross_witness",
+      "validation": "pending_eschatological_term_review",
+      "commentary": "Bajuri_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 148,
+      "incipit": "حَاشَاهُ أَنْ يَحْرِمَ الرَّاجِي مَكَارِمَهُ",
+      "source": "two_arabic_witnesses",
+      "arabic_transcription": "transcribed_and_initially_collated",
+      "french_translation": "draft_translation",
+      "comparison": "initial_cross_witness",
+      "validation": "pending_lexical_review",
+      "commentary": "Bajuri_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 149,
+      "incipit": "وَمُنْذُ أَلْزَمْتُ أَفْكَارِي مَدَائِحَهُ",
+      "source": "two_arabic_witnesses",
+      "arabic_transcription": "transcribed_and_initially_collated",
+      "french_translation": "draft_translation",
+      "comparison": "initial_cross_witness",
+      "validation": "pending_commentary_collation",
+      "commentary": "Bajuri_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "totals": {
+    "source": 5,
+    "arabic_transcription": 5,
+    "french_translation": 5,
+    "comparison": 5,
+    "validated": 0,
+    "integrated": 0,
+    "tested": 0
+  },
+  "notes": [
+    "Ne pas confondre le prénom Muhammad du poète et le nom du Prophète au vers 146.",
+    "مُلْتَزِم au vers 149 reste à confronter à la glose d'al-Bajuri.",
+    "Aucune glose du commentaire n'est ajoutée sans source primaire vérifiée."
+  ]
+}
