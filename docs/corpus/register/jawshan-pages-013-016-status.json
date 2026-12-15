@@ -1,0 +1,17 @@
+{
+  "work": "Duʿāʾ al-Jawshan al-Kabīr",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "source_page_count": 566,
+  "translation_basis": "Arabic facsimile images only",
+  "pages": [
+    {"pdf_page":13,"section":2,"source":"image_read","arabic_transcription":"complete","french_translation":"complete","collation":"OCR checked against image","validation":"pending independent review","integration":"not integrated","tests":"not run"},
+    {"pdf_page":14,"section":2,"source":"image_read","arabic_transcription":"complete","french_translation":"complete","collation":"OCR checked against image","validation":"pending independent review","integration":"not integrated","tests":"not run"},
+    {"pdf_page":15,"section":"refrain","source":"image_read","arabic_transcription":"complete","french_translation":"complete","collation":"OCR checked against image","validation":"pending independent review","integration":"not integrated","tests":"not run"},
+    {"pdf_page":16,"section":3,"source":"image_read","arabic_transcription":"complete","french_translation":"complete","collation":"OCR checked against image","validation":"pending independent review","integration":"not integrated","tests":"not run"}
+  ],
+  "limitations": [
+    "No independent second Arabic witness collated in this run.",
+    "The semantic range of الفاتحين is retained in a broad French rendering.",
+    "No application source files changed."
+  ]
+}
