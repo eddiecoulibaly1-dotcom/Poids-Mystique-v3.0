@@ -35,11 +35,11 @@ Muhammad est ferme dans l'alliance et la préserve ; Muhammad possède un excell
 
 ## Vers 5
 **Arabe retenu**
-مُحَمَّدٌ خُبِيَتْ بِالنُّورِ طِينَتُهُ
+مُحَمَّدٌ رُوِّيَتْ بِالنُّورِ طِينَتُهُ
 مُحَمَّدٌ لَمْ يَزَلْ نُورًا مِنَ الْقِدَمِ
 **Français**
-La substance de Muhammad fut gardée dans la lumière ; Muhammad n'a jamais cessé d'être lumière depuis l'origine.
-**Variante et réserve de source :** le document Library *Al Bourda.docx*, extraction de la page physique 9, donne la lecture OCR/transcrite رُوِيتْ (« fut abreuvée »). Le module arabe embarqué retient خُبِيَتْ (« fut gardée en secret »), conformément au texte Mashraba et au témoin imprimé que celui-ci cite. Comme l'image du fac-similé de la page 9 n'a pas été validée, la leçon du document Library reste une lecture d'extraction, non une lecture paléographiquement confirmée. Les deux leçons sont conservées ; aucune harmonisation silencieuse n'est autorisée.
+La substance de Muhammad fut abreuvée de lumière ; Muhammad n'a jamais cessé d'être lumière depuis l'origine.
+**Correction de collation après consultation du témoin imprimé primaire :** la page imprimée 22 de *Bajuri_Sharh-alBurda_2.pdf* porte رُوِّيَتْ (« fut abreuvée »). Cette leçon est désormais retenue dans le module arabe. La lecture خُبِيَتْ (« fut gardée en secret »), donnée par un témoin en ligne, est conservée comme variante. Le DOCX Library donne également la lecture رويت, jusque-là considérée à tort comme une simple erreur OCR.
 
 ## Vers 6
 **Arabe**
@@ -57,10 +57,10 @@ Muhammad est le meilleur des créatures de Dieu issu de Muḍar ; Muhammad est l
 
 ## Vers 8
 **Arabe**
-مُحَمَّدٌ دِينُهُ حَقٌّ النَّذِيرُ بِهِ
-مُحَمَّدٌ مُجْمَلٌ حَقًّا عَلَى عَلَمِ
+مُحَمَّدٌ دِينُهُ حَقٌّ تَدِينُ بِهِ
+مُحَمَّدٌ مُجْمَلًا حَقًّا عَلَى عِلْمِ
 **Français provisoire**
-Le texte arabe de ce vers est obscur : « Muhammad : sa religion est vérité, et il est l'avertisseur par elle ; Muhammad est, en vérité, une synthèse dressée comme un signe éminent. » Le sens exact des deux hémistiches reste à confirmer ; cette proposition n'est pas une validation définitive.
+Le premier hémistiche signifie : « La religion de Muhammad est une vérité que l'on professe. » Le second — « مُحَمَّدٌ مُجْمَلًا حَقًّا عَلَى عِلْمِ » — demeure syntaxiquement et sémantiquement incertain ; sa traduction est suspendue plutôt que complétée par conjecture.
 
 ## Vers 9
 **Arabe**
