@@ -1,0 +1,173 @@
+{
+  "work": "Al-Muḍariyya",
+  "segment": {
+    "verses": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "count": 10
+  },
+  "source": {
+    "library": "Al Bourda.docx",
+    "extraction_pages": [
+      8,
+      9
+    ],
+    "status": "available",
+    "witness": "Mashraba; édition imprimée du Caire, al-Maṭbaʿa al-Ḥusayniyya al-Miṣriyya, 1338 H",
+    "printed_pages": [
+      42,
+      43,
+      44
+    ],
+    "status_detail": "comparaison textuelle documentée"
+  },
+  "entries": [
+    {
+      "verse": 21,
+      "source": "retrieved",
+      "arabic_transcription": "complete",
+      "french_translation": "complete",
+      "comparison": "same-witness compared",
+      "validation": "independent review pending",
+      "integration": "not integrated",
+      "tests": "not run"
+    },
+    {
+      "verse": 22,
+      "source": "retrieved",
+      "arabic_transcription": "complete",
+      "french_translation": "complete",
+      "comparison": "same-witness compared",
+      "validation": "independent review pending",
+      "integration": "not integrated",
+      "tests": "not run"
+    },
+    {
+      "verse": 23,
+      "source": "retrieved",
+      "arabic_transcription": "complete",
+      "french_translation": "complete",
+      "comparison": "same-witness compared",
+      "validation": "independent review pending",
+      "integration": "not integrated",
+      "tests": "not run"
+    },
+    {
+      "verse": 24,
+      "source": "retrieved",
+      "arabic_transcription": "complete",
+      "french_translation": "complete",
+      "comparison": "same-witness compared",
+      "validation": "independent review pending",
+      "integration": "not integrated",
+      "tests": "not run"
+    },
+    {
+      "verse": 25,
+      "source": "retrieved",
+      "arabic_transcription": "complete",
+      "french_translation": "complete",
+      "comparison": "same-witness compared",
+      "validation": "independent review pending",
+      "integration": "not integrated",
+      "tests": "not run"
+    },
+    {
+      "verse": 26,
+      "source": "retrieved",
+      "arabic_transcription": "complete",
+      "french_translation": "complete",
+      "comparison": "same-witness compared",
+      "validation": "independent review pending",
+      "integration": "not integrated",
+      "tests": "not run"
+    },
+    {
+      "verse": 27,
+      "source": "retrieved",
+      "arabic_transcription": "complete",
+      "french_translation": "complete",
+      "comparison": "same-witness compared",
+      "validation": "independent review pending",
+      "integration": "not integrated",
+      "tests": "not run"
+    },
+    {
+      "verse": 28,
+      "source": "retrieved",
+      "arabic_transcription": "complete",
+      "french_translation": "complete",
+      "comparison": "same-witness compared",
+      "validation": "independent review pending",
+      "integration": "not integrated",
+      "tests": "not run"
+    },
+    {
+      "verse": 29,
+      "source": "retrieved",
+      "arabic_transcription": "complete",
+      "french_translation": "complete",
+      "comparison": "same-witness compared",
+      "validation": "independent review pending",
+      "integration": "not integrated",
+      "tests": "not run"
+    },
+    {
+      "verse": 30,
+      "source": "retrieved",
+      "arabic_transcription": "complete",
+      "french_translation": "complete",
+      "comparison": "same-witness compared",
+      "validation": "independent review pending",
+      "integration": "not integrated",
+      "tests": "not run"
+    }
+  ],
+  "variants": [
+    {
+      "verse": 23,
+      "reading": "رَبِّي وَضَاعِفْهُمَا",
+      "decision": "printed witness retained"
+    },
+    {
+      "verse": 25,
+      "reading": "لِقَارِيهَا / الْمُسْلِمِينَ",
+      "decision": "printed witness retained"
+    },
+    {
+      "verse": 27,
+      "reading": "أَتَيْتُ",
+      "decision": "printed witness retained"
+    },
+    {
+      "verse": 30,
+      "reading": "فَإِنَّ",
+      "decision": "printed witness retained"
+    }
+  ],
+  "uncertainty": [
+    {
+      "verse": 28,
+      "issue": "third-person verb أتى despite first-person context",
+      "handling": "preserved; no conjectural correction"
+    }
+  ],
+  "aggregate": {
+    "source": "available",
+    "arabic_transcription": "10/10",
+    "french_translation": "10/10",
+    "comparison": "10/10",
+    "validation": "pending",
+    "integration": "0/10",
+    "tests": "not run"
+  }
+}
