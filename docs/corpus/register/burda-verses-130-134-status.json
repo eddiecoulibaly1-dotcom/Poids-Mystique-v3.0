@@ -1,0 +1,90 @@
+{
+  "work": "Al-Burda — vers 130–134",
+  "sources": [
+    {
+      "kind": "arabic_primary_text",
+      "name": "Salawat — Qasida al-Burda",
+      "url": "https://salawat.com/ar/قصيدة-البردة/",
+      "status": "consulted"
+    },
+    {
+      "kind": "collating_witness",
+      "name": "PDF arabe de la qasida, résultat de recherche publique",
+      "url": "https://mc.dlib.nyu.edu/files/books/princeton_aco000174/princeton_aco000174_hi.pdf",
+      "status": "identified"
+    }
+  ],
+  "units": [
+    {
+      "verse": 130,
+      "source": "two_arabic_witnesses_identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "initial_textual_collation",
+      "validation": "pending_facsimile_and_independent_review",
+      "commentary": "not_transcribed_or_translated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 131,
+      "source": "two_arabic_witnesses_identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "initial_textual_collation",
+      "validation": "pending_facsimile_and_independent_review",
+      "commentary": "not_transcribed_or_translated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 132,
+      "source": "two_arabic_witnesses_identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "initial_textual_collation",
+      "validation": "pending_facsimile_and_independent_review",
+      "commentary": "not_transcribed_or_translated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 133,
+      "source": "two_arabic_witnesses_identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "initial_textual_collation",
+      "validation": "pending_facsimile_and_independent_review",
+      "commentary": "not_transcribed_or_translated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 134,
+      "source": "two_arabic_witnesses_identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "initial_textual_collation",
+      "validation": "pending_facsimile_and_independent_review",
+      "commentary": "not_transcribed_or_translated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Verse 130: حَرْفَ جِسْمٍ / مُنْعَجِمِ image and lexical sense require Bajuri gloss.",
+    "Verse 131: السلم retained as a tree name; botanical identification pending.",
+    "Verse 133: wordplay حَزْم / حُزُم preserved; gloss needed.",
+    "Verse 134: البهم / البهم vocalic distinction remains provisional."
+  ],
+  "totals": {
+    "source": 5,
+    "arabic_transcription": 5,
+    "french_translation": 5,
+    "comparison": 5,
+    "validated": 0,
+    "integrated": 0,
+    "tested": 0,
+    "commentary_completed": 0
+  }
+}
