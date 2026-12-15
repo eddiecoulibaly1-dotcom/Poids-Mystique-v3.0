@@ -47,7 +47,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     2: "Muhammad répand largement le bien ; Muhammad est le compagnon de la bienfaisance et de la générosité.",
     3: "Muhammad est la couronne de tous les messagers de Dieu ; Muhammad est véridique dans ses paroles et ses propos.",
     4: "Muhammad est ferme dans l'alliance et la préserve ; Muhammad possède un excellent caractère et une conduite vertueuse.",
-    5: "La substance de Muhammad fut abreuvée de lumière ; Muhammad n'a jamais cessé d'être lumière depuis l'origine. Variante signalée : certains témoins portent « خُبِيَتْ » (« fut gardée en secret ») au lieu de « رُوِّيَتْ » (« fut abreuvée »), leçon du témoin imprimé consulté.",
+    5: "La substance de Muhammad fut abreuvée de lumière ; Muhammad n'a jamais cessé d'être lumière depuis l'origine. Variante signalée : certains témoins portent « خُبِيَتْ » (« fut gardée en secret ») au lieu de « رُوِّيتْ » (« fut abreuvée »), leçon du témoin imprimé consulté.",
     6: "Muhammad juge avec justice et noblesse ; Muhammad est une source de bienfaits et de sagesses.",
     7: "Muhammad est le meilleur des créatures de Dieu issu de Muḍar ; Muhammad est le meilleur de tous les messagers de Dieu.",
     8: "« La religion de Muhammad est une vérité que l'on professe. » Le second hémistiche — « مُحَمَّدٌ مُجْمَلًا حَقًّا عَلَى عِلْمِ » — reste syntaxiquement et sémantiquement incertain ; sa traduction est suspendue plutôt que complétée par conjecture.",
