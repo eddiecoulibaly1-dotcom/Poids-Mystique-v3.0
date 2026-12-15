@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "work": "Al-Muḍariyya — vers 1–10, collation de témoins",
+  "sourceFile": "Al Bourda.docx",
+  "sourceSection": "القصيدة المضرية في الصلاة على خير البرية",
+  "branch": "dev/mudariyya-verses-001-010-witness-collation-2026-12-15-2146",
+  "range": {
+    "verses": "1-10"
+  },
+  "units": [
+    {
+      "verse": 1,
+      "source": "Library_source_present",
+      "arabicTranscription": "already_integrated_in_development_dictionary",
+      "frenchTranslation": "already_integrated_in_development_dictionary; reviewed_in_collation_addendum",
+      "comparison": "compared_with_Markaz_ul_Fuhum_and_Mashraba",
+      "validation": "provisional_two_witness_agreement",
+      "integration": "already_integrated_in_base_branch; no_duplicate_key_added",
+      "tests": "not_run_in_this_documentation_lot"
+    },
+    {
+      "verse": 2,
+      "source": "Library_source_present",
+      "arabicTranscription": "already_integrated_in_development_dictionary",
+      "frenchTranslation": "already_integrated_in_development_dictionary; reviewed_in_collation_addendum",
+      "comparison": "compared_with_Markaz_ul_Fuhum_and_Mashraba",
+      "validation": "provisional_two_witness_agreement",
+      "integration": "already_integrated_in_base_branch; no_duplicate_key_added",
+      "tests": "not_run_in_this_documentation_lot"
+    },
+    {
+      "verse": 3,
+      "source": "Library_source_present",
+      "arabicTranscription": "already_integrated_in_development_dictionary",
+      "frenchTranslation": "already_integrated_in_development_dictionary; reviewed_in_collation_addendum",
+      "comparison": "compared_with_Markaz_ul_Fuhum_and_Mashraba",
+      "validation": "provisional_two_witness_agreement",
+      "integration": "already_integrated_in_base_branch; no_duplicate_key_added",
+      "tests": "not_run_in_this_documentation_lot"
+    },
+    {
+      "verse": 4,
+      "source": "Library_source_present",
+      "arabicTranscription": "already_integrated_in_development_dictionary",
+      "frenchTranslation": "already_integrated_in_development_dictionary; reviewed_in_collation_addendum",
+      "comparison": "compared_with_Markaz_ul_Fuhum_and_Mashraba",
+      "validation": "provisional_two_witness_agreement",
+      "integration": "already_integrated_in_base_branch; no_duplicate_key_added",
+      "tests": "not_run_in_this_documentation_lot"
+    },
+    {
+      "verse": 5,
+      "source": "Library_source_present",
+      "arabicTranscription": "already_integrated_in_development_dictionary",
+      "frenchTranslation": "already_integrated_in_development_dictionary; reviewed_in_collation_addendum",
+      "comparison": "compared_with_Markaz_ul_Fuhum_and_Mashraba",
+      "validation": "provisional_variant_review_required",
+      "integration": "already_integrated_in_base_branch; no_duplicate_key_added",
+      "tests": "not_run_in_this_documentation_lot"
+    },
+    {
+      "verse": 6,
+      "source": "Library_source_present",
+      "arabicTranscription": "already_integrated_in_development_dictionary",
+      "frenchTranslation": "already_integrated_in_development_dictionary; reviewed_in_collation_addendum",
+      "comparison": "compared_with_Markaz_ul_Fuhum_and_Mashraba",
+      "validation": "provisional_variant_review_required",
+      "integration": "already_integrated_in_base_branch; no_duplicate_key_added",
+      "tests": "not_run_in_this_documentation_lot"
+    },
+    {
+      "verse": 7,
+      "source": "Library_source_present",
+      "arabicTranscription": "already_integrated_in_development_dictionary",
+      "frenchTranslation": "already_integrated_in_development_dictionary; reviewed_in_collation_addendum",
+      "comparison": "compared_with_Markaz_ul_Fuhum_and_Mashraba",
+      "validation": "provisional_two_witness_agreement",
+      "integration": "already_integrated_in_base_branch; no_duplicate_key_added",
+      "tests": "not_run_in_this_documentation_lot"
+    },
+    {
+      "verse": 8,
+      "source": "Library_source_present",
+      "arabicTranscription": "already_integrated_in_development_dictionary",
+      "frenchTranslation": "already_integrated_in_development_dictionary; reviewed_in_collation_addendum",
+      "comparison": "compared_with_Markaz_ul_Fuhum_and_Mashraba",
+      "validation": "provisional_two_witness_agreement",
+      "integration": "already_integrated_in_base_branch; no_duplicate_key_added",
+      "tests": "not_run_in_this_documentation_lot"
+    },
+    {
+      "verse": 9,
+      "source": "Library_source_present",
+      "arabicTranscription": "already_integrated_in_development_dictionary",
+      "frenchTranslation": "already_integrated_in_development_dictionary; reviewed_in_collation_addendum",
+      "comparison": "compared_with_Markaz_ul_Fuhum_and_Mashraba",
+      "validation": "provisional_two_witness_agreement",
+      "integration": "already_integrated_in_base_branch; no_duplicate_key_added",
+      "tests": "not_run_in_this_documentation_lot"
+    },
+    {
+      "verse": 10,
+      "source": "Library_source_present",
+      "arabicTranscription": "already_integrated_in_development_dictionary",
+      "frenchTranslation": "already_integrated_in_development_dictionary; reviewed_in_collation_addendum",
+      "comparison": "compared_with_Markaz_ul_Fuhum_and_Mashraba",
+      "validation": "provisional_two_witness_agreement",
+      "integration": "already_integrated_in_base_branch; no_duplicate_key_added",
+      "tests": "not_run_in_this_documentation_lot"
+    }
+  ],
+  "variants": [
+    {
+      "verse": 5,
+      "library": "مِنْهَا نَشْرُهَا",
+      "witnesses": "رَيَّا نَشْرِهَا",
+      "status": "both_preserved"
+    },
+    {
+      "verse": 6,
+      "library": "بِعَبَقِ الْمِسْكِ",
+      "witnesses": "بِعَبِيقِ الْمِسْكِ",
+      "status": "both_preserved"
+    }
+  ],
+  "notes": [
+    "No dictionary keys were added or overwritten.",
+    "Arabic is the translation source; English renderings on witness sites were not used.",
+    "Final editorial choice for verses 5–6 remains open.",
+    "No changes to main, release, or Production."
+  ]
+}
