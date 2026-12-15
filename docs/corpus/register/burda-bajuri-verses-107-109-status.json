@@ -1,0 +1,61 @@
+{
+  "book": "Al-Burda",
+  "commentator": "Ibrahim al-Bajuri",
+  "segment": {
+    "commentary_from": 107,
+    "commentary_to": 109
+  },
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+    "pdf_page": 59,
+    "printed_page": 58,
+    "source_mode": "Arabic indexed facsimile text"
+  },
+  "statuses": {
+    "source": "identified_primary_witness",
+    "arabic_transcription": "transcribed_from_indexed_arabic_text",
+    "french_translation": "translated_directly_from_arabic",
+    "comparison": "single_primary_witness_textual_review",
+    "validation": "independent_and_high_resolution_visual_check_pending",
+    "integration": "not_integrated_reader",
+    "tests": "not_run"
+  },
+  "entries": [
+    {
+      "unit": 107,
+      "source": "identified",
+      "arabic": "transcribed",
+      "french": "translated",
+      "comparison": "single_witness",
+      "validation": "pending",
+      "integration": "pending",
+      "tests": "not_run"
+    },
+    {
+      "unit": 108,
+      "source": "identified",
+      "arabic": "transcribed",
+      "french": "translated",
+      "comparison": "single_witness",
+      "validation": "pending",
+      "integration": "pending",
+      "tests": "not_run"
+    },
+    {
+      "unit": 109,
+      "source": "identified",
+      "arabic": "transcribed",
+      "french": "translated",
+      "comparison": "single_witness",
+      "validation": "pending",
+      "integration": "pending",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Translation based on Arabic only; no English intermediary.",
+    "Visual collation against high-resolution page image remains pending.",
+    "Commentary's descriptions of Mi'raj details are reported as al-Bajuri's commentary, not independently authenticated."
+  ]
+}
