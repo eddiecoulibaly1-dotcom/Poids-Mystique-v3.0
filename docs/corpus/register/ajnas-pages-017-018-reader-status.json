@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "work": "Kitāb al-Ajnās",
+  "sourceFile": "کتاب_الاجناس__arbic.pdf",
+  "sourceLibraryFileId": "file_000000008090824384ce16fdb0227291",
+  "actualPdfPages": 200,
+  "requestedPageCount": 150,
+  "pageCountDiscrepancy": "The exact PDF metadata reports 200 pages; 150-page count in the request is not supported by this file.",
+  "date": "2026-12-15",
+  "units": [
+    {
+      "pdf_page": 17,
+      "source": "image_inspected_400dpi",
+      "arabic_transcription": "integrated_in_src_asset_arabicTranscriptions_ts",
+      "french_translation": "integrated_in_src_asset_frenchTranslations_ts",
+      "comparison": "OCR corrected against page image; independent second edition pending",
+      "validation": "pending_independent_review",
+      "integration": "integrated_in_development_reader_dictionaries",
+      "tests": "pending_typecheck_engine_rtl_navigation_selector_regression"
+    },
+    {
+      "pdf_page": 18,
+      "source": "image_inspected_400dpi",
+      "arabic_transcription": "integrated_in_src_asset_arabicTranscriptions_ts",
+      "french_translation": "integrated_in_src_asset_frenchTranslations_ts",
+      "comparison": "OCR corrected against page image; independent second edition pending",
+      "validation": "pending_independent_review",
+      "integration": "integrated_in_development_reader_dictionaries",
+      "tests": "pending_typecheck_engine_rtl_navigation_selector_regression"
+    }
+  ],
+  "notes": [
+    "Foreign-name sequences retained in Arabic script; provisional transliteration only, no invented meanings.",
+    "Page 17 heading: chapter four / fourth rank. Page 18: chapter five / third rank; source order preserved.",
+    "Page 17 كشف المرأة والخطبة remains lexically uncertain.",
+    "Pages 5-16 have separate documentary branches but are not all embedded in this integration branch; do not mark the full book available.",
+    "All claimed effects remain attributed to the source author."
+  ]
+}
