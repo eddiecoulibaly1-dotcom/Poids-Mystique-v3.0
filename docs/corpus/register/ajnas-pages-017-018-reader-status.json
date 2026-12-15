@@ -16,7 +16,7 @@
       "comparison": "OCR corrected against page image; independent second edition pending",
       "validation": "pending_independent_review",
       "integration": "integrated_in_development_reader_dictionaries",
-      "tests": "pending_typecheck_engine_rtl_navigation_selector_regression"
+      "tests": "typecheck:passed; test:engine:passed; expo_export:passed; EAS_preview_build:failed because free-plan monthly Android build quota is exhausted until 2027-01-01; RTL/navigation/selector/regression not run; no APK artifact."
     },
     {
       "pdf_page": 18,
@@ -26,7 +26,7 @@
       "comparison": "OCR corrected against page image; independent second edition pending",
       "validation": "pending_independent_review",
       "integration": "integrated_in_development_reader_dictionaries",
-      "tests": "pending_typecheck_engine_rtl_navigation_selector_regression"
+      "tests": "typecheck:passed; test:engine:passed; expo_export:passed; EAS_preview_build:failed because free-plan monthly Android build quota is exhausted until 2027-01-01; RTL/navigation/selector/regression not run; no APK artifact."
     }
   ],
   "notes": [
