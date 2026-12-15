@@ -1,0 +1,204 @@
+{
+  "work": "Al-Muḥammadiyya",
+  "segment": {
+    "verses": [
+      1,
+      16
+    ],
+    "count": 16
+  },
+  "witnesses": {
+    "primary": "Al Bourda.docx native Word XML paragraphs 230–245",
+    "printed": "Bajuri_Sharh-alBurda_2.pdf printed p.22 / PDF p.33",
+    "vocalized": "https://www.mashraba.org/read/muhammadiyya",
+    "control": "https://markazulfuhum.app/qasidas/148"
+  },
+  "entries": [
+    {
+      "verse": 1,
+      "source": "Al Bourda.docx XML paragraphs 230–245",
+      "arabic_transcription": "already_integrated_in_base_branch",
+      "french_translation": "already_integrated_in_base_branch",
+      "comparison": "consonantal_sequence_compared_across_primary_and_printed_witnesses",
+      "validation": "pending_independent_philological_review",
+      "integration": "already_in_reader_dictionaries_on_base_branch_no_code_change_this_lot",
+      "tests": "not_run_documentary_lot",
+      "variant": null
+    },
+    {
+      "verse": 2,
+      "source": "Al Bourda.docx XML paragraphs 230–245",
+      "arabic_transcription": "already_integrated_in_base_branch",
+      "french_translation": "already_integrated_in_base_branch",
+      "comparison": "four_witness_collation_with_explicit_variant",
+      "validation": "pending_independent_philological_review",
+      "integration": "already_in_reader_dictionaries_on_base_branch_no_code_change_this_lot",
+      "tests": "not_run_documentary_lot",
+      "variant": "reading_jamiu_vs_jamiah"
+    },
+    {
+      "verse": 3,
+      "source": "Al Bourda.docx XML paragraphs 230–245",
+      "arabic_transcription": "already_integrated_in_base_branch",
+      "french_translation": "already_integrated_in_base_branch",
+      "comparison": "consonantal_sequence_compared_across_primary_and_printed_witnesses",
+      "validation": "pending_independent_philological_review",
+      "integration": "already_in_reader_dictionaries_on_base_branch_no_code_change_this_lot",
+      "tests": "not_run_documentary_lot",
+      "variant": null
+    },
+    {
+      "verse": 4,
+      "source": "Al Bourda.docx XML paragraphs 230–245",
+      "arabic_transcription": "already_integrated_in_base_branch",
+      "french_translation": "already_integrated_in_base_branch",
+      "comparison": "consonantal_sequence_compared_across_primary_and_printed_witnesses",
+      "validation": "pending_independent_philological_review",
+      "integration": "already_in_reader_dictionaries_on_base_branch_no_code_change_this_lot",
+      "tests": "not_run_documentary_lot",
+      "variant": null
+    },
+    {
+      "verse": 5,
+      "source": "Al Bourda.docx XML paragraphs 230–245",
+      "arabic_transcription": "already_integrated_in_base_branch",
+      "french_translation": "already_integrated_in_base_branch",
+      "comparison": "four_witness_collation_with_explicit_variant",
+      "validation": "pending_independent_philological_review",
+      "integration": "already_in_reader_dictionaries_on_base_branch_no_code_change_this_lot",
+      "tests": "not_run_documentary_lot",
+      "variant": "ruwiyat_ruwwiyat_khubiyat"
+    },
+    {
+      "verse": 6,
+      "source": "Al Bourda.docx XML paragraphs 230–245",
+      "arabic_transcription": "already_integrated_in_base_branch",
+      "french_translation": "already_integrated_in_base_branch",
+      "comparison": "consonantal_sequence_compared_across_primary_and_printed_witnesses",
+      "validation": "pending_independent_philological_review",
+      "integration": "already_in_reader_dictionaries_on_base_branch_no_code_change_this_lot",
+      "tests": "not_run_documentary_lot",
+      "variant": null
+    },
+    {
+      "verse": 7,
+      "source": "Al Bourda.docx XML paragraphs 230–245",
+      "arabic_transcription": "already_integrated_in_base_branch",
+      "french_translation": "already_integrated_in_base_branch",
+      "comparison": "consonantal_sequence_compared_across_primary_and_printed_witnesses",
+      "validation": "pending_independent_philological_review",
+      "integration": "already_in_reader_dictionaries_on_base_branch_no_code_change_this_lot",
+      "tests": "not_run_documentary_lot",
+      "variant": null
+    },
+    {
+      "verse": 8,
+      "source": "Al Bourda.docx XML paragraphs 230–245",
+      "arabic_transcription": "already_integrated_in_base_branch",
+      "french_translation": "already_integrated_in_base_branch",
+      "comparison": "four_witness_collation_with_explicit_variant",
+      "validation": "pending_major_lexical_syntax_uncertainty",
+      "integration": "already_in_reader_dictionaries_on_base_branch_no_code_change_this_lot",
+      "tests": "not_run_documentary_lot",
+      "variant": "nadinu_tadinu_an_nadhiru_and_second_hemistich_uncertain"
+    },
+    {
+      "verse": 9,
+      "source": "Al Bourda.docx XML paragraphs 230–245",
+      "arabic_transcription": "already_integrated_in_base_branch",
+      "french_translation": "already_integrated_in_base_branch",
+      "comparison": "four_witness_collation_with_explicit_variant",
+      "validation": "pending_independent_philological_review",
+      "integration": "already_in_reader_dictionaries_on_base_branch_no_code_change_this_lot",
+      "tests": "not_run_documentary_lot",
+      "variant": "rawh_vs_ruhun"
+    },
+    {
+      "verse": 10,
+      "source": "Al Bourda.docx XML paragraphs 230–245",
+      "arabic_transcription": "already_integrated_in_base_branch",
+      "french_translation": "already_integrated_in_base_branch",
+      "comparison": "consonantal_sequence_compared_across_primary_and_printed_witnesses",
+      "validation": "pending_independent_philological_review",
+      "integration": "already_in_reader_dictionaries_on_base_branch_no_code_change_this_lot",
+      "tests": "not_run_documentary_lot",
+      "variant": null
+    },
+    {
+      "verse": 11,
+      "source": "Al Bourda.docx XML paragraphs 230–245",
+      "arabic_transcription": "already_integrated_in_base_branch",
+      "french_translation": "already_integrated_in_base_branch",
+      "comparison": "consonantal_sequence_compared_across_primary_and_printed_witnesses",
+      "validation": "pending_independent_philological_review",
+      "integration": "already_in_reader_dictionaries_on_base_branch_no_code_change_this_lot",
+      "tests": "not_run_documentary_lot",
+      "variant": null
+    },
+    {
+      "verse": 12,
+      "source": "Al Bourda.docx XML paragraphs 230–245",
+      "arabic_transcription": "already_integrated_in_base_branch",
+      "french_translation": "already_integrated_in_base_branch",
+      "comparison": "four_witness_collation_with_explicit_variant",
+      "validation": "pending_independent_philological_review",
+      "integration": "already_in_reader_dictionaries_on_base_branch_no_code_change_this_lot",
+      "tests": "not_run_documentary_lot",
+      "variant": "min_sair_vs_satiru"
+    },
+    {
+      "verse": 13,
+      "source": "Al Bourda.docx XML paragraphs 230–245",
+      "arabic_transcription": "already_integrated_in_base_branch",
+      "french_translation": "already_integrated_in_base_branch",
+      "comparison": "four_witness_collation_with_explicit_variant",
+      "validation": "pending_independent_philological_review",
+      "integration": "already_in_reader_dictionaries_on_base_branch_no_code_change_this_lot",
+      "tests": "not_run_documentary_lot",
+      "variant": "mukrimuhu_vs_makrumatan"
+    },
+    {
+      "verse": 14,
+      "source": "Al Bourda.docx XML paragraphs 230–245",
+      "arabic_transcription": "already_integrated_in_base_branch",
+      "french_translation": "already_integrated_in_base_branch",
+      "comparison": "consonantal_sequence_compared_across_primary_and_printed_witnesses",
+      "validation": "pending_independent_philological_review",
+      "integration": "already_in_reader_dictionaries_on_base_branch_no_code_change_this_lot",
+      "tests": "not_run_documentary_lot",
+      "variant": null
+    },
+    {
+      "verse": 15,
+      "source": "Al Bourda.docx XML paragraphs 230–245",
+      "arabic_transcription": "already_integrated_in_base_branch",
+      "french_translation": "already_integrated_in_base_branch",
+      "comparison": "consonantal_sequence_compared_across_primary_and_printed_witnesses",
+      "validation": "pending_independent_philological_review",
+      "integration": "already_in_reader_dictionaries_on_base_branch_no_code_change_this_lot",
+      "tests": "not_run_documentary_lot",
+      "variant": null
+    },
+    {
+      "verse": 16,
+      "source": "Al Bourda.docx XML paragraphs 230–245",
+      "arabic_transcription": "already_integrated_in_base_branch",
+      "french_translation": "already_integrated_in_base_branch",
+      "comparison": "consonantal_sequence_compared_across_primary_and_printed_witnesses",
+      "validation": "pending_independent_philological_review",
+      "integration": "already_in_reader_dictionaries_on_base_branch_no_code_change_this_lot",
+      "tests": "not_run_documentary_lot",
+      "variant": null
+    }
+  ],
+  "aggregate": {
+    "source": "16/16",
+    "arabic_transcription": "16/16 already integrated",
+    "french_translation": "16/16 already integrated; 6 variants require notes",
+    "comparison": "16/16; variants at 2,5,8,9,12,13",
+    "validation": "pending; verse 8 unresolved",
+    "integration": "already present on base development branch",
+    "tests": "not run"
+  },
+  "policy": "No canonical dictionary changes made until variant adjudication; main/release/production untouched."
+}
