@@ -39,7 +39,7 @@ Muhammad est ferme dans l'alliance et la préserve ; Muhammad possède un excell
 مُحَمَّدٌ لَمْ يَزَلْ نُورًا مِنَ الْقِدَمِ
 **Français**
 La substance de Muhammad fut gardée dans la lumière ; Muhammad n'a jamais cessé d'être lumière depuis l'origine.
-**Variante :** رُوِّيَتْ (« fut abreuvée ») apparaît dans certaines copies modernes ; خُبِيَتْ (« fut gardée en secret ») est retenu selon Mashraba et le témoin imprimé qu'il cite.
+**Variante et réserve de source :** le document Library *Al Bourda.docx*, extraction de la page physique 9, donne la lecture OCR/transcrite رُوِيتْ (« fut abreuvée »). Le module arabe embarqué retient خُبِيَتْ (« fut gardée en secret »), conformément au texte Mashraba et au témoin imprimé que celui-ci cite. Comme l'image du fac-similé de la page 9 n'a pas été validée, la leçon du document Library reste une lecture d'extraction, non une lecture paléographiquement confirmée. Les deux leçons sont conservées ; aucune harmonisation silencieuse n'est autorisée.
 
 ## Vers 6
 **Arabe**
@@ -126,6 +126,6 @@ Muhammad se tient au service de Dieu, animé d'une haute résolution ; Muhammad 
 - Collation arabe : Mashraba et Siraj Munir ; 16 vers dans l'ordre du témoin retenu.
 - Traduction : réalisée directement depuis l'arabe.
 - Réserves majeures : attribution non confirmée par un manuscrit ancien selon Mashraba ; vers 5 variante خبيت/رويت ; vers 8 sens obscur ; vers 12 variante de leçon.
-- Validation visuelle de la page Library : non effectuée, l'extraction de la page ne fournissant pas de fac-similé exploitable.
+- Page physique 9/10 relue dans l'extraction du DOCX : le texte extrait donne رُوِيتْ au vers 5 ; la validation visuelle du fac-similé reste en attente. Cette lecture est donc enregistrée comme variante de source, pas comme correction certaine.
 - Intégration applicative : dictionnaire français, module arabe, catalogue et vues Original/Français modifiés sur une branche de développement.
 - Tests : en attente d'un environnement de build ; aucune réussite de test n'est revendiquée.
