@@ -1,0 +1,54 @@
+{
+  "ouvrage": "Duʿāʾ al-Jawshan al-Kabīr",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "source_total_pages": 566,
+  "unit": "page physique PDF",
+  "pages": {
+    "17": {
+      "source": "image consultée",
+      "arabic_transcription": "complete",
+      "french_translation": "complete",
+      "image_comparison": "done",
+      "independent_collation": "pending",
+      "validation": "pending",
+      "integration": "pending",
+      "tests": "not_run"
+    },
+    "18": {
+      "source": "image consultée",
+      "arabic_transcription": "complete",
+      "french_translation": "complete",
+      "image_comparison": "done",
+      "independent_collation": "pending",
+      "validation": "pending",
+      "integration": "pending",
+      "tests": "not_run"
+    },
+    "19": {
+      "source": "image consultée",
+      "arabic_transcription": "complete",
+      "french_translation": "complete",
+      "image_comparison": "done",
+      "independent_collation": "pending",
+      "validation": "pending",
+      "integration": "pending",
+      "tests": "not_run"
+    },
+    "20": {
+      "source": "image consultée",
+      "arabic_transcription": "complete",
+      "french_translation": "complete",
+      "image_comparison": "done",
+      "independent_collation": "pending",
+      "validation": "pending",
+      "integration": "pending",
+      "tests": "not_run"
+    }
+  },
+  "notes": [
+    "OCR arabe défectueux ; transcription contrôlée sur les images.",
+    "Les intitulés anglais éditoriaux ne servent pas de base à la traduction.",
+    "Aucun complément implicite ajouté à al-munzilin ou al-dhakirin."
+  ],
+  "branch": "dev/jawshan-pages-017-020-ar-fr-collation-2026-12-15-0543"
+}
