@@ -33,8 +33,8 @@
       "source": "identified",
       "arabic_transcription": "collated",
       "french_translation": "draft_translated",
-      "comparison": "two_online_witnesses_plus_library",
-      "validation": "pending_independent_review",
+      "comparison": "two_online_witnesses_plus_library; library_extraction_reads_ruwiyat_vs_retained_khubiyat",
+      "validation": "pending_facsimile_check_of_library_page_9",
       "integration": "reader_original_and_french_views_added",
       "tests": "pending"
     },
@@ -194,7 +194,9 @@
       "verse": 5,
       "retained": "خُبِيَتْ",
       "variant": "رُوِّيَتْ",
-      "note": "Retained Mashraba/printed-diwān reading; modern copies sometimes use ruwiyat."
+      "source_library_extraction_reading": "رُوِيتْ",
+      "source_library_location": "Al Bourda.docx, physical page 9, extraction page 9/10",
+      "note": "The Library DOCX text extraction reads ruwiyat; the currently retained app reading is khubiyat following Mashraba and the printed witness cited there. Since the Library facsimile image has not been visually validated, keep both readings and do not silently harmonize."
     },
     {
       "verse": 8,
