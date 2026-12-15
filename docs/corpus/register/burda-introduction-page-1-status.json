@@ -1,0 +1,46 @@
+{
+  "work": "Al-Burda — page liminaire et introduction",
+  "source": {
+    "file": "Al Bourda.docx",
+    "library_page": 1,
+    "extract_pages": 10,
+    "declared_book_pages": 73
+  },
+  "units": [
+    {
+      "unit": "title",
+      "source": "present",
+      "arabic_transcription": "transcribed_from_extracted_text",
+      "french_translation": "complete_from_arabic",
+      "comparison": "single_witness_only",
+      "validation": "pending_visual_and_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "unit": "basmala",
+      "source": "present",
+      "arabic_transcription": "transcribed",
+      "french_translation": "complete",
+      "comparison": "single_witness_only",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "unit": "presentation_paragraphs_1_to_4",
+      "source": "present",
+      "arabic_transcription": "transcribed_from_extracted_text",
+      "french_translation": "complete_from_arabic",
+      "comparison": "single_witness_only",
+      "validation": "pending_visual_and_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "The healing narrative is reported by the source presenter, not independently established.",
+    "Place-name Bahshim and Hijri dates remain source readings pending external verification.",
+    "Only 10 extracted pages are accessible although the source describes a 73-page book."
+  ]
+}
