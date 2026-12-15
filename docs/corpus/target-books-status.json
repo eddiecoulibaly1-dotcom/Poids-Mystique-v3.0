@@ -169,9 +169,9 @@
         "ajnasCatalogSyntaxFix": "d7db8d55f5435b177c8df0a153fef7b8f13df472",
         "ajnasPageRegister": "9b793377106a28734cc5438e2efe689471c808fa"
       },
-      "ci": "Run 217 failed at typecheck: missing comma after Burda verse 161 and unescaped apostrophe in src/corpus.ts. Both errors fixed. Run 218 rerun queued; typecheck and tests not yet confirmed.",
-      "preview": "No successful Preview deployment verified; build workflow rerun pending.",
-      "apk": "Indisponible; no successful build/download/integrity verification yet.",
+      "ci": "GitHub Actions run #218: npm install passed; npm run typecheck passed; npm run test:engine passed; npx expo export --platform android passed. EAS Preview build failed because the Expo Free plan's monthly Android build quota is exhausted; reset shown as 2027-01-01 (16 days from 2026-12-15).",
+      "preview": "No successful Preview APK build; EAS quota blocked build. No deployment artifact.",
+      "apk": "Indisponible: EAS Android build not started/completed due exhausted Free-plan monthly build quota; no APK downloaded or integrity-checked.",
       "production": "untouched"
     }
   },
@@ -452,7 +452,7 @@
       "comparison": "Cover p.2 and pages 17–18 visually checked; OCR corrected against page images. Independent second-edition comparison pending for pages 17–18.",
       "validation": "Page 2 cover checked, attribution unverified. Pages 17–18 pending independent philological review; foreign-name strings and page17 expression كشف المرأة والخطبة remain uncertain.",
       "applicationIntegration": "Page 2 plus pages 17–18 present in ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas; catalog reports 200 pages; available=false remains because interior pages are incomplete.",
-      "tests": "Run 217 failed TypeScript parsing; two errors repaired (missing comma after Burda 161; unescaped apostrophe in catalog). Run 218 rerun queued. RTL/navigation/selector/regression not yet passed.",
+      "tests": "Run #218: typecheck PASS; test:engine PASS; Expo Android export PASS. EAS Preview build blocked by exhausted Expo Free-plan monthly Android quota (reset 2027-01-01). RTL/navigation/selector/regression not run.",
       "note": "Do not mark source missing; preserve the 150-page user-specified edition separately from any other pagination.",
       "sourceFileLibrary": "کتاب_الاجناس__arbic(1).pdf",
       "lastInspectedPdfPages": [
@@ -492,7 +492,7 @@
         "comparison": "OCR vs high-resolution image checked; second edition review pending.",
         "validation": "Independent review pending; uncertain lexemes and foreign names explicitly marked.",
         "integration": "Keys 17 and 18 added to both dictionaries; page count 200 recorded; available=false retained.",
-        "tests": "TypeScript run failed before fixes; syntax errors fixed; workflow rerun queued; engine tests and Android build pending.",
+        "tests": "GitHub Actions run #218: typecheck PASS; test:engine PASS; Expo Android export PASS; EAS build failed before APK creation because the Free-plan monthly Android build quota is exhausted until 2027-01-01. No APK downloaded. RTL/navigation/selector/regression not run.",
         "documentation": "docs/corpus/ajnas/pages-017-018-ar-fr.md",
         "register": "docs/corpus/register/ajnas-pages-017-018-reader-status.json"
       }
