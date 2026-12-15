@@ -35,11 +35,11 @@ Muhammad est ferme dans l'alliance et la préserve ; Muhammad possède un excell
 
 ## Vers 5
 **Arabe retenu**
-مُحَمَّدٌ رُوِّيَتْ بِالنُّورِ طِينَتُهُ
+مُحَمَّدٌ رُوِّيتْ بِالنُّورِ طِينَتُهُ
 مُحَمَّدٌ لَمْ يَزَلْ نُورًا مِنَ الْقِدَمِ
 **Français**
 La substance de Muhammad fut abreuvée de lumière ; Muhammad n'a jamais cessé d'être lumière depuis l'origine.
-**Correction de collation après consultation du témoin imprimé primaire :** la page imprimée 22 de *Bajuri_Sharh-alBurda_2.pdf* porte رُوِّيَتْ (« fut abreuvée »). Cette leçon est désormais retenue dans le module arabe. La lecture خُبِيَتْ (« fut gardée en secret »), donnée par un témoin en ligne, est conservée comme variante. Le DOCX Library donne également la lecture رويت, jusque-là considérée à tort comme une simple erreur OCR.
+**Correction de collation après consultation du témoin imprimé primaire :** la page imprimée 22 de *Bajuri_Sharh-alBurda_2.pdf* porte رُوِّيتْ (« fut abreuvée »). Cette leçon est désormais retenue dans le module arabe. La lecture خُبِيَتْ (« fut gardée en secret »), donnée par un témoin en ligne, est conservée comme variante. Le DOCX Library donne également la lecture رويت, jusque-là considérée à tort comme une simple erreur OCR.
 
 ## Vers 6
 **Arabe**
