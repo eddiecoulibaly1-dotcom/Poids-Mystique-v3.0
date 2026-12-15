@@ -1,0 +1,81 @@
+{
+  "work": "Al-Burda — vers 140–144",
+  "date": "2026-12-15",
+  "numbering": "Incipit arabe + compteur de la source Salawat; contrôler les décalages d'autres éditions.",
+  "units": [
+    {
+      "verse": 140,
+      "incipit": "خَدَمْتُهُ بِمَدِيحٍ أَسْتَقِيلُ بِهِ",
+      "source": "two_arabic_witnesses",
+      "arabic_transcription": "transcribed_initially_collated",
+      "french_translation": "draft_translated",
+      "comparison": "initial_cross_witness",
+      "validation": "pending_independent_review",
+      "commentary": "Bajuri_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 141,
+      "incipit": "إِذْ قَلَّدَانِيَ مَا تُخْشَى عَوَاقِبُهُ",
+      "source": "two_arabic_witnesses",
+      "arabic_transcription": "transcribed_initially_collated",
+      "french_translation": "draft_translated",
+      "comparison": "initial_cross_witness",
+      "validation": "pending_dual_reference_review",
+      "commentary": "Bajuri_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 142,
+      "incipit": "أَطَعْتُ غَيَّ الصِّبَا فِي الْحَالَتَيْنِ",
+      "source": "two_arabic_witnesses",
+      "arabic_transcription": "transcribed_initially_collated",
+      "french_translation": "draft_translated",
+      "comparison": "initial_cross_witness",
+      "validation": "pending_context_review",
+      "commentary": "Bajuri_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 143,
+      "incipit": "فَيَا خَسَارَةَ نَفْسٍ فِي تِجَارَتِهَا",
+      "source": "two_arabic_witnesses",
+      "arabic_transcription": "transcribed_initially_collated",
+      "french_translation": "provisional_translation",
+      "comparison": "initial_cross_witness",
+      "validation": "pending_lexical_ellipsis_review",
+      "commentary": "Bajuri_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 144,
+      "incipit": "وَمَنْ يَبِعْ آجِلًا مِنْهُ بِعَاجِلِهِ",
+      "source": "two_arabic_witnesses",
+      "arabic_transcription": "transcribed_initially_collated",
+      "french_translation": "draft_translated",
+      "comparison": "initial_cross_witness",
+      "validation": "pending_terminology_review",
+      "commentary": "Bajuri_not_collated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "totals": {
+    "source": 5,
+    "arabic_transcription": 5,
+    "french_translation": 5,
+    "comparison": 5,
+    "validated": 0,
+    "integrated": 0,
+    "tested": 0
+  },
+  "notes": [
+    "Le duel aux vers 141 et 142 reste sans référent définitivement établi.",
+    "La construction سَامِ au vers 143 est provisoire; ne pas normaliser sans glose.",
+    "Le terme سَلَم au vers 144 demande une note de terminologie commerciale."
+  ]
+}
