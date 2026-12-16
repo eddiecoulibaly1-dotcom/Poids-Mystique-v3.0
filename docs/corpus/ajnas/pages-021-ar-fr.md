@@ -2,7 +2,7 @@
 
 ## Source et pagination
 
-Source Library consultée : `کتاب_الاجناس__arbic(1).pdf`, 150 pages. Pages PDF physiques 21–22 examinées directement en image. Cette copie Library est une variante de nom de la source demandée `کتاب_الاجناس__arbic.pdf`; le catalogue conserve la distinction entre fichiers jusqu'à comparaison de leurs empreintes. Les pages 21–22 de cette copie correspondent aux pages PDF 21–22.
+Source Library exacte : `کتاب_الاجناس__arbic.pdf`, 200 pages physiques. Le doublon Library `کتاب_الاجناس__arbic(1).pdf` a été comparé par SHA-256 et possède la même empreinte (932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e) : les deux noms désignent le même contenu. La pagination 150 pages précédemment inscrite était erronée.
 
 ## Page 21 — الفصل الأول لأهل السماء السابعة (للشمس)
 
