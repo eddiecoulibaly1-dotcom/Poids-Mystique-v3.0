@@ -1,0 +1,47 @@
+{
+  "work": "Kitāb al-Ajnās",
+  "source_file": "کتاب_الاجناس__arbic.pdf",
+  "source_file_identity": "Exact filename located in Library; raw PDF materialized and inspected. SHA-256 pending.",
+  "physical_pages": 200,
+  "user_expected_pages": 150,
+  "pagination_note": "The exact requested filename in Library has 200 physical pages. Do not silently truncate to 150; catalogue should report 200 and note the discrepancy.",
+  "pages": {
+    "21": {
+      "source": "examined on scan",
+      "arabic_transcription": "documented in prior branch; lexical reservation remains",
+      "french_translation": "documented in prior branch",
+      "comparison": "first visual pass",
+      "validation": "pending independent review",
+      "integration": "documentation only",
+      "tests": "not run"
+    },
+    "22": {
+      "source": "high-resolution 220 dpi render examined",
+      "arabic_transcription": "full readable body transcribed; uncertain lexical readings noted",
+      "french_translation": "full readable body translated; supernatural claims attributed to author",
+      "comparison": "visual first pass",
+      "validation": "pending independent philological review",
+      "integration": "documentation only; dictionaries unchanged",
+      "tests": "not run"
+    },
+    "23": {
+      "source": "high-resolution 220 dpi render examined",
+      "arabic_transcription": "prose and explanatory invocation transcribed; non-Arabic name string illegible and omitted",
+      "french_translation": "all readable prose translated; uncertain rare terms annotated",
+      "comparison": "visual first pass",
+      "validation": "pending independent review",
+      "integration": "documentation only; dictionaries unchanged",
+      "tests": "not run"
+    },
+    "24": {
+      "source": "high-resolution 220 dpi render examined",
+      "arabic_transcription": "continuation and chapter III opening transcribed; name string illegible; sentence ends mid-clause",
+      "french_translation": "readable portion translated; continuation deferred to page 25",
+      "comparison": "visual first pass",
+      "validation": "pending independent review",
+      "integration": "documentation only; dictionaries unchanged",
+      "tests": "not run"
+    }
+  },
+  "next": "Complete page 25 continuation of chapter III, then pages 26–27. Reconcile source checksum with the Library duplicate filename variant. Return to Al-Burda commentary once the original PDF page images can be rendered."
+}
