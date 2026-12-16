@@ -1,0 +1,31 @@
+{
+  "work": "Jawshan al-Kabir",
+  "source": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "source_pages_total": 566,
+  "sections": {
+    "71": {
+      "source": "present",
+      "arabic_transcription": "provisional_from_arabic_extraction",
+      "french_translation": "provisional",
+      "comparison": "OCR_and_aligned_transliteration",
+      "validation": "pending_high_resolution_visual_check",
+      "integration": "not_done",
+      "tests": "not_run",
+      "notes": [
+        "Five invocations transcribed from Arabic extraction; OCR diacritics/order need visual confirmation."
+      ]
+    },
+    "72": {
+      "source": "present",
+      "arabic_transcription": "partial",
+      "french_translation": "partial",
+      "comparison": "incomplete",
+      "validation": "pending",
+      "integration": "not_done",
+      "tests": "not_run",
+      "notes": [
+        "Only first two invocations recovered; do not mark section complete."
+      ]
+    }
+  }
+}
