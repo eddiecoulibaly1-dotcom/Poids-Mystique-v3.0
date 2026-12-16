@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "work": "Poids Mystique v3.0",
+  "work_id": "burda-bajuri-commentary",
+  "range": {
+    "verses": [
+      157,
+      161
+    ],
+    "pdf_page": 70,
+    "printed_page": 69
+  },
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=70",
+    "mode": "direct visual inspection of scanned PDF page",
+    "status": "image_examined"
+  },
+  "entries": [
+    {
+      "verse": 157,
+      "source": "PDF page 70 image inspected",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated",
+      "comparison": "initial_visual_line_comparison_complete",
+      "validation": "pending_independent_witness_and_philological_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 158,
+      "source": "PDF page 70 image inspected",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated",
+      "comparison": "initial_visual_line_comparison_complete",
+      "validation": "pending_independent_witness_and_philological_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 159,
+      "source": "PDF page 70 image inspected",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated",
+      "comparison": "initial_visual_line_comparison_complete",
+      "validation": "pending_independent_witness_and_philological_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 160,
+      "source": "PDF page 70 image inspected",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated",
+      "comparison": "initial_visual_line_comparison_complete",
+      "validation": "pending_independent_witness_and_philological_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 161,
+      "source": "PDF page 70 image inspected",
+      "arabic_transcription": "transcribed_to_visible_page_cut",
+      "french_translation": "translated_to_same_visible_cut",
+      "comparison": "initial_visual_line_comparison_complete",
+      "validation": "pending_independent_witness_and_philological_review",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "This batch begins at commentary 157; it does not duplicate 148–152.",
+    "The screenshot footer shows printed page 69; PDF page index used is page 70 (1-indexed).",
+    "Commentary 161 ends mid-enumeration after والثالثة الشمال بفتح الشين; no continuation inferred.",
+    "The reported hadith wording in commentary 158 has not been independently authenticated.",
+    "No English translation used.",
+    "main, release and production untouched."
+  ],
+  "protected_targets_untouched": [
+    "main",
+    "release",
+    "production"
+  ]
+}
