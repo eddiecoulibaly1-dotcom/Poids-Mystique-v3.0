@@ -13,48 +13,48 @@
   "source": {
     "file": "Bajuri_Sharh-alBurda_2.pdf",
     "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=69",
-    "mode": "indexed Arabic page text; visual check pending",
-    "status": "retrieved"
+    "mode": "direct visual inspection of scanned PDF page",
+    "status": "image_examined"
   },
   "entries": [
     {
       "verse": 153,
-      "source": "retrieved_pdf_page_69",
+      "source": "PDF page 69 image inspected; printed folio 68",
       "arabic_transcription": "transcribed",
       "french_translation": "translated",
-      "comparison": "initial_poem_commentary_comparison",
-      "validation": "pending_visual_collation_and_independent_witness",
-      "integration": "not_integrated",
+      "comparison": "line_by_line_visual_comparison_with_scanned_page_complete",
+      "validation": "pending_independent_witness_and_philological_review",
+      "integration": "not_integrated_in_reader",
       "tests": "not_run"
     },
     {
       "verse": 154,
-      "source": "retrieved_pdf_page_69",
+      "source": "PDF page 69 image inspected; printed folio 68",
       "arabic_transcription": "transcribed",
       "french_translation": "translated",
-      "comparison": "initial_poem_commentary_comparison",
-      "validation": "pending_visual_collation_and_independent_witness",
-      "integration": "not_integrated",
+      "comparison": "line_by_line_visual_comparison_with_scanned_page_complete",
+      "validation": "pending_independent_witness_and_philological_review",
+      "integration": "not_integrated_in_reader",
       "tests": "not_run"
     },
     {
       "verse": 155,
-      "source": "retrieved_pdf_page_69",
+      "source": "PDF page 69 image inspected; printed folio 68",
       "arabic_transcription": "transcribed",
       "french_translation": "translated",
-      "comparison": "initial_poem_commentary_comparison",
-      "validation": "pending_visual_collation_and_independent_witness",
-      "integration": "not_integrated",
+      "comparison": "line_by_line_visual_comparison_with_scanned_page_complete",
+      "validation": "pending_independent_witness_and_philological_review",
+      "integration": "not_integrated_in_reader",
       "tests": "not_run"
     },
     {
       "verse": 156,
-      "source": "retrieved_pdf_page_69",
+      "source": "PDF page 69 image inspected; printed folio 68",
       "arabic_transcription": "partial_transcription",
       "french_translation": "partial_translation",
-      "comparison": "initial_poem_commentary_comparison",
-      "validation": "pending_visual_collation_and_independent_witness",
-      "integration": "not_integrated",
+      "comparison": "line_by_line_visual_comparison_with_scanned_page_complete",
+      "validation": "pending_independent_witness_and_philological_review",
+      "integration": "not_integrated_in_reader",
       "tests": "not_run"
     }
   ],
@@ -63,7 +63,10 @@
     "Comment 155 doctrinal discussion translated closely without independent theological adjudication.",
     "Comment 156 source extraction truncates after وفي قول الناظم رد على من =; continuation not invented.",
     "No English translation used as source.",
-    "main, release and production untouched."
+    "main, release and production untouched.",
+    "16 Dec 2026: scanned PDF page 69 (printed folio 68) visually examined; verses 153–156 and visible commentary compared against existing transcription. No certain textual divergence requiring correction was identified.",
+    "Commentary 156 remains physically truncated after وفي قول الناظم رد على من; continuation is not invented or translated.",
+    "No English translation used as source; main, release and production untouched."
   ],
   "protected_targets_untouched": [
     "main",
