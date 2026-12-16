@@ -109,9 +109,9 @@
     "comparison": "DOCX text vs existing vocalized Arabic dictionary; independent second witness pending",
     "validation": "independent editorial validation pending",
     "integration": "97 and 101 updated in src/asset/frenchTranslations.ts; remaining eight unchanged",
-    "tests": "not run",
-    "preview": "not deployed",
-    "apk": "indisponible"
+    "tests": "GitHub Actions run 49876585417: TypeScript check failed; Abjad tests and subsequent Android steps skipped.",
+    "preview": "No Preview deployment verified.",
+    "apk": "indisponible; build/download steps skipped after TypeScript failure."
   },
   "caveats": [
     "The DOCX page text is not a scan image and has segmentation/OCR defects.",
