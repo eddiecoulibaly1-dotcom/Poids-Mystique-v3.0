@@ -1,0 +1,65 @@
+{
+  "book": "Al-Burda — commentaire d'al-Bājūrī",
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "pdf_page_zero_indexed": 64,
+    "printed_page": 64,
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf"
+  },
+  "units": [
+    {
+      "verse": 132,
+      "source": "located_in_facsimile_page_64",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated_from_arabic",
+      "comparison": "single_witness_visual_check",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 133,
+      "source": "located_in_facsimile_page_64",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated_from_arabic",
+      "comparison": "single_witness_visual_check",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 134,
+      "source": "located_in_facsimile_page_64",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated_from_arabic",
+      "comparison": "single_witness_visual_check",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 135,
+      "source": "located_in_facsimile_page_64",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated_from_arabic",
+      "comparison": "single_witness_visual_check",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 136,
+      "source": "located_in_facsimile_page_64",
+      "arabic_transcription": "transcribed_with_uncertain_final_line",
+      "french_translation": "translated_from_arabic",
+      "comparison": "single_witness_visual_check",
+      "validation": "pending_uncertain_reading",
+      "integration": "not_integrated_reader",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Vers 132: botanical identification of ward and salam remains uncertain.",
+    "Vers 136: printed reading آجالها and its gloss require philological review; final line illegible with certainty."
+  ]
+}
