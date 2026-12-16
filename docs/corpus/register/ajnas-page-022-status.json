@@ -1,0 +1,28 @@
+{
+  "work": "Kitāb al-Ajnās",
+  "source_file": "کتاب_الاجناس__arbic(1).pdf",
+  "requested_source_alias": "کتاب_الاجناس__arbic.pdf",
+  "source_variant_pages": 150,
+  "note": "Variant Library filename is not proven byte-identical to requested alias; the 200-page file referenced in another catalogue entry is a separate source variant until checksums can be compared.",
+  "pages": {
+    "21": {
+      "source": "examined",
+      "arabic_transcription": "complete with illegible non-Arabic sequence marked",
+      "french_translation": "complete with lexical reservation",
+      "comparison": "visual first pass",
+      "validation": "pending independent review",
+      "integration": "not integrated",
+      "tests": "not run"
+    },
+    "22": {
+      "source": "image examined",
+      "arabic_transcription": "opening paragraph only; remainder not transcribed",
+      "french_translation": "opening paragraph only",
+      "comparison": "visual first pass; independent witness not consulted",
+      "validation": "pending higher-resolution check",
+      "integration": "documentation only; dictionaries unchanged",
+      "tests": "not run"
+    }
+  },
+  "next": "Obtain higher-resolution rendering of page 22 and transcribe its remaining paragraphs; then inspect page 23. Reconcile exact source-file identity before treating the 150-page variant as the requested canonical PDF."
+}
