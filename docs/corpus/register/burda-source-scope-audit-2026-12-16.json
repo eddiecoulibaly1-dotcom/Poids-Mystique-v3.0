@@ -5,12 +5,20 @@
     "file": "Al Bourda.docx",
     "library_file_id": "file_0000000046fc8210abec17c5acd51bc3",
     "rendered_pages": 10,
-    "pages_inspected": [7, 8, 9, 10],
+    "pages_inspected": [
+      7,
+      8,
+      9,
+      10
+    ],
     "status": "rendered_pages_inspected"
   },
   "segments": {
     "al_burda": {
-      "verses": [144, 168],
+      "verses": [
+        144,
+        168
+      ],
       "source": "present_on_rendered_page_7",
       "arabic_transcription": "existing_dictionary_keys_only; no_new_transcription",
       "french_translation": "existing_dictionary_keys_only; no_new_translation",
@@ -20,7 +28,10 @@
       "tests": "not_run"
     },
     "al_mudariyya": {
-      "verses": [1, 41],
+      "verses": [
+        1,
+        41
+      ],
       "source": "rendered_pages_7_8_inspected",
       "arabic_transcription": "source_presence_confirmed",
       "french_translation": "existing_dictionary_state_not_changed",
@@ -30,7 +41,10 @@
       "tests": "not_run"
     },
     "al_muhammadiyya": {
-      "verses": [1, 16],
+      "verses": [
+        1,
+        16
+      ],
       "source": "rendered_page_9_inspected",
       "arabic_transcription": "source_presence_confirmed",
       "french_translation": "existing_dictionary_state_not_changed",
@@ -40,12 +54,12 @@
       "tests": "not_run"
     },
     "bajuri_commentary": {
-      "source": "not_present_in_accessible_10_rendered_pages_of_this_docx",
-      "arabic_transcription": "blocked_for_next_pages",
-      "french_translation": "blocked_for_next_pages",
+      "source": "public Arabic PDF URL accessible; PDF page 71 is the final content page examined; page 72 blank; page 73 not verified",
+      "arabic_transcription": "final note on PDF page 71 already transcribed in prior register; no new passage this cycle",
+      "french_translation": "final note on PDF page 71 already translated in prior register; no new passage this cycle",
       "comparison": "not_run",
-      "validation": "not_run",
-      "integration": "not_run",
+      "validation": "pending independent philological review",
+      "integration": "prior status unchanged",
       "tests": "not_run"
     }
   },
@@ -55,5 +69,18 @@
     "Do not infer that the original printed book is only 10 pages; this count describes the accessible DOCX rendering.",
     "No duplicate dictionary keys or translations were added.",
     "The next commentary tranche requires the Arabic PDF source Bajuri_Sharh-alBurda_2.pdf to be made accessible for page-image inspection."
-  ]
+  ],
+  "commentary_pdf_followup": {
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+    "physical_pages": 73,
+    "checked_pdf_pages": [
+      71,
+      72,
+      73
+    ],
+    "page_71": "final printed folio 70; seven additional verses 162-168 and final al-Bajuri lexical/rhetorical note; already collated in prior batch",
+    "page_72": "visually blank/unusable",
+    "page_73": "screenshot request failed; contents unverified",
+    "next_commentary_segment": "none confirmed after PDF page 71"
+  }
 }
