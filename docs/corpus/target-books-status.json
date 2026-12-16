@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T15:52:00Z",
-  "branch": "dev/mudariyya-witness-collation-031-033-039-040-2026-12-16-1453",
+  "updatedAt": "2026-12-16T16:45:00Z",
+  "branch": "dev/muhammadiyya-001-016-native-docx-ar-fr-collation-2026-12-16-1645",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -1244,7 +1244,41 @@
         "tests": "not run",
         "partial": "verse 156"
       }
-    ]
+    ],
+    "muhammadiyyaReview": {
+      "date": "2026-12-16",
+      "source": "Al Bourda.docx paragraphs 229–244, native DOCX extraction",
+      "versesReviewed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "arabicKeysMatched": 16,
+      "frenchKeysAlreadyPresent": 16,
+      "newDictionaryKeys": 0,
+      "uncertainVerses": [
+        8,
+        13
+      ],
+      "independentWitness": "pending",
+      "readerIntegration": "existing keys; no duplicate writes",
+      "tests": "not run",
+      "report": "docs/corpus/burda/al-muhammadiyya-verses-001-016-native-docx-collation-ar-fr-2026-12-16.md",
+      "register": "docs/corpus/register/al-muhammadiyya-verses-001-016-native-docx-status.json"
+    }
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
