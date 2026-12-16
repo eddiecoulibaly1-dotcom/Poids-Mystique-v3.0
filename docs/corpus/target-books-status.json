@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T12:45:00Z",
-  "branch": "dev/burda-additional-verses-162-168-final-page-collation-2026-12-16-1245",
+  "updatedAt": "2026-12-16T15:52:00Z",
+  "branch": "dev/mudariyya-witness-collation-031-033-039-040-2026-12-16-1453",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -313,8 +313,8 @@
       "alMudariyya": {
         "source": "Al Bourda.docx, XML natif, paragraphes 186–227.",
         "arabicTranscription": "41/41 intégrés sous ARABIC_TRANSCRIPTIONS.mudariyya.",
-        "frenchTranslation": "41/41 intégrés sous FRENCH_TRANSLATIONS.mudariyya.",
-        "comparison": "Comparaison à une seconde édition en attente.",
+        "frenchTranslation": "41/41 French keys present; verses 34–38 and 41 revised this cycle. This does not mean all 41 verses are validated.",
+        "comparison": "41/41 verses have Arabic/French dictionary keys; comparison remains staged. Verses 31, 33, 34–41 have now been compared against the Cairo witness, with unresolved readings retained; independent validation remains pending.",
         "validation": "Relecture indépendante en attente.",
         "applicationIntegration": "Identifiant catalogue distinct mudariyya ajouté; available=true.",
         "tests": "CI Android Preview en attente; RTL/navigation/sélecteur/régression non encore testés.",
@@ -418,6 +418,34 @@
             "verse27": "وَقَدْ أَتَيْتُ ذُنُوبًا (first person, confirmed)",
             "verse28": "وَقَدْ أَتَى خَاضِعًا (third person in both consulted witnesses)"
           }
+        },
+        "latestBatch": {
+          "verses": [
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41
+          ],
+          "source": "Al Bourda.docx, page rendered 9/10, section القصيدة المضرية; compared against Mashraba transcription and notes of the Cairo printed witness, pp. 45–46 (PDF pp. 48–49).",
+          "arabicTranscription": "8/8 Arabic keys already existed; compared with the printed witness. No duplicate keys added.",
+          "frenchTranslation": "Verses 34–38 and 41 revised directly from Arabic; 39 retained after comparison; 40 remains witness-dependent and provisional.",
+          "comparison": "Cairo printed witness compared. Verse 40's DOCX, Cairo and al-Bajuri readings remain distinct; verse 41 nominative ellipsis noted.",
+          "validation": "Independent philological validation pending; not counted as complete.",
+          "readerIntegration": "French dictionary updated for keys 34–38 and 41; Arabic dictionary unchanged because keys already existed. Reader rendering not verified.",
+          "tests": "TypeScript, test:engine, RTL, navigation, Original/French selector and regression not run.",
+          "documentation": "docs/corpus/burda/al-mudariyya-verses-034-041-cairo-witness-collation-ar-fr-2026-12-16.md",
+          "register": "docs/corpus/register/mudariyya-verses-034-041-cairo-witness-status.json",
+          "commits": {
+            "translation": "a80d4be576ac2ec52b959416b0d8ad9cc39feb48",
+            "documentation": "26321fcff0d5cec53ddf5155bb9e644f05ac3ae4",
+            "register": "b176036a3d9a9affe8634702068c5b06dfc7d1ac"
+          },
+          "preview": "Not deployed or verified.",
+          "apk": "Unavailable; no build/download/integrity verification."
         }
       },
       "previousIntegratedBatch": {
