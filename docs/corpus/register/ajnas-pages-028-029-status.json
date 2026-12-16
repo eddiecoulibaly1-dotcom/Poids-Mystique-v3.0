@@ -1,0 +1,37 @@
+{
+  "work": "Kitāb al-Ajnās",
+  "source_file": "کتاب_الاجناس__arbic(1).pdf",
+  "library_file_id": "libfile_9a12ad4240b481919fceaa3a975d5611",
+  "source_size_bytes": 2463569,
+  "physical_pages": 150,
+  "source_sha256": null,
+  "pagination_note": "Lecture du fichier Library exact : 150 pages physiques. L'ancien registre indiquant 200 pages et un hash non établi concernait une provenance non confirmée ; ne pas le reporter sur cette copie.",
+  "pages": {
+    "28": {
+      "source": "image PDF originale consultée",
+      "arabic_transcription": "passage de louange en tête de page transcrit",
+      "french_translation": "traduction littérale provisoire",
+      "comparison": "non effectuée",
+      "validation": "en attente",
+      "integration": "non réalisée",
+      "tests": "non exécutés",
+      "uncertainties": [
+        "syntaxe elliptique de بك أظهر من قهر وبك عز من أعز"
+      ]
+    },
+    "29": {
+      "source": "image PDF originale consultée",
+      "arabic_transcription": "titre du chapitre VI et première proposition transcrits",
+      "french_translation": "titre et première proposition traduits provisoirement",
+      "comparison": "non effectuée",
+      "validation": "en attente",
+      "integration": "non réalisée",
+      "tests": "non exécutés",
+      "uncertainties": [
+        "référent du pronom féminin وهي à confirmer par le contexte précédent",
+        "reste de la page non transcrit car la lecture visuelle disponible ne permet pas une transcription diplomatique sûre"
+      ]
+    }
+  },
+  "next": "Continuer page PDF 29 à partir de la ligne suivant وهي التي خلق الله بها أهل السماء الثانية, puis page 30. Reprendre une image agrandie avant de transcrire les lignes serrées."
+}
