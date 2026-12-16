@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "work": "Al-Muhammadiyya",
+  "segment": "verse-008",
+  "source": {
+    "file": "Al Bourda.docx",
+    "surface": "Library",
+    "renderedPage": 9,
+    "totalRenderedPages": 10,
+    "section": "القصيدة المحمدية لإلمام البوصيري",
+    "sourceText": "مُحَمَّدٌ دِينُهُ حَقٌّ نَدِينُ بِهِ مُحَمَّدٌ مُجْمَلًا حَقًّا عَلَى عَلَمِ",
+    "extractionWarning": "DOCX text extraction is visibly damaged/reordered in places; final phrase retained without conjectural correction."
+  },
+  "arabicTranscription": {
+    "status": "extracted_provisional",
+    "diacritics": "not independently certified"
+  },
+  "frenchTranslation": {
+    "status": "provisional",
+    "text": "Muhammad : sa religion est vérité, et c’est par elle que nous professons notre foi ; Muhammad est, dans son ensemble, une vérité établie sur un savoir [ou un signe] certain.",
+    "uncertainty": "The construction مجملا حقا على علم is not sufficiently secure to settle its syntax and lexical values."
+  },
+  "comparison": {
+    "status": "source_text_reviewed",
+    "independentWitness": "not available in this cycle"
+  },
+  "validation": "pending",
+  "integration": "existing dictionary key reported; no dictionary file changed",
+  "tests": {
+    "typecheck": "not run",
+    "engine": "not run",
+    "rtl": "not run",
+    "navigation": "not run",
+    "selector": "not run",
+    "regression": "not run"
+  },
+  "blockingFinding": "src/asset/arabicTranscriptions.ts contains unrelated long Ajnas-like prose under burda key 24; preserve source text and resolve its proper corpus mapping before repairing.",
+  "preview": "not deployed",
+  "apk": "indisponible",
+  "production": "untouched",
+  "main": "untouched",
+  "release": "untouched"
+}
