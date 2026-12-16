@@ -1,0 +1,83 @@
+{
+  "work": "Poids Mystique v3.0",
+  "work_id": "burda-bajuri-commentary",
+  "range": {
+    "verses": [
+      137,
+      138,
+      139,
+      140,
+      141
+    ],
+    "pdf_page": 66,
+    "printed_page": 65
+  },
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+    "mode": "page image",
+    "status": "consulted"
+  },
+  "entries": [
+    {
+      "verse": 137,
+      "source": "consulted",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated",
+      "comparison": "poem_and_commentary_same_page",
+      "validation": "pending_independent_witness",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 138,
+      "source": "consulted",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated",
+      "comparison": "poem_and_commentary_same_page",
+      "validation": "pending_independent_witness",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 139,
+      "source": "consulted",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated",
+      "comparison": "poem_and_commentary_same_page",
+      "validation": "pending_independent_witness",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 140,
+      "source": "consulted",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated",
+      "comparison": "poem_and_commentary_same_page",
+      "validation": "pending_independent_witness",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 141,
+      "source": "consulted",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated",
+      "comparison": "poem_and_commentary_same_page",
+      "validation": "pending_independent_witness",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Verse 137 lemma needs a second witness.",
+    "Ummī etymology is attributed to al-Bājūrī, not asserted as consensus.",
+    "No independent multi-edition validation yet."
+  ],
+  "protected_targets_untouched": [
+    "main",
+    "release",
+    "production"
+  ]
+}
