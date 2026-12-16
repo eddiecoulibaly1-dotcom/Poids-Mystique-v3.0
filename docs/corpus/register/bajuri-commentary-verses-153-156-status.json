@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "work": "Poids Mystique v3.0",
+  "work_id": "burda-bajuri-commentary",
+  "range": {
+    "verses": [
+      153,
+      156
+    ],
+    "pdf_page": 69,
+    "printed_page": 68
+  },
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=69",
+    "mode": "indexed Arabic page text; visual check pending",
+    "status": "retrieved"
+  },
+  "entries": [
+    {
+      "verse": 153,
+      "source": "retrieved_pdf_page_69",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "initial_poem_commentary_comparison",
+      "validation": "pending_visual_collation_and_independent_witness",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 154,
+      "source": "retrieved_pdf_page_69",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "initial_poem_commentary_comparison",
+      "validation": "pending_visual_collation_and_independent_witness",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 155,
+      "source": "retrieved_pdf_page_69",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "initial_poem_commentary_comparison",
+      "validation": "pending_visual_collation_and_independent_witness",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 156,
+      "source": "retrieved_pdf_page_69",
+      "arabic_transcription": "partial_transcription",
+      "french_translation": "partial_translation",
+      "comparison": "initial_poem_commentary_comparison",
+      "validation": "pending_visual_collation_and_independent_witness",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Continuation immediately after verses 148–152; no duplication.",
+    "Comment 155 doctrinal discussion translated closely without independent theological adjudication.",
+    "Comment 156 source extraction truncates after وفي قول الناظم رد على من =; continuation not invented.",
+    "No English translation used as source.",
+    "main, release and production untouched."
+  ],
+  "protected_targets_untouched": [
+    "main",
+    "release",
+    "production"
+  ]
+}
