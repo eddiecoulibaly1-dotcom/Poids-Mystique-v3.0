@@ -816,9 +816,9 @@
     "comparison": "DOCX text extraction cross-checked against existing vocalized Arabic dictionary; source extraction defects remain. No independent second witness.",
     "validation": "Independent editorial validation pending.",
     "integration": "French dictionary entries 97 and 101 updated; other entries retained. No duplicate Arabic/French keys.",
-    "tests": "Not run; no local project runtime available in this tool session.",
+    "tests": "GitHub Actions run #237 (49876585417): dependency installation succeeded; TypeScript check failed; Abjad tests, Android export and EAS build were skipped.",
     "preview": "Not deployed.",
-    "apk": "Indisponible; no build/download/integrity verification.",
+    "apk": "Indisponible; build and download steps skipped.",
     "production": "untouched"
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
