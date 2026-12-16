@@ -9,7 +9,7 @@
   },
   "repositoryAudit": {
     "defaultBranch": "main",
-    "mainHead": "f5558c006394c759f2d22c28669b496ddb58dda5",
+    "mainHead": "d75cbb0b77a6231efd6d5bcf0ce5685e3c9a6eb0",
     "developmentBranchCreatedFrom": "main",
     "previouslyReportedBranch": {
       "name": "content/four-books-integration-cycle11",
@@ -143,8 +143,8 @@
       }
     },
     "latestCycleAudit": {
-      "branchRead": "dev/corpus-integrity-2026-12-07",
-      "branchHeadAfterCycle": "pending",
+      "branchRead": "dev/burda-additional-verses-162-168-final-page-collation-2026-12-16-1245",
+      "branchHeadAfterCycle": "d8306e567ee412a2a60e74eb9c53ab0b8c8998ea",
       "filesRead": [
         "src/corpus.ts",
         "src/asset/arabicTranscriptions.ts",
@@ -172,7 +172,9 @@
         "Les sept vers additionnels ont été collationnés à la section source dédiée; la clé 164 a reçu une révision française. Le vers 168 annonce textuellement 160 vers; divergence avec le décompte de 161 vers principaux conservée comme réserve.",
         "Al-Burda verses 151–161 extracted directly from Al Bourda.docx native Word paragraphs 167–177; all eleven Arabic dictionary keys compared with source.",
         "French translations 151–161 revised and integrated; unresolved notes explicitly retained for verses 154, 155, 157 and 159.",
-        "Detected and repaired missing comma after French dictionary key 143, which had made the object literal syntactically invalid."
+        "Detected and repaired missing comma after French dictionary key 143, which had made the object literal syntactically invalid.",
+        "Run 11: inspected the final printed page 70 (PDF page 71) of the Arabic al-Bajuri PDF. It contains the seven additional Al-Burda verses 162–168 and the final lexical/rhetorical note. All seven existing Arabic/French keys compared to the page image; no duplicate keys created.",
+        "A missing comma after FRENCH_TRANSLATIONS.burda[161] was found on the active development branch and repaired. This is a source-level syntax correction; TypeScript compilation and test suites remain unexecuted."
       ],
       "commits": {
         "french": "a967a0ddf773f33a24e7d86b9e7059998e8ff83a",
@@ -1435,17 +1437,32 @@
     "corpusChangesHead": "5662f04d8e1eb7e672270c73a44c63900294fcb5"
   },
   "latestCycleExecution": {
-    "task": "Ajnas pages 21–22 scan review",
-    "sourceAudit": "Library scan variant (1) confirmed 150 pages; page images reviewed.",
-    "result": "Page 21 fully transcribed/translated with one marked illegible string; page 22 incipit only.",
-    "noDuplicate": true,
-    "production": "untouched",
-    "main": "untouched",
-    "release": "untouched",
-    "preview": "not deployed",
-    "apk": "unavailable"
+    "task": "Al-Burda additional verses 162–168 and final al-Bajuri note",
+    "sourceAudit": "Al Bourda.docx fully reread; final page of Arabic Bajuri PDF inspected directly. DOCX contains 10 rendered pages, despite its foreword describing a 73-page source; the actual commentary PDF is a separate 73-page source.",
+    "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 71, printed page 70",
+    "arabicTranscription": "7/7 additional verses compared to existing Arabic dictionary keys; final commentary note transcribed, opening sentence begins on previous page",
+    "frenchTranslation": "7/7 existing French entries compared; final lexical and rhetorical note translated",
+    "comparison": "Completed against page image; discrepancy in verse 168 count (160 stated vs 161 principal verses) retained",
+    "validation": "Independent philological validation pending",
+    "integration": "Existing 162–168 keys already present; repaired missing comma after key 161 in frenchTranslations.ts; reader runtime not tested",
+    "commits": {
+      "document": "ccf328675702f2d4c6650f3ce2b4a111ce68862b",
+      "register": "3ffc4271d309815b1c7b20cf86eb8cc9d988fa04",
+      "frenchDictionarySyntaxFix": "c6e8ee9b88f9f1199c305f0d198f6984e9f76581",
+      "generalRegistry": "d8306e567ee412a2a60e74eb9c53ab0b8c8998ea"
+    },
+    "comparisonWithMain": {
+      "mainHead": "d75cbb0b77a6231efd6d5bcf0ce5685e3c9a6eb0",
+      "aheadBy": 415,
+      "behindBy": 2,
+      "status": "diverged"
+    },
+    "ci": "No workflow runs returned for push event; typecheck and tests not executed.",
+    "preview": "Not deployed",
+    "apk": "Indisponible; no build/download/integrity verification",
+    "production": "untouched"
   },
-  "nextPriority": "Continue first-priority qasidas: independently resolve Al-Mudariyya verses 16–18 and remaining flagged verses, then reconcile Al-Burda 124–161 and additional lines, and validate Al-Muhammadiyya verse 8. Obtain the actual al-Bajuri commentary pages before claiming any commentary translation. Only then resume Kitab al-Ajnas interior pages.",
+  "nextPriority": "Continue first-priority validation and integration of Al-Burda, Al-Mudariyya and Al-Muhammadiyya; then Kitab al-Ajnas pages after the already transcribed pages, then Jawshan, Toukhi and Livre Solution 18572.",
   "latestMudariyyaRecensionCollation": {
     "timestamp": "2026-12-10T23:46:00Z",
     "sourceFile": "Al Bourda.docx",
