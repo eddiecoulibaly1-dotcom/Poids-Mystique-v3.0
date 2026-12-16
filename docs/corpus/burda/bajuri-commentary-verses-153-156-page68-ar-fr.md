@@ -5,7 +5,7 @@ URL : https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBu
 
 ## Délimitation
 
-Ce lot suit les commentaires 148–152 (PDF p.68). Il traite les commentaires 153–156, tels qu'ils apparaissent dans le texte arabe indexé de la page 69. La vérification sur l'image haute résolution reste à faire. Aucun recours à la traduction anglaise.
+Ce lot suit les commentaires 148–152 (PDF p.68). Il traite les commentaires 153–156, tels qu'ils apparaissent dans le texte arabe indexé de la page 69. La page numérisée a été examinée visuellement en haute résolution (PDF p.69, folio imprimé 68) le 16 décembre 2026 ; la transcription indexée a été comparée à l'image. Aucun recours à la traduction anglaise.
 
 ## Vers 153
 
@@ -79,7 +79,9 @@ La forme originelle de l’apostrophe « ô âme » est « ô mon âme ». « Ne
 
 ## Réserves
 
-- Source arabe indexée de la page 69 ; collation visuelle haute résolution encore nécessaire.
+- Source arabe : image de la page PDF 69 (folio imprimé 68) examinée directement ; comparaison visuelle initiale effectuée.
+- Les quatre vers 153–156 et leurs commentaires visibles ont été confrontés à l'image ; aucune divergence textuelle certaine n'a justifié une correction du texte arabe existant.
+- Le commentaire 156 s'interrompt matériellement après « وفي قول الناظم رد على من » ; la suite n'est pas présente sur cette page et demeure non traduite.
 - Le commentaire 155 contient une argumentation théologique longue : traduction proche du texte, sans arbitrage doctrinal externe.
 - Le commentaire 156 est partiel ; la suite doit être récupérée avant de déclarer le commentaire complet.
 - Les références coraniques et le récit du Calame sont conservés comme citations/arguments du commentateur.
