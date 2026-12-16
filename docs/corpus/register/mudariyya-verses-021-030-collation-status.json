@@ -1,0 +1,138 @@
+{
+  "work": "Al-Mudariyya",
+  "source": {
+    "file": "Al Bourda.docx",
+    "physical_page": "9/10",
+    "printed_pages": "42–43",
+    "witnesses": [
+      "Source Library Al Bourda.docx",
+      "Burdat al-madih al-mubaraka wa-l-Qasida al-Mudariyya (printed witness)",
+      "Mashraba: The Mudariyya"
+    ]
+  },
+  "range": {
+    "verses": [
+      21,
+      30
+    ]
+  },
+  "items": [
+    {
+      "verse": 21,
+      "source": "located",
+      "arabic_transcription": "present_in_library_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary_and_recollated",
+      "comparison": "printed_order_matches_library; open_witness_order_differs_for_21-23",
+      "validation": "pending_independent_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 22,
+      "source": "located",
+      "arabic_transcription": "present_in_library_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary_and_recollated",
+      "comparison": "printed_order_matches_library; open_witness_order_differs_for_21-23",
+      "validation": "pending_independent_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 23,
+      "source": "located",
+      "arabic_transcription": "present_in_library_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary_and_recollated",
+      "comparison": "printed_order_matches_library; open_witness_order_differs_for_21-23",
+      "validation": "pending_independent_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 24,
+      "source": "located",
+      "arabic_transcription": "present_in_library_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary_and_recollated",
+      "comparison": "textual_match; semantic_scope_of_bi-haqqika_requires_commentary",
+      "validation": "pending_commentary_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 25,
+      "source": "located",
+      "arabic_transcription": "present_in_library_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary_and_recollated",
+      "comparison": "printed_li-qariha_wa-sami'iha_wa-l-muslimin_vs_open_li-taliha_wa-l-mursalin",
+      "validation": "printed_reading_retained_pending_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 26,
+      "source": "located",
+      "arabic_transcription": "present_in_library_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary_and_recollated",
+      "comparison": "matched_at_textual_level",
+      "validation": "pending_independent_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 27,
+      "source": "located",
+      "arabic_transcription": "present_in_library_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary_and_recollated",
+      "comparison": "printed_ataytu_vs_alternate_atat",
+      "validation": "printed_reading_retained_pending_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 28,
+      "source": "located",
+      "arabic_transcription": "present_in_library_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary_and_recollated",
+      "comparison": "third_person_ata_confirmed_by_both_witnesses; subject_not_explicit",
+      "validation": "grammatical_note_pending",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 29,
+      "source": "located",
+      "arabic_transcription": "present_in_library_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary_and_recollated",
+      "comparison": "matched_at_textual_level",
+      "validation": "pending_independent_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 30,
+      "source": "located",
+      "arabic_transcription": "present_in_library_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary_and_recollated",
+      "comparison": "matched_at_textual_level",
+      "validation": "pending_independent_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "No new application keys created: verses 21–30 were already present in both dictionaries.",
+    "The order of verses 21–23 differs between the printed witness and the open Mashraba text; printed order retained.",
+    "Verse 25: printed لِقَارِيهَا وَسَامِعِهَا وَالْمُسْلِمِينَ retained over alternate لِتَالِيهَا ... وَالْمُرْسَلِينَ.",
+    "Verse 27: printed أَتَيْتُ retained over alternate أتت.",
+    "Verse 28: third-person أَتَى retained; its subject is not explicit.",
+    "Verse 24: exact semantic scope of بِحَقِّكَ remains for commentary review."
+  ],
+  "overall": {
+    "source": "10/10",
+    "arabic": "10/10",
+    "french": "10/10",
+    "comparison": "10/10",
+    "validation": "pending",
+    "integration": "existing_no_duplicate",
+    "tests": "not_run"
+  }
+}
