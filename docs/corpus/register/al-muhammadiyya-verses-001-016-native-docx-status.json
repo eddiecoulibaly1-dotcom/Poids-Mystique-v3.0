@@ -1,0 +1,160 @@
+{
+  "work": "Al-Muhammadiyya",
+  "date": "2026-12-16",
+  "branch": "dev/muhammadiyya-001-016-native-docx-ar-fr-collation-2026-12-16-1645",
+  "source_primary": "Al Bourda.docx, paragraphs 229–244 (native DOCX extraction)",
+  "total_verses": 16,
+  "segments": {
+    "1": {
+      "source": "native_DOCX_paragraph_verified",
+      "arabic_transcription": "matched_existing_dictionary_key",
+      "french_translation": "existing_translation_re_read_from_arabic",
+      "comparison": "primary_DOCX_compared",
+      "validation": "pending_independent_witness",
+      "integration": "already_present_no_duplicate",
+      "tests": "not_run"
+    },
+    "2": {
+      "source": "native_DOCX_paragraph_verified",
+      "arabic_transcription": "matched_existing_dictionary_key",
+      "french_translation": "existing_translation_re_read_from_arabic",
+      "comparison": "primary_DOCX_compared",
+      "validation": "pending_independent_witness",
+      "integration": "already_present_no_duplicate",
+      "tests": "not_run"
+    },
+    "3": {
+      "source": "native_DOCX_paragraph_verified",
+      "arabic_transcription": "matched_existing_dictionary_key",
+      "french_translation": "existing_translation_re_read_from_arabic",
+      "comparison": "primary_DOCX_compared",
+      "validation": "pending_independent_witness",
+      "integration": "already_present_no_duplicate",
+      "tests": "not_run"
+    },
+    "4": {
+      "source": "native_DOCX_paragraph_verified",
+      "arabic_transcription": "matched_existing_dictionary_key",
+      "french_translation": "existing_translation_re_read_from_arabic",
+      "comparison": "primary_DOCX_compared",
+      "validation": "pending_independent_witness",
+      "integration": "already_present_no_duplicate",
+      "tests": "not_run"
+    },
+    "5": {
+      "source": "native_DOCX_paragraph_verified",
+      "arabic_transcription": "matched_existing_dictionary_key",
+      "french_translation": "existing_translation_re_read_from_arabic",
+      "comparison": "primary_DOCX_compared",
+      "validation": "pending_independent_witness",
+      "integration": "already_present_no_duplicate",
+      "tests": "not_run"
+    },
+    "6": {
+      "source": "native_DOCX_paragraph_verified",
+      "arabic_transcription": "matched_existing_dictionary_key",
+      "french_translation": "existing_translation_re_read_from_arabic",
+      "comparison": "primary_DOCX_compared",
+      "validation": "pending_independent_witness",
+      "integration": "already_present_no_duplicate",
+      "tests": "not_run"
+    },
+    "7": {
+      "source": "native_DOCX_paragraph_verified",
+      "arabic_transcription": "matched_existing_dictionary_key",
+      "french_translation": "existing_translation_re_read_from_arabic",
+      "comparison": "primary_DOCX_compared",
+      "validation": "pending_independent_witness",
+      "integration": "already_present_no_duplicate",
+      "tests": "not_run"
+    },
+    "8": {
+      "source": "native_DOCX_paragraph_verified",
+      "arabic_transcription": "matched_existing_dictionary_key",
+      "french_translation": "existing_translation_re_read_from_arabic",
+      "comparison": "primary_DOCX_compared",
+      "validation": "pending_semantic_uncertainty",
+      "integration": "already_present_no_duplicate",
+      "tests": "not_run"
+    },
+    "9": {
+      "source": "native_DOCX_paragraph_verified",
+      "arabic_transcription": "matched_existing_dictionary_key",
+      "french_translation": "existing_translation_re_read_from_arabic",
+      "comparison": "primary_DOCX_compared",
+      "validation": "pending_independent_witness",
+      "integration": "already_present_no_duplicate",
+      "tests": "not_run"
+    },
+    "10": {
+      "source": "native_DOCX_paragraph_verified",
+      "arabic_transcription": "matched_existing_dictionary_key",
+      "french_translation": "existing_translation_re_read_from_arabic",
+      "comparison": "primary_DOCX_compared",
+      "validation": "pending_independent_witness",
+      "integration": "already_present_no_duplicate",
+      "tests": "not_run"
+    },
+    "11": {
+      "source": "native_DOCX_paragraph_verified",
+      "arabic_transcription": "matched_existing_dictionary_key",
+      "french_translation": "existing_translation_re_read_from_arabic",
+      "comparison": "primary_DOCX_compared",
+      "validation": "pending_independent_witness",
+      "integration": "already_present_no_duplicate",
+      "tests": "not_run"
+    },
+    "12": {
+      "source": "native_DOCX_paragraph_verified",
+      "arabic_transcription": "matched_existing_dictionary_key",
+      "french_translation": "existing_translation_re_read_from_arabic",
+      "comparison": "primary_DOCX_compared",
+      "validation": "pending_independent_witness",
+      "integration": "already_present_no_duplicate",
+      "tests": "not_run"
+    },
+    "13": {
+      "source": "native_DOCX_paragraph_verified",
+      "arabic_transcription": "matched_existing_dictionary_key",
+      "french_translation": "existing_translation_re_read_from_arabic",
+      "comparison": "primary_DOCX_compared",
+      "validation": "pending_semantic_uncertainty",
+      "integration": "already_present_no_duplicate",
+      "tests": "not_run"
+    },
+    "14": {
+      "source": "native_DOCX_paragraph_verified",
+      "arabic_transcription": "matched_existing_dictionary_key",
+      "french_translation": "existing_translation_re_read_from_arabic",
+      "comparison": "primary_DOCX_compared",
+      "validation": "pending_independent_witness",
+      "integration": "already_present_no_duplicate",
+      "tests": "not_run"
+    },
+    "15": {
+      "source": "native_DOCX_paragraph_verified",
+      "arabic_transcription": "matched_existing_dictionary_key",
+      "french_translation": "existing_translation_re_read_from_arabic",
+      "comparison": "primary_DOCX_compared",
+      "validation": "pending_independent_witness",
+      "integration": "already_present_no_duplicate",
+      "tests": "not_run"
+    },
+    "16": {
+      "source": "native_DOCX_paragraph_verified",
+      "arabic_transcription": "matched_existing_dictionary_key",
+      "french_translation": "existing_translation_re_read_from_arabic",
+      "comparison": "primary_DOCX_compared",
+      "validation": "pending_independent_witness",
+      "integration": "already_present_no_duplicate",
+      "tests": "not_run"
+    }
+  },
+  "scope_note": "All 16 Arabic verses in the existing dictionary match the native DOCX paragraphs. All 16 French keys already existed; no duplicate keys or dictionary edits were made. Verses 8 and 13 retain semantic reservations; no second witness or independent validation has been completed.",
+  "commits": {
+    "report": "b72ee37c200c8aa0efb7e63c91866a88a403abf3",
+    "register": "pending"
+  },
+  "preview": "not_deployed",
+  "apk": "unavailable"
+}
