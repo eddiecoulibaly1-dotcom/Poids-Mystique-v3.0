@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-16T18:48:17Z",
+  "work": "Al-Burda",
+  "verses": {
+    "96": {
+      "source": "present on DOCX rendered page 5 (text extraction)",
+      "arabic": "existing dictionary key compared",
+      "french": "existing translation reviewed and retained",
+      "comparison": "DOCX vs existing vocalized dictionary",
+      "validation": "pending independent review",
+      "integration": "existing key unchanged",
+      "tests": "not run"
+    },
+    "97": {
+      "source": "present on DOCX rendered page 5 (text extraction)",
+      "arabic": "existing dictionary key compared",
+      "french": "reviewed and revised; integrated",
+      "comparison": "DOCX vs existing vocalized dictionary",
+      "validation": "pending independent review",
+      "integration": "updated in application dictionary",
+      "tests": "not run"
+    },
+    "98": {
+      "source": "present on DOCX rendered page 5 (text extraction)",
+      "arabic": "existing dictionary key compared",
+      "french": "existing translation reviewed and retained",
+      "comparison": "DOCX vs existing vocalized dictionary",
+      "validation": "pending independent review",
+      "integration": "existing key unchanged",
+      "tests": "not run"
+    },
+    "99": {
+      "source": "present on DOCX rendered page 5 (text extraction)",
+      "arabic": "existing dictionary key compared",
+      "french": "existing translation reviewed and retained",
+      "comparison": "DOCX vs existing vocalized dictionary",
+      "validation": "pending independent review",
+      "integration": "existing key unchanged",
+      "tests": "not run"
+    },
+    "100": {
+      "source": "present on DOCX rendered page 5 (text extraction)",
+      "arabic": "existing dictionary key compared",
+      "french": "existing translation reviewed and retained",
+      "comparison": "DOCX vs existing vocalized dictionary",
+      "validation": "pending independent review",
+      "integration": "existing key unchanged",
+      "tests": "not run"
+    },
+    "101": {
+      "source": "present on DOCX rendered page 5 (text extraction)",
+      "arabic": "existing dictionary key compared",
+      "french": "reviewed and revised; integrated",
+      "comparison": "DOCX vs existing vocalized dictionary",
+      "validation": "pending independent review",
+      "integration": "updated in application dictionary",
+      "tests": "not run"
+    },
+    "102": {
+      "source": "present on DOCX rendered page 5 (text extraction)",
+      "arabic": "existing dictionary key compared",
+      "french": "existing translation reviewed and retained",
+      "comparison": "DOCX vs existing vocalized dictionary",
+      "validation": "pending independent review",
+      "integration": "existing key unchanged",
+      "tests": "not run"
+    },
+    "103": {
+      "source": "present on DOCX rendered page 5 (text extraction)",
+      "arabic": "existing dictionary key compared",
+      "french": "existing translation reviewed and retained",
+      "comparison": "DOCX vs existing vocalized dictionary",
+      "validation": "pending independent review",
+      "integration": "existing key unchanged",
+      "tests": "not run"
+    },
+    "104": {
+      "source": "present on DOCX rendered page 5 (text extraction)",
+      "arabic": "existing dictionary key compared",
+      "french": "existing translation reviewed and retained",
+      "comparison": "DOCX vs existing vocalized dictionary",
+      "validation": "pending independent review",
+      "integration": "existing key unchanged",
+      "tests": "not run"
+    },
+    "105": {
+      "source": "present on DOCX rendered page 5 (text extraction)",
+      "arabic": "existing dictionary key compared",
+      "french": "existing translation reviewed and retained",
+      "comparison": "DOCX vs existing vocalized dictionary",
+      "validation": "pending independent review",
+      "integration": "existing key unchanged",
+      "tests": "not run"
+    }
+  },
+  "source": {
+    "file": "Al Bourda.docx",
+    "renderedPage": 5,
+    "totalRenderedPages": 10,
+    "sourceType": "native DOCX text",
+    "imageCompared": false,
+    "notes": "Page text layer has OCR/segmentation defects; Arabic dictionary keys used as cross-check. No independent printed witness consulted."
+  },
+  "statuses": {
+    "source": "consulted",
+    "arabicTranscription": "existing keys 96-105 compared; no new keys",
+    "frenchTranslation": "10 reviewed; keys 97 and 101 revised",
+    "comparison": "DOCX text vs existing vocalized Arabic dictionary; independent second witness pending",
+    "validation": "independent editorial validation pending",
+    "integration": "97 and 101 updated in src/asset/frenchTranslations.ts; remaining eight unchanged",
+    "tests": "not run",
+    "preview": "not deployed",
+    "apk": "indisponible"
+  },
+  "caveats": [
+    "The DOCX page text is not a scan image and has segmentation/OCR defects.",
+    "Al-Bajuri marginal commentary is not present in the consulted page; no commentary was invented.",
+    "Existing presence of dictionary keys is not equivalent to full validation."
+  ]
+}
