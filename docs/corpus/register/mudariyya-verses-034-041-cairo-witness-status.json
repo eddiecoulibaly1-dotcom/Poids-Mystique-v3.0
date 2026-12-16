@@ -1,0 +1,25 @@
+{
+  "work": "Al-Muḍariyya",
+  "date": "2026-12-16",
+  "branch": "dev/mudariyya-witness-collation-031-033-039-040-2026-12-16-1453",
+  "source_primary": "Al Bourda.docx, page rendue 9/10",
+  "comparison_witness": "Mashraba transcription and notes of Cairo print, pp. 45–46 (PDF pp. 48–49), https://www.mashraba.org/read/mudariyya",
+  "segments": {
+    "34": {"source":"present","arabic_transcription":"existing_key_compared","french_translation":"revised_from_arabic","comparison":"Cairo_print_compared","validation":"pending","integration":"dictionary_updated","tests":"not_run"},
+    "35": {"source":"present","arabic_transcription":"existing_key_compared","french_translation":"revised_from_arabic","comparison":"Cairo_print_compared","validation":"pending","integration":"dictionary_updated","tests":"not_run"},
+    "36": {"source":"present","arabic_transcription":"existing_key_compared","french_translation":"revised_from_arabic","comparison":"Cairo_print_compared","validation":"pending","integration":"dictionary_updated","tests":"not_run"},
+    "37": {"source":"present","arabic_transcription":"existing_key_compared","french_translation":"revised_from_arabic","comparison":"Cairo_print_compared","validation":"pending","integration":"dictionary_updated","tests":"not_run","note":"imperative jud interpreted as be generous; French syntax remains provisional"},
+    "38": {"source":"present","arabic_transcription":"existing_key_compared","french_translation":"revised_from_arabic","comparison":"Cairo_print_compared","validation":"pending","integration":"dictionary_updated","tests":"not_run"},
+    "39": {"source":"present","arabic_transcription":"existing_key_compared","french_translation":"retained_after_review","comparison":"Cairo_print_compared","validation":"pending","integration":"already_present","tests":"not_run"},
+    "40": {"source":"present","arabic_transcription":"DOCX_and_Cairo_variants_retained; Bajuri_variant_in_prior_report","french_translation":"provisional_by_witness","comparison":"Cairo_and_Bajuri_divergence_documented","validation":"suspended_pending_variant_decision","integration":"existing_key_with_variant_note","tests":"not_run"},
+    "41": {"source":"present","arabic_transcription":"existing_key_compared","french_translation":"revised_from_arabic","comparison":"Cairo_print_compared; nominative_ellipsis_noted","validation":"pending","integration":"dictionary_updated","tests":"not_run"}
+  },
+  "scope_note":"No Arabic dictionary keys duplicated or changed. French keys 34–38 and 41 revised in the reader dictionary. This is not final independent validation.",
+  "commits": {
+    "translation": "a80d4be576ac2ec52b959416b0d8ad9cc39feb48",
+    "report": "26321fcff0d5cec53ddf5155bb9e644f05ac3ae4",
+    "register": "pending"
+  },
+  "preview":"not_deployed",
+  "apk":"unavailable"
+}
