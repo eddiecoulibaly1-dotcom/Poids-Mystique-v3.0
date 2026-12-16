@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "work": "Poids Mystique v3.0",
+  "work_id": "burda-additional-verses",
+  "range": {
+    "verses": [
+      162,
+      168
+    ],
+    "pdf_page": 71,
+    "printed_page": 70
+  },
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=71",
+    "mode": "direct screenshot of scanned PDF page",
+    "status": "image_examined"
+  },
+  "entries": [
+    {
+      "verse": 162,
+      "source": "PDF page 71 image inspected",
+      "arabic_transcription": "compared_with_existing_dictionary_key",
+      "french_translation": "existing_translation_compared; no replacement in this batch",
+      "comparison": "line_by_line_source_image_comparison_complete",
+      "validation": "pending_independent_philological_review",
+      "integration": "existing_arabic_and_french_dictionary_keys_present; UI rendering untested",
+      "tests": "not_run"
+    },
+    {
+      "verse": 163,
+      "source": "PDF page 71 image inspected",
+      "arabic_transcription": "compared_with_existing_dictionary_key",
+      "french_translation": "existing_translation_compared; no replacement in this batch",
+      "comparison": "line_by_line_source_image_comparison_complete",
+      "validation": "pending_independent_philological_review",
+      "integration": "existing_arabic_and_french_dictionary_keys_present; UI rendering untested",
+      "tests": "not_run"
+    },
+    {
+      "verse": 164,
+      "source": "PDF page 71 image inspected",
+      "arabic_transcription": "compared_with_existing_dictionary_key",
+      "french_translation": "existing_translation_compared; no replacement in this batch",
+      "comparison": "line_by_line_source_image_comparison_complete",
+      "validation": "pending_independent_philological_review",
+      "integration": "existing_arabic_and_french_dictionary_keys_present; UI rendering untested",
+      "tests": "not_run"
+    },
+    {
+      "verse": 165,
+      "source": "PDF page 71 image inspected",
+      "arabic_transcription": "compared_with_existing_dictionary_key",
+      "french_translation": "existing_translation_compared; no replacement in this batch",
+      "comparison": "line_by_line_source_image_comparison_complete",
+      "validation": "pending_independent_philological_review",
+      "integration": "existing_arabic_and_french_dictionary_keys_present; UI rendering untested",
+      "tests": "not_run"
+    },
+    {
+      "verse": 166,
+      "source": "PDF page 71 image inspected",
+      "arabic_transcription": "compared_with_existing_dictionary_key",
+      "french_translation": "existing_translation_compared; no replacement in this batch",
+      "comparison": "line_by_line_source_image_comparison_complete",
+      "validation": "pending_independent_philological_review",
+      "integration": "existing_arabic_and_french_dictionary_keys_present; UI rendering untested",
+      "tests": "not_run"
+    },
+    {
+      "verse": 167,
+      "source": "PDF page 71 image inspected",
+      "arabic_transcription": "compared_with_existing_dictionary_key",
+      "french_translation": "existing_translation_compared; no replacement in this batch",
+      "comparison": "line_by_line_source_image_comparison_complete",
+      "validation": "pending_independent_philological_review",
+      "integration": "existing_arabic_and_french_dictionary_keys_present; UI rendering untested",
+      "tests": "not_run"
+    },
+    {
+      "verse": 168,
+      "source": "PDF page 71 image inspected",
+      "arabic_transcription": "compared_with_existing_dictionary_key",
+      "french_translation": "existing_translation_compared; no replacement in this batch",
+      "comparison": "line_by_line_source_image_comparison_complete",
+      "validation": "pending_independent_philological_review",
+      "integration": "existing_arabic_and_french_dictionary_keys_present; UI rendering untested",
+      "tests": "not_run"
+    }
+  ],
+  "finalCommentaryNote": {
+    "source": "same scanned page; first sentence begins mid-explanation continued from previous page",
+    "arabic_transcription": "transcribed",
+    "french_translation": "translated",
+    "comparison": "initial visual comparison complete",
+    "validation": "pending independent review"
+  },
+  "notes": [
+    "Verse 168 explicitly counts 160 verses; the corpus contains 161 principal verses. Discrepancy retained.",
+    "Seven additional verses 162–168 are distinct from the 161 principal verse sequence.",
+    "The source page is the final printed page 70; it contains the closing additions and the commentary's final lexical/rhetorical note.",
+    "No English translation used.",
+    "No new dictionary keys added; all seven keys already existed.",
+    "main, release and production untouched."
+  ],
+  "protected_targets_untouched": [
+    "main",
+    "release",
+    "production"
+  ]
+}
