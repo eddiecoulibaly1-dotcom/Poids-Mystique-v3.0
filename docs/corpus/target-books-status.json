@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T07:49:48Z",
-  "branch": "dev/bajuri-commentary-132-136-page64-ar-fr-2026-12-16-0749",
+  "updatedAt": "2026-12-16T09:44:40Z",
+  "branch": "dev/bajuri-commentary-144-147-page66-ar-fr-2026-12-16-0944",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -1215,5 +1215,32 @@
     "apk": "Indisponible; no build/download/integrity verification.",
     "production": "untouched"
   },
-  "latestRegistryCommit": "pending"
+  "latestRegistryCommit": "pending",
+  "latestBajuriCommentaryBatch": {
+    "verses": [
+      144,
+      145,
+      146,
+      147
+    ],
+    "pdfPage": 67,
+    "printedPage": 66,
+    "source": "Bajuri_Sharh-alBurda_2.pdf; page image inspected directly",
+    "arabicTranscription": "4/4 transcribed",
+    "frenchTranslation": "4/4 translated",
+    "comparison": "4/4 compared with poem; verse 146 lemma discrepancy explicitly retained",
+    "validation": "independent second witness pending",
+    "integration": "not integrated into app dictionaries",
+    "tests": "not run",
+    "commits": {
+      "document": "369f5f8fd4797f2d8b8eae13681344628ea92b9f",
+      "register": "39109d7f6addadf52c490f4be7bf33149bf17476"
+    },
+    "next": "commentary verses 148–152, printed page 67 / PDF page 68",
+    "notes": [
+      "Verses 141–143 already have a separate commentary collation; no duplication.",
+      "Verse 145 al-salam explained as advance-payment sale.",
+      "Verse 146 commentary says أنت while quoted poem reads إن آت; discrepancy retained."
+    ]
+  }
 }
