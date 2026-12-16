@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "work": "Poids Mystique v3.0",
+  "work_id": "burda-bajuri-commentary",
+  "range": {
+    "verses": [
+      148,
+      152
+    ],
+    "pdf_page": 68,
+    "printed_page": 67
+  },
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=68",
+    "mode": "indexed Arabic page text; visual high-resolution check pending",
+    "status": "retrieved"
+  },
+  "entries": [
+    {
+      "verse": 148,
+      "source": "retrieved_pdf_page_68",
+      "arabic_transcription": "transcribed_from_indexed_arabic_text; visual_check_pending",
+      "french_translation": "translated",
+      "comparison": "poem_and_commentary_compared_from_same_page; visual_collation_pending",
+      "validation": "pending_independent_witness_and_image_check",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 149,
+      "source": "retrieved_pdf_page_68",
+      "arabic_transcription": "transcribed_from_indexed_arabic_text; visual_check_pending",
+      "french_translation": "translated",
+      "comparison": "poem_and_commentary_compared_from_same_page; visual_collation_pending",
+      "validation": "pending_independent_witness_and_image_check",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 150,
+      "source": "retrieved_pdf_page_68",
+      "arabic_transcription": "transcribed_from_indexed_arabic_text; visual_check_pending",
+      "french_translation": "translated",
+      "comparison": "poem_and_commentary_compared_from_same_page; visual_collation_pending",
+      "validation": "pending_independent_witness_and_image_check",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 151,
+      "source": "retrieved_pdf_page_68",
+      "arabic_transcription": "transcribed_from_indexed_arabic_text; visual_check_pending",
+      "french_translation": "translated",
+      "comparison": "poem_and_commentary_compared_from_same_page; visual_collation_pending",
+      "validation": "pending_independent_witness_and_image_check",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 152,
+      "source": "retrieved_pdf_page_68",
+      "arabic_transcription": "transcribed_from_indexed_arabic_text; visual_check_pending",
+      "french_translation": "partial_translation_due_to_truncated_source",
+      "comparison": "poem_and_commentary_compared_from_same_page; visual_collation_pending",
+      "validation": "pending_independent_witness_and_image_check",
+      "integration": "not_integrated_in_reader",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Previous verified commentary lot: verses 144–147, PDF p.67/printed p.66; no duplication.",
+    "PDF page 68 / printed p.67 contains comments 148–152.",
+    "Comment 152 source extraction ends at وقوله بما أثنى على...; no completion invented.",
+    "Verse 150 illness and dream narrative is explicitly attributed to al-Bajuri's commentary, not asserted as independently verified history.",
+    "No English translation used as source.",
+    "main, release and production untouched."
+  ],
+  "protected_targets_untouched": [
+    "main",
+    "release",
+    "production"
+  ]
+}
