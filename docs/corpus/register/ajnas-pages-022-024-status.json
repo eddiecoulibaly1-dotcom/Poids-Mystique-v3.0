@@ -1,7 +1,7 @@
 {
   "work": "Kitāb al-Ajnās",
   "source_file": "کتاب_الاجناس__arbic.pdf",
-  "source_file_identity": "Exact filename located in Library; raw PDF materialized and inspected. SHA-256 pending.",
+  "source_file_identity": "Exact requested Library filename located and materialized; SHA-256 932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e; 200 physical pages.",
   "physical_pages": 200,
   "user_expected_pages": 150,
   "pagination_note": "The exact requested filename in Library has 200 physical pages. Do not silently truncate to 150; catalogue should report 200 and note the discrepancy.",
@@ -12,7 +12,7 @@
       "french_translation": "documented in prior branch",
       "comparison": "first visual pass",
       "validation": "pending independent review",
-      "integration": "documentation only",
+      "integration": "integrated into src/asset/arabicTranscriptions.ts and src/asset/frenchTranslations.ts",
       "tests": "not run"
     },
     "22": {
@@ -20,8 +20,8 @@
       "arabic_transcription": "full readable body transcribed; uncertain lexical readings noted",
       "french_translation": "full readable body translated; supernatural claims attributed to author",
       "comparison": "visual first pass",
-      "validation": "pending independent philological review",
-      "integration": "documentation only; dictionaries unchanged",
+      "validation": "pending independent review; high-resolution scan transcription",
+      "integration": "integrated into Original/French dictionaries; uncertain strings retained as explicit placeholders",
       "tests": "not run"
     },
     "23": {
@@ -29,8 +29,8 @@
       "arabic_transcription": "prose and explanatory invocation transcribed; non-Arabic name string illegible and omitted",
       "french_translation": "all readable prose translated; uncertain rare terms annotated",
       "comparison": "visual first pass",
-      "validation": "pending independent review",
-      "integration": "documentation only; dictionaries unchanged",
+      "validation": "pending independent review; non-Arabic names unreadable",
+      "integration": "integrated into Original/French dictionaries; uncertain strings retained as explicit placeholders",
       "tests": "not run"
     },
     "24": {
@@ -38,10 +38,10 @@
       "arabic_transcription": "continuation and chapter III opening transcribed; name string illegible; sentence ends mid-clause",
       "french_translation": "readable portion translated; continuation deferred to page 25",
       "comparison": "visual first pass",
-      "validation": "pending independent review",
-      "integration": "documentation only; dictionaries unchanged",
+      "validation": "pending independent review; chapter III continues on page 25",
+      "integration": "integrated into Original/French dictionaries; uncertain strings retained as explicit placeholders",
       "tests": "not run"
     }
   },
-  "next": "Complete page 25 continuation of chapter III, then pages 26–27. Reconcile source checksum with the Library duplicate filename variant. Return to Al-Burda commentary once the original PDF page images can be rendered."
+  "next": "Continue page 25 (continuation of chapter III), then pages 26–27. Obtain independent collation for pages 22–24; run TypeScript and reader tests when a runnable checkout/CI environment is available. Al-Burda commentary source remains higher priority when its page image is accessible."
 }
