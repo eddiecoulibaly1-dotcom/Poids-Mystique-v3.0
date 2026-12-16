@@ -1150,7 +1150,10 @@
     "findings": [
       "2026-12-16 10:49 UTC: Al-Bajuri commentary verses 148–152 (PDF p.68 / printed p.67) transcribed and translated from Arabic page text; verse 152 remains partial because retrieved source text truncates after وقوله بما أثنى على...; no completion invented.",
       "Previous commentary 144–147 is preserved without duplication. New lot stored in docs/corpus/burda/bajuri-commentary-verses-148-152-page67-ar-fr.md with per-verse status register.",
-      "Commentary is documentation-only; no insertion into reader dictionaries, no TypeScript or app tests executed. Main/release/production untouched."
+      "Commentary is documentation-only; no insertion into reader dictionaries, no TypeScript or app tests executed. Main/release/production untouched.",
+      "2026-12-16 10:49 UTC: Al-Bajuri comments 148–152 translated from Arabic indexed text on PDF p.68/printed p.67. Comment 152 partial due to source extraction truncation.",
+      "Continuation comments 153–156 translated from Arabic indexed text on PDF p.69/printed p.68. Comment 156 partial because extraction truncates after وفي قول الناظم رد على من =.",
+      "No English source used. Both lots stored as documentation; visual image collation, independent validation, reader integration and app tests remain pending."
     ],
     "latestCommentaryLot": {
       "range": "148-152",
@@ -1164,7 +1167,35 @@
       "integration": "documentation only; reader integration pending",
       "tests": "not run",
       "verse152": "partial source truncation"
-    }
+    },
+    "latestCommentaryLots": [
+      {
+        "range": "148-152",
+        "pdfPage": 68,
+        "printedPage": 67,
+        "document": "docs/corpus/burda/bajuri-commentary-verses-148-152-page67-ar-fr.md",
+        "register": "docs/corpus/register/bajuri-commentary-verses-148-152-status.json",
+        "documentCommit": "7b955a2e2581bed1389ae4a5a60743418b383768",
+        "registerCommit": "f99fa6655c9f88585d19fac08389f78d64e500b7",
+        "validation": "pending visual collation and independent witness",
+        "integration": "documentation only",
+        "tests": "not run",
+        "partial": "verse 152"
+      },
+      {
+        "range": "153-156",
+        "pdfPage": 69,
+        "printedPage": 68,
+        "document": "docs/corpus/burda/bajuri-commentary-verses-153-156-page68-ar-fr.md",
+        "register": "docs/corpus/register/bajuri-commentary-verses-153-156-status.json",
+        "documentCommit": "6f21a6523d583daf1e2570618aead296009fd9da",
+        "registerCommit": "aa2260b6015b2a4643f83c8ebf803b69a9e741cf",
+        "validation": "pending visual collation and independent witness",
+        "integration": "documentation only",
+        "tests": "not run",
+        "partial": "verse 156"
+      }
+    ]
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
