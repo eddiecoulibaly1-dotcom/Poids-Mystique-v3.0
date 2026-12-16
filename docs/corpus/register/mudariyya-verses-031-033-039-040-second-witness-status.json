@@ -1,0 +1,13 @@
+{
+  "work": "Al-Muḍariyya",
+  "source_primary": "Al Bourda.docx",
+  "date": "2026-12-16",
+  "branch": "dev/mudariyya-witness-collation-031-033-039-040-2026-12-16-1453",
+  "segments": {
+    "31": {"source":"present","arabic_transcription":"compared_with_Cairo_witness","french_translation":"provisional_literal","comparison":"done","validation":"pending","integration":"pending","tests":"not_run","uncertainty":"meaning of لها الأخلاق ضائقة remains unsettled"},
+    "33": {"source":"present","arabic_transcription":"compared_with_Cairo_witness","french_translation":"provisional","comparison":"done","validation":"pending","integration":"pending","tests":"not_run","uncertainty":"syntax of ومن جلالةً remains unsettled"},
+    "39": {"source":"present","arabic_transcription":"confirmed_sequence_against_Cairo_print","french_translation":"reviewed","comparison":"done","validation":"pending","integration":"pending","tests":"not_run","note":"personal names segmentation kept in explanatory note only"},
+    "40": {"source":"present","arabic_transcription":"three_distinct_witness_readings_recorded","french_translation":"provisional_by_witness","comparison":"done","validation":"pending","integration":"pending","tests":"not_run","uncertainty":"DOCX, Cairo print and Bajuri differ in name and final hemistich"}
+  },
+  "scope_note": "No canonical source text overwritten; no application translation keys changed."
+}
