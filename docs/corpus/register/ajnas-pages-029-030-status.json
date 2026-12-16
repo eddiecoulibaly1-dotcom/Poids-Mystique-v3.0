@@ -1,0 +1,41 @@
+{
+  "work": "Kitāb al-Ajnās",
+  "requested_source_file": "کتاب_الاجناس__arbic.pdf",
+  "source_file_id": "file_000000008090824384ce16fdb0227291",
+  "library_file_id": "libfile_8b6724c08c848191982e5e995cd2258d",
+  "source_size_bytes": 2463569,
+  "physical_pages": 200,
+  "sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e",
+  "pagination_reconciliation": "Le fichier exact demandé compte 200 pages physiques. Une copie distincte suffixée (1) compte 150 pages ; ne pas substituer cette copie au fichier demandé.",
+  "source_method": "Pages PDF 29–30 rendues à 300 dpi depuis le fichier exact ; transcription vérifiée visuellement, sans utiliser l'anglais du PDF.",
+  "pages": {
+    "29": {
+      "source": "image originale haute résolution consultée",
+      "arabic_transcription": "page transcrite; série phonétique non arabe signalée comme incertaine",
+      "french_translation": "traduction depuis l'arabe",
+      "comparison": "second témoin non consulté",
+      "validation": "en attente",
+      "integration": "dictionnaires arabicTranscriptions.ts et frenchTranslations.ts, clé ajnas[29]",
+      "tests": "non exécutés",
+      "uncertainties": [
+        "série de noms phonétiques non stabilisée",
+        "termes rares du passage opératoire à confirmer"
+      ]
+    },
+    "30": {
+      "source": "image originale haute résolution consultée",
+      "arabic_transcription": "suite du chapitre VI, titre du chapitre VII, paragraphe descriptif et litanie transcrits; noms phonétiques marqués incertains",
+      "french_translation": "traduction depuis l'arabe",
+      "comparison": "second témoin non consulté",
+      "validation": "en attente",
+      "integration": "dictionnaires arabicTranscriptions.ts et frenchTranslations.ts, clé ajnas[30]",
+      "tests": "non exécutés",
+      "uncertainties": [
+        "noms propres شذخائيل et ميططرون à confirmer",
+        "graphies de la série phonétique incertaines",
+        "épithètes finales à collationner"
+      ]
+    }
+  },
+  "next": "Continuer page PDF 31 depuis le fichier exact de 200 pages, puis revenir intégrer et comparer les pages 27–28."
+}
