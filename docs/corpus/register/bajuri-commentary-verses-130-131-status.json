@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "work_id": "burda-bajuri-commentary",
+  "range": {"verses": [130, 131], "pdf_page": 64, "printed_page": 63},
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=64",
+    "mode": "direct visual inspection of scanned page",
+    "status": "image_inspected"
+  },
+  "entries": [
+    {"verse":130,"source":"PDF p.64 image inspected","arabic_transcription":"transcribed","french_translation":"draft translated from Arabic","comparison":"source image checked; comparison with another edition pending","validation":"pending independent philological review","integration":"editorial documentation only; not yet in reader UI","tests":"not run"},
+    {"verse":131,"source":"PDF p.64 image inspected","arabic_transcription":"transcribed","french_translation":"draft translated from Arabic","comparison":"source image checked; comparison with another edition pending","validation":"pending independent philological review","integration":"editorial documentation only; not yet in reader UI","tests":"not run"}
+  ],
+  "commentary": {
+    "arabic_transcription":"two paragraphs transcribed from the same scanned page",
+    "french_translation":"two paragraphs translated directly from Arabic",
+    "comparison":"visual source comparison completed; second witness not consulted",
+    "validation":"pending",
+    "integration":"not integrated into app reader",
+    "tests":"not run"
+  },
+  "notes": [
+    "The verse reads حرف جسم in the scan; the commentator's explanatory paraphrase reads طرف جسم. Both readings are retained in their respective locations.",
+    "The unusual word مُنْعَجِم is retained; its explanation is rendered conservatively.",
+    "No dictionary verse keys were added or changed.",
+    "main, release and production untouched."
+  ]
+}
