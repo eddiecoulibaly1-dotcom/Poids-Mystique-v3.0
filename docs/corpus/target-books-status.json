@@ -191,7 +191,25 @@
       "solution18572": "Exact Library file Livre solution 18572.pdf verified; num_pages=150; requested title/author retained.",
       "registryCommit": "c332a43c5e5fbe68ac5cdfafd3617e4898aa65af",
       "branchHeadAfterContentChanges": "16651660f77435353327a57912ab4d7cec927995",
-      "branchHeadAfterCorpusChanges": "5662f04d8e1eb7e672270c73a44c63900294fcb5"
+      "branchHeadAfterCorpusChanges": "5662f04d8e1eb7e672270c73a44c63900294fcb5",
+      "currentRun": {
+        "date": "2026-12-16T15:50:00Z",
+        "branch": "dev/mudariyya-witness-collation-031-033-039-040-2026-12-16-1453",
+        "head": "b176036a3d9a9affe8634702068c5b06dfc7d1ac",
+        "batch": "Al-Mudariyya verses 34–41; French dictionary entries 34–38 and 41 revised from Arabic; verses 39 retained and 40 remains variant-dependent.",
+        "commits": {
+          "translation": "a80d4be576ac2ec52b959416b0d8ad9cc39feb48",
+          "report": "26321fcff0d5cec53ddf5155bb9e644f05ac3ae4",
+          "register": "b176036a3d9a9affe8634702068c5b06dfc7d1ac",
+          "catalog": "9e3eacfe72a7c2ffa549832ce2ae48c94e89c37f"
+        },
+        "ci": "Android preview workflow run #236 failed at TypeScript check; engine tests and Expo/EAS build skipped.",
+        "preview": "Not deployed.",
+        "apk": "Unavailable; no APK generated or verified.",
+        "production": "untouched",
+        "main": "untouched",
+        "release": "untouched"
+      }
     }
   },
   "works": [
@@ -436,7 +454,7 @@
           "comparison": "Cairo printed witness compared. Verse 40's DOCX, Cairo and al-Bajuri readings remain distinct; verse 41 nominative ellipsis noted.",
           "validation": "Independent philological validation pending; not counted as complete.",
           "readerIntegration": "French dictionary updated for keys 34–38 and 41; Arabic dictionary unchanged because keys already existed. Reader rendering not verified.",
-          "tests": "TypeScript, test:engine, RTL, navigation, Original/French selector and regression not run.",
+          "tests": "GitHub Actions run 236 (push commit a80d4be, 2026-12-16): npm install succeeded; TypeScript failed before test:engine/export/EAS. Errors: arabicTranscriptions.ts line 34 TS1005 ':' expected; frenchTranslations.ts line 35 TS1005 ',' expected and ':' expected; corpus.ts line 76 TS1005 comma/colon/identifier and unterminated string. RTL, navigation, selector and regression not reached.",
           "documentation": "docs/corpus/burda/al-mudariyya-verses-034-041-cairo-witness-collation-ar-fr-2026-12-16.md",
           "register": "docs/corpus/register/mudariyya-verses-034-041-cairo-witness-status.json",
           "commits": {
@@ -444,8 +462,9 @@
             "documentation": "26321fcff0d5cec53ddf5155bb9e644f05ac3ae4",
             "register": "b176036a3d9a9affe8634702068c5b06dfc7d1ac"
           },
-          "preview": "Not deployed or verified.",
-          "apk": "Unavailable; no build/download/integrity verification."
+          "preview": "Not deployed in this cycle.",
+          "apk": "Unavailable; workflow stopped at TypeScript check, EAS build/download/artifact steps skipped.",
+          "blocker": "Pre-existing malformed dictionary entries and an unescaped apostrophe in src/corpus.ts require a separate source-level repair; ambiguous orphan entries must be reconciled against original source before changing keys."
         }
       },
       "previousIntegratedBatch": {
