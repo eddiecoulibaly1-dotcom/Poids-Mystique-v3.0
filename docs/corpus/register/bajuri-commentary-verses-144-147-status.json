@@ -1,0 +1,75 @@
+{
+  "work": "Poids Mystique v3.0",
+  "work_id": "burda-bajuri-commentary",
+  "range": {
+    "verses": [
+      144,
+      145,
+      146,
+      147
+    ],
+    "pdf_page": 67,
+    "printed_page": 66
+  },
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+    "mode": "page image",
+    "status": "consulted"
+  },
+  "entries": [
+    {
+      "verse": 144,
+      "source": "consulted",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated",
+      "comparison": "poem_and_commentary_same_page",
+      "validation": "pending_independent_witness",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 145,
+      "source": "consulted",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated",
+      "comparison": "poem_and_commentary_same_page",
+      "validation": "pending_independent_witness",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 146,
+      "source": "consulted",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated",
+      "comparison": "poem_commentary_compared_lemma_discrepancy_noted",
+      "validation": "pending_independent_witness",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 147,
+      "source": "consulted",
+      "arabic_transcription": "transcribed_from_page_image",
+      "french_translation": "translated",
+      "comparison": "poem_and_commentary_same_page",
+      "validation": "pending_independent_witness",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Comments 141–143 already documented; this lot begins at 144.",
+    "Comments 142–143 visible on source page are intentionally omitted to avoid duplication.",
+    "Page printed 67 contains comments 148–152 and is next.",
+    "Verse 146 commentary glosses أنت as أأنت although quoted verse reads إن آت; discrepancy retained.",
+    "Verse 145: السلم translated as salam, advance-payment sale.",
+    "Theological explanation in verse 146 attributed to al-Bajuri."
+  ],
+  "protected_targets_untouched": [
+    "main",
+    "release",
+    "production"
+  ]
+}
