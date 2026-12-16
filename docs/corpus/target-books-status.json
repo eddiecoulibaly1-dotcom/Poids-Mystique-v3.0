@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T10:49:12Z",
-  "branch": "dev/bajuri-commentary-148-152-page67-ar-fr-2026-12-16-1049",
+  "updatedAt": "2026-12-16T12:45:00Z",
+  "branch": "dev/burda-additional-verses-162-168-final-page-collation-2026-12-16-1245",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -1602,5 +1602,37 @@
       "Verse 145 al-salam explained as advance-payment sale.",
       "Verse 146 commentary says أنت while quoted poem reads إن آت; discrepancy retained."
     ]
+  },
+  "latestBurdaAdditionalVerses162to168": {
+    "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 71 / printed folio 70, direct page image",
+    "verses": [
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168
+    ],
+    "arabicTranscription": "7/7 existing dictionary keys compared line-by-line with the source image; no new Arabic keys required",
+    "frenchTranslation": "7/7 existing translations compared; no French dictionary wording changed in this batch",
+    "comparison": "The final page confirms the additional-verse sequence and the closing note on the four winds and poetic closure.",
+    "validation": "Independent philological validation pending",
+    "integration": "All seven Arabic/French keys already exist in dictionaries; a missing comma after key 161 was detected and repaired in frenchTranslations.ts. UI rendering not yet tested.",
+    "tests": "JSON validation performed in automation; TypeScript/typecheck, engine, RTL, navigation, selector and regression not run",
+    "documentation": "docs/corpus/burda/al-burda-additional-verses-162-168-final-page-ar-fr.md",
+    "register": "docs/corpus/register/al-burda-additional-verses-162-168-status.json",
+    "commits": {
+      "document": "ccf328675702f2d4c6650f3ce2b4a111ce68862b",
+      "register": "3ffc4271d309815b1c7b20cf86eb8cc9d988fa04"
+    },
+    "importantNotes": [
+      "Verse 168 says 160 verses while the principal poem count is 161; discrepancy retained without correction.",
+      "Final commentary note translated; its opening sentence begins on previous page and is marked incomplete.",
+      "No English translation used."
+    ],
+    "production": "untouched",
+    "release": "untouched",
+    "main": "untouched"
   }
 }
