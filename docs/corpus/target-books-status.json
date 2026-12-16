@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:52:55Z",
-  "branch": "dev/corpus-integrity-2026-12-07",
+  "updatedAt": "2026-12-16T01:53:26Z",
+  "branch": "dev/mudariyya-021-030-print-witness-collation-2026-12-16-0153",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -915,25 +915,17 @@
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
   "burdaVerses131to140DocumentationCommit": "129ee9850400dc98b1e24fab58d7d99a95a9b795",
   "latestCycle": {
-    "date": "2026-12-10T12:56:00Z",
-    "branch": "dev/corpus-integrity-2026-12-07",
-    "work": "Jawshan al-Kabīr — pages PDF 130–133",
-    "sourceLibraryFile": "libfile_6c387a1110fc8191ada2a5eb9fa2ea10",
-    "sourceImagesInspected": [
-      130,
-      131,
-      132,
-      133
+    "date": "2026-12-16T01:53:26Z",
+    "branch": "dev/mudariyya-021-030-print-witness-collation-2026-12-16-0153",
+    "work": "Al-Mudariyya verses 21–30 print-witness collation",
+    "commits": [
+      "0fe9defbf27cfb1abaf0b6a267bdd029cc9631d1",
+      "d27fb3d26afe66048f99f6bf8d0ae0558662bbda"
     ],
-    "arabicTranscription": "4/4 depuis les images.",
-    "frenchTranslation": "4/4 depuis l'arabe.",
-    "comparison": "Source visuelle comparée ; anglais/translittération secondaires.",
-    "validation": "En attente de relecture indépendante.",
-    "integration": "Dictionnaires arabe et français mis à jour.",
-    "tests": "Non exécutés.",
-    "preview": "Non vérifiée.",
-    "apk": "Non disponible pour ce HEAD.",
-    "production": "Intacte."
+    "tests": "not_run_documentation_only",
+    "production": "untouched",
+    "release": "untouched",
+    "apk": "unavailable"
   },
   "lastAutomationAudit": {
     "at": "2026-12-10T05:01:50Z",
@@ -1172,7 +1164,7 @@
     "production": "intacte",
     "branchAuditNote": "La branche de travail dev/corpus-integrity-2026-12-07 est lisible et utilisée. mainHead reste f5558c006394c759f2d22c28669b496ddb58dda5. Le nom content/four-books-integration-cycle11 apparaît dans la recherche des branches, mais la lecture du registre à cette référence échoue en 404; son contenu n’est donc pas validé."
   },
-  "nextPriority": "Continue first-priority qasidas: independently resolve Al-Mudariyya verses 16–18 and remaining flagged verses, then reconcile Al-Burda 124–161 and additional lines, and validate Al-Muhammadiyya verse 8. Obtain the actual al-Bajuri commentary pages before claiming any commentary translation. Only then resume Kitab al-Ajnas interior pages.",
+  "nextPriority": "Al-Burda al-Bajuri commentary verses 11–15 if the Arabic facsimile can be read; otherwise continue the next uncollated Al-Mudariyya verses 31–41 and resolve documented variants. Then Ajnas pages 5–20 reconciliation, pages 21–22.",
   "latestMudariyyaRecensionCollation": {
     "timestamp": "2026-12-10T23:46:00Z",
     "sourceFile": "Al Bourda.docx",
@@ -1302,5 +1294,24 @@
     "apk": "Indisponible; no build/download/integrity verification.",
     "production": "untouched"
   },
-  "latestRegistryCommit": "pending"
+  "latestRegistryCommit": "pending",
+  "latestMudariyyaVerses021to030": {
+    "source": "Al Bourda.docx, physical page 9/10; printed witness pp.42–43; Mashraba independent online witness",
+    "range": "21–30",
+    "sourceArabic": "10/10",
+    "frenchTranslation": "10/10; re-collated from Arabic",
+    "comparison": "10/10; print order retained",
+    "variants": [
+      "Verses 21–23 order differs in the open Mashraba witness; print order retained.",
+      "Verse 25: printed لقاريها وسامعها والمسلمين retained over alternate لتاليها ... والمرسلين.",
+      "Verse 27: printed أتيت retained over alternate أتت.",
+      "Verse 28: third-person أتى retained; subject not explicit.",
+      "Verse 24: scope of بحقك requires commentary."
+    ],
+    "validation": "pending independent philological review",
+    "integration": "keys 21–30 already exist in both Arabic and French dictionaries; no duplicate keys or dictionary replacement",
+    "tests": "not run; documentary-only changes",
+    "documentCommit": "0fe9defbf27cfb1abaf0b6a267bdd029cc9631d1",
+    "registerCommit": "d27fb3d26afe66048f99f6bf8d0ae0558662bbda"
+  }
 }
