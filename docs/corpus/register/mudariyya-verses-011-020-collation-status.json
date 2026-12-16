@@ -1,0 +1,131 @@
+{
+  "work": "Al-Mudariyya",
+  "source": {
+    "file": "Al Bourda.docx",
+    "physical_pages": "8–9 of 10",
+    "source_ref": "Library extraction turn22file0"
+  },
+  "range": {
+    "verses": [
+      11,
+      20
+    ]
+  },
+  "items": [
+    {
+      "verse": 11,
+      "source": "located",
+      "arabic_transcription": "present_in_source_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary",
+      "comparison": "matched_at_extraction_level",
+      "validation": "pending_independent_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 12,
+      "source": "located",
+      "arabic_transcription": "present_in_source_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary",
+      "comparison": "matched_at_extraction_level",
+      "validation": "pending_independent_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 13,
+      "source": "located",
+      "arabic_transcription": "present_in_source_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary",
+      "comparison": "matched_at_extraction_level",
+      "validation": "pending_independent_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 14,
+      "source": "located",
+      "arabic_transcription": "present_in_source_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary",
+      "comparison": "matched_at_extraction_level",
+      "validation": "pending_independent_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 15,
+      "source": "located",
+      "arabic_transcription": "present_in_source_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary",
+      "comparison": "matched_at_extraction_level",
+      "validation": "pending_independent_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 16,
+      "source": "located",
+      "arabic_transcription": "present_in_source_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary",
+      "comparison": "provisional_uncertainty_recorded",
+      "validation": "pending_independent_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 17,
+      "source": "located",
+      "arabic_transcription": "present_in_source_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary",
+      "comparison": "provisional_uncertainty_recorded",
+      "validation": "pending_independent_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 18,
+      "source": "located",
+      "arabic_transcription": "present_in_source_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary",
+      "comparison": "provisional_uncertainty_recorded",
+      "validation": "pending_independent_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 19,
+      "source": "located",
+      "arabic_transcription": "present_in_source_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary",
+      "comparison": "matched_at_extraction_level",
+      "validation": "pending_independent_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    },
+    {
+      "verse": 20,
+      "source": "located",
+      "arabic_transcription": "present_in_source_and_app_dictionary",
+      "french_translation": "present_in_app_dictionary",
+      "comparison": "matched_at_extraction_level",
+      "validation": "pending_independent_review",
+      "integration": "already_present_no_duplicate_change",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Verse 16: syntax of أو يذروا uncertain.",
+    "Verse 17: referent of الفَرْش unresolved.",
+    "Verse 18: syntactic construction requires commentary check.",
+    "No new dictionary keys created; this is a collation and validation lot, not ten newly translated verses."
+  ],
+  "overall": {
+    "source": "10/10",
+    "arabic": "10/10",
+    "french": "10/10",
+    "comparison": "10/10 initial",
+    "validation": "pending",
+    "integration": "existing",
+    "tests": "not_run"
+  }
+}
