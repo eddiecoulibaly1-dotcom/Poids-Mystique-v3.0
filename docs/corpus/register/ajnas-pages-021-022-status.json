@@ -1,0 +1,28 @@
+{
+  "work": "Kitāb al-Ajnās",
+  "source_file": "کتاب_الاجناس__arbic(1).pdf",
+  "requested_source_alias": "کتاب_الاجناس__arbic.pdf",
+  "source_variant_pages": 150,
+  "pages": {
+    "21": {
+      "source": "examined",
+      "arabic_transcription": "complete; central non-Arabic sequence illegible and marked",
+      "french_translation": "complete with lexical reservation on يا منسخ",
+      "comparison": "visual first pass",
+      "validation": "pending independent review",
+      "integration": "not integrated",
+      "tests": "not run"
+    },
+    "22": {
+      "source": "examined",
+      "arabic_transcription": "incipit only; remainder uncertain from 512px scan",
+      "french_translation": "not counted",
+      "comparison": "pending higher-resolution review",
+      "validation": "pending",
+      "integration": "not integrated",
+      "tests": "not run"
+    }
+  },
+  "next": "Re-read page 22 at higher resolution; then continue pages 23–24 only after checking existing keys and registers.",
+  "note": "This 150-page Library variant is not assumed byte-identical to the similarly named requested file without checksum comparison."
+}
