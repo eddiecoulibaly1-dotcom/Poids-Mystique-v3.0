@@ -1,0 +1,62 @@
+{
+  "work": "Al-Burda — Mukhtaṣar Sharḥ al-Burda d'Ibrāhīm al-Bājūrī",
+  "source": "PDF arabe Bajuri_Sharh-alBurda_2.pdf",
+  "source_url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+  "source_accessed_at": "2026-12-16T06:47:59Z",
+  "scope": "commentary verses 125-129, including two cited notes and their translation",
+  "entries": {
+    "125": {
+      "source": "Arabic PDF lines/page-image accessible; primary witness read",
+      "arabic_transcription": "complete for verse and commentary excerpt",
+      "french_translation": "complete for available commentary excerpt",
+      "comparison": "checked against poem text in same PDF; variants at 125 and 127 retained",
+      "validation": "independent philological review pending",
+      "integration": "documentation only; reader dictionaries not modified",
+      "tests": "not run"
+    },
+    "126": {
+      "source": "Arabic PDF lines/page-image accessible; primary witness read",
+      "arabic_transcription": "complete for verse and commentary excerpt",
+      "french_translation": "complete for available commentary excerpt",
+      "comparison": "checked against poem text in same PDF; variants at 125 and 127 retained",
+      "validation": "independent philological review pending",
+      "integration": "documentation only; reader dictionaries not modified",
+      "tests": "not run"
+    },
+    "127": {
+      "source": "Arabic PDF lines/page-image accessible; primary witness read",
+      "arabic_transcription": "complete for verse and commentary excerpt",
+      "french_translation": "complete for available commentary excerpt",
+      "comparison": "checked against poem text in same PDF; variants at 125 and 127 retained",
+      "validation": "independent philological review pending",
+      "integration": "documentation only; reader dictionaries not modified",
+      "tests": "not run"
+    },
+    "128": {
+      "source": "Arabic PDF lines/page-image accessible; primary witness read",
+      "arabic_transcription": "complete for verse and commentary excerpt",
+      "french_translation": "complete for available commentary excerpt",
+      "comparison": "checked against poem text in same PDF; variants at 125 and 127 retained",
+      "validation": "independent philological review pending",
+      "integration": "documentation only; reader dictionaries not modified",
+      "tests": "not run"
+    },
+    "129": {
+      "source": "Arabic PDF lines/page-image accessible; primary witness read",
+      "arabic_transcription": "complete for verse and commentary excerpt",
+      "french_translation": "complete for available commentary excerpt",
+      "comparison": "checked against poem text in same PDF; variants at 125 and 127 retained",
+      "validation": "independent philological review pending",
+      "integration": "documentation only; reader dictionaries not modified",
+      "tests": "not run"
+    }
+  },
+  "next": "Continue commentary verses 130-134 only after reconciling the existing lexical-collation branch and confirming no dedicated commentary file exists.",
+  "policy": {
+    "main": "untouched",
+    "release": "untouched",
+    "production": "untouched",
+    "preview": "not deployed",
+    "apk": "unavailable"
+  }
+}
