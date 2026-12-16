@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:52:55Z",
-  "branch": "dev/corpus-integrity-2026-12-07",
+  "updatedAt": "2026-12-16T02:48:00Z",
+  "branch": "dev/ajnas-pages-021-022-scan-ar-fr-2026-12-16-0248",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -479,27 +479,23 @@
       ],
       "pages": 200,
       "latestBatch": {
-        "pages": [
-          2,
-          5,
-          6
+        "pdfPages": [
+          21,
+          22
         ],
-        "source": "Library file file_000000008090824384ce16fdb0227291; Files reports num_pages=200. Page images 2, 5 and 6 visually inspected.",
-        "arabicTranscription": {
-          "page2": "complete",
-          "page5": "partial",
-          "page6": "not transcribed"
-        },
-        "frenchTranslation": {
-          "page2": "complete and integrated",
-          "page5": "partial working draft, not integrated",
-          "page6": "not started"
-        },
-        "comparison": "Visual source comparison on cover p.2; partial visual reading p.5; p.6 image inspected only.",
-        "validation": "Page 2 transcription only; attribution unverified. Pages 5–6 pending.",
-        "integration": "Page 2 integrated into both dictionaries; catalog pages corrected from 150 to 200. available remains false.",
-        "tests": "Not run.",
-        "reviewDocument": "docs/corpus/ajnas/pages-002-006-source-review-fr.md"
+        "source": "Library file کتاب_الاجناس__arbic(1).pdf, 150 pages; images of PDF pages 21–22 inspected. This is the Library copy variant; byte identity with the exact requested filename without suffix remains unverified.",
+        "arabicTranscription": "Page 21 transcribed; central non-Arabic string marked illegible. Page 22 incipit transcribed only; remainder requires higher-resolution inspection.",
+        "frenchTranslation": "Page 21 translated, with provisional lexical rendering of يا منسخ. Page 22 not counted as translated.",
+        "comparison": "Page 21 visually compared with scan. Page 22 image inspected but transcription incomplete.",
+        "validation": "Independent philological validation pending.",
+        "applicationIntegration": "Not integrated into Original/French dictionaries because the central sequence is illegible and page 22 remains incomplete.",
+        "tests": "TypeScript, test:engine, RTL, navigation, selector and regression not run.",
+        "documentation": "docs/corpus/ajnas/pages-021-ar-fr.md",
+        "registry": "docs/corpus/register/ajnas-pages-021-022-status.json",
+        "commits": {
+          "document": "98e8c00558c1e1281d055fc173f159096b9cc6c7",
+          "pageRegister": "d376f52b18fae2de5e3b61174bcf2351d4157504"
+        }
       }
     },
     {
@@ -1149,28 +1145,15 @@
     "corpusChangesHead": "5662f04d8e1eb7e672270c73a44c63900294fcb5"
   },
   "latestCycleExecution": {
-    "date": "2026-12-11T07:53:00Z",
-    "branch": "dev/corpus-integrity-2026-12-07",
-    "work": "Al-Burda — collation des vers 144–150 depuis le XML natif du DOCX et correction des traductions 144–145.",
-    "source": "Al Bourda.docx, word/document.xml, paragraphes Word 160–166; page PDF rendue 7/10 OCR dégradé. Source brute matérialisée et XML extrait directement.",
-    "arabicTranscription": "7/7 confrontées au XML; aucune modification du dictionnaire arabe.",
-    "frenchTranslation": "7/7 relues; 2 traductions corrigées et intégrées; 5 conservées.",
-    "commentary": "Notes lexicales sur لم تسم et السلم issues de commentaires grammaticaux secondaires; ne pas les attribuer à Al-Bâjûrî. Commentaire original d’Al-Bâjûrî non transcrit dans ce lot.",
-    "comparison": "7/7 comparées; les références secondaires confirment les leçons et éclairent les deux termes litigieux.",
-    "validation": "Validation indépendante finale en attente.",
-    "integration": "Dictionnaire français mis à jour pour les clés 144–145; documentation créée; dictionnaire arabe inchangé.",
-    "documentation": "docs/corpus/burda/al-burda-verses-144-150-source-collation-2026-12-11.md",
-    "commits": {
-      "french": "e75421f687a2cf93d68603d027e241a865b065ab",
-      "documentation": "e008e5a1895b9c34fd842c71d8b043a0895741f9"
-    },
-    "branchHeadBeforeRegistryUpdate": "e008e5a1895b9c34fd842c71d8b043a0895741f9",
-    "tests": "TypeScript, test:engine, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
-    "ci": "Non vérifiée.",
-    "preview": "Non vérifiée; aucun déploiement déclenché.",
-    "apk": "Indisponible; aucun APK compilé et vérifié.",
-    "production": "intacte",
-    "branchAuditNote": "La branche de travail dev/corpus-integrity-2026-12-07 est lisible et utilisée. mainHead reste f5558c006394c759f2d22c28669b496ddb58dda5. Le nom content/four-books-integration-cycle11 apparaît dans la recherche des branches, mais la lecture du registre à cette référence échoue en 404; son contenu n’est donc pas validé."
+    "task": "Ajnas pages 21–22 scan review",
+    "sourceAudit": "Library scan variant (1) confirmed 150 pages; page images reviewed.",
+    "result": "Page 21 fully transcribed/translated with one marked illegible string; page 22 incipit only.",
+    "noDuplicate": true,
+    "production": "untouched",
+    "main": "untouched",
+    "release": "untouched",
+    "preview": "not deployed",
+    "apk": "unavailable"
   },
   "nextPriority": "Continue first-priority qasidas: independently resolve Al-Mudariyya verses 16–18 and remaining flagged verses, then reconcile Al-Burda 124–161 and additional lines, and validate Al-Muhammadiyya verse 8. Obtain the actual al-Bajuri commentary pages before claiming any commentary translation. Only then resume Kitab al-Ajnas interior pages.",
   "latestMudariyyaRecensionCollation": {
