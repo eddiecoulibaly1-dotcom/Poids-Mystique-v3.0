@@ -48,8 +48,8 @@
       "french_translation": "readable prose translated; claims attributed to author",
       "comparison": "first visual collation",
       "validation": "pending independent review",
-      "integration": "integrated into Original/French dictionaries; uncertain heading word marked",
-      "tests": "not run; dictionary source modified"
+      "integration": "integrated into src/asset/arabicTranscriptions.ts and src/asset/frenchTranslations.ts; uncertain heading word marked",
+      "tests": "not run; typecheck pending"
     },
     "26": {
       "source": "220 dpi scan examined",
@@ -57,8 +57,8 @@
       "french_translation": "readable prose translated; proper names transliterated provisionally",
       "comparison": "first visual collation",
       "validation": "pending independent review",
-      "integration": "integrated into Original/French dictionaries; uncertain names and cut-off sentence marked",
-      "tests": "not run; dictionary source modified"
+      "integration": "integrated into both dictionaries; uncertain proper-name sequence and cut-off sentence explicitly marked",
+      "tests": "not run; typecheck pending"
     }
   },
   "next": "Continue page 27 to complete the sentence cut off on page 26 and the chapter IV instructions. Then pages 28-29. Keep page 25-26 out of the reader dictionaries until a second transcription pass confirms the proper names and unclear title. Return to Al-Burda commentary when the PDF page image can be accessed."
