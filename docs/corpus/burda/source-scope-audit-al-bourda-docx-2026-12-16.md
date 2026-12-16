@@ -27,3 +27,15 @@ Le registre GitHub existant documente séparément une source PDF arabe numéris
 - Tests et lecteur : non exécutés dans ce lot documentaire.
 
 Ce rapport corrige la portée de la source; il ne déclare aucun ouvrage ni commentaire terminé.
+
+
+## Vérification complémentaire du PDF arabe cité dans le registre
+
+Le PDF source `Bajuri_Sharh-alBurda_2.pdf` est accessible à l'URL déjà enregistrée dans le registre : https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf. Il annonce 73 pages physiques.
+
+Le contrôle visuel des dernières pages a donné :
+- PDF p.71 (folio imprimé 70) : page arabe remplie; elle contient les vers additionnels 162–168 et la note finale du commentaire d'al-Bājūrī. Cette page avait déjà été collationnée dans le lot précédent.
+- PDF p.72 : image quasiment blanche, sans texte exploitable.
+- PDF p.73 : capture non accessible dans cette vérification; aucun contenu supplémentaire ne peut être affirmé.
+
+Conclusion : le commentaire documenté atteint sa note finale sur la page PDF 71. Il n'y a pas de nouvelle tranche de commentaire lisible aux pages immédiatement suivantes. Le blocage n'est donc pas l'absence totale du PDF, mais l'absence d'un nouveau passage source lisible après sa page finale connue. Le compte rendu du cycle distingue désormais le DOCX de 10 pages rendues du PDF arabe de 73 pages.
