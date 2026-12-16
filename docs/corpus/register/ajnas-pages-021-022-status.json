@@ -1,6 +1,6 @@
 {
   "work": "Kitāb al-Ajnās",
-  "source_file": "کتاب_الاجناس__arbic(1).pdf",
+  "source_file": "کتاب_الاجناس__arbic.pdf",
   "requested_source_alias": "کتاب_الاجناس__arbic.pdf",
   "source_variant_pages": 150,
   "pages": {
@@ -10,19 +10,23 @@
       "french_translation": "complete with lexical reservation on يا منسخ",
       "comparison": "visual first pass",
       "validation": "pending independent review",
-      "integration": "not integrated",
+      "integration": "integrated in Arabic and French dictionaries on branch dev/ajnas-pages-022-024-highres-ar-fr-2026-12-16-0551",
       "tests": "not run"
     },
     "22": {
-      "source": "examined",
-      "arabic_transcription": "incipit only; remainder uncertain from 512px scan",
-      "french_translation": "not counted",
-      "comparison": "pending higher-resolution review",
-      "validation": "pending",
-      "integration": "not integrated",
+      "source": "high-resolution 220 dpi scan examined",
+      "arabic_transcription": "full readable body transcribed; rare readings flagged",
+      "french_translation": "full readable body translated",
+      "comparison": "first visual collation",
+      "validation": "pending independent review",
+      "integration": "integrated in Arabic and French dictionaries on branch dev/ajnas-pages-022-024-highres-ar-fr-2026-12-16-0551",
       "tests": "not run"
     }
   },
-  "next": "Re-read page 22 at higher resolution; then continue pages 23–24 only after checking existing keys and registers.",
-  "note": "This 150-page Library variant is not assumed byte-identical to the similarly named requested file without checksum comparison."
+  "next": "Continue with page 27; see docs/corpus/ajnas/pages-022-024-highres-ar-fr.md and pages-025-026-highres-ar-fr.md for the superseding high-resolution work.",
+  "note": "This 150-page Library variant is not assumed byte-identical to the similarly named requested file without checksum comparison.",
+  "duplicate_library_name": "کتاب_الاجناس__arbic(1).pdf",
+  "physical_pages": 200,
+  "source_sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e",
+  "pagination_note": "Les deux noms Library ont la même empreinte SHA-256; la source exacte comporte 200 pages physiques, et non 150."
 }
