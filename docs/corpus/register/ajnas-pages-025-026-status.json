@@ -1,65 +1,19 @@
 {
-  "work": "Kitāb al-Ajnās",
-  "source_file": "کتاب_الاجناس__arbic.pdf",
-  "source_sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e",
-  "physical_pages": 200,
-  "user_expected_pages": 150,
-  "pagination_note": "Le fichier exact demandé est présent dans la Library et comporte 200 pages physiques. Ne pas le tronquer silencieusement à 150 pages.",
-  "pages": {
-    "21": {
-      "source": "scan examined",
-      "arabic_transcription": "complete readable text; non-Arabic sequence illegible",
-      "french_translation": "complete readable text",
-      "comparison": "first visual collation",
-      "validation": "pending independent review",
-      "integration": "integrated in both dictionaries",
-      "tests": "not run"
-    },
-    "22": {
-      "source": "220 dpi scan examined",
-      "arabic_transcription": "complete readable text; rare lexical readings flagged",
-      "french_translation": "complete readable text",
-      "comparison": "first visual collation",
-      "validation": "pending independent review",
-      "integration": "integrated in both dictionaries",
-      "tests": "not run"
-    },
-    "23": {
-      "source": "220 dpi scan examined",
-      "arabic_transcription": "prose and invocation transcribed; central name sequence illegible",
-      "french_translation": "readable prose translated; uncertain rare terms flagged",
-      "comparison": "first visual collation",
-      "validation": "pending independent review",
-      "integration": "integrated in both dictionaries",
-      "tests": "not run"
-    },
-    "24": {
-      "source": "220 dpi scan examined",
-      "arabic_transcription": "chapter III opening and continuation transcribed; name sequence illegible; phrase continues on page 25",
-      "french_translation": "readable text translated; continuation deferred",
-      "comparison": "first visual collation",
-      "validation": "pending independent review",
-      "integration": "integrated in both dictionaries",
-      "tests": "not run"
-    },
-    "25": {
-      "source": "220 dpi scan examined",
-      "arabic_transcription": "readable prose transcribed; chapter IV heading parenthetical unclear",
-      "french_translation": "readable prose translated; claims attributed to author",
-      "comparison": "first visual collation",
-      "validation": "pending independent review",
-      "integration": "integrated into src/asset/arabicTranscriptions.ts and src/asset/frenchTranslations.ts; uncertain heading word marked",
-      "tests": "not run; typecheck pending"
-    },
-    "26": {
-      "source": "220 dpi scan examined",
-      "arabic_transcription": "prose transcribed; 30-name sequence only partly legible; final sentence cut off",
-      "french_translation": "readable prose translated; proper names transliterated provisionally",
-      "comparison": "first visual collation",
-      "validation": "pending independent review",
-      "integration": "integrated into both dictionaries; uncertain proper-name sequence and cut-off sentence explicitly marked",
-      "tests": "not run; typecheck pending"
-    }
+  "work":"Kitāb al-Ajnās",
+  "source_file":"کتاب_الاجناس__arbic.pdf",
+  "source_sha256":"932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e",
+  "physical_pages":200,
+  "user_expected_pages":150,
+  "pagination_note":"Le PDF exact compte 200 pages physiques ; aucune troncature à 150 pages.",
+  "pages":{
+    "21":{"source":"scan examined","arabic_transcription":"complete readable text; non-Arabic sequence illegible","french_translation":"complete readable text","comparison":"first visual collation","validation":"pending independent review","integration":"integrated in both dictionaries","tests":"not run"},
+    "22":{"source":"220 dpi scan examined","arabic_transcription":"complete readable text; rare lexical readings flagged","french_translation":"complete readable text","comparison":"first visual collation","validation":"pending independent review","integration":"integrated in both dictionaries","tests":"not run"},
+    "23":{"source":"220 dpi scan examined","arabic_transcription":"prose and invocation transcribed; central name sequence illegible","french_translation":"readable prose translated; uncertain rare terms flagged","comparison":"first visual collation","validation":"pending independent review","integration":"integrated in both dictionaries","tests":"not run"},
+    "24":{"source":"220 dpi scan examined","arabic_transcription":"chapter III opening and continuation transcribed; name sequence illegible; phrase continues on page 25","french_translation":"readable text translated; continuation deferred","comparison":"first visual collation","validation":"pending independent review","integration":"integrated in both dictionaries","tests":"not run"},
+    "25":{"source":"220 dpi scan examined","arabic_transcription":"readable prose transcribed; chapter IV heading parenthetical unclear","french_translation":"readable prose translated; claims attributed to author","comparison":"first visual collation","validation":"pending independent review","integration":"integrated into both dictionaries; uncertain heading marked","tests":"not run; typecheck pending"},
+    "26":{"source":"220 dpi scan examined","arabic_transcription":"prose transcribed; 30-name sequence partly legible; final sentence cut off","french_translation":"readable prose translated; proper names provisional","comparison":"first visual collation","validation":"pending independent review","integration":"integrated into both dictionaries; uncertain sequence and cut-off marked","tests":"not run; typecheck pending"},
+    "27":{"source":"scan image inspected","arabic_transcription":"partial: chapter III heading and opening paragraph; 30-name list omitted pending legibility","french_translation":"partial: opening paragraph translated from Arabic","comparison":"pending","validation":"pending","integration":"not integrated","tests":"not run","uncertainties":["phrase وبها خلقوا طاعة عليهم is grammatically unusual","الزهرة identification not independently confirmed"]},
+    "28":{"source":"scan image inspected","arabic_transcription":"partial: opening of explanatory paragraph","french_translation":"partial: opening paragraph translated from Arabic","comparison":"pending","validation":"pending","integration":"not integrated","tests":"not run","uncertainties":["word read تجبب uncertain; continuation not transcribed"]}
   },
-  "next": "Continue page 27 to complete the sentence cut off on page 26 and the chapter IV instructions. Then pages 28-29. Keep page 25-26 out of the reader dictionaries until a second transcription pass confirms the proper names and unclear title. Return to Al-Burda commentary when the PDF page image can be accessed."
+  "next":"Continue page 28 from the end of the transcribed excerpt, then page 29. Do not duplicate pages 25-26; their prior register already records them as integrated."
 }
