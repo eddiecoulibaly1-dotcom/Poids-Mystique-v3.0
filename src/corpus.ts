@@ -37,7 +37,7 @@ export const CORPUS: CorpusBook[] = [
     title: 'Al-Bourda — Cheikh Samba Diagne',
     subtitle: 'La Bourdah',
     pages: 87,
-    source: '87 images de pages repérées dans le dépôt Miftah-al-huruf. Leur transfert dans Poids Mystique reste à effectuer.',
+    source: 'Poème complet à intégrer (161 vers et vers additionnels). Un premier lot distinct du commentaire d’al-Bājūrī est transcrit et traduit : notes 17–20, pages imprimées 36–37 du PDF Bajuri_Sharh-alBurda_2.pdf. Le corpus complet reste incomplet.',
     available: false
   },
   {
