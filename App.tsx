@@ -17,6 +17,7 @@ import { CORPUS } from './src/corpus';
 import { CORPUS_PAGES } from './src/asset/corpusPages';
 import { getFrenchTranslation } from './src/asset/frenchTranslations';
 import { getArabicTranscription } from './src/asset/arabicTranscriptions';
+import { BAJURI_COMMENTARY_013_015 } from './src/asset/bajuriCommentary013To015';
 import { loadHistory, saveHistory, type SavedCalculation } from './src/storage';
 
 const GREEN = '#0D2A22';
@@ -138,6 +139,15 @@ function Corpus({ onBack }: { onBack: () => void }) {
         </View>
         <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (book.pages ?? 1)) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} /></> : null}
       </Card>
+      {selected === 'burda' && page === 37 ? <Card>
+        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — page 37</Text>
+        {BAJURI_COMMENTARY_013_015.items.map(item => <View key={item.note} style={{ marginBottom: 18 }}>
+          <Text style={styles.label}>Note {item.note} · vers {item.associatedVerse}</Text>
+          <Text style={styles.arabicCorpusText}>{item.arabicVerse}</Text>
+          <Text style={viewMode === 'french' ? styles.translation : styles.arabicCorpusText}>{viewMode === 'french' ? item.french : item.arabicCommentary}</Text>
+        </View>)}
+        <Text style={styles.muted}>Transcription issue du texte arabe indexé. Contrôle visuel du fac-similé et validation indépendante encore en attente.</Text>
+      </Card> : null}
       {selected !== 'barhout' && !(arabic && hasFrench) ? <Card>
         <Text style={styles.cardTitle}>Traduction française</Text>
         <Text style={styles.translation}>{french ?? 'Aucune traduction française vérifiée n’est embarquée pour cette page. Le texte source est conservé sans transcription ni traduction inventée.'}</Text>
