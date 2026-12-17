@@ -20,9 +20,10 @@ export const MUDARIYYA_017_041 = {
     status: "draft_pending_review"
   },
   20: {
-    arabic: "لَا غَايَةً وَانْتِهَاءً يَا عَظِيمُ لَهَا وَلَا لَهَا أَمَدٌ يُقْضَى فَيُعْتَبَرُ",
-    french: "Ô Très-Grand, elle n'a ni terme ni fin, et aucune échéance ne vient à son terme pour qu'on puisse en mesurer la durée.",
-    status: "draft_pending_review"
+    arabic: "لَا غَايَةً وَانْتِهَاءً يَا عَظِيمُ لَهَا وَلَا لَهَا مَدٌّ يُقْضَى فَيُعْتَبَرُ",
+    french: "Ô Très-Grand, elle n'a ni terme ni fin ; elle n'a pas non plus de durée délimitée qui s'achève et puisse être évaluée.",
+    status: "draft_with_variant",
+    editorialNote: "Le témoin principal Al Bourda.docx porte « ولا لها مد يقضى فيعتبر ». Le témoin en ligne porte « ولا لها أمد يقضى وينتظر ». La lecture hybride antérieure « أمد ... فيعتبر » n'est attestée par aucun des deux témoins et a été retirée."
   },
   21: {
     arabic: "وَعَدَّ أَضْعَافِ مَا قَدْ مَرَّ مِنْ عَدَدٍ مَعْ ضِعْفِ أَضْعَافِهِ يَا مَنْ لَهُ الْقَدَرُ",
@@ -36,8 +37,9 @@ export const MUDARIYYA_017_041 = {
   },
   23: {
     arabic: "مَعَ السَّلَامِ كَمَا قَدْ مَرَّ مِنْ عَدَدٍ رَبِّ وَضَاعِفْهُمَا وَالْفَضْلُ مُنْتَشِرُ",
-    french: "Et que les salutations accompagnent ces prières, aussi nombreuses que le nombre déjà évoqué. Seigneur, multiplie les deux ; Ta grâce se répand largement.",
-    status: "draft_pending_review"
+    french: "Avec les salutations, en nombre égal à celui qui vient d'être mentionné ; Seigneur, multiplie-les toutes deux, et Ta grâce se répand largement.",
+    status: "draft_with_variant",
+    editorialNote: "Le témoin principal porte « كما قد مر من عدد » ; le témoin en ligne donne « كما قد منّ من عدد ». La traduction suit la lecture principale « مرّ » ; la variante « منّ » reste consignée."
   },
   24: {
     arabic: "وَكُلُّ ذَلِكَ مَضْرُوبٌ بِحَقِّكَ فِي أَنْفَاسِ خَلْقِكَ إِنْ قَلُّوا وَإِنْ كَثُرُوا",
@@ -76,8 +78,9 @@ export const MUDARIYYA_017_041 = {
   },
   31: {
     arabic: "وَاقْضِ دُيُونًا لَهَا الْأَخْلَاقُ ضَائِقَةٌ وَفَرِّجِ الْكَرْبَ عَنَّا أَنْتَ مُقْتَدِرُ",
-    french: "Acquitte les dettes qui accablent ceux dont les ressources sont étroites, et dissipe notre détresse : Tu en as le pouvoir.",
-    status: "draft_with_uncertainty"
+    french: "Acquitte les dettes, alors que les situations sont devenues étroites [littéralement : « dont les dispositions sont à l'étroit », formulation arabe incertaine], et dissipe notre détresse : Tu en as le pouvoir.",
+    status: "draft_with_uncertainty",
+    editorialNote: "La séquence « لها الأخلاق ضائقة » est attestée par les deux témoins consultés, mais son articulation sémantique est inhabituelle ; aucune substitution lexicale n'est faite."
   },
   32: {
     arabic: "وَكُنْ لَطِيفًا بِنَا فِي كُلِّ نَازِلَةٍ لُطْفًا جَمِيلًا بِهِ الْأَهْوَالُ تَنْحَسِرُ",
@@ -86,8 +89,9 @@ export const MUDARIYYA_017_041 = {
   },
   33: {
     arabic: "بِالْمُصْطَفَى الْمُجْتَبَى خَيْرِ الْأَنَامِ وَمَنْ جَلَالَةً نَزَلَتْ فِي مَدْحِهِ السُّوَرُ",
-    french: "Par l'Élu, le Choisi, le meilleur des êtres, celui dont la majesté est telle que des sourates furent révélées pour faire son éloge.",
-    status: "draft_with_uncertainty"
+    french: "Par l'Élu, le Choisi, le meilleur des êtres, celui dont la majesté est évoquée dans les sourates révélées à sa louange.",
+    status: "draft_with_uncertainty",
+    editorialNote: "Le second hémistiche « ومن جلالة نزلت في مدحه السور » est syntaxiquement elliptique dans les deux témoins. La traduction reste prudente et ne complète pas le sujet omis."
   },
   34: {
     arabic: "ثُمَّ الصَّلَاةُ عَلَى الْمُخْتَارِ مَا طَلَعَتْ شَمْسُ النَّهَارِ وَمَا قَدْ شَعْشَعَ الْقَمَرُ",
@@ -116,13 +120,15 @@ export const MUDARIYYA_017_041 = {
   },
   39: {
     arabic: "سَعْدٌ سَعِيدُ ابْنُ عَوْفٍ طَلْحَةٌ وَأَبُو عُبَيْدَةٍ وَزُبَيْرٌ سَادَةٌ غُرَرُ",
-    french: "Saʿd, Saʿīd, Ibn ʿAwf, Ṭalḥa, Abū ʿUbayda et al-Zubayr : des maîtres éminents et illustres.",
-    status: "draft_with_uncertainty"
+    french: "Saʿd, Saʿīd ibn ʿAwf, Ṭalḥa, Abū ʿUbayda et al-Zubayr : des notables éminents et illustres.",
+    status: "draft_with_uncertainty",
+    editorialNote: "La ponctuation du nom « سعيد بن عوف » n'est pas fournie par le manuscrit/témoin ; conserver cette séquence sans identification prosopographique supplémentaire."
   },
   40: {
     arabic: "وَحَمْزَةٌ وَكَذَا الْعَبَّاسُ سَيِّدُنَا وَنَجْلُهُ الْحَبْرُ مَنْ زَالَتْ بِهِ الْغِيَرُ",
-    french: "Ainsi que Ḥamza et notre maître al-ʿAbbās, et son fils, le savant éminent par lequel les difficultés se sont dissipées.",
-    status: "draft_with_uncertainty"
+    french: "Ainsi que Ḥamza et notre maître al-ʿAbbās, et son fils, le savant éminent, par lequel les vicissitudes se sont dissipées [sens du dernier mot à confirmer].",
+    status: "draft_with_uncertainty",
+    editorialNote: "Le mot final « الغِيَر » est conservé ; son sens exact dans ce contexte demande une vérification lexicographique et sur l'édition imprimée."
   },
   41: {
     arabic: "وَالْآلُ وَالصَّحْبُ وَالْأَتْبَاعُ قَاطِبَةً مَا جَنَّ لَيْلُ الدَّيَاجِي أَوْ بَدَا السَّحَرُ",
