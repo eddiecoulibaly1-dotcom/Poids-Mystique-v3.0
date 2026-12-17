@@ -1404,7 +1404,7 @@
         "tests": "not run"
       },
       "note12": {
-        "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 36; printed page label not established",
+        "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 36; printed page label not confirmed",
         "module": "src/asset/bajuriCommentary012.ts",
         "register": "docs/corpus/register/al-bajuri-commentary-note-012-status.json",
         "report": "docs/corpus/burda/al-bajuri-commentary-note-012-ar-fr.md",
@@ -1415,7 +1415,8 @@
         "integration": "App.tsx renders notes 11 and 12 on Al-Burda PDF page 36; Original/French toggle wired",
         "tests": "not run",
         "uncertainty": "lexical citation final term صلج / variant صلخ; preserve both until image collation",
-        "pdfPage": 36
+        "pdfPage": 36,
+        "printedPage": null
       },
       "notes013015": {
         "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 37 / printed page 36",
@@ -1441,7 +1442,7 @@
         ]
       },
       "note11": {
-        "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 36",
+        "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 36; printed page label not confirmed",
         "module": "src/asset/bajuriCommentary011.ts",
         "register": "docs/corpus/register/al-bajuri-commentary-note-011-status.json",
         "report": "docs/corpus/burda/al-bajuri-commentary-note-011-ar-fr-2026-12-17.md",
@@ -1455,7 +1456,8 @@
           "93cf55a614b1bb6fbe81886d3cfba0f6f3d833e3",
           "41cadf4875ea519a6dde5a4a6a1921cc2ebd77d0",
           "b857278a207d325951ed7a2f34fbffe05b4089dd"
-        ]
+        ],
+        "printedPage": null
       }
     }
   }
