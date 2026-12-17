@@ -1,0 +1,25 @@
+{
+  "work": "Al-Muḥammadiyya",
+  "source": "Al Bourda.docx (témoin de travail) + Mukhtaṣar Sharḥ al-Burda, édition PDF consultée, page imprimée 22",
+  "entries": {
+    "8": {
+      "source": "second témoin PDF consulté",
+      "arabic_transcription": "variante documentée : تَدِينُ بِهِ (PDF) / نَدِينُ بِهِ (autre témoin en ligne)",
+      "french_translation": "deux traductions provisoires conservées selon la variante pronominale",
+      "comparison": "variante lexicale attestée; ne pas harmoniser",
+      "validation": "en attente du commentaire marginal et de validation philologique",
+      "integration": "aucune modification du dictionnaire dans ce lot",
+      "tests": "non exécutés"
+    },
+    "13": {
+      "source": "second témoin PDF consulté",
+      "arabic_transcription": "مُحَمَّدٌ ضَاحِكٌ لِلضَّيْفِ مُكْرِمُهُ / مُحَمَّدٌ جَارَهُ وَاللهُ لَمْ يَضِمْ",
+      "french_translation": "en attente; sens de لَمْ يَضِمْ à établir",
+      "comparison": "lecture relevée; comparaison complémentaire nécessaire",
+      "validation": "en attente",
+      "integration": "aucune modification du dictionnaire dans ce lot",
+      "tests": "non exécutés"
+    }
+  },
+  "note": "Le document de collation distingue explicitement les variantes au lieu de les fusionner."
+}
