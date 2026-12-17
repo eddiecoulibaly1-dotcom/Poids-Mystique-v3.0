@@ -1,0 +1,41 @@
+{
+  "work": "Al-Burda — Mukhtaṣar Sharḥ al-Burda",
+  "source": "Bajuri_Sharh-alBurda_2.pdf",
+  "pdfPage": 39,
+  "printedPage": 37,
+  "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=39",
+  "notes": [
+    {
+      "note": 21,
+      "source": "Arabic PDF page 39; printed page 37",
+      "arabicTranscription": "existing transcription reused from prior development branch; visual facsimile check pending",
+      "frenchTranslation": "existing direct-from-Arabic draft reused; no retranslation claimed in this cycle",
+      "comparison": "verse/commentary aligned; variant readings retained",
+      "validation": "pending facsimile and independent review",
+      "integration": "wired into App.tsx printed page 37 Original/French view in this branch",
+      "tests": "not run on current HEAD"
+    },
+    {
+      "note": 22,
+      "source": "Arabic PDF page 39; printed page 37",
+      "arabicTranscription": "existing transcription reused from prior development branch; visual facsimile check pending",
+      "frenchTranslation": "existing direct-from-Arabic draft reused; no retranslation claimed in this cycle",
+      "comparison": "verse/commentary aligned; variant readings retained",
+      "validation": "pending facsimile and independent review",
+      "integration": "wired into App.tsx printed page 37 Original/French view in this branch",
+      "tests": "not run on current HEAD"
+    },
+    {
+      "note": 23,
+      "source": "Arabic PDF page 39; printed page 37",
+      "arabicTranscription": "existing transcription reused from prior development branch; visual facsimile check pending",
+      "frenchTranslation": "existing direct-from-Arabic draft reused; no retranslation claimed in this cycle",
+      "comparison": "verse/commentary aligned; variant readings retained",
+      "validation": "pending facsimile and independent review",
+      "integration": "wired into App.tsx printed page 37 Original/French view in this branch",
+      "tests": "not run on current HEAD"
+    }
+  ],
+  "countsAsFinalValidated": false,
+  "correction": "Earlier register omitted printed pagination. PDF page 39 corresponds to printed page 37 in the PDF text flow."
+}
