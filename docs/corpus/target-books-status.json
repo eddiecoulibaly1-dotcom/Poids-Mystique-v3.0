@@ -1515,5 +1515,64 @@
     "expoExport": "success",
     "easBuild": "failed: Expo Free plan monthly Android build quota exhausted until 2027-01-01",
     "apk": "indisponible"
+  },
+  "currentLibraryAudit": {
+    "checkedAt": "2026-12-17T14:06:00Z",
+    "libraryFiles": [
+      {
+        "name": "Al Bourda.docx",
+        "status": "found_in_Library",
+        "note": "contains the three qasida texts and introduction; not the full Bajuri marginal commentary"
+      },
+      {
+        "name": "AL-Bourda_Cheikh Samba Diagne.pdf",
+        "pages": 87,
+        "status": "found_in_Library"
+      },
+      {
+        "name": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+        "pages": 566,
+        "status": "found_in_Library"
+      },
+      {
+        "name": "Toukhi utilisation des lettres et guerisons .(1).pdf",
+        "pages": 36,
+        "status": "found_in_Library"
+      },
+      {
+        "name": "Toukhi utilisation des lettres et guerisons ..pdf",
+        "pages": 36,
+        "status": "second_Library_copy"
+      },
+      {
+        "name": "Livre solution 18572.pdf",
+        "pages": 150,
+        "status": "found_in_Library",
+        "titleToPreserve": "Livre Solution 18572",
+        "author": "Inconnu"
+      },
+      {
+        "name": "کتاب_الاجناس__arbic.pdf",
+        "pages": 200,
+        "status": "found_in_Library",
+        "note": "physical PDF page count verified with pdfinfo"
+      },
+      {
+        "name": "کتاب_الاجناس__arbic(1).pdf",
+        "libraryMetadataPages": 150,
+        "physicalPages": 200,
+        "status": "duplicate_binary",
+        "note": "same SHA-256 and byte size as exact-name file; metadata page count is incorrect"
+      }
+    ],
+    "externalSources": [
+      {
+        "name": "Bajuri_Sharh-alBurda_2.pdf",
+        "pages": 73,
+        "status": "public Arabic PDF located; current pages 37 and 39 text indexed; high-resolution screenshot retrieval failed"
+      }
+    ],
+    "jawshanMethod": "Translate from Arabic source, not English column.",
+    "noProductionChanges": true
   }
 }
