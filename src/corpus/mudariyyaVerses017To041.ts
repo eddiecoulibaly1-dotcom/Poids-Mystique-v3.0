@@ -134,5 +134,23 @@ export const MUDARIYYA_017_041 = {
     arabic: "وَالْآلُ وَالصَّحْبُ وَالْأَتْبَاعُ قَاطِبَةً مَا جَنَّ لَيْلُ الدَّيَاجِي أَوْ بَدَا السَّحَرُ",
     french: "Et sur toute la famille, les compagnons et ceux qui les suivent, aussi longtemps que la nuit profonde enveloppe le monde ou que paraît l'aube.",
     status: "draft_pending_review"
-  }
+  },
+  42: {
+    arabic: "وَحَمْزَةٌ وَكَذَا الْعَبَّاسُ سَيِّدُنَا وَنَجْلُهُ الْحَبْرُ مَنْ زَالَتْ بِهِ الْغِيَرُ",
+    french: "Ainsi que Ḥamza et notre maître al-ʿAbbās, ainsi que son fils, le savant éminent, par lequel les difficultés se dissipent [interprétation de الغِيَر à confirmer].",
+    status: "alternate_recension_draft",
+    editorialNote: "Vers 42 attesté dans le témoin Salawat.com, absent de la transcription Library de 41 vers. Le sens de الغِيَر demeure incertain ; traduction provisoire, non fusionnée au texte principal."
+  },
+  43: {
+    arabic: "وَالْآلُ وَالصَّحْبُ وَالْأَتْبَاعُ قَاطِبَةً مَا جَنَّ لَيْلُ الدَّيَاجِي أَوْ بَدَا السَّحَرُ",
+    french: "Et sur toute la famille, les compagnons et ceux qui les suivent, aussi longtemps que la nuit profonde étend ses ténèbres ou que paraît l'aube.",
+    status: "alternate_recension_draft",
+    editorialNote: "Vers 43 attesté dans le témoin Salawat.com ; le texte fourni par la Library s'achève au vers 41. Conservé comme variante de recension étendue."
+  },
+  44: {
+    arabic: "مَعَ الرِّضَا مِنْكَ فِي عَفْوٍ وَعَافِيَةٍ وَحُسْنِ خَاتِمَةٍ إِنْ يَنْقَضِي الْعُمُرُ",
+    french: "Avec Ton agrément, dans le pardon et la préservation, et avec une belle fin lorsque la vie parvient à son terme.",
+    status: "alternate_recension_draft",
+    editorialNote: "Vers 44 attesté dans le témoin Salawat.com ; absent de la transcription Library de 41 vers. Traduction établie directement depuis l'arabe, sans utiliser la traduction anglaise de la page."
+  },
 } as Record<number, { arabic: string; french: string; status: string }>;
