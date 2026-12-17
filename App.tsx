@@ -17,6 +17,7 @@ import { CORPUS } from './src/corpus';
 import { CORPUS_PAGES } from './src/asset/corpusPages';
 import { getFrenchTranslation } from './src/asset/frenchTranslations';
 import { getArabicTranscription } from './src/asset/arabicTranscriptions';
+import { MUHAMMADIYYA_VARIANT_NOTES } from './src/asset/muhammadiyyaVariantNotes';
 import { BAJURI_COMMENTARY_013_015 } from './src/asset/bajuriCommentary013To015';
 import { BAJURI_COMMENTARY_016_020 } from './src/asset/bajuriCommentary016To020';
 import { BAJURI_COMMENTARY_021_023 } from './src/asset/bajuriCommentary021To023';
@@ -169,6 +170,11 @@ function Corpus({ onBack }: { onBack: () => void }) {
           <Text style={viewMode === 'french' ? styles.translation : styles.arabicCorpusText}>{viewMode === 'french' ? item.french : item.arabicCommentary}</Text>
         </View>)}
         <Text style={styles.muted}>Source arabe indexée, page PDF 39. Variantes du témoin conservées; contrôle visuel du fac-similé et validation indépendante en attente.</Text>
+      </Card> : null}
+      {selected === 'muhammadiyya' && MUHAMMADIYYA_VARIANT_NOTES[page] ? <Card>
+        <Text style={styles.cardTitle}>Notes de collation — Muḥammadiyya, vers {page}</Text>
+        <Text style={styles.translation}>{MUHAMMADIYYA_VARIANT_NOTES[page]}</Text>
+        <Text style={styles.muted}>Variantes signalées sans effacer la leçon de la source Library. Validation visuelle du fac-similé encore en attente.</Text>
       </Card> : null}
       {selected !== 'barhout' && !(arabic && hasFrench) ? <Card>
         <Text style={styles.cardTitle}>Traduction française</Text>
