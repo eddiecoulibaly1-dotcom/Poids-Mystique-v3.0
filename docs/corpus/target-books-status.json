@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T20:48:37Z",
+  "updatedAt": "2026-12-17T20:56:00Z",
   "branch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
   "policy": {
     "production": "untouched",
@@ -219,8 +219,8 @@
     "latestBranchAudit": {
       "branch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
       "comparedAgainst": "main",
-      "status": "ahead",
-      "aheadBy": 437,
+      "status": "diverged",
+      "aheadBy": 446,
       "behindBy": 2,
       "baseHead": "d75cbb0b77a6231efd6d5bcf0ce5685e3c9a6eb0",
       "note": "Branche de développement divergente; aucun merge vers main/release/Production."
@@ -551,7 +551,7 @@
       "coverPage": 2,
       "coverReading": "كتاب الأجناس",
       "authorReadingCandidate": "لاصف بن برخيا",
-      "sourceStatus": "Library source verified: کتاب_الاجناس__arbic.pdf, 200 pages (contrary to the initially reported 150). PDF p.2 cover examined; printed attribution to Āṣif ibn Barkhiyā not authenticated.",
+      "sourceStatus": "Exact Library filename کتاب_الاجناس__arbic.pdf materialized in this run; pdfinfo confirms 200 physical pages (not 150). SHA-256 932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e; size 2,463,569 bytes. The requested 150-page count does not match this exact file.",
       "arabicTranscription": "PDF p.2 cover transcription integrated; p.5 partial transcription only; p.6 image examined but not transcribed.",
       "frenchTranslation": "PDF p.2 cover translation integrated; p.5 partial working translation not integrated; interior translation incomplete.",
       "comparison": "Primary visual comparison performed for cover p.2; partial reading of p.5; no independent witness review.",
@@ -584,7 +584,17 @@
           "document": "98e8c00558c1e1281d055fc173f159096b9cc6c7",
           "pageRegister": "d376f52b18fae2de5e3b61174bcf2351d4157504"
         }
-      }
+      },
+      "exactFilenameAudit": {
+        "libraryFileId": "file_000000008090824384ce16fdb0227291",
+        "libraryPath": "/کتاب_الاجناس__arbic.pdf",
+        "pages": 200,
+        "sizeBytes": 2463569,
+        "sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e",
+        "verifiedBy": "materialized raw PDF + pdfinfo + sha256sum",
+        "verifiedAt": "2026-12-17T20:56:00Z"
+      },
+      "nextAction": "Before resuming page 35, preserve the user's 150-page requested scope as a discrepancy; do not silently truncate the verified 200-page file. Check whether a distinct 150-page edition exists; if not, use the exact 200-page file and register all 200 physical pages."
     },
     {
       "id": "jawshan",
@@ -1267,18 +1277,38 @@
   },
   "latestCycleExecution": {
     "date": "2026-12-17T20:48:37Z",
-    "work": "Al-Burda — commentaire d'al-Bājūrī, notes 21–28 consolidation/integration and notes 24–28 translation",
+    "work": "Al-Burda — commentaire d'al-Bājūrī, notes 21–28 consolidées; notes 24–28 traduites; pagination Ajnās vérifiée",
     "branch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
     "source": "Bajuri_Sharh-alBurda_2.pdf, Arabic PDF pages 39–40; printed pages 37–38",
     "arabicTranscription": "notes21–23 reused from existing branch; notes24–28 transcribed from Arabic",
     "frenchTranslation": "notes24–28 translated directly from Arabic; notes21–23 existing translations reused",
     "comparison": "verse/commentary mapping checked; variants and uncertain phrases retained",
     "validation": "pending facsimile visual comparison and independent review",
-    "integration": "App.tsx Original/French reader pages 37–38",
-    "tests": "not run on final HEAD",
+    "integration": "App.tsx pages imprimées 36–38; Original/French toggle; note 21–23 and 24–28 integrated",
+    "tests": "Static source/JSON/key/import/balance checks passed; GitHub workflow runs absent; typecheck/engine/RTL/navigation/selector/regression not run",
     "preview": "not deployed",
     "apk": "indisponible",
-    "production": "untouched"
+    "production": "untouched",
+    "commits": [
+      "b633b33ea0fcad0fb4663a260d42881412dc2f03",
+      "4a7acee43c32b4ddfc23e2b5f8ad1c91db196d44",
+      "37f134bfe9c58933670b242a8969b21a61ff3898",
+      "832524465e0992e4750829935d63f2ec23d99d4f",
+      "95b9ac8fb6f35ff350f1fb7b09f31497adbee6b0",
+      "a542aa35ceee2b89017ebf3f9c11fd10445e20a0",
+      "b9cc003c84506bb8acf7748209c641496ff9a072",
+      "aed28391d4d01d1a81b5492158a8a688a2e14f50",
+      "350d8d58205bb65191c8959d932a5c520a2e98fa"
+    ],
+    "ajnasSourceAudit": {
+      "libraryFileId": "file_000000008090824384ce16fdb0227291",
+      "libraryPath": "/کتاب_الاجناس__arbic.pdf",
+      "pages": 200,
+      "sizeBytes": 2463569,
+      "sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e",
+      "verifiedBy": "materialized raw PDF + pdfinfo + sha256sum",
+      "verifiedAt": "2026-12-17T20:56:00Z"
+    }
   },
   "nextPriority": "Continue Al-Burda commentary at note 29 from the Arabic PDF; keep all notes and qasida recensions distinct. After the priority-one texts/comments are consolidated, resume Kitab al-Ajnas from the exact Library file; its actual page count must be checked against the 150-page user-reported edition before changing the user-facing requirement.",
   "latestMudariyyaRecensionCollation": {
