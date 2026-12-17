@@ -16,6 +16,7 @@ import { ABJAD_MAGHREBI, calculateAbjad, DEFAULT_NORMALIZATION, ELEMENT_ICONS, t
 import { CORPUS } from './src/corpus';
 import { CORPUS_PAGES } from './src/asset/corpusPages';
 import { getFrenchTranslation } from './src/asset/frenchTranslations';
+import { MUDARIYYA_017_041 } from './src/corpus/mudariyyaVerses017To041';
 import { loadHistory, saveHistory, type SavedCalculation } from './src/storage';
 
 const GREEN = '#0D2A22';
@@ -116,7 +117,8 @@ function Corpus({ onBack }: { onBack: () => void }) {
   const [page, setPage] = useState(1);
   const [viewMode, setViewMode] = useState<'original' | 'french'>('original');
   const pageImage = CORPUS_PAGES[selected]?.[page];
-  const french = getFrenchTranslation(selected, page);
+  const mudariyyaVerse = selected === 'mudariyya' ? MUDARIYYA_017_041[page + 16] : undefined;
+  const french = selected === 'mudariyya' ? mudariyyaVerse?.french : getFrenchTranslation(selected, page);
   const hasFrench = Boolean(french);
 
   useEffect(() => { setPage(1); }, [selected]);
@@ -127,8 +129,8 @@ function Corpus({ onBack }: { onBack: () => void }) {
       <View style={styles.bookTabs}>{CORPUS.map(b => <Pressable key={b.id} onPress={() => setSelected(b.id)} style={[styles.bookTab, selected === b.id && styles.bookTabActive]}><Text style={[styles.bookTabText, selected === b.id && styles.bookTabTextActive]}>{b.title}</Text></Pressable>)}</View>
       <Text style={styles.subtitle}>{book.subtitle}</Text>
       <Card>
-        {selected === 'barhout' ? <View style={styles.modeSwitch}><Pressable onPress={() => setViewMode('original')} style={[styles.modeButton, viewMode === 'original' && styles.modeButtonActive]}><Text style={[styles.modeButtonText, viewMode === 'original' && styles.modeButtonTextActive]}>Original</Text></Pressable><Pressable disabled={!hasFrench} onPress={() => setViewMode('french')} style={[styles.modeButton, viewMode === 'french' && styles.modeButtonActive, !hasFrench && styles.modeButtonDisabled]}><Text style={[styles.modeButtonText, viewMode === 'french' && styles.modeButtonTextActive]}>{hasFrench ? 'Français' : 'Français indisponible'}</Text></Pressable></View> : null}
-        {selected === 'barhout' && viewMode === 'french' && french ? <View style={styles.frenchPage}><Text style={styles.translation}>{french}</Text></View> : pageImage ? <Image source={pageImage} style={styles.pageImage} resizeMode="contain" /> : <View style={styles.missingBook}><Text style={styles.missingBookTitle}>{book.available ? 'Page non disponible' : 'Document à intégrer'}</Text><Text style={styles.muted}>{book.source}</Text>{book.pages ? <Text style={styles.muted}>{book.pages} pages identifiées, en attente de transfert dans cette application.</Text> : null}</View>}
+        {selected === 'barhout' || selected === 'mudariyya' ? <View style={styles.modeSwitch}><Pressable onPress={() => setViewMode('original')} style={[styles.modeButton, viewMode === 'original' && styles.modeButtonActive]}><Text style={[styles.modeButtonText, viewMode === 'original' && styles.modeButtonTextActive]}>Original</Text></Pressable><Pressable disabled={!hasFrench} onPress={() => setViewMode('french')} style={[styles.modeButton, viewMode === 'french' && styles.modeButtonActive, !hasFrench && styles.modeButtonDisabled]}><Text style={[styles.modeButtonText, viewMode === 'french' && styles.modeButtonTextActive]}>{hasFrench ? 'Français' : 'Français indisponible'}</Text></Pressable></View> : null}
+        {(selected === 'barhout' || selected === 'mudariyya') && viewMode === 'french' && french ? <View style={styles.frenchPage}><Text style={styles.translation}>{french}</Text></View> : selected === 'mudariyya' && viewMode === 'original' ? <View style={styles.frenchPage}><Text style={styles.arabicVerse}>{mudariyyaVerse?.arabic ?? 'Texte arabe non disponible.'}</Text></View> : pageImage ? <Image source={pageImage} style={styles.pageImage} resizeMode="contain" /> : <View style={styles.missingBook}><Text style={styles.missingBookTitle}>{book.available ? 'Page non disponible' : 'Document à intégrer'}</Text><Text style={styles.muted}>{book.source}</Text>{book.pages ? <Text style={styles.muted}>{book.pages} pages identifiées, en attente de transfert dans cette application.</Text> : null}</View>}
         {book.available ? <><View style={styles.pageNav}>
           <Pressable disabled={page <= 1} onPress={() => setPage(p => Math.max(1, p - 1))} style={[styles.navButton, page <= 1 && styles.disabled]}><Text style={styles.navText}>‹</Text></Pressable>
           <Text style={styles.pageNumber}>Page {page} / {book.pages}</Text>
@@ -136,7 +138,7 @@ function Corpus({ onBack }: { onBack: () => void }) {
         </View>
         <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (book.pages ?? 1)) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} /></> : null}
       </Card>
-      {selected !== 'barhout' ? <Card>
+      {selected !== 'barhout' && selected !== 'mudariyya' ? <Card>
         <Text style={styles.cardTitle}>Traduction française</Text>
         <Text style={styles.translation}>{french ?? 'Aucune traduction française vérifiée n’est embarquée pour cette page. Le texte source est conservé sans transcription ni traduction inventée.'}</Text>
       </Card> : <Text style={styles.muted}>Traduction française du texte turc de l’édition fournie. Le document original reste consultable à tout moment.</Text>}
@@ -233,6 +235,7 @@ const styles = StyleSheet.create({
   table: { flexDirection: 'row', flexWrap: 'wrap', marginTop: 10 },
   cell: { width: '16.66%', borderWidth: 0.5, borderColor: '#E2D9C9', paddingVertical: 8, alignItems: 'center' },
   arabic: { fontSize: 22, color: GREEN },
+  arabicVerse: { fontSize: 23, lineHeight: 42, color: GREEN, textAlign: 'right', writingDirection: 'rtl' },
   cellValue: { color: '#6F6D64', fontSize: 11 },
   historyText: { fontSize: 20, color: TEXT, textAlign: 'right' },
   historyTotal: { color: GREEN, fontSize: 28, fontWeight: '800', marginTop: 6 },
