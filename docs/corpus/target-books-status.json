@@ -1285,7 +1285,7 @@
     "apk": "Indisponible; no build/download/integrity verification.",
     "production": "untouched"
   },
-  "latestRegistryCommit": "pending",
+  "latestRegistryCommit": "978d7d49c675ea69fb805a8edd090fd0276a062b",
   "latestJawshanPages154to160": {
     "date": "2026-12-17T06:45:00Z",
     "branch": "dev/jawshan-pages-146-160-preserve-ajnas-latest-2026-12-17-0645",
