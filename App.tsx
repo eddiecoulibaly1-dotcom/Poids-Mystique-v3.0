@@ -22,6 +22,7 @@ import { BAJURI_COMMENTARY_016_020 } from './src/asset/bajuriCommentary016To020'
 import { BAJURI_COMMENTARY_021_023 } from './src/asset/bajuriCommentary021To023';
 import { BAJURI_COMMENTARY_024_028 } from './src/asset/bajuriCommentary024To028';
 import { BAJURI_COMMENTARY_029_031 } from './src/asset/bajuriCommentary029To031';
+import { BAJURI_COMMENTARY_033_034 } from './src/asset/bajuriCommentary033To034';
 import { BAJURI_COMMENTARY_011 } from './src/asset/bajuriCommentary011';
 import { BAJURI_COMMENTARY_012 } from './src/asset/bajuriCommentary012';
 import { loadHistory, saveHistory, type SavedCalculation } from './src/storage';
@@ -172,6 +173,16 @@ function Corpus({ onBack }: { onBack: () => void }) {
           {item.uncertainty ? <Text style={styles.muted}>Réserve : {item.uncertainty}</Text> : null}
         </View>)}
         <Text style={styles.muted}>Source : PDF page 39, pagination imprimée 37. Les variantes وراعها/وراعاها et التخم/التخخم sont conservées.</Text>
+      </Card> : null}
+      {selected === 'burda' && page === 42 ? <Card>
+        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — PDF p.42 (page imprimée 40) · notes 33–34</Text>
+        {BAJURI_COMMENTARY_033_034.items.map(item => <View key={item.note} style={{ marginBottom: 18 }}>
+          <Text style={styles.label}>Note {item.note} · vers {item.associatedVerse}</Text>
+          <Text style={styles.arabicCorpusText}>{item.arabicVerse}</Text>
+          <Text style={viewMode === 'french' ? styles.translation : styles.arabicCorpusText}>{viewMode === 'french' ? item.french : item.arabicCommentary}</Text>
+          {item.uncertainty ? <Text style={styles.muted}>Réserve : {item.uncertainty}</Text> : null}
+        </View>)}
+        <Text style={styles.muted}>Source : PDF page 42, extraction arabe indexée. Pagination imprimée 40 à confirmer sur fac-similé; attribution du récit de la note 34 non authentifiée indépendamment.</Text>
       </Card> : null}
       {selected === 'burda' && page === 40 ? <Card>
         <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — PDF p.40 (page imprimée 38) · notes 29–31</Text>
