@@ -15,7 +15,7 @@
         "comparison": "verse and commentary aligned; variant forms preserved",
         "validation": "high-resolution facsimile and independent review pending",
         "integration": "to be wired into App.tsx page 39 Original/French toggle",
-        "tests": "pending GitHub Actions typecheck/test:engine; RTL/navigation/selector visual tests pending"
+        "tests": "GitHub Actions run 50071170237: npm install SUCCESS; npm run typecheck SUCCESS; npm run test:engine SUCCESS; Expo Android export SUCCESS; EAS build still pending at last check. RTL/navigation/selector visual tests not run."
       },
       "countsAsFinalValidated": false,
       "uncertainties": [
@@ -32,7 +32,7 @@
         "comparison": "verse and commentary aligned; variant forms preserved",
         "validation": "high-resolution facsimile and independent review pending",
         "integration": "to be wired into App.tsx page 39 Original/French toggle",
-        "tests": "pending GitHub Actions typecheck/test:engine; RTL/navigation/selector visual tests pending"
+        "tests": "GitHub Actions run 50071170237: npm install SUCCESS; npm run typecheck SUCCESS; npm run test:engine SUCCESS; Expo Android export SUCCESS; EAS build still pending at last check. RTL/navigation/selector visual tests not run."
       },
       "countsAsFinalValidated": false,
       "uncertainties": [
@@ -49,12 +49,21 @@
         "comparison": "verse and commentary aligned; variant forms preserved",
         "validation": "high-resolution facsimile and independent review pending",
         "integration": "to be wired into App.tsx page 39 Original/French toggle",
-        "tests": "pending GitHub Actions typecheck/test:engine; RTL/navigation/selector visual tests pending"
+        "tests": "GitHub Actions run 50071170237: npm install SUCCESS; npm run typecheck SUCCESS; npm run test:engine SUCCESS; Expo Android export SUCCESS; EAS build still pending at last check. RTL/navigation/selector visual tests not run."
       },
       "countsAsFinalValidated": false,
       "uncertainties": [
         "التخم in the verse vs التخخم in the commentary"
       ]
     }
-  ]
+  ],
+  "workflow": {
+    "runId": 50071170237,
+    "url": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/50071170237",
+    "typecheck": "success",
+    "engineTests": "success",
+    "expoExport": "success",
+    "easBuild": "pending_at_last_check",
+    "artifact": "not_created"
+  }
 }
