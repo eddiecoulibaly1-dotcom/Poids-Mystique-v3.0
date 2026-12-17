@@ -146,7 +146,7 @@ function Corpus({ onBack }: { onBack: () => void }) {
         {[...BAJURI_COMMENTARY_011.items, ...BAJURI_COMMENTARY_012.items].map(item => <View key={item.note} style={{ marginBottom: 18 }}>
           <Text style={styles.label}>Note {item.note} · vers {item.associatedVerse}</Text>
           <Text style={styles.arabicCorpusText}>{item.arabicVerse}</Text>
-          <Text style={viewMode === 'french' ? styles.translation : styles.arabicCorpusText}>{viewMode === 'french' ? item.french : ('arabicCommentary' in item ? item.arabicCommentary : item.arabic)}</Text>
+          <Text style={viewMode === 'french' ? styles.translation : styles.arabicCorpusText}>{viewMode === 'french' ? item.french : item.arabicCommentary}</Text>
         </View>)}
         <Text style={styles.muted}>La note 11 conserve deux interprétations de « عدتك حالي ». La pagination imprimée de la note 12 reste non établie.</Text>
       </Card> : null}
