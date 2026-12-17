@@ -1,5 +1,5 @@
 export type CorpusBook = {
-  id: 'barhout' | 'idrisiyya' | 'burda' | 'ajnas' | 'jawshan' | 'toukhi';
+  id: 'barhout' | 'idrisiyya' | 'burda' | 'mudariyya' | 'ajnas' | 'jawshan' | 'toukhi';
   title: string;
   subtitle: string;
   pages: number | null;
@@ -39,6 +39,15 @@ export const CORPUS: CorpusBook[] = [
     pages: 87,
     source: '87 images de pages repérées dans le dépôt Miftah-al-huruf. Leur transfert dans Poids Mystique reste à effectuer.',
     available: false
+  },
+  {
+    id: 'mudariyya',
+    title: 'Al-Mudariyya — vers 17 à 41',
+    subtitle: 'القصيدة المضريّة · continuation documentée',
+    pages: 25,
+    source: 'Vers 17 à 41 transcrits et traduits depuis les témoins arabes. Les vers 1 à 16 restent à intégrer.',
+    file: 'Bajuri_Sharh-alBurda_2.pdf',
+    available: true
   },
   {
     id: 'ajnas',
