@@ -64,7 +64,7 @@ export const CORPUS: CorpusBook[] = [
     title: 'Kitāb al-Ajnās',
     subtitle: 'كتاب الأجناس — attribution de couverture à confirmer',
     pages: 200,
-    source: 'Fichier exact de la Library کتاب_الاجناس__arbic.pdf matérialisé et vérifié : 200 pages physiques, SHA-256 932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e. Le périmètre demandé de 150 pages ne correspond pas à ce fichier; vérifier une éventuelle édition distincte avant de tronquer. Couverture PDF p.2 examinée; attribution imprimée non authentifiée. Pages intérieures à traiter.',
+    source: 'Les deux copies Library کتاب_الاجناس__arbic.pdf et کتاب_الاجناس__arbic(1).pdf sont byte-identiques (SHA-256 932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e) et comptent chacune 200 pages physiques, non 150. Page 35 rendue et inspectée, mais non encore transcrite/traduite. Ne pas tronquer; vérifier une édition distincte si 150 pages sont impératives.',
     file: 'کتاب_الاجناس__arbic.pdf',
     available: false
   },
