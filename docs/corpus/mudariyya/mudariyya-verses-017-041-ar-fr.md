@@ -269,3 +269,12 @@ Sources :
 - Vers définitivement validés : 0 ; contrôle du fac-similé et relecture indépendante encore nécessaires.
 - Intégration au lecteur : import du module constaté dans `App.tsx` sur la branche de développement.
 - Tests TypeScript, moteur, navigation et sélecteur : non exécutés dans cet environnement.
+
+
+### Mise à jour du lecteur et contrôles statiques — 17 décembre 2026
+- Le lecteur `App.tsx` importe et utilise `MUDARIYYA_017_041` pour les vues Original/Français.
+- Les notes éditoriales de variantes/incertitudes sont maintenant affichées sous le vers correspondant.
+- La navigation affiche « Vers 17–41 » au lieu d'une pagination trompeuse « Page 1–25 ».
+- Le libellé précise que la traduction est établie depuis l'arabe.
+- Contrôles statiques : 25 clés continues (17–41), JSON du registre valide, import et utilisation du module, rendu des notes et correspondance de navigation vérifiés.
+- Non exécutés : `npm run typecheck`, `npm run test:engine`, tests RTL, navigation sur appareil, test visuel du sélecteur et régression.
