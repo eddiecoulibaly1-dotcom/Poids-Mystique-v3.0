@@ -1,0 +1,33 @@
+{
+  "work": "Al-Burda",
+  "component": "Mukhtasar Sharh Ibrahim al-Bajuri",
+  "source": "Bajuri_Sharh-alBurda_2.pdf",
+  "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+  "printedPage": 33,
+  "date": "2026-12-17",
+  "items": [
+    {
+      "note": 4,
+      "associatedVerse": 4,
+      "source": "available_printed_arabic_text",
+      "arabicTranscription": "transcribed",
+      "frenchTranslation": "draft_complete_from_arabic",
+      "comparison": "compared_with_same_edition_text",
+      "validation": "pending_independent_review_and_page_image_check",
+      "integration": "data_module_created_not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "note": 5,
+      "associatedVerse": 5,
+      "source": "available_printed_arabic_text",
+      "arabicTranscription": "transcribed",
+      "frenchTranslation": "draft_complete_from_arabic",
+      "comparison": "compared_with_same_edition_text",
+      "validation": "pending_independent_review_and_page_image_check",
+      "integration": "data_module_created_not_connected_to_reader",
+      "tests": "not_run"
+    }
+  ],
+  "scopeNote": "Only notes 4 and 5 are covered. Notes 1–3 and 6–10 are not recounted. Arabic transcription and French translation follow the Arabic marginal commentary, not an English translation."
+}
