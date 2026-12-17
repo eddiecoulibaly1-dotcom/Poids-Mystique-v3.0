@@ -1307,9 +1307,9 @@
     "integration": "Arabic and French dictionaries updated; previous keys 146–153 preserved",
     "commits": {
       "arabic": "d2bec8763a5d0774c3c6e014702d5ef8b881fbdc",
-      "french": "2efed84e01425f70edc35b6e2fee7ba038cd611b",
+      "french": "5ba50e447c9dd4cc2c125affaf6454699108ac1f",
       "registry": "978d7d49c675ea69fb805a8edd090fd0276a062b",
-      "report": "bee09409c1a9eb7ca47fd02f70e4a07d21e45288"
+      "report": "da26ac873b52dbe7990850c0415af8ff15210eba"
     },
     "tests": "not run",
     "preview": "not deployed",
