@@ -1,0 +1,60 @@
+{
+  "work": "Al-Burda",
+  "component": "Mukhtasar Sharh Ibrahim al-Bajuri",
+  "source": "Bajuri_Sharh-alBurda_2.pdf",
+  "pdfPage": 39,
+  "printedPage": null,
+  "items": [
+    {
+      "note": 21,
+      "associatedVerse": 21,
+      "statuses": {
+        "source": "public Arabic PDF text index located at PDF page 39; printed page number not established",
+        "arabicTranscription": "transcribed from Arabic PDF text index; facsimile visual check pending",
+        "frenchTranslation": "draft translated directly from Arabic",
+        "comparison": "verse and commentary aligned; variant forms preserved",
+        "validation": "high-resolution facsimile and independent review pending",
+        "integration": "to be wired into App.tsx page 39 Original/French toggle",
+        "tests": "pending GitHub Actions typecheck/test:engine; RTL/navigation/selector visual tests pending"
+      },
+      "countsAsFinalValidated": false,
+      "uncertainties": [
+        "وراعها in the verse vs وراعاها in the commentary quotation; facsimile check pending"
+      ]
+    },
+    {
+      "note": 22,
+      "associatedVerse": 22,
+      "statuses": {
+        "source": "public Arabic PDF text index located at PDF page 39; printed page number not established",
+        "arabicTranscription": "transcribed from Arabic PDF text index; facsimile visual check pending",
+        "frenchTranslation": "draft translated directly from Arabic",
+        "comparison": "verse and commentary aligned; variant forms preserved",
+        "validation": "high-resolution facsimile and independent review pending",
+        "integration": "to be wired into App.tsx page 39 Original/French toggle",
+        "tests": "pending GitHub Actions typecheck/test:engine; RTL/navigation/selector visual tests pending"
+      },
+      "countsAsFinalValidated": false,
+      "uncertainties": [
+        "High-resolution facsimile check pending"
+      ]
+    },
+    {
+      "note": 23,
+      "associatedVerse": 23,
+      "statuses": {
+        "source": "public Arabic PDF text index located at PDF page 39; printed page number not established",
+        "arabicTranscription": "transcribed from Arabic PDF text index; facsimile visual check pending",
+        "frenchTranslation": "draft translated directly from Arabic",
+        "comparison": "verse and commentary aligned; variant forms preserved",
+        "validation": "high-resolution facsimile and independent review pending",
+        "integration": "to be wired into App.tsx page 39 Original/French toggle",
+        "tests": "pending GitHub Actions typecheck/test:engine; RTL/navigation/selector visual tests pending"
+      },
+      "countsAsFinalValidated": false,
+      "uncertainties": [
+        "التخم in the verse vs التخخم in the commentary"
+      ]
+    }
+  ]
+}
