@@ -1,0 +1,186 @@
+{
+  "work": "Al-Qaṣīda al-Muḍariyya",
+  "scope": {
+    "verses": "1–16",
+    "count": 16,
+    "recension": "41-verse Library witness; compare separately with extended 44-couplet witness"
+  },
+  "sources": [
+    {
+      "name": "Al Bourda.docx",
+      "libraryRef": "turn1file0",
+      "pages": "7–8",
+      "role": "primary Library transcription; Arabic"
+    },
+    {
+      "name": "Mashraba — al-Muḍariyya",
+      "url": "https://www.mashraba.org/read/mudariyya",
+      "role": "independent Arabic witness; accessed 2026-12-17"
+    }
+  ],
+  "sourceLanguage": "Arabic",
+  "englishUsedAsSource": false,
+  "items": [
+    {
+      "verse": 1,
+      "source": "Library DOCX pp. 7–8; Arabic witness collated",
+      "arabic_transcription": "transcribed; diacritics normalized against Arabic witness",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "collated against Mashraba Arabic text; Library DOCX lineation retained as primary witness",
+      "validation": "pending independent philological review",
+      "integration": "Original/French reader",
+      "tests": "key parity and static navigation reviewed; automated/device tests pending"
+    },
+    {
+      "verse": 2,
+      "source": "Library DOCX pp. 7–8; Arabic witness collated",
+      "arabic_transcription": "transcribed; diacritics normalized against Arabic witness",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "collated against Mashraba Arabic text; Library DOCX lineation retained as primary witness",
+      "validation": "pending independent philological review",
+      "integration": "Original/French reader",
+      "tests": "key parity and static navigation reviewed; automated/device tests pending"
+    },
+    {
+      "verse": 3,
+      "source": "Library DOCX pp. 7–8; Arabic witness collated",
+      "arabic_transcription": "transcribed; diacritics normalized against Arabic witness",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "collated against Mashraba Arabic text; Library DOCX lineation retained as primary witness",
+      "validation": "pending independent philological review",
+      "integration": "Original/French reader",
+      "tests": "key parity and static navigation reviewed; automated/device tests pending"
+    },
+    {
+      "verse": 4,
+      "source": "Library DOCX pp. 7–8; Arabic witness collated",
+      "arabic_transcription": "transcribed; diacritics normalized against Arabic witness",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "collated against Mashraba Arabic text; Library DOCX lineation retained as primary witness",
+      "validation": "pending independent philological review",
+      "integration": "Original/French reader",
+      "tests": "key parity and static navigation reviewed; automated/device tests pending"
+    },
+    {
+      "verse": 5,
+      "source": "Library DOCX pp. 7–8; Arabic witness collated",
+      "arabic_transcription": "transcribed; diacritics normalized against Arabic witness",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "collated against Mashraba Arabic text; Library DOCX lineation retained as primary witness",
+      "validation": "pending independent philological review",
+      "integration": "Original/French reader",
+      "tests": "key parity and static navigation reviewed; automated/device tests pending"
+    },
+    {
+      "verse": 6,
+      "source": "Library DOCX pp. 7–8; Arabic witness collated",
+      "arabic_transcription": "transcribed; diacritics normalized against Arabic witness",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "collated against Mashraba Arabic text; Library DOCX lineation retained as primary witness",
+      "validation": "pending independent philological review",
+      "integration": "Original/French reader",
+      "tests": "key parity and static navigation reviewed; automated/device tests pending"
+    },
+    {
+      "verse": 7,
+      "source": "Library DOCX pp. 7–8; Arabic witness collated",
+      "arabic_transcription": "transcribed; diacritics normalized against Arabic witness",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "collated against Mashraba Arabic text; Library DOCX lineation retained as primary witness",
+      "validation": "pending independent philological review",
+      "integration": "Original/French reader",
+      "tests": "key parity and static navigation reviewed; automated/device tests pending"
+    },
+    {
+      "verse": 8,
+      "source": "Library DOCX pp. 7–8; Arabic witness collated",
+      "arabic_transcription": "transcribed; diacritics normalized against Arabic witness",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "collated against Mashraba Arabic text; Library DOCX lineation retained as primary witness",
+      "validation": "pending independent philological review",
+      "integration": "Original/French reader",
+      "tests": "key parity and static navigation reviewed; automated/device tests pending"
+    },
+    {
+      "verse": 9,
+      "source": "Library DOCX pp. 7–8; Arabic witness collated",
+      "arabic_transcription": "transcribed; diacritics normalized against Arabic witness",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "collated against Mashraba Arabic text; Library DOCX lineation retained as primary witness",
+      "validation": "pending independent philological review",
+      "integration": "Original/French reader",
+      "tests": "key parity and static navigation reviewed; automated/device tests pending"
+    },
+    {
+      "verse": 10,
+      "source": "Library DOCX pp. 7–8; Arabic witness collated",
+      "arabic_transcription": "transcribed; diacritics normalized against Arabic witness",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "collated against Mashraba Arabic text; Library DOCX lineation retained as primary witness",
+      "validation": "pending independent philological review",
+      "integration": "Original/French reader",
+      "tests": "key parity and static navigation reviewed; automated/device tests pending"
+    },
+    {
+      "verse": 11,
+      "source": "Library DOCX pp. 7–8; Arabic witness collated",
+      "arabic_transcription": "transcribed; diacritics normalized against Arabic witness",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "collated against Mashraba Arabic text; Library DOCX lineation retained as primary witness",
+      "validation": "pending independent philological review",
+      "integration": "Original/French reader",
+      "tests": "key parity and static navigation reviewed; automated/device tests pending"
+    },
+    {
+      "verse": 12,
+      "source": "Library DOCX pp. 7–8; Arabic witness collated",
+      "arabic_transcription": "transcribed; diacritics normalized against Arabic witness",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "collated against Mashraba Arabic text; Library DOCX lineation retained as primary witness",
+      "validation": "pending independent philological review",
+      "integration": "Original/French reader",
+      "tests": "key parity and static navigation reviewed; automated/device tests pending"
+    },
+    {
+      "verse": 13,
+      "source": "Library DOCX pp. 7–8; Arabic witness collated",
+      "arabic_transcription": "transcribed; diacritics normalized against Arabic witness",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "collated against Mashraba Arabic text; Library DOCX lineation retained as primary witness",
+      "validation": "pending independent philological review",
+      "integration": "Original/French reader",
+      "tests": "key parity and static navigation reviewed; automated/device tests pending"
+    },
+    {
+      "verse": 14,
+      "source": "Library DOCX pp. 7–8; Arabic witness collated",
+      "arabic_transcription": "transcribed; diacritics normalized against Arabic witness",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "collated against Mashraba Arabic text; Library DOCX lineation retained as primary witness",
+      "validation": "pending independent philological review",
+      "integration": "Original/French reader",
+      "tests": "key parity and static navigation reviewed; automated/device tests pending"
+    },
+    {
+      "verse": 15,
+      "source": "Library DOCX pp. 7–8; Arabic witness collated",
+      "arabic_transcription": "transcribed; diacritics normalized against Arabic witness",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "collated against Mashraba Arabic text; Library DOCX lineation retained as primary witness",
+      "validation": "pending independent philological review",
+      "integration": "Original/French reader",
+      "tests": "key parity and static navigation reviewed; automated/device tests pending"
+    },
+    {
+      "verse": 16,
+      "source": "Library DOCX pp. 7–8; Arabic witness collated",
+      "arabic_transcription": "transcribed; diacritics normalized against Arabic witness",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "collated against Mashraba Arabic text; Library DOCX lineation retained as primary witness",
+      "validation": "pending independent philological review",
+      "integration": "Original/French reader",
+      "tests": "key parity and static navigation reviewed; automated/device tests pending"
+    }
+  ],
+  "caution": "The 41-verse Library recension remains distinct from the 44-couplet extended witness. Verses 42–44 are not renumbered or silently merged."
+}
