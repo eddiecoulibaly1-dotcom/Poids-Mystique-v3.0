@@ -15,7 +15,7 @@
         "comparison": "verse_and_commentary_aligned; lexical_notes_and_uncertainties_preserved",
         "validation": "independent_review_and_high_resolution_facsimile_pending",
         "integration": "wired_to_App.tsx_Al-Burda_page_37_Original_French_toggle",
-        "tests": "GitHub Actions run 50155344542: npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. RTL, navigation and selector visual tests not run. A second run on the final catalog HEAD is pending."
+        "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
       },
       "countsAsFinalValidated": false,
       "uncertainty": "« وترك التمييز » requires visual check."
@@ -30,7 +30,7 @@
         "comparison": "verse_and_commentary_aligned; lexical_notes_and_uncertainties_preserved",
         "validation": "independent_review_and_high_resolution_facsimile_pending",
         "integration": "wired_to_App.tsx_Al-Burda_page_37_Original_French_toggle",
-        "tests": "GitHub Actions run 50155344542: npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. RTL, navigation and selector visual tests not run. A second run on the final catalog HEAD is pending."
+        "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
       },
       "countsAsFinalValidated": false,
       "uncertainty": "High-resolution facsimile check pending."
@@ -45,7 +45,7 @@
         "comparison": "verse_and_commentary_aligned; lexical_notes_and_uncertainties_preserved",
         "validation": "independent_review_and_high_resolution_facsimile_pending",
         "integration": "wired_to_App.tsx_Al-Burda_page_37_Original_French_toggle",
-        "tests": "GitHub Actions run 50155344542: npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. RTL, navigation and selector visual tests not run. A second run on the final catalog HEAD is pending."
+        "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
       },
       "countsAsFinalValidated": false,
       "uncertainty": "High-resolution facsimile check pending."
@@ -60,7 +60,7 @@
         "comparison": "verse_and_commentary_aligned; lexical_notes_and_uncertainties_preserved",
         "validation": "independent_review_and_high_resolution_facsimile_pending",
         "integration": "wired_to_App.tsx_Al-Burda_page_37_Original_French_toggle",
-        "tests": "GitHub Actions run 50155344542: npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. RTL, navigation and selector visual tests not run. A second run on the final catalog HEAD is pending."
+        "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
       },
       "countsAsFinalValidated": false,
       "uncertainty": "« استمتعت » requires contextual review."
@@ -75,7 +75,7 @@
         "comparison": "verse_and_commentary_aligned; lexical_notes_and_uncertainties_preserved",
         "validation": "independent_review_and_high_resolution_facsimile_pending",
         "integration": "wired_to_App.tsx_Al-Burda_page_37_Original_French_toggle",
-        "tests": "GitHub Actions run 50155344542: npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. RTL, navigation and selector visual tests not run. A second run on the final catalog HEAD is pending."
+        "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
       },
       "countsAsFinalValidated": false,
       "uncertainty": "« يتقله أو يعبيه » is uncertain OCR; no conjectural correction."
