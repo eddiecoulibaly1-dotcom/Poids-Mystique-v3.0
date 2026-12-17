@@ -1,0 +1,13 @@
+{
+  "work": "Al-Burda",
+  "component": "Mukhtasar Sharh Ibrahim al-Bajuri",
+  "source": "Bajuri_Sharh-alBurda_2.pdf",
+  "source_url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+  "date": "2026-12-17",
+  "items": [
+    {"note":1,"associated_verse":1,"source":"available","arabic_transcription":"transcribed","french_translation":"draft_complete","comparison":"checked_against_printed_arabic","validation":"pending_independent_review","integration":"not_integrated","tests":"not_run"},
+    {"note":2,"associated_verse":2,"source":"available","arabic_transcription":"transcribed_with_orthographic_reservation","french_translation":"draft_complete","comparison":"checked_against_printed_arabic_and_gloss","validation":"pending_facsimile_check_and_independent_review","integration":"not_integrated","tests":"not_run","uncertainty":"OCR/printed reading around الإياض/الإيضاض; preserve uncertainty"},
+    {"note":3,"associated_verse":3,"source":"available","arabic_transcription":"transcribed","french_translation":"draft_complete","comparison":"checked_against_printed_arabic","validation":"pending_independent_review","integration":"not_integrated","tests":"not_run"}
+  ],
+  "scope_note": "This is a source-based translation draft of the first three marginal commentary notes, not a claim that the full 73-page commentary has been transcribed or translated."
+}
