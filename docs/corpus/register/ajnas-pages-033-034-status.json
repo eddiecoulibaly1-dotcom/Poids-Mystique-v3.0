@@ -17,7 +17,7 @@
       "comparison": "visual scan/OCR comparison completed",
       "validation": "independent philological review pending",
       "integration": "ARABIC_TRANSCRIPTIONS.ajnas[33] and FRENCH_TRANSLATIONS.ajnas[33]",
-      "tests": "CI pending; RTL/navigation/selector visual tests pending",
+      "tests": "CI run 50070495543: npm run typecheck SUCCESS; npm run test:engine SUCCESS; npx expo export --platform android SUCCESS; EAS preview build FAILED because Free plan Android build quota exhausted until 2027-01-01. APK not produced. RTL/navigation/selector visual tests not run.",
       "uncertainties": [
         "opening fragment at top of page",
         "verb before لك بيتا نظيفا",
@@ -31,7 +31,7 @@
       "comparison": "visual scan/OCR comparison completed",
       "validation": "independent philological review pending",
       "integration": "ARABIC_TRANSCRIPTIONS.ajnas[34] and FRENCH_TRANSLATIONS.ajnas[34]",
-      "tests": "CI pending; RTL/navigation/selector visual tests pending",
+      "tests": "CI run 50070495543: npm run typecheck SUCCESS; npm run test:engine SUCCESS; npx expo export --platform android SUCCESS; EAS preview build FAILED because Free plan Android build quota exhausted until 2027-01-01. APK not produced. RTL/navigation/selector visual tests not run.",
       "uncertainties": [
         "بخنق",
         "series of names after وهي هذه الأسماء",
@@ -48,5 +48,20 @@
     "actualPdfInfoPages": 200,
     "conclusion": "The 150-page Library metadata for the duplicate filename is incorrect; both raw files are byte-identical and contain 200 physical pages."
   },
-  "next": "Continue with PDF page 35 from the same verified 200-page binary."
+  "next": "Continue with PDF page 35 from the same verified 200-page binary.",
+  "delivery": {
+    "preview": "No APK preview generated; EAS build blocked by exhausted Free plan monthly Android build quota (reset 2027-01-01).",
+    "apk": "unavailable",
+    "release": "not signed or published",
+    "production": "untouched"
+  },
+  "workflow": {
+    "runId": 50070495543,
+    "url": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/50070495543",
+    "typecheck": "success",
+    "engineTests": "success",
+    "expoExport": "success",
+    "easBuild": "failed_free_plan_android_build_quota_exhausted",
+    "artifact": "not_created"
+  }
 }
