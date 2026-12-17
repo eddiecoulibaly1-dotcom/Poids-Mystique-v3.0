@@ -1,0 +1,48 @@
+{
+  "work": "Al-Burda — Mukhtaṣar Sharḥ al-Burda (Ibrahim al-Bājūrī)",
+  "source": "Bajuri_Sharh-alBurda_2.pdf",
+  "sourceLines": "Arabic extraction lines 905–918; PDF/printed-page mapping provisional",
+  "pdfPage": 40,
+  "printedPage": 38,
+  "items": [
+    {
+      "note": 29,
+      "associatedVerse": 29,
+      "source": "Arabic commentary extraction retrieved",
+      "arabicTranscription": "complete_from_arabic_extraction; facsimile_pending",
+      "frenchTranslation": "draft_complete_directly_from_arabic",
+      "comparison": "verse/commentary and lexical explanations aligned",
+      "validation": "pending_facsimile_and_independent_review",
+      "integration": "App.tsx Original/French card added",
+      "tests": "not_run"
+    },
+    {
+      "note": 30,
+      "associatedVerse": 30,
+      "source": "Arabic commentary extraction retrieved",
+      "arabicTranscription": "complete_from_arabic_extraction; facsimile_pending",
+      "frenchTranslation": "draft_complete_directly_from_arabic",
+      "comparison": "verse/commentary and lexical explanations aligned",
+      "validation": "pending_facsimile_and_independent_review",
+      "integration": "App.tsx Original/French card added",
+      "tests": "not_run"
+    },
+    {
+      "note": 31,
+      "associatedVerse": 31,
+      "source": "Arabic commentary extraction retrieved",
+      "arabicTranscription": "complete_from_arabic_extraction; facsimile_pending",
+      "frenchTranslation": "draft_complete_directly_from_arabic",
+      "comparison": "verse/commentary and lexical explanations aligned",
+      "validation": "pending_facsimile_and_independent_review",
+      "integration": "App.tsx Original/French card added",
+      "tests": "not_run"
+    }
+  ],
+  "uncertainties": [
+    "PDF/printed page mapping not confirmed against high-resolution scan.",
+    "Note 29 phrase لأنه لا ينتقل به remains literal pending grammar review.",
+    "Note 31 readings الأخشاء / خشي and متـرف need visual confirmation."
+  ],
+  "completion": "Drafts only; none finally validated."
+}
