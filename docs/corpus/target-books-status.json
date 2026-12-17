@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T21:05:00Z",
+  "updatedAt": "2026-12-17T21:07:00Z",
   "branch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
   "policy": {
     "production": "untouched",
@@ -220,10 +220,11 @@
       "branch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
       "comparedAgainst": "main",
       "status": "diverged",
-      "aheadBy": 456,
+      "aheadBy": 461,
       "behindBy": 2,
-      "baseHead": "d75cbb0b77a6231efd6d5bcf0ce5685e3c9a6eb0",
-      "note": "Aucune fusion vers main/release/Production; branche de développement séparée."
+      "headBeforeFinalRegisterUpdate": "8c8a1771f31821b0d3506fed959be572afe231aa",
+      "mainHead": "d75cbb0b77a6231efd6d5bcf0ce5685e3c9a6eb0",
+      "note": "Ahead count 460 was verified immediately before this final register commit; this commit adds one further development commit. No merge or production change."
     }
   },
   "works": [
@@ -1318,7 +1319,11 @@
       "d86b6c94734caa5133cf472ea762d5f6ddfc635c",
       "ef50246774bd7aeca0879f1dad72d57dc14cd4eb",
       "5baa3d04574a0ad9015738488b2cc14f296c4c55",
-      "d10106b34968fb4b68135ba85b2f3c61d0167948"
+      "d10106b34968fb4b68135ba85b2f3c61d0167948",
+      "ef91bcbe7df50e208e0f53d8ac1576a9dab91d64",
+      "d4c2352f23c00566f6de34c1c74aeb4857c5a1ac",
+      "9b5dce388d197d53223280c9582b78de3436dd7f",
+      "8c8a1771f31821b0d3506fed959be572afe231aa"
     ],
     "source": "Bajuri_Sharh-alBurda_2.pdf, PDF pages39–40 / printed pages37–38; Arabic text extraction",
     "arabicTranscription": "notes21–23 reused from prior branch; notes24–28 transcribed from Arabic",
@@ -1356,7 +1361,8 @@
         "engine": "success",
         "export": "success",
         "eas": "failed_free_plan_android_quota",
-        "artifact": "not_created"
+        "artifact": "not_created",
+        "finalStatus": "EAS build failed: free plan Android build quota exhausted; no APK downloaded or published"
       }
     ],
     "ajnasSourceAudit": {
@@ -1368,9 +1374,12 @@
     },
     "preview": "not deployed",
     "apk": "indisponible",
-    "production": "untouched"
+    "production": "untouched",
+    "finalHeadBeforeFinalRegisterUpdate": "8c8a1771f31821b0d3506fed959be572afe231aa",
+    "finalHeadTypecheck": "run 298 tested commit 5baa3d04574a0ad9015738488b2cc14f296c4c55; final d10106b and subsequent docs-only commits not re-tested. TypeScript/engine/export passed on 5baa3d.",
+    "sourceImageInspection": "Bajuri PDF screenshot endpoint inaccessible; notes24-28 remain unvalidated against page images. Ajnas PDF page35 rendered locally at 300dpi and visually inspected; not transcribed."
   },
-  "nextPriority": "Continue Al-Burda commentary at note 29 from the Arabic PDF. Keep the 41/44 Mudariyya recensions separate and validate flagged Al-Muhammadiyya readings. After priority-one consolidation, resume Kitab al-Ajnas from PDF page35 on branch dev/ajnas-pages-033-034-ar-fr-scan-2026-12-17-1357; the two exact-name Library copies are byte-identical 200-page files, not 150 pages.",
+  "nextPriority": "Continue al-Bājūrī commentary from note 29 in the Arabic PDF. Preserve PDF page39/40 mapping and unresolved note25/note28 readings. After priority-one qasida/commentary work, use the Ajnas 33–34 branch and continue page35; both exact-name Library copies are identical 200-page files, not 150.",
   "latestMudariyyaRecensionCollation": {
     "timestamp": "2026-12-10T23:46:00Z",
     "sourceFile": "Al Bourda.docx",
@@ -1625,7 +1634,7 @@
     "comparison": "5/5 verse/commentary alignment; note25 syntax and note28 continuation flagged",
     "validation": "0/5 final",
     "integration": "App.tsx PDF page40 Original/French; notes21–23 PDF page39",
-    "tests": "run298: TypeScript, engine and Android export passed; EAS failed quota; no APK; final label-only change not re-tested",
+    "tests": "Run298: TypeScript, Abjad engine and Android export passed on 5baa3d; EAS failed due monthly Free-plan quota; no APK. Final label-only commit d10106b not included; RTL/navigation/selector visual tests not run.",
     "report": "docs/corpus/burda/al-bajuri-commentary-notes-024-028-ar-fr-2026-12-17.md",
     "register": "docs/corpus/register/al-bajuri-commentary-notes-024-028-status.json"
   }
