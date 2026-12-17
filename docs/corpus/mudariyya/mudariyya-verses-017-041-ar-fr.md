@@ -229,3 +229,43 @@ Sources :
 - https://markazulfuhum.app/qasidas/245
 - https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf
 - https://ar.wikisource.org/wiki/يا_رب_صل_على_المختار_من_مضر
+
+
+## Collation complémentaire des témoins — 17 décembre 2026
+
+### Sources réellement consultées
+- Source Library : `Al Bourda.docx`, rendu sur les pages 8–9 ; ces pages contiennent les vers 1–41 de la Muḍariyya.
+- Témoin arabe indépendant : `https://elburda.herokuapp.com/chapters/11/next`, lignes 113–254 pour les vers 17–41.
+- Le texte anglais du site n'a pas été utilisé.
+
+### Variantes corrigées ou consignées
+
+**Vers 20**
+- Lecture du DOCX : `وَلَا لَهَا مَدٌّ يُقْضَى فَيُعْتَبَرُ`.
+- Lecture du témoin en ligne : `وَلَا لَهَا أَمَدٌ يُقْضَى وَيُنْتَظَرُ`.
+- La lecture hybride antérieure `أمد ... فيعتبر` ne correspondait à aucun des deux témoins ; elle a été retirée du module.
+- Le module suit désormais le DOCX : `مَدٌّ ... فَيُعْتَبَرُ`. Traduction : « elle n'a pas non plus de durée délimitée qui s'achève et puisse être évaluée ».
+
+**Vers 23**
+- Lecture du DOCX : `كَمَا قَدْ مَرَّ مِنْ عَدَدٍ`.
+- Lecture du témoin en ligne : `كَمَا قَدْ مَنَّ مِنْ عَدَدٍ`.
+- Le module conserve la lecture du DOCX ; la variante du témoin reste explicitement signalée.
+
+**Vers 31**
+- La séquence `لَهَا الْأَخْلَاقُ ضَائِقَةٌ` est présente dans les deux témoins, mais demeure sémantiquement inhabituelle. La traduction expose le sens littéral et marque l'incertitude au lieu de remplacer `الأخلاق` par « ressources ».
+
+**Vers 33**
+- La construction `وَمَنْ جَلَالَةً نَزَلَتْ فِي مَدْحِهِ السُّوَرُ` reste elliptique. La traduction a été rendue plus prudente ; aucun sujet absent n'est ajouté comme s'il était attesté.
+
+**Vers 39–40**
+- Les noms propres du vers 39 sont translittérés sans identification prosopographique supplémentaire.
+- Le terme `الغِيَرُ` du vers 40 reste à vérifier lexicalement et sur l'édition imprimée.
+
+### Statut exact après cette collation
+- 25 vers : transcription arabe et premier jet français présents.
+- 25 vers : comparaison textuelle DOCX / témoin indépendant effectuée.
+- Vers 20 et 23 : variantes documentées ; validation éditoriale non acquise.
+- Vers 18, 31, 33, 39 et 40 : incertitudes conservées.
+- Vers définitivement validés : 0 ; contrôle du fac-similé et relecture indépendante encore nécessaires.
+- Intégration au lecteur : import du module constaté dans `App.tsx` sur la branche de développement.
+- Tests TypeScript, moteur, navigation et sélecteur : non exécutés dans cet environnement.
