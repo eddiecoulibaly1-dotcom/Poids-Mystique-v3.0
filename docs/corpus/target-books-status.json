@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T09:50:00Z",
-  "branch": "dev/bajuri-commentary-notes-009-010-ar-fr-2026-12-17-0950",
+  "updatedAt": "2026-12-17T10:44:00Z",
+  "branch": "dev/bajuri-commentary-note-012-library-excerpt-2026-12-17-1044",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -1198,24 +1198,23 @@
     "corpusChangesHead": "5662f04d8e1eb7e672270c73a44c63900294fcb5"
   },
   "latestCycleExecution": {
-    "date": "2026-12-17T09:50:00Z",
-    "work": "Al-Burda — al-Bajuri commentary notes 9–10",
-    "branch": "dev/bajuri-commentary-notes-009-010-ar-fr-2026-12-17-0950",
+    "date": "2026-12-17T10:44:00Z",
+    "work": "Al-Burda — commentaire d'al-Bājūrī, note 12",
+    "branch": "dev/bajuri-commentary-note-012-library-excerpt-2026-12-17-1044",
     "commits": [
-      "f10cb8eb4598f6f04c4b99471699da27cc9fc868",
-      "0bda8e03dec274196a6ff9006b22fffda51772f0",
-      "16678c105083dd2047c0acb4d8ac8b63617eb35e"
+      "d9b064fee0daedcd7ee3a37d808c034bb690cbb5",
+      "d8bd5925728abd3f14fccd0454c3553437c0f689",
+      "6e24f19ff7d4053b19f5fd1fd39e9fc702edd77c"
     ],
-    "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 36",
-    "sourceImage": "not inspected",
-    "arabicTranscription": "2/2",
-    "frenchTranslation": "2/2 draft from Arabic",
-    "comparison": "textual comparison complete",
-    "validation": "pending",
-    "integration": "data module committed; reader not wired",
+    "source": "Extrait arabe indexé dans Library sous Al Bourda.docx, en-tête البيت الثاني عشر; référence bibliographique du PDF Bajuri_Sharh-alBurda_2.pdf",
+    "arabicTranscription": "note 12 relevée depuis l'extrait arabe; page exacte et fac-similé non confirmés",
+    "frenchTranslation": "premier jet complet établi depuis l'arabe",
+    "comparison": "comparaison arabe-français effectuée; variante صلج/صلخ conservée comme incertitude",
+    "validation": "independent philological review and image check pending",
+    "integration": "module TypeScript dédié créé; pas encore raccordé au lecteur Original/Français",
     "tests": "not run",
     "preview": "not deployed",
-    "apk": "unavailable",
+    "apk": "indisponible",
     "production": "untouched"
   },
   "nextPriority": "Continue first-priority qasidas: independently resolve Al-Mudariyya verses 16–18 and remaining flagged verses, then reconcile Al-Burda 124–161 and additional lines, and validate Al-Muhammadiyya verse 8. Obtain the actual al-Bajuri commentary pages before claiming any commentary translation. Only then resume Kitab al-Ajnas interior pages.",
@@ -1370,6 +1369,19 @@
         "validation": "pending image check and independent review",
         "integration": "dedicated TypeScript module created; Original/French reader wiring pending",
         "tests": "not run"
+      },
+      "note12": {
+        "source": "Al Bourda.docx Library excerpt, heading البيت الثاني عشر; exact page unknown",
+        "module": "src/asset/bajuriCommentary012.ts",
+        "register": "docs/corpus/register/al-bajuri-commentary-note-012-status.json",
+        "report": "docs/corpus/burda/al-bajuri-commentary-note-012-ar-fr.md",
+        "arabicTranscription": "excerpt transcribed; facsimile pending",
+        "frenchTranslation": "draft complete from Arabic",
+        "comparison": "completed",
+        "validation": "pending",
+        "integration": "module added, reader not wired",
+        "tests": "not run",
+        "uncertainty": "lexical citation final term صلج / variant صلخ; preserve both until image collation"
       }
     }
   }
