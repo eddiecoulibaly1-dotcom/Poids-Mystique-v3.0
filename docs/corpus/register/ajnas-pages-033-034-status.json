@@ -1,0 +1,52 @@
+{
+  "work": "Kitāb al-Ajnās",
+  "requestedSourceFile": "کتاب_الاجناس__arbic.pdf",
+  "sourceFileId": "file_000000008090824384ce16fdb0227291",
+  "duplicateLibraryName": "کتاب_الاجناس__arbic(1).pdf",
+  "duplicateFileId": "file_000000002bf48246a955bc9cd2ce5a72",
+  "physicalPages": 200,
+  "libraryMetadataPagesForDuplicate": 150,
+  "sizeBytes": 2463569,
+  "sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e",
+  "pageRendering": "300 dpi PNG via pdftoppm; images inspected; Tesseract Arabic used as auxiliary only",
+  "pages": {
+    "33": {
+      "source": "exact source binary; original scan inspected",
+      "arabicTranscription": "transcribed from scan; opening fragment and one verb explicitly uncertain; left-side talismanic drawing not decoded",
+      "frenchTranslation": "draft translated directly from Arabic",
+      "comparison": "visual scan/OCR comparison completed",
+      "validation": "independent philological review pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.ajnas[33] and FRENCH_TRANSLATIONS.ajnas[33]",
+      "tests": "CI pending; RTL/navigation/selector visual tests pending",
+      "uncertainties": [
+        "opening fragment at top of page",
+        "verb before لك بيتا نظيفا",
+        "non-text talismanic diagram"
+      ]
+    },
+    "34": {
+      "source": "exact source binary; original scan inspected",
+      "arabicTranscription": "transcribed from scan; non-readable name sequence and uncertain words explicitly bracketed; final sentence remains cut off",
+      "frenchTranslation": "draft translated directly from Arabic",
+      "comparison": "visual scan/OCR comparison completed",
+      "validation": "independent philological review pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.ajnas[34] and FRENCH_TRANSLATIONS.ajnas[34]",
+      "tests": "CI pending; RTL/navigation/selector visual tests pending",
+      "uncertainties": [
+        "بخنق",
+        "series of names after وهي هذه الأسماء",
+        "إلا ما كنت عوني",
+        "last sentence continues on page 35"
+      ]
+    }
+  },
+  "sourceReconciliation": {
+    "exactNamePhysicalPages": 200,
+    "suffixCopyMetadataPages": 150,
+    "sameSha256": true,
+    "sameSizeBytes": true,
+    "actualPdfInfoPages": 200,
+    "conclusion": "The 150-page Library metadata for the duplicate filename is incorrect; both raw files are byte-identical and contain 200 physical pages."
+  },
+  "next": "Continue with PDF page 35 from the same verified 200-page binary."
+}
