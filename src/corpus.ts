@@ -45,7 +45,7 @@ export const CORPUS: CorpusBook[] = [
     title: 'Al-Mudariyya — deux recensions : 41 et 44 vers',
     subtitle: 'القصيدة المضريّة · continuation documentée',
     pages: 44,
-    source: 'Deux recensions distinctes sont proposées dans le lecteur. Recension Library à 41 vers : Al Bourda.docx et témoin arabe Mashraba. Recension étendue à 44 vers : témoin arabe Salawat.com ; elle ajoute les couplets 39–40 (Khadīja et les épouses/enfants du Prophète), puis renumérote les trois couplets finaux 41–43 et ajoute le couplet 44 de clôture. Les deux séquences ne sont jamais concaténées. Traductions françaises établies depuis l’arabe ; validation philologique indépendante en attente.',
+    source: 'Deux recensions distinctes sont proposées dans le lecteur. Recension Library à 41 vers : Al Bourda.docx et témoin arabe Mashraba. Recension étendue à 44 vers : témoin arabe Salawat.com ; elle ajoute les couplets 39–40 (Khadīja et les épouses/enfants du Prophète), puis renumérote les trois couplets finaux 41–43 et ajoute le couplet 44 de clôture. Les deux séquences ne sont jamais concaténées. Les vers 1–38 sont réutilisés comme tronc commun provisoire ; leur collation exhaustive entre les témoins Library/Mashraba et Salawat reste à achever. Traductions françaises établies depuis l’arabe ; validation philologique indépendante en attente.',
     file: 'Bajuri_Sharh-alBurda_2.pdf',
     available: true
   },
