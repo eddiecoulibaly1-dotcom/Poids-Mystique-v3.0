@@ -1,0 +1,81 @@
+{
+  "work": "Al-Qaṣīda al-Muḍariyya",
+  "scope": {
+    "verses": "39–44",
+    "count": 6,
+    "recension": "44-couplet extended witness"
+  },
+  "sources": [
+    {
+      "name": "Salawat.com Qasida Mudariyya",
+      "url": "https://salawat.com/qasida-mudariyya/",
+      "accessed": "2026-12-17",
+      "role": "Arabic extended recension"
+    }
+  ],
+  "sourceLanguage": "Arabic",
+  "englishUsedAsSource": false,
+  "items": [
+    {
+      "verse": 39,
+      "source": "Salawat Arabic witness; couplet absent from Library 41-verse version",
+      "arabic_transcription": "transcribed",
+      "french_translation": "draft translated from Arabic",
+      "comparison": "separated from 41-verse closing; text collated to Salawat Arabic",
+      "validation": "pending independent witness",
+      "integration": "extended44 reader selector",
+      "tests": "static mapping reviewed; automated tests pending"
+    },
+    {
+      "verse": 40,
+      "source": "Salawat Arabic witness; couplet absent from Library 41-verse version",
+      "arabic_transcription": "transcribed",
+      "french_translation": "draft translated from Arabic",
+      "comparison": "separated from 41-verse closing; text collated to Salawat Arabic",
+      "validation": "pending independent witness",
+      "integration": "extended44 reader selector",
+      "tests": "static mapping reviewed; automated tests pending"
+    },
+    {
+      "verse": 41,
+      "source": "Salawat Arabic witness",
+      "arabic_transcription": "transcribed",
+      "french_translation": "draft translated from Arabic",
+      "comparison": "same closing poem segment as Library verse 39, renumbered due to two inserted couplets",
+      "validation": "pending independent witness",
+      "integration": "extended44 reader selector",
+      "tests": "static mapping reviewed; automated tests pending"
+    },
+    {
+      "verse": 42,
+      "source": "Salawat Arabic witness",
+      "arabic_transcription": "transcribed",
+      "french_translation": "draft translated from Arabic",
+      "comparison": "same closing poem segment as Library verse 40, renumbered due to two inserted couplets",
+      "validation": "pending lexical review of الغِيَر",
+      "integration": "extended44 reader selector",
+      "tests": "static mapping reviewed; automated tests pending"
+    },
+    {
+      "verse": 43,
+      "source": "Salawat Arabic witness",
+      "arabic_transcription": "transcribed",
+      "french_translation": "draft translated from Arabic",
+      "comparison": "same closing poem segment as Library verse 41, renumbered due to two inserted couplets",
+      "validation": "pending independent witness",
+      "integration": "extended44 reader selector",
+      "tests": "static mapping reviewed; automated tests pending"
+    },
+    {
+      "verse": 44,
+      "source": "Salawat Arabic witness; final closing couplet",
+      "arabic_transcription": "transcribed",
+      "french_translation": "draft translated from Arabic",
+      "comparison": "not present in Library 41-verse witness",
+      "validation": "pending independent witness",
+      "integration": "extended44 reader selector",
+      "tests": "static mapping reviewed; automated tests pending"
+    }
+  ],
+  "caution": "Do not concatenate Library 1–41 with Salawat 42–44. The extended recension has two additional couplets at positions 39–40; the final three couplets are consequently numbered 41–43, followed by the closing couplet 44."
+}
