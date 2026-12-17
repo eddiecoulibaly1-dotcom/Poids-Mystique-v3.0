@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T04:45:20Z",
+  "updatedAt": "2026-12-17T07:48:50Z",
   "branch": "dev/burda-bajuri-commentary-notes-001-003-ar-fr-2026-12-17-0444",
   "policy": {
     "production": "untouched",
@@ -1338,5 +1338,20 @@
     "apk": "Indisponible; no build/download/integrity verification.",
     "production": "untouched"
   },
-  "latestRegistryCommit": "pending"
+  "latestRegistryCommit": "pending",
+  "commentaryProgress": {
+    "alBurdaBajuri": {
+      "source": "Bajuri_Sharh-alBurda_2.pdf",
+      "printedPage": 33,
+      "notes004005": {
+        "arabic": "transcribed",
+        "french": "draft_complete",
+        "comparison": "edition_text_checked",
+        "validation": "pending",
+        "readerIntegration": "data_module_added_not_wired",
+        "tests": "not_run"
+      },
+      "next": "notes 6-10 exist on a separate prior branch; reconcile before further commentary work"
+    }
+  }
 }
