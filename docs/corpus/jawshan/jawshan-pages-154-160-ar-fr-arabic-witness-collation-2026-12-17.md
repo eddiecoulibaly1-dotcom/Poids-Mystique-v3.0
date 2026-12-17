@@ -26,7 +26,7 @@ Source : `Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf`, 566 pages. Les pages 
 
 > يَا ذُخْرَ مَنْ لَا ذُخْرَ لَهُ يَا حِرْزَ مَنْ لَا حِرْزَ لَهُ
 
-« Ô réserve précieuse de celui qui n’a aucune réserve ! Ô protection de celui qui n’a aucune protection ! »
+« Ô trésor de celui qui n’a aucun trésor ! Ô protection de celui qui n’a aucune protection ! »
 
 ### Page 157
 
