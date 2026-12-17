@@ -15,7 +15,7 @@
 
 | Note | Source | Arabe | Français | Comparaison | Validation | Intégration lecteur | Tests |
 |---|---|---|---|---|---|---|---|
-| 13 | PDF p.37 / imprimée 36 | transcrit | premier jet | vers et glose alignés; anomalie conservée | fac-similé HD + relecture indépendante en attente | App.tsx, page 37, bascule Original/Français | non exécutés |
+| 13 | PDF p.37 / imprimée 6 | transcrit | premier jet | vers et glose alignés; anomalie conservée | fac-similé HD + relecture indépendante en attente | App.tsx, page 37, bascule Original/Français | non exécutés |
 | 14 | PDF p.37 / imprimée 36 | transcrit | premier jet | terminologie et grammaire conservées | fac-similé HD + relecture indépendante en attente | App.tsx, page 37, bascule Original/Français | non exécutés |
 | 15 | PDF p.37 / imprimée 36 | transcrit | premier jet | gloses lexicales alignées | fac-similé HD + relecture indépendante en attente | App.tsx, page 37, bascule Original/Français | non exécutés |
 
