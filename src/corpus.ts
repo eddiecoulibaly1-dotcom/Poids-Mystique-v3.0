@@ -45,7 +45,7 @@ export const CORPUS: CorpusBook[] = [
     title: 'Al-Mudariyya — vers 17 à 41',
     subtitle: 'القصيدة المضريّة · continuation documentée',
     pages: 25,
-    source: 'Vers 17 à 41 transcrits et traduits depuis les témoins arabes. Les vers 1 à 16 restent à intégrer.',
+    source: 'Vers 17 à 41 transcrits et traduits depuis Al Bourda.docx (Library, pages rendues 8–9) et comparés à un témoin arabe indépendant. Variantes des vers 20 et 23 consignées ; validation visuelle et indépendante encore en attente. Les vers 1 à 16 restent à intégrer.',
     file: 'Bajuri_Sharh-alBurda_2.pdf',
     available: true
   },
