@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T13:53:00Z",
-  "branch": "dev/bajuri-commentary-notes-016-020-ar-fr-2026-12-17-1353",
+  "updatedAt": "2026-12-17T20:48:37Z",
+  "branch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -214,6 +214,16 @@
           "9c7a9ac588be77478322a53202f9148d02f3bfb9"
         ]
       }
+    },
+    "currentDevelopmentBranch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
+    "latestBranchAudit": {
+      "branch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
+      "comparedAgainst": "main",
+      "status": "ahead",
+      "aheadBy": 437,
+      "behindBy": 2,
+      "baseHead": "d75cbb0b77a6231efd6d5bcf0ce5685e3c9a6eb0",
+      "note": "Branche de développement divergente; aucun merge vers main/release/Production."
     }
   },
   "works": [
@@ -506,6 +516,31 @@
             "9c7a9ac588be77478322a53202f9148d02f3bfb9"
           ]
         }
+      },
+      "commentaryProgress": {
+        "bajuriNotes21to23": {
+          "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 39 / printed page 37",
+          "arabicTranscription": "3/3 reused from previously documented branch; no new transcription claimed in this run",
+          "frenchTranslation": "3/3 existing direct-from-Arabic drafts reused",
+          "comparison": "verse/commentary aligned; variants وراعها/وراعاها and التخم/التخخم retained",
+          "validation": "facsimile visual check and independent review pending",
+          "integration": "integrated in App.tsx page 37 Original/French view",
+          "tests": "not run on current HEAD",
+          "report": "prior report docs/corpus/burda/al-bajuri-commentary-notes-021-023-ar-fr-2026-12-17.md",
+          "register": "docs/corpus/register/al-bajuri-commentary-notes-021-023-status.json"
+        },
+        "bajuriNotes24to28": {
+          "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 40 / printed page 38; note 28 continuation at extracted line 913",
+          "arabicTranscription": "5/5 transcribed from Arabic PDF text extraction; visual facsimile check pending",
+          "frenchTranslation": "5/5 draft translations completed directly from Arabic",
+          "comparison": "5/5 verse/gloss alignment checked; notes 25 and 28 retain structural uncertainties",
+          "validation": "0/5 final; high-resolution scan and independent philological review pending",
+          "integration": "App.tsx page 38 Original/French view; notes 24–28",
+          "tests": "not run on current HEAD",
+          "report": "docs/corpus/burda/al-bajuri-commentary-notes-024-028-ar-fr-2026-12-17.md",
+          "register": "docs/corpus/register/al-bajuri-commentary-notes-024-028-status.json"
+        },
+        "next": "Continue from note 29 in the Arabic commentary, after checking whether the already documented notes 21–23 and 24–28 are consolidated in the canonical reader branch. Then complete the remaining qasida witness collation."
       }
     },
     {
@@ -1231,26 +1266,21 @@
     "corpusChangesHead": "5662f04d8e1eb7e672270c73a44c63900294fcb5"
   },
   "latestCycleExecution": {
-    "date": "2026-12-17T10:44:00Z",
-    "work": "Al-Burda — commentaire d'al-Bājūrī, note 12",
-    "branch": "dev/bajuri-commentary-note-012-library-excerpt-2026-12-17-1044",
-    "commits": [
-      "d9b064fee0daedcd7ee3a37d808c034bb690cbb5",
-      "d8bd5925728abd3f14fccd0454c3553437c0f689",
-      "6e24f19ff7d4053b19f5fd1fd39e9fc702edd77c"
-    ],
-    "source": "Extrait arabe indexé dans Library sous Al Bourda.docx, en-tête البيت الثاني عشر; référence bibliographique du PDF Bajuri_Sharh-alBurda_2.pdf",
-    "arabicTranscription": "note 12 relevée depuis l'extrait arabe; page exacte et fac-similé non confirmés",
-    "frenchTranslation": "premier jet complet établi depuis l'arabe",
-    "comparison": "comparaison arabe-français effectuée; variante صلج/صلخ conservée comme incertitude",
-    "validation": "independent philological review and image check pending",
-    "integration": "module TypeScript dédié créé; pas encore raccordé au lecteur Original/Français",
-    "tests": "not run",
+    "date": "2026-12-17T20:48:37Z",
+    "work": "Al-Burda — commentaire d'al-Bājūrī, notes 21–28 consolidation/integration and notes 24–28 translation",
+    "branch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
+    "source": "Bajuri_Sharh-alBurda_2.pdf, Arabic PDF pages 39–40; printed pages 37–38",
+    "arabicTranscription": "notes21–23 reused from existing branch; notes24–28 transcribed from Arabic",
+    "frenchTranslation": "notes24–28 translated directly from Arabic; notes21–23 existing translations reused",
+    "comparison": "verse/commentary mapping checked; variants and uncertain phrases retained",
+    "validation": "pending facsimile visual comparison and independent review",
+    "integration": "App.tsx Original/French reader pages 37–38",
+    "tests": "not run on final HEAD",
     "preview": "not deployed",
     "apk": "indisponible",
     "production": "untouched"
   },
-  "nextPriority": "Continue first-priority qasidas: independently resolve Al-Mudariyya verses 16–18 and remaining flagged verses, then reconcile Al-Burda 124–161 and additional lines, and validate Al-Muhammadiyya verse 8. Obtain the actual al-Bajuri commentary pages before claiming any commentary translation. Only then resume Kitab al-Ajnas interior pages.",
+  "nextPriority": "Continue Al-Burda commentary at note 29 from the Arabic PDF; keep all notes and qasida recensions distinct. After the priority-one texts/comments are consolidated, resume Kitab al-Ajnas from the exact Library file; its actual page count must be checked against the 150-page user-reported edition before changing the user-facing requirement.",
   "latestMudariyyaRecensionCollation": {
     "timestamp": "2026-12-10T23:46:00Z",
     "sourceFile": "Al Bourda.docx",
@@ -1463,26 +1493,34 @@
   },
   "latestCommentaryBatch": {
     "notes": [
-      16,
-      17,
-      18,
-      19,
-      20
+      24,
+      25,
+      26,
+      27,
+      28
     ],
-    "source": "Bajuri_Sharh-alBurda_2.pdf PDF page 37; printed page 36; Arabic text index located",
-    "arabicTranscription": "5/5 transcribed from Arabic index; facsimile visual check pending",
-    "frenchTranslation": "5/5 draft translations completed directly from Arabic",
-    "comparison": "verses and glosses aligned; uncertainties recorded for notes 16, 19 and 20",
-    "validation": "independent review and high-resolution facsimile pending",
-    "integration": "App.tsx page 37 Original/French section includes notes 13-20",
-    "tests": "not run: typecheck, test:engine, RTL, navigation, selector, regression",
-    "report": "docs/corpus/burda/al-bajuri-commentary-notes-016-020-ar-fr-2026-12-17.md",
-    "register": "docs/corpus/register/al-bajuri-commentary-notes-016-020-status.json",
+    "associatedVerses": [
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 40 / printed page 38; note 28 explanatory continuation at extracted line 913",
+    "arabicTranscription": "5/5 transcribed from Arabic text extraction; high-resolution facsimile check pending",
+    "frenchTranslation": "5/5 draft translations completed directly from Arabic; no English source used",
+    "comparison": "5/5 verse/commentary alignment checked; difficult construction in note25 and relocated continuation in note28 explicitly flagged",
+    "validation": "0/5 final; scan-image inspection and independent review pending",
+    "integration": "App.tsx page 38 Original/French reader; notes21–23 also consolidated on page37",
+    "tests": "No current-HEAD workflow run; typecheck, engine, RTL, navigation, selector, regression not executed",
+    "report": "docs/corpus/burda/al-bajuri-commentary-notes-024-028-ar-fr-2026-12-17.md",
+    "register": "docs/corpus/register/al-bajuri-commentary-notes-024-028-status.json",
     "commits": [
-      "1c3bd831a8258cde4cc9623a4e1b751ac2a7731f",
-      "d186c8559229621257e0936bb82684866a3841a0",
-      "d9d3f713c4f6747ceec5848bd8b02089d8551e51",
-      "59186c04782e15f46c96a1cd441c81cac47fff79"
+      "b633b33ea0fcad0fb4663a260d42881412dc2f03",
+      "4a7acee43c32b4ddfc23e2b5f8ad1c91db196d44",
+      "37f134bfe9c58933670b242a8969b21a61ff3898",
+      "832524465e0992e4750829935d63f2ec23d99d4f",
+      "95b9ac8fb6f35ff350f1fb7b09f31497adbee6b0"
     ]
   }
 }
