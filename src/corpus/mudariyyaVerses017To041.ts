@@ -118,4 +118,4 @@ export const MUDARIYYA_017_041 = {
     french: "De même, ʿAlī, avec ses deux fils et leur mère : les Gens du Manteau, comme le rapporte la tradition qui nous est parvenue.",
     status: "draft_pending_review"
   },
-} as Record<number, { arabic: string; french: string; status: string }>;
+} as Record<number, { arabic: string; french: string; status: string; editorialNote?: string }>;
