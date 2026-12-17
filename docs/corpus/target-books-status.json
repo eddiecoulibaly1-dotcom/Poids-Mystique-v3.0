@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T12:45:00Z",
+  "updatedAt": "2026-12-17T12:47:00Z",
   "branch": "dev/ajnas-pages-006-008-ar-fr-2026-12-17-1245",
   "policy": {
     "production": "untouched",
@@ -1479,13 +1479,16 @@
     "frenchTranslation": "3/3 pages translated directly from Arabic; English not used as source.",
     "comparison": "Page-by-page OCR/image collation; continuation across page 7–8 preserved; opening heading of al-Laṭīfa al-Ūlā stops at colon because the names begin on the next page.",
     "validation": "Independent specialist review pending; proper names and esoteric technical terms remain transliterated, with explicit uncertainty notes.",
-    "integration": "Pages 6–8 added to ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas; reader lookup uses existing getArabicTranscription/getFrenchTranslation APIs.",
+    "integration": "Pages 6–8 added to Arabic/French dictionaries and src/corpus.ts source metadata; available remains false because page scans are not embedded.",
     "tests": "JSON/TypeScript checks not run in this environment; RTL, navigation, selector and regression pending.",
     "commitStatus": "documentation and dictionary commits recorded on development branch",
     "notes": [
       "User-specified 150-page count conflicts with the exact Library file, which is 200 pages; catalogue retains verified source length 200 and does not silently truncate.",
       "Page 6 includes a continuation from preceding material and ends with the Ruqāʾīl seal; page 7 continues it.",
       "Page 8 begins al-Laṭīfa al-Ūlā; the list of names is not present on this page and has not been invented."
-    ]
+    ],
+    "commits": {
+      "corpus": "0d174ddcb31334874441932f020184690e14bc15"
+    }
   }
 }
