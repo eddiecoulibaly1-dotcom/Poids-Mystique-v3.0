@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T14:05:00Z",
+  "updatedAt": "2026-12-17T14:06:00Z",
   "branch": "dev/bajuri-commentary-notes-021-023-ar-fr-2026-12-17-1405",
   "policy": {
     "production": "untouched",
@@ -1497,8 +1497,23 @@
     "comparison": "verse/commentary alignment completed; variants وراعها/وراعاها and التخم/التخخم preserved",
     "validation": "independent review and facsimile visual check pending",
     "integration": "App.tsx page 39; Original/French toggle",
-    "tests": "pending current branch workflow; RTL/navigation/selector visual tests pending",
+    "tests": "GitHub Actions run 50071170237 queued on the current branch; typecheck, engine tests and Expo export not yet reported. RTL/navigation/selector visual tests pending.",
     "report": "docs/corpus/burda/al-bajuri-commentary-notes-021-023-ar-fr-2026-12-17.md",
     "register": "docs/corpus/register/al-bajuri-commentary-notes-021-023-status.json"
+  },
+  "previousCommentaryBatch": {
+    "notes": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "workflowRun": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/50070682708",
+    "typecheck": "success",
+    "engineTests": "success",
+    "expoExport": "success",
+    "easBuild": "failed: Expo Free plan monthly Android build quota exhausted until 2027-01-01",
+    "apk": "indisponible"
   }
 }
