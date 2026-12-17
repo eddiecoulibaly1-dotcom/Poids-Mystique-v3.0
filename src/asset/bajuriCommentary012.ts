@@ -8,7 +8,7 @@ export const BAJURI_COMMENTARY_012 = {
   source: "Al-Bourda / extrait arabe du commentaire d'al-Bajuri",
   pdfSource: "Bajuri_Sharh-alBurda_2.pdf",
   pdfPage: 36,
-  printedPage: 5,
+  printedPage: null,
   sourceLocator: "Bajuri_Sharh-alBurda_2.pdf, page PDF 36; le texte indexé de la page contient la note (12). Numéro imprimé non établi.",
   items: [
     {
