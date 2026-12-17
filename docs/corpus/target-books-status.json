@@ -526,7 +526,7 @@
       "coverPage": 2,
       "coverReading": "كتاب الأجناس",
       "authorReadingCandidate": "لاصف بن برخيا",
-      "sourceStatus": "Exact Library filename کتاب_الاجناس__arbic.pdf materialized in this run; pdfinfo confirms 200 physical pages (not 150). SHA-256 932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e; size 2,463,569 bytes. The requested 150-page count does not match this exact file.",
+      "sourceStatus": "Deux fichiers Library ont été matérialisés : کتاب_الاجناس__arbic.pdf et کتاب_الاجناس__arbic(1).pdf. Les deux ont 200 pages physiques, la même taille (2,463,569 octets) et le même SHA-256; aucun exemplaire distinct de 150 pages n'a été trouvé dans ces deux copies.",
       "arabicTranscription": "PDF p.2 cover transcription integrated; p.5 partial transcription only; p.6 image examined but not transcribed.",
       "frenchTranslation": "PDF p.2 cover translation integrated; p.5 partial working translation not integrated; interior translation incomplete.",
       "comparison": "Primary visual comparison performed for cover p.2; partial reading of p.5; no independent witness review.",
@@ -538,7 +538,10 @@
       "lastInspectedPdfPages": [
         1,
         2,
-        3
+        3,
+        21,
+        22,
+        35
       ],
       "pages": 200,
       "latestBatch": {
@@ -569,7 +572,36 @@
         "verifiedBy": "materialized raw PDF + pdfinfo + sha256sum",
         "verifiedAt": "2026-12-17T20:56:00Z"
       },
-      "nextAction": "Before resuming page 35, preserve the user's 150-page requested scope as a discrepancy; do not silently truncate the verified 200-page file. Check whether a distinct 150-page edition exists; if not, use the exact 200-page file and register all 200 physical pages."
+      "nextAction": "Continue from the last fully translated and validated page in the Ajnas branch, not from page 35 merely because it was inspected. Both Library copies are identical 200-page files; the 150-page scope remains an unresolved metadata discrepancy.",
+      "duplicateCopyAudit": {
+        "exact": {
+          "fileId": "file_000000008090824384ce16fdb0227291",
+          "path": "/کتاب_الاجناس__arbic.pdf",
+          "pages": 200,
+          "sizeBytes": 2463569,
+          "sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e"
+        },
+        "copy": {
+          "fileId": "file_000000002bf48246a955bc9cd2ce5a72",
+          "path": "/کتاب_الاجناس__arbic(1).pdf",
+          "pages": 200,
+          "sizeBytes": 2463569,
+          "sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e"
+        },
+        "conclusion": "byte-identical copies; user-reported 150-page count is not supported by either Library copy"
+      },
+      "latestImageReview": {
+        "pdfPage": 35,
+        "printedPage": 35,
+        "source": "Exact file کتاب_الاجناس__arbic.pdf, rendered locally at 300 dpi from the original PDF",
+        "visualReview": "Arabic page image inspected. Heading «الدعوة العظمى لجميع الأرواح» is legible; body is readable enough for a future Arabic transcription. A handwritten marginal note is present above the heading and must be transcribed or marked uncertain separately.",
+        "arabicTranscription": "not yet performed",
+        "frenchTranslation": "not yet performed",
+        "comparison": "not yet performed",
+        "validation": "pending",
+        "integration": "not integrated",
+        "tests": "not applicable yet"
+      }
     },
     {
       "id": "jawshan",
@@ -1276,13 +1308,12 @@
       "350d8d58205bb65191c8959d932a5c520a2e98fa"
     ],
     "ajnasSourceAudit": {
-      "libraryFileId": "file_000000008090824384ce16fdb0227291",
-      "libraryPath": "/کتاب_الاجناس__arbic.pdf",
-      "pages": 200,
-      "sizeBytes": 2463569,
+      "exactFilePages": 200,
+      "copyPages": 200,
+      "identicalSha256": true,
       "sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e",
-      "verifiedBy": "materialized raw PDF + pdfinfo + sha256sum",
-      "verifiedAt": "2026-12-17T20:56:00Z"
+      "page35": "image rendered and inspected at 300 dpi; not transcribed or translated",
+      "note": "150-page count not supported by either of the two identical Library copies."
     },
     "workflowRun": {
       "id": 50155344542,
