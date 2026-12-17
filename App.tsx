@@ -18,6 +18,8 @@ import { CORPUS_PAGES } from './src/asset/corpusPages';
 import { getFrenchTranslation } from './src/asset/frenchTranslations';
 import { getArabicTranscription } from './src/asset/arabicTranscriptions';
 import { BAJURI_COMMENTARY_013_015 } from './src/asset/bajuriCommentary013To015';
+import { BAJURI_COMMENTARY_011 } from './src/asset/bajuriCommentary011';
+import { BAJURI_COMMENTARY_012 } from './src/asset/bajuriCommentary012';
 import { loadHistory, saveHistory, type SavedCalculation } from './src/storage';
 
 const GREEN = '#0D2A22';
@@ -139,6 +141,15 @@ function Corpus({ onBack }: { onBack: () => void }) {
         </View>
         <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (book.pages ?? 1)) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} /></> : null}
       </Card>
+      {selected === 'burda' && page === 36 ? <Card>
+        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — page 36</Text>
+        {[...BAJURI_COMMENTARY_011.items, ...BAJURI_COMMENTARY_012.items].map(item => <View key={item.note} style={{ marginBottom: 18 }}>
+          <Text style={styles.label}>Note {item.note} · vers {item.associatedVerse}</Text>
+          <Text style={styles.arabicCorpusText}>{item.arabicVerse}</Text>
+          <Text style={viewMode === 'french' ? styles.translation : styles.arabicCorpusText}>{viewMode === 'french' ? item.french : ('arabicCommentary' in item ? item.arabicCommentary : item.arabic)}</Text>
+        </View>)}
+        <Text style={styles.muted}>La note 11 conserve deux interprétations de « عدتك حالي ». La pagination imprimée de la note 12 reste non établie.</Text>
+      </Card> : null}
       {selected === 'burda' && page === 37 ? <Card>
         <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — page 37</Text>
         {BAJURI_COMMENTARY_013_015.items.map(item => <View key={item.note} style={{ marginBottom: 18 }}>
