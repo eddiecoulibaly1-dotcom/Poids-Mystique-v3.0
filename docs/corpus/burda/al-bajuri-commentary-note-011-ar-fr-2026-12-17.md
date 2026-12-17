@@ -21,5 +21,5 @@ Les deux lectures sont conservées. « الوشاة » désigne les colporteurs 
 | Traduction française | Premier jet direct de l'arabe |
 | Comparaison | Les deux lectures de « عدتك حالي » conservées |
 | Validation | Relecture indépendante et contrôle visuel HD en attente |
-| Intégration | Module ajouté; raccordement au lecteur page 36 en cours |
+| Intégration | App.tsx affiche la note 11 sur la page PDF 36, avec bascule Original/Français partagée avec la note 12 |
 | Tests | Non exécutés |
