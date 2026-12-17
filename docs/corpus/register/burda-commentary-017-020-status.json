@@ -1,0 +1,74 @@
+{
+  "work": "Al-Burda — Mukhtaṣar Sharḥ al-Burda (Ibrahim al-Bājūrī)",
+  "scope": {
+    "verses": "17–20",
+    "count": 4,
+    "pdfPages": "36–37",
+    "note": "Numéros des notes du commentaire, distincts des numéros de vers de la Muḍariyya."
+  },
+  "source": {
+    "name": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=36",
+    "language": "Arabic",
+    "printedPages": "36–37",
+    "webCitation": "turn459387view0"
+  },
+  "sourceLanguage": "Arabic",
+  "englishUsedAsSource": false,
+  "items": [
+    {
+      "note": 17,
+      "source": "PDF p.36; lines 854–864",
+      "arabic_transcription": "transcribed from Arabic text extraction",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "commentary wording compared with the verse quoted in the same source",
+      "validation": "pending facsimile and independent philological review",
+      "integration": "Burda Original/French reader, note 17",
+      "tests": "static mapping pending automated/device tests"
+    },
+    {
+      "note": 18,
+      "source": "PDF p.36; lines 856 and 865",
+      "arabic_transcription": "transcribed from Arabic text extraction",
+      "french_translation": "draft translated directly from Arabic",
+      "comparison": "gloss of al-naham and analogy with appetite retained",
+      "validation": "pending independent review",
+      "integration": "Burda Original/French reader, note 18",
+      "tests": "static mapping pending automated/device tests"
+    },
+    {
+      "note": 19,
+      "source": "PDF p.36; lines 858 and 866",
+      "arabic_transcription": "transcribed from Arabic text extraction",
+      "french_translation": "draft; contextual reading flagged",
+      "comparison": "Arabic ending «استمتعت» is problematic in context and retained in source",
+      "validation": "pending facsimile check of final verb",
+      "integration": "Burda Original/French reader, note 19",
+      "tests": "static mapping pending automated/device tests"
+    },
+    {
+      "note": 20,
+      "source": "PDF pp.36–37; lines 860, 867, 879",
+      "arabic_transcription": "transcribed; continuation and OCR ambiguity retained",
+      "french_translation": "draft translated directly from Arabic; uncertain fragment not normalized",
+      "comparison": "continuation located across printed pages 36–37",
+      "validation": "pending facsimile check of «يتقله أو يعبيه»",
+      "integration": "Burda Original/French reader, note 20",
+      "tests": "static mapping pending automated/device tests"
+    }
+  ],
+  "globalStatus": {
+    "source": "located",
+    "arabicTranscription": "4/4",
+    "frenchTranslation": "4/4 draft",
+    "comparison": "4/4 text/context checked",
+    "validation": "0/4 final",
+    "integration": "code integration in this branch",
+    "tests": "not run"
+  },
+  "cautions": [
+    "These are Al-Burda commentary notes, not Al-Mudariyya verses.",
+    "The Arabic source extraction contains an apparent difficulty in note 19 («استمتعت») and an uncertain sequence in note 20 («يتقله أو يعبيه»). Both are preserved and flagged.",
+    "Do not mark the notes as finally validated before checking the page images."
+  ]
+}
