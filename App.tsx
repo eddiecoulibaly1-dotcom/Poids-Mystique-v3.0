@@ -134,7 +134,7 @@ function Corpus({ onBack }: { onBack: () => void }) {
         {selected === 'mudariyya' && mudariyyaVerse?.editorialNote ? <Text style={styles.muted}>Note éditoriale : {mudariyyaVerse.editorialNote}</Text> : null}
         {book.available ? <><View style={styles.pageNav}>
           <Pressable disabled={page <= 1} onPress={() => setPage(p => Math.max(1, p - 1))} style={[styles.navButton, page <= 1 && styles.disabled]}><Text style={styles.navText}>‹</Text></Pressable>
-          <Text style={styles.pageNumber}>{selected === 'mudariyya' ? 'Vers' : 'Page'} {selected === 'mudariyya' ? page + 16 : page} / {selected === 'mudariyya' ? 41 : book.pages}</Text>
+          <Text style={styles.pageNumber}>{selected === 'mudariyya' ? 'Vers' : 'Page'} {selected === 'mudariyya' ? page + 16 : page} / {selected === 'mudariyya' ? 44 : book.pages}</Text>
           <Pressable disabled={page >= (book.pages ?? 1)} onPress={() => setPage(p => Math.min(book.pages ?? p, p + 1))} style={[styles.navButton, page >= (book.pages ?? 1) && styles.disabled]}><Text style={styles.navText}>›</Text></Pressable>
         </View>
         <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (book.pages ?? 1)) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} /></> : null}
