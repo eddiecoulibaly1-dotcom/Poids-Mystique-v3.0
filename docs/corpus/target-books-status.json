@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T07:48:50Z",
-  "branch": "dev/burda-bajuri-commentary-notes-001-003-ar-fr-2026-12-17-0444",
+  "updatedAt": "2026-12-17T09:50:00Z",
+  "branch": "dev/bajuri-commentary-notes-009-010-ar-fr-2026-12-17-0950",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -1198,15 +1198,25 @@
     "corpusChangesHead": "5662f04d8e1eb7e672270c73a44c63900294fcb5"
   },
   "latestCycleExecution": {
-    "task": "Ajnas pages 21–22 scan review",
-    "sourceAudit": "Library scan variant (1) confirmed 150 pages; page images reviewed.",
-    "result": "Page 21 fully transcribed/translated with one marked illegible string; page 22 incipit only.",
-    "noDuplicate": true,
-    "production": "untouched",
-    "main": "untouched",
-    "release": "untouched",
+    "date": "2026-12-17T09:50:00Z",
+    "work": "Al-Burda — al-Bajuri commentary notes 9–10",
+    "branch": "dev/bajuri-commentary-notes-009-010-ar-fr-2026-12-17-0950",
+    "commits": [
+      "f10cb8eb4598f6f04c4b99471699da27cc9fc868",
+      "0bda8e03dec274196a6ff9006b22fffda51772f0",
+      "16678c105083dd2047c0acb4d8ac8b63617eb35e"
+    ],
+    "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 36",
+    "sourceImage": "not inspected",
+    "arabicTranscription": "2/2",
+    "frenchTranslation": "2/2 draft from Arabic",
+    "comparison": "textual comparison complete",
+    "validation": "pending",
+    "integration": "data module committed; reader not wired",
+    "tests": "not run",
     "preview": "not deployed",
-    "apk": "unavailable"
+    "apk": "unavailable",
+    "production": "untouched"
   },
   "nextPriority": "Continue first-priority qasidas: independently resolve Al-Mudariyya verses 16–18 and remaining flagged verses, then reconcile Al-Burda 124–161 and additional lines, and validate Al-Muhammadiyya verse 8. Obtain the actual al-Bajuri commentary pages before claiming any commentary translation. Only then resume Kitab al-Ajnas interior pages.",
   "latestMudariyyaRecensionCollation": {
@@ -1351,7 +1361,16 @@
         "readerIntegration": "data_module_added_not_wired",
         "tests": "not_run"
       },
-      "next": "notes 6-10 exist on a separate prior branch; reconcile before further commentary work"
+      "next": "notes 6-10 exist on a separate prior branch; reconcile before further commentary work",
+      "notes009010": {
+        "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 36; indexed Arabic text retrieved",
+        "arabicTranscription": "2/2 transcribed; facsimile check pending",
+        "frenchTranslation": "2/2 draft translated directly from Arabic",
+        "comparison": "commentary aligned with Burda verses 9 and 10; quotation in note 10 retained without invented author",
+        "validation": "pending image check and independent review",
+        "integration": "dedicated TypeScript module created; Original/French reader wiring pending",
+        "tests": "not run"
+      }
     }
   }
 }
