@@ -383,7 +383,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     153: "Ô le plus digne d'intercession parmi les intercesseurs ! Ô le plus généreux des généreux !",
     154: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.",
     155: "Ô soutien de celui qui n’a aucun soutien ! Ô appui de celui qui n’a aucun appui !",
-    156: "Ô réserve précieuse de celui qui n’a aucune réserve ! Ô protection de celui qui n’a aucune protection !",
+    156: "Ô trésor de celui qui n’a aucun trésor ! Ô protection de celui qui n’a aucune protection !",
     157: "Ô secours de celui qui n’a aucun secours ! Ô fierté de celui qui n’a aucune fierté !",
     158: "Ô puissance de celui qui n’a aucune puissance ! Ô auxiliaire de celui qui n’a aucun auxiliaire !",
     159: "Ô compagnon de celui qui n’a aucun compagnon ! Ô sécurité de celui qui n’a aucune sécurité !",
