@@ -7,28 +7,6 @@
   "items": [
     {
       "note": 24,
-      "associatedVerse": 24,
-      "source": "Arabic PDF page 40, printed page 38; note 28 continuation at extracted line 913",
-      "arabicTranscription": "transcribed from Arabic PDF text extraction; visual scan check pending",
-      "frenchTranslation": "draft translated directly from Arabic",
-      "comparison": "verse and commentary aligned; structural and lexical notes preserved",
-      "validation": "pending high-resolution facsimile and independent philological review",
-      "integration": "wired into App.tsx printed page 38 Original/French view in this branch",
-      "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
-    },
-    {
-      "note": 25,
-      "associatedVerse": 25,
-      "source": "Arabic PDF page 40, printed page 38; note 28 continuation at extracted line 913",
-      "arabicTranscription": "transcribed from Arabic PDF text extraction; visual scan check pending",
-      "frenchTranslation": "draft translated directly from Arabic",
-      "comparison": "verse and commentary aligned; structural and lexical notes preserved",
-      "validation": "pending high-resolution facsimile and independent philological review",
-      "integration": "wired into App.tsx printed page 38 Original/French view in this branch",
-      "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
-    },
-    {
-      "note": 26,
       "associatedVerse": 26,
       "source": "Arabic PDF page 40, printed page 38; note 28 continuation at extracted line 913",
       "arabicTranscription": "transcribed from Arabic PDF text extraction; visual scan check pending",
@@ -39,7 +17,7 @@
       "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
     },
     {
-      "note": 27,
+      "note": 25,
       "associatedVerse": 27,
       "source": "Arabic PDF page 40, printed page 38; note 28 continuation at extracted line 913",
       "arabicTranscription": "transcribed from Arabic PDF text extraction; visual scan check pending",
@@ -50,8 +28,30 @@
       "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
     },
     {
-      "note": 28,
+      "note": 26,
       "associatedVerse": 28,
+      "source": "Arabic PDF page 40, printed page 38; note 28 continuation at extracted line 913",
+      "arabicTranscription": "transcribed from Arabic PDF text extraction; visual scan check pending",
+      "frenchTranslation": "draft translated directly from Arabic",
+      "comparison": "verse and commentary aligned; structural and lexical notes preserved",
+      "validation": "pending high-resolution facsimile and independent philological review",
+      "integration": "wired into App.tsx printed page 38 Original/French view in this branch",
+      "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
+    },
+    {
+      "note": 27,
+      "associatedVerse": 29,
+      "source": "Arabic PDF page 40, printed page 38; note 28 continuation at extracted line 913",
+      "arabicTranscription": "transcribed from Arabic PDF text extraction; visual scan check pending",
+      "frenchTranslation": "draft translated directly from Arabic",
+      "comparison": "verse and commentary aligned; structural and lexical notes preserved",
+      "validation": "pending high-resolution facsimile and independent philological review",
+      "integration": "wired into App.tsx printed page 38 Original/French view in this branch",
+      "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
+    },
+    {
+      "note": 28,
+      "associatedVerse": 30,
       "source": "Arabic PDF page 40, printed page 38; note 28 continuation at extracted line 913",
       "arabicTranscription": "transcribed from Arabic PDF text extraction; visual scan check pending",
       "frenchTranslation": "draft translated directly from Arabic",
@@ -74,5 +74,10 @@
     "Note 25: «كأن يتولاك تمنع بهذه الشهوة» has a difficult construction in the extracted text.",
     "Note 28: explanatory continuation «فما قولي لك استقم» appears later in the text extraction and is attached by explicit lexical reference; verify layout on facsimile.",
     "No high-resolution screenshot was accessible in this run."
-  ]
+  ],
+  "numberingCorrection": {
+    "rule": "Commentary note numbers are not poem verse numbers. For notes 24–31, the associated Burda verse is note number + 2.",
+    "evidence": "The Arabic incipits match the poem sequence: verse 26 واستفرغ الدمع; 27 وخالف النفس; 28 ولا تطع; 29 أستغفر الله; 30 أمرتك الخير; 31 ولا تزودت; 32 ظلمت سنة; 33 وشد من سغب.",
+    "validation": "Cross-reference corrected from poem-text sequence; facsimile pagination and independent editorial validation remain pending."
+  }
 }
