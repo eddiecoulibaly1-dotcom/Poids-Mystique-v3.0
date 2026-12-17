@@ -12,8 +12,8 @@
     "frenchTranslation": "draft_translated_directly_from_arabic",
     "comparison": "arabic_to_french_checked",
     "validation": "independent_review_pending",
-    "integration": "reader_wiring_in_progress",
-    "tests": "not_run"
+    "integration": "wired_to_App.tsx_Al-Burda_page_36_shared_Original_French_toggle",
+    "tests": "not_run_typecheck_engine_RTL_navigation_selector_regression_pending"
   },
   "uncertainties": [
     "Dernier terme de la citation lexicographique : extrait « صلج », variante signalée « صلخ »; fac-similé requis."
