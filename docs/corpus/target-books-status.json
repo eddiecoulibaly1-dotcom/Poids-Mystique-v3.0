@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T02:48:00Z",
-  "branch": "dev/ajnas-pages-021-022-scan-ar-fr-2026-12-16-0248",
+  "updatedAt": "2026-12-17T04:45:20Z",
+  "branch": "dev/burda-bajuri-commentary-notes-001-003-ar-fr-2026-12-17-0444",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -189,7 +189,31 @@
       "solution18572": "Exact Library file Livre solution 18572.pdf verified; num_pages=150; requested title/author retained.",
       "registryCommit": "c332a43c5e5fbe68ac5cdfafd3617e4898aa65af",
       "branchHeadAfterContentChanges": "16651660f77435353327a57912ab4d7cec927995",
-      "branchHeadAfterCorpusChanges": "5662f04d8e1eb7e672270c73a44c63900294fcb5"
+      "branchHeadAfterCorpusChanges": "5662f04d8e1eb7e672270c73a44c63900294fcb5",
+      "commentaryBatch": {
+        "notes": [
+          1,
+          2,
+          3
+        ],
+        "associatedVerses": [
+          1,
+          2,
+          3
+        ],
+        "arabicTranscription": "3/3 notes transcribed from Arabic printed edition",
+        "frenchTranslation": "3/3 draft translations completed directly from Arabic",
+        "comparison": "Arabic text and lexical glosses compared; note 2 retains orthographic uncertainty around الإياض/الإيضاض",
+        "validation": "independent French review pending; note 2 facsimile verification pending",
+        "integration": "not integrated into Original/French reader",
+        "tests": "not run",
+        "report": "docs/corpus/burda/al-bajuri-commentary-notes-001-003-ar-fr-2026-12-17.md",
+        "register": "docs/corpus/register/al-bajuri-commentary-notes-001-003-status.json",
+        "commits": [
+          "7cf5f763a8083e560497534925a42f4ff279e99c",
+          "9c7a9ac588be77478322a53202f9148d02f3bfb9"
+        ]
+      }
     }
   },
   "works": [
@@ -453,6 +477,35 @@
         "documentationCommit": "16651660f77435353327a57912ab4d7cec927995",
         "tests": "TypeScript, tests moteur, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
         "countedAsValidated": false
+      },
+      "commentary": {
+        "source": "Bajuri_Sharh-alBurda_2.pdf",
+        "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+        "sourceFinding": "Full Arabic printed commentary notes are present in this public PDF; the Library DOCX itself ends with a prompt and does not contain the commentary text.",
+        "latestBatch": {
+          "notes": [
+            1,
+            2,
+            3
+          ],
+          "associatedVerses": [
+            1,
+            2,
+            3
+          ],
+          "arabicTranscription": "3/3 notes transcribed from Arabic printed edition",
+          "frenchTranslation": "3/3 draft translations completed directly from Arabic",
+          "comparison": "Arabic text and lexical glosses compared; note 2 retains orthographic uncertainty around الإياض/الإيضاض",
+          "validation": "independent French review pending; note 2 facsimile verification pending",
+          "integration": "not integrated into Original/French reader",
+          "tests": "not run",
+          "report": "docs/corpus/burda/al-bajuri-commentary-notes-001-003-ar-fr-2026-12-17.md",
+          "register": "docs/corpus/register/al-bajuri-commentary-notes-001-003-status.json",
+          "commits": [
+            "7cf5f763a8083e560497534925a42f4ff279e99c",
+            "9c7a9ac588be77478322a53202f9148d02f3bfb9"
+          ]
+        }
       }
     },
     {
