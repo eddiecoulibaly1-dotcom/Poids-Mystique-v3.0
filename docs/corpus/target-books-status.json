@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T14:52:00Z",
-  "branch": "dev/muhammadiyya-verses-001-016-ar-fr-2026-12-17-1452",
+  "updatedAt": "2026-12-17T15:43:00Z",
+  "branch": "dev/muhammadiyya-verse-008-uncertainty-and-attribution-2026-12-17-1543",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -891,46 +891,21 @@
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
-    "work": "Al-Muhammadiyya verses 1-16",
-    "source": "Al Bourda.docx, Library rendered page 9/10; independent Arabic collation witness Mashraba (accessed 2026-12-17)",
-    "findings": [
-      "The application already contained 16 Arabic and 16 French Muhammadiyya dictionary keys; no duplicate translation entries were added.",
-      "All 16 verses were reviewed against an independent Arabic witness.",
-      "Verse 13 Arabic reading revised to مَكْرُمَةً and French wording revised to « Muhammad sourit à son hôte par générosité ; par Dieu, son voisin n’est jamais lésé. »",
-      "Variant notes for verses 2, 5, 8, 9, 12 and 13 are exposed in the reader.",
-      "The DOCX extraction and independent witness differ at verses 5, 8 and 9; source readings are preserved in the variant apparatus.",
-      "The Library DOCX contains 10 rendered pages; page 9 contains the end of al-Muḍariyya and all 16 al-Muḥammadiyya verses. It is not a 73-page facsimile."
+    "date": "2026-12-17T15:43:00Z",
+    "focus": "Al-Muhammadiyya verses 1-16 source and translation integrity",
+    "completed": [
+      "Re-read Library Al Bourda.docx; Files renders 10 pages and its final text asks for separate continuation of al-Bajuri commentary; DOCX is not the 73-page facsimile.",
+      "Compared 16 Arabic verses with Mashraba witness; source reports modern diwan pages 173-174.",
+      "Marked verse 8 second hemistich as semantically unresolved in French dictionary instead of retaining a conjectural rendering.",
+      "Recorded attribution as traditional/modern-print attribution, not manuscript-proven."
     ],
-    "status": {
-      "source": "retrieved",
-      "arabicTranscription": "16 existing keys; verse 13 revised after collation",
-      "frenchTranslation": "16 existing draft translations reviewed; verse 13 revised",
-      "comparison": "16/16 collated against independent Arabic witness",
-      "validation": "independent human review and Library facsimile verification pending",
-      "integration": "existing dictionary getters plus App.tsx variant-note card",
-      "tests": "not run"
-    },
-    "keyAudit": {
-      "arabic": 16,
-      "french": 16,
-      "matching": true,
-      "range": [
-        1,
-        16
-      ]
-    },
-    "commits": {
-      "module": "b2e7fcd312c5c77749647100b01e3c2c256085de (removed to avoid duplicate)",
-      "arabic": "df683e2912ba64de318bfad5b981df3e743e7a6b",
-      "french": "360d02a0d53cde91aff0dde5684e9b3bb2525ea7",
-      "variantNotes": "217a0cbaf84f9d1b51007a895cfda7c6f527357c",
-      "app": "6cba6da3aa8467fddf959dabf1dfd3b5ce148b3e",
-      "registry": "e027196b0604e618a7b95a3e1005cd73c7b1f991",
-      "report": "f218883ec2753a1326d5eeaa0180ac3ffae143bd"
-    },
+    "blockers": [
+      "Al-Bajuri PDF is public but the web PDF renderer exposed no text and screenshot failed; no page image available for notes 24 onward.",
+      "Ajnas Library search did not surface the requested PDF in this run; do not claim page 35 transcription."
+    ],
+    "validation": "JSON/code content updated; no TypeScript, RTL, navigation, selector or regression tests executed.",
     "preview": "not deployed",
-    "apk": "unavailable",
-    "production": "untouched"
+    "apk": "unavailable"
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
