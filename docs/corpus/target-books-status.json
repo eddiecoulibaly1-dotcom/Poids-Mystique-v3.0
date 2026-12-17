@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T10:44:00Z",
-  "branch": "dev/bajuri-commentary-note-012-library-excerpt-2026-12-17-1044",
+  "updatedAt": "2026-12-17T11:53:00Z",
+  "branch": "dev/bajuri-commentary-notes-013-015-ar-fr-2026-12-17-1153",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -854,7 +854,23 @@
     "alBurdaVerses141to150DocumentationCommit": "83c8bb58cc2ae427d53d245e753d95b365ee31c8",
     "alBurdaVerses151to161ArabicCommit": "5a6557034d0491e7e98cd8d004e20babd1a35f13",
     "alBurdaVerses151to161FrenchCommit": "dbd3369c1dffc47f876a3f7ae66d144d58cf256b",
-    "alBurdaVerses151to161DocumentationCommit": "6726a3f7f2974d07aa3f400522d287188febb414"
+    "alBurdaVerses151to161DocumentationCommit": "6726a3f7f2974d07aa3f400522d287188febb414",
+    "bajuriCommentaryNotes013015": {
+      "branch": "dev/bajuri-commentary-notes-013-015-ar-fr-2026-12-17-1153",
+      "sourcePdfPage": 37,
+      "printedPage": 36,
+      "notes": [
+        13,
+        14,
+        15
+      ],
+      "commits": [
+        "5cf33ea336a9ad91947e085229b7943effbd778f",
+        "203f719b7c5f80babc20a6084fa9323593905a7b",
+        "9861785a129b880d0d7add61479ff2e1928da617"
+      ],
+      "status": "draft_translated; visual collation and reader integration pending"
+    }
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
@@ -1382,6 +1398,28 @@
         "integration": "module added, reader not wired",
         "tests": "not run",
         "uncertainty": "lexical citation final term صلج / variant صلخ; preserve both until image collation"
+      },
+      "notes013015": {
+        "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 37 / printed page 36",
+        "module": "src/asset/bajuriCommentary013To015.ts",
+        "register": "docs/corpus/register/al-bajuri-commentary-notes-013-015-status.json",
+        "report": "docs/corpus/burda/al-bajuri-commentary-notes-013-015-ar-fr-2026-12-17.md",
+        "notes": [
+          13,
+          14,
+          15
+        ],
+        "arabicTranscription": "3/3 transcribed from Arabic commentary text index; high-resolution facsimile check pending",
+        "frenchTranslation": "3/3 draft translations completed directly from Arabic",
+        "comparison": "verse/commentary alignment and lexical/grammatical glosses checked; note 13 anomaly « على في الهوى » retained",
+        "validation": "independent review and high-resolution image comparison pending",
+        "integration": "dedicated TypeScript module created; Original/French reader wiring not done",
+        "tests": "not run",
+        "commits": [
+          "5cf33ea336a9ad91947e085229b7943effbd778f",
+          "203f719b7c5f80babc20a6084fa9323593905a7b",
+          "9861785a129b880d0d7add61479ff2e1928da617"
+        ]
       }
     }
   }
