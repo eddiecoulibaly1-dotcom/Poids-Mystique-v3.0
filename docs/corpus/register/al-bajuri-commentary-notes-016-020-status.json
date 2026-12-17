@@ -15,7 +15,7 @@
         "comparison": "verse_and_commentary_aligned; lexical_notes_and_uncertainties_preserved",
         "validation": "independent_review_and_high_resolution_facsimile_pending",
         "integration": "wired_to_App.tsx_Al-Burda_page_37_Original_French_toggle",
-        "tests": "not_run_typecheck_engine_RTL_navigation_selector_regression_pending"
+        "tests": "Parent branch workflow run 50070682708: npm run typecheck SUCCESS; npm run test:engine SUCCESS; Expo Android export SUCCESS; EAS preview build FAILED because Expo Free plan monthly Android build quota exhausted until 2027-01-01. No APK artifact. RTL/navigation/selector visual tests not run."
       },
       "countsAsFinalValidated": false,
       "uncertainty": "« وترك التمييز » requires visual check."
@@ -30,7 +30,7 @@
         "comparison": "verse_and_commentary_aligned; lexical_notes_and_uncertainties_preserved",
         "validation": "independent_review_and_high_resolution_facsimile_pending",
         "integration": "wired_to_App.tsx_Al-Burda_page_37_Original_French_toggle",
-        "tests": "not_run_typecheck_engine_RTL_navigation_selector_regression_pending"
+        "tests": "Parent branch workflow run 50070682708: npm run typecheck SUCCESS; npm run test:engine SUCCESS; Expo Android export SUCCESS; EAS preview build FAILED because Expo Free plan monthly Android build quota exhausted until 2027-01-01. No APK artifact. RTL/navigation/selector visual tests not run."
       },
       "countsAsFinalValidated": false,
       "uncertainty": "High-resolution facsimile check pending."
@@ -45,7 +45,7 @@
         "comparison": "verse_and_commentary_aligned; lexical_notes_and_uncertainties_preserved",
         "validation": "independent_review_and_high_resolution_facsimile_pending",
         "integration": "wired_to_App.tsx_Al-Burda_page_37_Original_French_toggle",
-        "tests": "not_run_typecheck_engine_RTL_navigation_selector_regression_pending"
+        "tests": "Parent branch workflow run 50070682708: npm run typecheck SUCCESS; npm run test:engine SUCCESS; Expo Android export SUCCESS; EAS preview build FAILED because Expo Free plan monthly Android build quota exhausted until 2027-01-01. No APK artifact. RTL/navigation/selector visual tests not run."
       },
       "countsAsFinalValidated": false,
       "uncertainty": "High-resolution facsimile check pending."
@@ -60,7 +60,7 @@
         "comparison": "verse_and_commentary_aligned; lexical_notes_and_uncertainties_preserved",
         "validation": "independent_review_and_high_resolution_facsimile_pending",
         "integration": "wired_to_App.tsx_Al-Burda_page_37_Original_French_toggle",
-        "tests": "not_run_typecheck_engine_RTL_navigation_selector_regression_pending"
+        "tests": "Parent branch workflow run 50070682708: npm run typecheck SUCCESS; npm run test:engine SUCCESS; Expo Android export SUCCESS; EAS preview build FAILED because Expo Free plan monthly Android build quota exhausted until 2027-01-01. No APK artifact. RTL/navigation/selector visual tests not run."
       },
       "countsAsFinalValidated": false,
       "uncertainty": "« استمتعت » requires contextual review."
@@ -75,10 +75,25 @@
         "comparison": "verse_and_commentary_aligned; lexical_notes_and_uncertainties_preserved",
         "validation": "independent_review_and_high_resolution_facsimile_pending",
         "integration": "wired_to_App.tsx_Al-Burda_page_37_Original_French_toggle",
-        "tests": "not_run_typecheck_engine_RTL_navigation_selector_regression_pending"
+        "tests": "Parent branch workflow run 50070682708: npm run typecheck SUCCESS; npm run test:engine SUCCESS; Expo Android export SUCCESS; EAS preview build FAILED because Expo Free plan monthly Android build quota exhausted until 2027-01-01. No APK artifact. RTL/navigation/selector visual tests not run."
       },
       "countsAsFinalValidated": false,
       "uncertainty": "« يتقله أو يعبيه » is uncertain OCR; no conjectural correction."
     }
-  ]
+  ],
+  "workflow": {
+    "runId": 50070682708,
+    "url": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/50070682708",
+    "typecheck": "success",
+    "engineTests": "success",
+    "expoExport": "success",
+    "easBuild": "failed_free_plan_android_build_quota_exhausted",
+    "artifact": "not_created"
+  },
+  "delivery": {
+    "preview": "No EAS preview APK due monthly free-plan quota",
+    "apk": "indisponible",
+    "release": "not signed or published",
+    "production": "untouched"
+  }
 }
