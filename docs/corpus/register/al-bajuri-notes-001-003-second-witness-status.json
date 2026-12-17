@@ -1,0 +1,42 @@
+{
+  "work": "Ḥāshiyat al-Bājūrī sur Al-Burda",
+  "segment": "notes 1–3, collation secondaire",
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "pdfPage": 34,
+    "printedPage": 33,
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=34",
+    "access": "indexed Arabic text; page image not available"
+  },
+  "entries": {
+    "1": {
+      "source": "confirmed_against_indexed_pdf",
+      "arabic": "existing transcription confirmed",
+      "french": "existing draft retained",
+      "comparison": "complete",
+      "validation": "pending_visual_facsimile_and_editorial_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "2": {
+      "source": "confirmed_against_indexed_pdf",
+      "arabic": "corrected reading الإياض; الإيضاض retained only as rejected OCR/variant",
+      "french": "existing draft retained",
+      "comparison": "complete",
+      "validation": "pending_visual_facsimile_and_editorial_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "3": {
+      "source": "confirmed_against_indexed_pdf",
+      "arabic": "corrected reading فسمي قلباً; فسميتها rejected against this witness",
+      "french": "existing draft retained with corrected clause",
+      "comparison": "complete",
+      "validation": "pending_visual_facsimile_and_editorial_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  },
+  "newTranslationCount": 0,
+  "notes": "This is a collation correction, not a new translated batch. Do not count notes 1–3 as newly translated in this cycle."
+}
