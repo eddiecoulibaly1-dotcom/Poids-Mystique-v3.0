@@ -1,0 +1,58 @@
+{
+  "work": "Al-Qaṣīda al-Muḍariyya",
+  "scope": {
+    "verses": "42–44",
+    "count": 3,
+    "classification": "alternate_extended_recension"
+  },
+  "primaryWitness": {
+    "name": "Al Bourda.docx",
+    "libraryRenderedVerses": 41,
+    "status": "ends_at_verse_41"
+  },
+  "secondaryWitness": {
+    "url": "https://www.salawat.com/qasida-mudariyya/",
+    "publishedCount": 44,
+    "versesAdded": [
+      42,
+      43,
+      44
+    ],
+    "accessed": "2026-12-17"
+  },
+  "sourceLanguage": "Arabic",
+  "englishUsedAsSource": false,
+  "items": [
+    {
+      "verse": 42,
+      "source": "secondary Arabic witness; absent from 41-verse Library transcription",
+      "arabic_transcription": "transcribed_from_published_arabic_text",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "Arabic text collated against the page; no independent second Arabic witness found for this couplet",
+      "validation": "pending; الغِيَر lexically uncertain",
+      "integration": "added to Original/French reader as extended-recension item",
+      "tests": "static key and navigation mapping reviewed; automated/device tests not run"
+    },
+    {
+      "verse": 43,
+      "source": "secondary Arabic witness; absent from 41-verse Library transcription",
+      "arabic_transcription": "transcribed_from_published_arabic_text",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "Arabic text retained; Library witness ends at 41",
+      "validation": "pending independent collation",
+      "integration": "added to Original/French reader as extended-recension item",
+      "tests": "static key and navigation mapping reviewed; automated/device tests not run"
+    },
+    {
+      "verse": 44,
+      "source": "secondary Arabic witness; absent from 41-verse Library transcription",
+      "arabic_transcription": "transcribed_from_published_arabic_text",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "Arabic text retained; English rendering on source page was not used",
+      "validation": "pending independent collation",
+      "integration": "added to Original/French reader as extended-recension item",
+      "tests": "static key and navigation mapping reviewed; automated/device tests not run"
+    }
+  ],
+  "caution": "Do not replace or renumber the 41-verse Library witness. The 42–44 sequence is a separate extended recension pending source-critical validation."
+}
