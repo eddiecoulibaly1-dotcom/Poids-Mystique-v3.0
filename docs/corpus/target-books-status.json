@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T13:57:00Z",
+  "updatedAt": "2026-12-17T14:03:30Z",
   "branch": "dev/ajnas-pages-033-034-ar-fr-scan-2026-12-17-1357",
   "policy": {
     "production": "untouched",
@@ -489,10 +489,13 @@
         "comparison": "Visual scan/OCR comparison completed; independent witness comparison pending.",
         "validation": "Independent philological validation pending.",
         "applicationIntegration": "Keys 33 and 34 added to ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas.",
-        "tests": "Android Preview workflow pending; visual RTL/navigation/selector tests pending.",
+        "tests": "GitHub Actions run 50070495543: typecheck SUCCESS; test:engine SUCCESS; Expo Android export SUCCESS. EAS preview build FAILED: Expo Free plan monthly Android build quota exhausted; reset 2027-01-01. No APK artifact. RTL/navigation/selector visual tests not run.",
         "documentation": "docs/corpus/ajnas/kitab-al-ajnas-pages-033-034-ar-fr-2026-12-17.md",
         "registry": "docs/corpus/register/ajnas-pages-033-034-status.json",
-        "sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e"
+        "sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e",
+        "buildStatus": "blocked_by_expo_free_plan_android_build_quota_until_2027-01-01",
+        "workflowRun": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/50070495543",
+        "apk": "indisponible"
       },
       "physicalPages": 200,
       "libraryCopyReconciliation": {
