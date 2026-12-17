@@ -1,0 +1,24 @@
+{
+  "work": "Al-Burda",
+  "component": "Mukhtasar Sharh Ibrahim al-Bajuri",
+  "source": "Bajuri_Sharh-alBurda_2.pdf",
+  "pdfPage": 36,
+  "printedPage": null,
+  "notes": [
+    {
+      "note": 11,
+      "associatedVerse": 11,
+      "statuses": {
+        "source": "public_pdf_text_index_located; PDF page 36",
+        "arabicTranscription": "transcribed_from_arabic_commentary_text; high_resolution_image_check_pending",
+        "frenchTranslation": "draft_translated_directly_from_arabic",
+        "comparison": "two readings of « عدتك حالي » preserved; lexical glosses aligned",
+        "validation": "independent_review_and_facsimile_check_pending",
+        "integration": "dedicated_module_created; reader_wiring_in_progress",
+        "tests": "not_run"
+      },
+      "countsAsFinalValidated": false,
+      "uncertainty": "The commentary explicitly offers two interpretations of « عدتك حالي »; both are retained."
+    }
+  ]
+}
