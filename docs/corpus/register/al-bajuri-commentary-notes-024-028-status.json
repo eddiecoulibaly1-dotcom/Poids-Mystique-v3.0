@@ -14,7 +14,7 @@
       "comparison": "verse and commentary aligned; structural and lexical notes preserved",
       "validation": "pending high-resolution facsimile and independent philological review",
       "integration": "wired into App.tsx printed page 38 Original/French view in this branch",
-      "tests": "GitHub Actions run 50155344542: npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because Expo Free-plan monthly Android quota is exhausted until 2027-01-01; APK download/artifact skipped. RTL/navigation/selector visual tests not run. Run 50155630428 on the catalog-updated HEAD is in progress."
+      "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
     },
     {
       "note": 25,
@@ -25,7 +25,7 @@
       "comparison": "verse and commentary aligned; structural and lexical notes preserved",
       "validation": "pending high-resolution facsimile and independent philological review",
       "integration": "wired into App.tsx printed page 38 Original/French view in this branch",
-      "tests": "GitHub Actions run 50155344542: npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because Expo Free-plan monthly Android quota is exhausted until 2027-01-01; APK download/artifact skipped. RTL/navigation/selector visual tests not run. Run 50155630428 on the catalog-updated HEAD is in progress."
+      "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
     },
     {
       "note": 26,
@@ -36,7 +36,7 @@
       "comparison": "verse and commentary aligned; structural and lexical notes preserved",
       "validation": "pending high-resolution facsimile and independent philological review",
       "integration": "wired into App.tsx printed page 38 Original/French view in this branch",
-      "tests": "GitHub Actions run 50155344542: npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because Expo Free-plan monthly Android quota is exhausted until 2027-01-01; APK download/artifact skipped. RTL/navigation/selector visual tests not run. Run 50155630428 on the catalog-updated HEAD is in progress."
+      "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
     },
     {
       "note": 27,
@@ -47,7 +47,7 @@
       "comparison": "verse and commentary aligned; structural and lexical notes preserved",
       "validation": "pending high-resolution facsimile and independent philological review",
       "integration": "wired into App.tsx printed page 38 Original/French view in this branch",
-      "tests": "GitHub Actions run 50155344542: npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because Expo Free-plan monthly Android quota is exhausted until 2027-01-01; APK download/artifact skipped. RTL/navigation/selector visual tests not run. Run 50155630428 on the catalog-updated HEAD is in progress."
+      "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
     },
     {
       "note": 28,
@@ -58,7 +58,7 @@
       "comparison": "verse and commentary aligned; structural and lexical notes preserved",
       "validation": "pending high-resolution facsimile and independent philological review",
       "integration": "wired into App.tsx printed page 38 Original/French view in this branch",
-      "tests": "GitHub Actions run 50155344542: npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because Expo Free-plan monthly Android quota is exhausted until 2027-01-01; APK download/artifact skipped. RTL/navigation/selector visual tests not run. Run 50155630428 on the catalog-updated HEAD is in progress."
+      "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
     }
   ],
   "globalStatus": {
@@ -68,7 +68,7 @@
     "comparison": "5/5",
     "validation": "0/5 final",
     "integration": "branch code integration",
-    "tests": "GitHub Actions run 50155344542: npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because Expo Free-plan monthly Android quota is exhausted until 2027-01-01; APK download/artifact skipped. RTL/navigation/selector visual tests not run. Run 50155630428 on the catalog-updated HEAD is in progress."
+    "tests": "GitHub Actions run 50155808777 (commit 5baa3d04574a0ad9015738488b2cc14f296c4c55): npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because the Expo Free-plan monthly Android build quota is exhausted until 2027-01-01; APK download/artifact skipped. Final label-only App.tsx commit d10106b was not included. RTL/navigation/selector visual tests not run."
   },
   "uncertainties": [
     "Note 25: «كأن يتولاك تمنع بهذه الشهوة» has a difficult construction in the extracted text.",
