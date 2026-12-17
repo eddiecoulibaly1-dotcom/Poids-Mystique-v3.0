@@ -14,8 +14,8 @@
         "frenchTranslation": "draft_translated_directly_from_arabic",
         "comparison": "two readings of « عدتك حالي » preserved; lexical glosses aligned",
         "validation": "independent_review_and_facsimile_check_pending",
-        "integration": "dedicated_module_created; reader_wiring_in_progress",
-        "tests": "not_run"
+        "integration": "wired_to_App.tsx_Al-Burda_page_36_shared_Original_French_toggle",
+        "tests": "not_run_typecheck_engine_RTL_navigation_selector_regression_pending"
       },
       "countsAsFinalValidated": false,
       "uncertainty": "The commentary explicitly offers two interpretations of « عدتك حالي »; both are retained."
