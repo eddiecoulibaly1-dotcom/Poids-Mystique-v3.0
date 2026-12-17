@@ -1,0 +1,45 @@
+{
+  "work": "Al-Muḍariyya",
+  "witness": "Salawat.com — recension à 44 distiques",
+  "source_url": "https://salawat.com/qasida-mudariyya/",
+  "consulted_at": "2026-12-17",
+  "relationship_to_primary": "Recension distincte de la version Al Bourda.docx à 41 vers; deux distiques additionnels insérés après le vers 38 du DOCX.",
+  "items": {
+    "witness-39": {
+      "arabic": "كَذَا خَدِيجَتُنَا الْكُبْرَى الَّتِي بَذَلَتْ أَمْوَالَهَا لِرَسُولِ اللَّهِ يَنْتَصِرُ",
+      "french": "De même, notre Khadīja al-Kubrā, qui consacra ses biens au Messager de Dieu afin de soutenir sa mission et de lui porter secours.",
+      "source": "located_web_text",
+      "arabic_transcription": "transcribed_from_arabic_web_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "recension_difference_identified",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated_variant_key_required",
+      "tests": "not_run"
+    },
+    "witness-40": {
+      "arabic": "وَالطَّاهِرَاتُ نِسَاءُ الْمُصْطَفَى وَكَذَا بَنَاتُهُ وَبَنُوهُ كُلَّمَا ذُكِرُوا",
+      "french": "Ainsi que les épouses pures de l’Élu, de même que ses filles et ses fils, chaque fois qu’ils sont évoqués.",
+      "source": "located_web_text",
+      "arabic_transcription": "transcribed_from_arabic_web_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "recension_difference_identified",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated_variant_key_required",
+      "tests": "not_run"
+    }
+  },
+  "witness-44": {
+    "source": "identified_but_not_transcribed",
+    "arabic_transcription": "pending",
+    "french_translation": "pending",
+    "comparison": "pending",
+    "validation": "pending",
+    "integration": "pending",
+    "tests": "pending"
+  },
+  "canonical_docx_recension": {
+    "verse_count": 41,
+    "keys_39_40_41": "preserve_unchanged"
+  },
+  "next": "Transcrire et traduire le distique 44 de ce témoin, puis chercher un témoin indépendant des distiques 39–40."
+}
