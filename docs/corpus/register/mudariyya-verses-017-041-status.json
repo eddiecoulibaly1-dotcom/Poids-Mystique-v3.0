@@ -1,0 +1,281 @@
+{
+  "work": "Al-Qaṣīda al-Muḍariyya",
+  "author": "al-Imam al-Busiri (attribution de la source)",
+  "range": {
+    "verses": "17-41",
+    "count": 25
+  },
+  "source": {
+    "primary": "Bajuri_Sharh-alBurda_2.pdf, section al-Qaṣīda al-Muḍariyya, PDF pages 30-31",
+    "witnesses": [
+      "Markaz ul-Fuhum, qasida 245 (41 verses)",
+      "Wikisource: يا رب صل على المختار من مضر"
+    ],
+    "language": "Arabic",
+    "englishUsedAsSource": false
+  },
+  "items": [
+    {
+      "verse": 17,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 18,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "uncertainty_flagged",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 19,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 20,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 21,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 22,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 23,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 24,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 25,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 26,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 27,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 28,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 29,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 30,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 31,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "uncertainty_flagged",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 32,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 33,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "uncertainty_flagged",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 34,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 35,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 36,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 37,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 38,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 39,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "uncertainty_flagged",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 40,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "uncertainty_flagged",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 41,
+      "source": "retrieved",
+      "arabic_transcription": "collated",
+      "french_translation": "draft_complete",
+      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
+      "validation": "pending_independent_review",
+      "integration": "not_connected_to_reader",
+      "tests": "not_run"
+    }
+  ],
+  "notes": {
+    "uncertaintyVerses": [
+      18,
+      31,
+      33,
+      39,
+      40
+    ],
+    "validatedVerses": 0,
+    "integratedVerses": 0,
+    "next": "independent review and application integration after repository structure reconciliation"
+  }
+}
