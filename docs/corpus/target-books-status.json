@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:53:00Z",
+  "updatedAt": "2026-12-17T11:56:00Z",
   "branch": "dev/bajuri-commentary-notes-013-015-ar-fr-2026-12-17-1153",
   "policy": {
     "production": "untouched",
@@ -869,7 +869,9 @@
         "203f719b7c5f80babc20a6084fa9323593905a7b",
         "9861785a129b880d0d7add61479ff2e1928da617"
       ],
-      "status": "draft_translated; visual collation and reader integration pending"
+      "status": "draft_translated; visual collation and reader integration pending",
+      "readerIntegration": "App.tsx renders notes 13-15 on Al-Burda corpus page 37; Original/French mode switch selects source Arabic commentary or French draft",
+      "readerCommit": "670753eeda2d97ac925f85f4a5198fc48c0e878a"
     }
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
@@ -1413,12 +1415,13 @@
         "frenchTranslation": "3/3 draft translations completed directly from Arabic",
         "comparison": "verse/commentary alignment and lexical/grammatical glosses checked; note 13 anomaly « على في الهوى » retained",
         "validation": "independent review and high-resolution image comparison pending",
-        "integration": "dedicated TypeScript module created; Original/French reader wiring not done",
-        "tests": "not run",
+        "integration": "wired into App.tsx Corpus reader for Al-Burda PDF page 37; shared Original/French toggle selects Arabic commentary or French translation",
+        "tests": "static review only; typecheck/test:engine/RTL/navigation/selector/regression not executed in this environment",
         "commits": [
           "5cf33ea336a9ad91947e085229b7943effbd778f",
           "203f719b7c5f80babc20a6084fa9323593905a7b",
-          "9861785a129b880d0d7add61479ff2e1928da617"
+          "9861785a129b880d0d7add61479ff2e1928da617",
+          "670753eeda2d97ac925f85f4a5198fc48c0e878a"
         ]
       }
     }
