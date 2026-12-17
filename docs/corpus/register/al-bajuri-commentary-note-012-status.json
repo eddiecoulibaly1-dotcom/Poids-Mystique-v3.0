@@ -1,0 +1,22 @@
+{
+  "work": "Al-Burda",
+  "component": "Mukhtasar Sharh Ibrahim al-Bajuri",
+  "source": "Al Bourda.docx — extrait Library sous l'en-tête البيت الثاني عشر",
+  "referencePdf": "Bajuri_Sharh-alBurda_2.pdf",
+  "note": 12,
+  "associatedVerse": 12,
+  "sourcePage": null,
+  "statuses": {
+    "source": "library_indexed_excerpt_found; exact printed/PDF page unresolved",
+    "arabicTranscription": "excerpt_transcribed; facsimile_not_checked",
+    "frenchTranslation": "draft_translated_directly_from_arabic",
+    "comparison": "arabic_to_french_checked",
+    "validation": "independent_review_pending",
+    "integration": "not_wired_to_Original_French_reader",
+    "tests": "not_run"
+  },
+  "uncertainties": [
+    "Dernier terme de la citation lexicographique : extrait « صلج », variante signalée « صلخ »; fac-similé requis."
+  ],
+  "countsAsFinalValidated": false
+}
