@@ -7,7 +7,7 @@
 export const BAJURI_COMMENTARY_013_015 = {
   source: "Bajuri_Sharh-alBurda_2.pdf",
   pdfPage: 37,
-  printedPage: 36,
+  printedPage: 6,
   sourceUrl: "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=37",
   items: [
     {
