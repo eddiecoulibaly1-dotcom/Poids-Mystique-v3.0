@@ -1,0 +1,51 @@
+{
+  "work": "Al-Muḍariyya",
+  "source_file": "Al Bourda.docx",
+  "source_page": "8/10 rendered page",
+  "range": {
+    "verses": [
+      29,
+      30
+    ]
+  },
+  "items": {
+    "29": {
+      "source": "located_and_visual_checked",
+      "arabic_transcription": "checked_against_primary_docx_and_two_secondary_witnesses",
+      "french_translation": "revised_and_integrated",
+      "comparison": "two_secondary_witnesses_concordant",
+      "validation": "human_independent_french_review_pending",
+      "integration": "existing_dictionary_key_revised",
+      "tests": "not_run"
+    },
+    "30": {
+      "source": "located_and_visual_checked",
+      "arabic_transcription": "checked_against_primary_docx_and_two_secondary_witnesses",
+      "french_translation": "revised_and_integrated",
+      "comparison": "two_secondary_witnesses_concordant",
+      "validation": "human_independent_french_review_pending",
+      "integration": "existing_dictionary_key_revised",
+      "tests": "not_run"
+    }
+  },
+  "witnesses": [
+    {
+      "title": "Markaz al-Fuhum — al-Mudariyya",
+      "url": "https://www.markazulfuhum.app/ar/qasidas/245-moudariya"
+    },
+    {
+      "title": "Continual Blessings — Al-Busiri's Qasidah al-Burdah",
+      "url": "https://static1.squarespace.com/static/689a83cbf02881473d85d093/t/68c2adf50b2f166b461cee6c/1757588981732/Continual_Blessings_Al_Bu%CC%84s%CC%A3i%CC%84ri%CC%81s_Qas%CC%A3i%CC%84dah_al_Burdah.pdf#page=89"
+    }
+  ],
+  "overall": {
+    "source": "2/2",
+    "arabic": "2/2",
+    "french": "2/2",
+    "comparison": "2/2",
+    "validation": "human_review_pending",
+    "integration": "2 existing keys revised",
+    "tests": "not_run"
+  },
+  "next": "Poursuivre la collation de la séquence 31–41 d'Al-Mudariyya, en distinguant les vers dont la source primaire a déjà été examinée."
+}
