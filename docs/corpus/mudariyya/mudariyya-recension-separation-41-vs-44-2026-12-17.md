@@ -31,3 +31,7 @@ Les vers 41–44 étendus sont numérotés et conservés séparément. Le sens d
 
 ## Validation
 Les textes arabes des deux recensions sont distingués et les clés 1–44 sont mappées selon la sélection. Les traductions restent des premiers jets en attente de validation philologique indépendante. TypeScript, tests moteur, navigation et tests sur appareil non exécutés.
+
+
+## Réserve supplémentaire sur le tronc commun
+Les vers 1–38 sont partagés provisoirement entre les deux vues du lecteur. Leur concordance générale est soutenue par les témoins consultés, mais une collation exhaustive ligne par ligne de Salawat contre le témoin Library/Mashraba reste à effectuer. La recension étendue n'est donc pas déclarée philologiquement validée.
