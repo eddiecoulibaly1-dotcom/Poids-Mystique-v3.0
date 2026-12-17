@@ -83,9 +83,9 @@
       "verse": 8,
       "source": "retrieved",
       "arabicTranscription": "present-in-existing-dictionary",
-      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
-      "comparison": "collated",
-      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "frenchTranslation": "partial_with_second_hemistich_explicitly_untranslated_due_to_uncertain_arabic",
+      "comparison": "two_witnesses_agree_on_ambiguous_wording; meaning_unresolved",
+      "validation": "open_uncertain_second_hemistich",
       "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
       "tests": "not-run"
     },
@@ -206,5 +206,11 @@
     "releaseUntouched": true,
     "productionUntouched": true,
     "releaseApkAuthorized": false
+  },
+  "attribution": {
+    "status": "traditional_and_modern_print_attribution_not_manuscript_proven",
+    "note": "Mashraba attributes the poem to al-Busiri but states it has not located an older manuscript witness; do not state authorship as manuscript-confirmed.",
+    "source": "https://www.mashraba.org/read/muhammadiyya",
+    "consultedAt": "2026-12-17"
   }
 }
