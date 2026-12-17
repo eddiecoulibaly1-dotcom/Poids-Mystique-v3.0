@@ -20,6 +20,7 @@ import { MUDARIYYA_001_016 } from './src/corpus/mudariyyaVerses001To016';
 import { MUDARIYYA_017_041 } from './src/corpus/mudariyyaVerses017To041';
 import { MUDARIYYA_039_041_LIBRARY } from './src/corpus/mudariyyaVerses039To041Library';
 import { MUDARIYYA_039_044_EXTENDED } from './src/corpus/mudariyyaVerses039To044Extended';
+import { BURDA_COMMENTARY_017_020 } from './src/corpus/burdaCommentary017To020';
 import { loadHistory, saveHistory, type SavedCalculation } from './src/storage';
 
 const GREEN = '#0D2A22';
@@ -123,32 +124,35 @@ function Corpus({ onBack }: { onBack: () => void }) {
   const [viewMode, setViewMode] = useState<'original' | 'french'>('original');
   const pageImage = CORPUS_PAGES[selected]?.[page];
   const mudariyyaVerse = selected === 'mudariyya' ? (page <= 16 ? MUDARIYYA_001_016[page] : page <= 38 ? MUDARIYYA_017_041[page] : mudariyyaRecension === 'library41' ? MUDARIYYA_039_041_LIBRARY[page] : MUDARIYYA_039_044_EXTENDED[page]) : undefined;
-  const french = selected === 'mudariyya' ? mudariyyaVerse?.french : getFrenchTranslation(selected, page);
+  const burdaCommentary = selected === 'burda' ? BURDA_COMMENTARY_017_020[page as keyof typeof BURDA_COMMENTARY_017_020] : undefined;
+  const french = selected === 'mudariyya' ? mudariyyaVerse?.french : selected === 'burda' ? burdaCommentary?.french : getFrenchTranslation(selected, page);
   const hasFrench = Boolean(french);
 
-  useEffect(() => { setPage(1); }, [selected]);
+  useEffect(() => { setPage(selected === 'burda' ? 17 : 1); }, [selected]);
 
   return (
     <ScrollView contentContainerStyle={styles.content}>
       <Header title="Corpus" onBack={onBack} />
       <View style={styles.bookTabs}>{CORPUS.map(b => <Pressable key={b.id} onPress={() => setSelected(b.id)} style={[styles.bookTab, selected === b.id && styles.bookTabActive]}><Text style={[styles.bookTabText, selected === b.id && styles.bookTabTextActive]}>{b.title}</Text></Pressable>)}</View>
       <Text style={styles.subtitle}>{book.subtitle}</Text>
+      {selected === 'burda' ? <Text style={styles.muted}>Commentaire d’al-Bājūrī · notes 17–20 · pages imprimées 36–37</Text> : null}
       {selected === 'mudariyya' ? <View style={styles.modeSwitch}><Pressable onPress={() => { setMudariyyaRecension('library41'); setPage(1); }} style={[styles.modeButton, mudariyyaRecension === 'library41' && styles.modeButtonActive]}><Text style={[styles.modeButtonText, mudariyyaRecension === 'library41' && styles.modeButtonTextActive]}>Recension Library · 41 vers</Text></Pressable><Pressable onPress={() => { setMudariyyaRecension('extended44'); setPage(1); }} style={[styles.modeButton, mudariyyaRecension === 'extended44' && styles.modeButtonActive]}><Text style={[styles.modeButtonText, mudariyyaRecension === 'extended44' && styles.modeButtonTextActive]}>Recension étendue · 44 vers</Text></Pressable></View> : null}
       <Card>
-        {selected === 'barhout' || selected === 'mudariyya' ? <View style={styles.modeSwitch}><Pressable onPress={() => setViewMode('original')} style={[styles.modeButton, viewMode === 'original' && styles.modeButtonActive]}><Text style={[styles.modeButtonText, viewMode === 'original' && styles.modeButtonTextActive]}>Original</Text></Pressable><Pressable disabled={!hasFrench} onPress={() => setViewMode('french')} style={[styles.modeButton, viewMode === 'french' && styles.modeButtonActive, !hasFrench && styles.modeButtonDisabled]}><Text style={[styles.modeButtonText, viewMode === 'french' && styles.modeButtonTextActive]}>{hasFrench ? 'Français' : 'Français indisponible'}</Text></Pressable></View> : null}
-        {(selected === 'barhout' || selected === 'mudariyya') && viewMode === 'french' && french ? <View style={styles.frenchPage}><Text style={styles.translation}>{french}</Text></View> : selected === 'mudariyya' && viewMode === 'original' ? <View style={styles.frenchPage}><Text style={styles.arabicVerse}>{mudariyyaVerse?.arabic ?? 'Texte arabe non disponible.'}</Text></View> : pageImage ? <Image source={pageImage} style={styles.pageImage} resizeMode="contain" /> : <View style={styles.missingBook}><Text style={styles.missingBookTitle}>{book.available ? 'Page non disponible' : 'Document à intégrer'}</Text><Text style={styles.muted}>{book.source}</Text>{book.pages ? <Text style={styles.muted}>{book.pages} pages identifiées, en attente de transfert dans cette application.</Text> : null}</View>}
+        {selected === 'barhout' || selected === 'mudariyya' || selected === 'burda' ? <View style={styles.modeSwitch}><Pressable onPress={() => setViewMode('original')} style={[styles.modeButton, viewMode === 'original' && styles.modeButtonActive]}><Text style={[styles.modeButtonText, viewMode === 'original' && styles.modeButtonTextActive]}>Original</Text></Pressable><Pressable disabled={!hasFrench} onPress={() => setViewMode('french')} style={[styles.modeButton, viewMode === 'french' && styles.modeButtonActive, !hasFrench && styles.modeButtonDisabled]}><Text style={[styles.modeButtonText, viewMode === 'french' && styles.modeButtonTextActive]}>{hasFrench ? 'Français' : 'Français indisponible'}</Text></Pressable></View> : null}
+        {(selected === 'barhout' || selected === 'mudariyya' || selected === 'burda') && viewMode === 'french' && french ? <View style={styles.frenchPage}><Text style={styles.translation}>{french}</Text></View> : selected === 'mudariyya' && viewMode === 'original' ? <View style={styles.frenchPage}><Text style={styles.arabicVerse}>{mudariyyaVerse?.arabic ?? 'Texte arabe non disponible.'}</Text></View> : selected === 'burda' && viewMode === 'original' ? <View style={styles.frenchPage}><Text style={styles.arabicVerse}>{burdaCommentary?.arabic ?? 'Commentaire arabe non disponible pour cette note.'}</Text></View> : pageImage ? <Image source={pageImage} style={styles.pageImage} resizeMode="contain" /> : <View style={styles.missingBook}><Text style={styles.missingBookTitle}>{book.available ? 'Page non disponible' : 'Document à intégrer'}</Text><Text style={styles.muted}>{book.source}</Text>{book.pages ? <Text style={styles.muted}>{book.pages} pages identifiées, en attente de transfert dans cette application.</Text> : null}</View>}
         {selected === 'mudariyya' && mudariyyaVerse?.editorialNote ? <Text style={styles.muted}>Note éditoriale : {mudariyyaVerse.editorialNote}</Text> : null}
-        {book.available ? <><View style={styles.pageNav}>
-          <Pressable disabled={page <= 1} onPress={() => setPage(p => Math.max(1, p - 1))} style={[styles.navButton, page <= 1 && styles.disabled]}><Text style={styles.navText}>‹</Text></Pressable>
-          <Text style={styles.pageNumber}>{selected === 'mudariyya' ? 'Vers' : 'Page'} {selected === 'mudariyya' ? page : page} / {selected === 'mudariyya' ? mudariyyaMaxVerse : book.pages}</Text>
-          <Pressable disabled={page >= (selected === 'mudariyya' ? mudariyyaMaxVerse : (book.pages ?? 1))} onPress={() => setPage(p => Math.min(selected === 'mudariyya' ? mudariyyaMaxVerse : (book.pages ?? p), p + 1))} style={[styles.navButton, page >= (selected === 'mudariyya' ? mudariyyaMaxVerse : (book.pages ?? 1)) && styles.disabled]}><Text style={styles.navText}>›</Text></Pressable>
+        {selected === 'burda' && burdaCommentary?.editorialNote ? <Text style={styles.muted}>Note éditoriale : {burdaCommentary.editorialNote}</Text> : null}
+        {book.available || selected === 'burda' ? <><View style={styles.pageNav}>
+          <Pressable disabled={page <= (selected === 'burda' ? 17 : 1)} onPress={() => setPage(p => Math.max(selected === 'burda' ? 17 : 1, p - 1))} style={[styles.navButton, page <= 1 && styles.disabled]}><Text style={styles.navText}>‹</Text></Pressable>
+          <Text style={styles.pageNumber}>{selected === 'mudariyya' ? 'Vers' : selected === 'burda' ? 'Note' : 'Page'} {page} / {selected === 'mudariyya' ? mudariyyaMaxVerse : selected === 'burda' ? 20 : book.pages}</Text>
+          <Pressable disabled={page >= (selected === 'mudariyya' ? mudariyyaMaxVerse : selected === 'burda' ? 20 : (book.pages ?? 1))} onPress={() => setPage(p => Math.min(selected === 'mudariyya' ? mudariyyaMaxVerse : selected === 'burda' ? 20 : (book.pages ?? p), p + 1))} style={[styles.navButton, page >= (selected === 'mudariyya' ? mudariyyaMaxVerse : (book.pages ?? 1)) && styles.disabled]}><Text style={styles.navText}>›</Text></Pressable>
         </View>
-        <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (selected === 'mudariyya' ? mudariyyaMaxVerse : (book.pages ?? 1))) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} /></> : null}
+        <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= (selected === 'burda' ? 17 : 1) && n <= (selected === 'mudariyya' ? mudariyyaMaxVerse : selected === 'burda' ? 20 : (book.pages ?? 1))) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} /></> : null}
       </Card>
-      {selected !== 'barhout' && selected !== 'mudariyya' ? <Card>
+      {selected !== 'barhout' && selected !== 'mudariyya' && selected !== 'burda' ? <Card>
         <Text style={styles.cardTitle}>Traduction française</Text>
         <Text style={styles.translation}>{french ?? 'Aucune traduction française vérifiée n’est embarquée pour cette page. Le texte source est conservé sans transcription ni traduction inventée.'}</Text>
-      </Card> : <Text style={styles.muted}>{selected === 'mudariyya' ? 'Traduction française établie depuis le texte arabe. Le texte original reste consultable à tout moment.' : 'Traduction française du texte turc de l’édition fournie. Le document original reste consultable à tout moment.'}</Text>}
+      </Card> : <Text style={styles.muted}>{selected === 'mudariyya' ? 'Traduction française établie depuis le texte arabe. Le texte original reste consultable à tout moment.' : selected === 'burda' ? 'Traduction française du commentaire arabe d’al-Bājūrī. Le texte arabe original reste consultable.' : 'Traduction française du texte turc de l’édition fournie. Le document original reste consultable à tout moment.'}</Text>}
     </ScrollView>
   );
 }
