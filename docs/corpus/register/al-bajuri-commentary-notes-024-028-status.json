@@ -1,0 +1,78 @@
+{
+  "work": "Al-Burda — Mukhtaṣar Sharḥ al-Burda (Ibrahim al-Bājūrī)",
+  "source": "Bajuri_Sharh-alBurda_2.pdf",
+  "pdfPage": 40,
+  "printedPage": 38,
+  "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=40",
+  "items": [
+    {
+      "note": 24,
+      "associatedVerse": 24,
+      "source": "Arabic PDF page 40, printed page 38; note 28 continuation at extracted line 913",
+      "arabicTranscription": "transcribed from Arabic PDF text extraction; visual scan check pending",
+      "frenchTranslation": "draft translated directly from Arabic",
+      "comparison": "verse and commentary aligned; structural and lexical notes preserved",
+      "validation": "pending high-resolution facsimile and independent philological review",
+      "integration": "wired into App.tsx printed page 38 Original/French view in this branch",
+      "tests": "static mapping only; automated/device tests pending"
+    },
+    {
+      "note": 25,
+      "associatedVerse": 25,
+      "source": "Arabic PDF page 40, printed page 38; note 28 continuation at extracted line 913",
+      "arabicTranscription": "transcribed from Arabic PDF text extraction; visual scan check pending",
+      "frenchTranslation": "draft translated directly from Arabic",
+      "comparison": "verse and commentary aligned; structural and lexical notes preserved",
+      "validation": "pending high-resolution facsimile and independent philological review",
+      "integration": "wired into App.tsx printed page 38 Original/French view in this branch",
+      "tests": "static mapping only; automated/device tests pending"
+    },
+    {
+      "note": 26,
+      "associatedVerse": 26,
+      "source": "Arabic PDF page 40, printed page 38; note 28 continuation at extracted line 913",
+      "arabicTranscription": "transcribed from Arabic PDF text extraction; visual scan check pending",
+      "frenchTranslation": "draft translated directly from Arabic",
+      "comparison": "verse and commentary aligned; structural and lexical notes preserved",
+      "validation": "pending high-resolution facsimile and independent philological review",
+      "integration": "wired into App.tsx printed page 38 Original/French view in this branch",
+      "tests": "static mapping only; automated/device tests pending"
+    },
+    {
+      "note": 27,
+      "associatedVerse": 27,
+      "source": "Arabic PDF page 40, printed page 38; note 28 continuation at extracted line 913",
+      "arabicTranscription": "transcribed from Arabic PDF text extraction; visual scan check pending",
+      "frenchTranslation": "draft translated directly from Arabic",
+      "comparison": "verse and commentary aligned; structural and lexical notes preserved",
+      "validation": "pending high-resolution facsimile and independent philological review",
+      "integration": "wired into App.tsx printed page 38 Original/French view in this branch",
+      "tests": "static mapping only; automated/device tests pending"
+    },
+    {
+      "note": 28,
+      "associatedVerse": 28,
+      "source": "Arabic PDF page 40, printed page 38; note 28 continuation at extracted line 913",
+      "arabicTranscription": "transcribed from Arabic PDF text extraction; visual scan check pending",
+      "frenchTranslation": "draft translated directly from Arabic",
+      "comparison": "verse and commentary aligned; structural and lexical notes preserved",
+      "validation": "pending high-resolution facsimile and independent philological review",
+      "integration": "wired into App.tsx printed page 38 Original/French view in this branch",
+      "tests": "static mapping only; automated/device tests pending"
+    }
+  ],
+  "globalStatus": {
+    "source": "located",
+    "arabicTranscription": "5/5",
+    "frenchTranslation": "5/5 draft",
+    "comparison": "5/5",
+    "validation": "0/5 final",
+    "integration": "branch code integration",
+    "tests": "not run"
+  },
+  "uncertainties": [
+    "Note 25: «كأن يتولاك تمنع بهذه الشهوة» has a difficult construction in the extracted text.",
+    "Note 28: explanatory continuation «فما قولي لك استقم» appears later in the text extraction and is attached by explicit lexical reference; verify layout on facsimile.",
+    "No high-resolution screenshot was accessible in this run."
+  ]
+}
