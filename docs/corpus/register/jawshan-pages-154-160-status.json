@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "work": "jawshan",
+  "sourceFile": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "sourcePages": 566,
+  "processedPages": [
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160
+  ],
+  "section": 28,
+  "method": "PDF pages 154–160 read from the supplied Library PDF. Arabic OCR is garbled on pages 155–159; Arabic wording was corroborated against independent Arabic witnesses. English translation column was not used. Page-image assets were not returned by Files, so visual image verification remains pending.",
+  "entries": [
+    {
+      "pdfPage": 154,
+      "source": "identified; PDF page text read; section 28 corroborated by independent Arabic witnesses",
+      "arabicTranscription": "completed from Arabic witness; PDF OCR partly garbled; direct page-image visual verification pending",
+      "frenchTranslation": "translated directly from Arabic; English translation column not used",
+      "comparison": "Arabic witness compared with source PDF positional/transliteration evidence; page-image collation pending",
+      "validation": "independent philological validation pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.jawshan and FRENCH_TRANSLATIONS.jawshan",
+      "tests": "TypeScript, engine, RTL, navigation, selector and regression not run"
+    },
+    {
+      "pdfPage": 155,
+      "source": "identified; PDF page text read; section 28 corroborated by independent Arabic witnesses",
+      "arabicTranscription": "completed from Arabic witness; PDF OCR partly garbled; direct page-image visual verification pending",
+      "frenchTranslation": "translated directly from Arabic; English translation column not used",
+      "comparison": "Arabic witness compared with source PDF positional/transliteration evidence; page-image collation pending",
+      "validation": "independent philological validation pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.jawshan and FRENCH_TRANSLATIONS.jawshan",
+      "tests": "TypeScript, engine, RTL, navigation, selector and regression not run"
+    },
+    {
+      "pdfPage": 156,
+      "source": "identified; PDF page text read; section 28 corroborated by independent Arabic witnesses",
+      "arabicTranscription": "completed from Arabic witness; PDF OCR partly garbled; direct page-image visual verification pending",
+      "frenchTranslation": "translated directly from Arabic; English translation column not used",
+      "comparison": "Arabic witness compared with source PDF positional/transliteration evidence; page-image collation pending",
+      "validation": "independent philological validation pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.jawshan and FRENCH_TRANSLATIONS.jawshan",
+      "tests": "TypeScript, engine, RTL, navigation, selector and regression not run"
+    },
+    {
+      "pdfPage": 157,
+      "source": "identified; PDF page text read; section 28 corroborated by independent Arabic witnesses",
+      "arabicTranscription": "completed from Arabic witness; PDF OCR partly garbled; direct page-image visual verification pending",
+      "frenchTranslation": "translated directly from Arabic; English translation column not used",
+      "comparison": "Arabic witness compared with source PDF positional/transliteration evidence; page-image collation pending",
+      "validation": "independent philological validation pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.jawshan and FRENCH_TRANSLATIONS.jawshan",
+      "tests": "TypeScript, engine, RTL, navigation, selector and regression not run"
+    },
+    {
+      "pdfPage": 158,
+      "source": "identified; PDF page text read; section 28 corroborated by independent Arabic witnesses",
+      "arabicTranscription": "completed from Arabic witness; PDF OCR partly garbled; direct page-image visual verification pending",
+      "frenchTranslation": "translated directly from Arabic; English translation column not used",
+      "comparison": "Arabic witness compared with source PDF positional/transliteration evidence; page-image collation pending",
+      "validation": "independent philological validation pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.jawshan and FRENCH_TRANSLATIONS.jawshan",
+      "tests": "TypeScript, engine, RTL, navigation, selector and regression not run"
+    },
+    {
+      "pdfPage": 159,
+      "source": "identified; PDF page text read; section 28 corroborated by independent Arabic witnesses",
+      "arabicTranscription": "completed from Arabic witness; PDF OCR partly garbled; direct page-image visual verification pending",
+      "frenchTranslation": "translated directly from Arabic; English translation column not used",
+      "comparison": "Arabic witness compared with source PDF positional/transliteration evidence; page-image collation pending",
+      "validation": "independent philological validation pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.jawshan and FRENCH_TRANSLATIONS.jawshan",
+      "tests": "TypeScript, engine, RTL, navigation, selector and regression not run"
+    },
+    {
+      "pdfPage": 160,
+      "source": "identified; PDF page text read; section 28 corroborated by independent Arabic witnesses",
+      "arabicTranscription": "completed from Arabic witness; PDF OCR partly garbled; direct page-image visual verification pending",
+      "frenchTranslation": "translated directly from Arabic; English translation column not used",
+      "comparison": "Arabic witness compared with source PDF positional/transliteration evidence; page-image collation pending",
+      "validation": "independent philological validation pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.jawshan and FRENCH_TRANSLATIONS.jawshan",
+      "tests": "TypeScript, engine, RTL, navigation, selector and regression not run"
+    }
+  ],
+  "reservations": [
+    "Pages 154 and 160 are the repeated refrain and remain separate page records.",
+    "The English heading '(28) For Cure of Migraine' is editorial paratext, not Arabic source text.",
+    "Page-image visual collation pending; OCR not treated as authoritative."
+  ],
+  "application": {
+    "keysPreserved": "146–153",
+    "keysAdded": "154–160",
+    "matchingKeys": true
+  },
+  "tests": "not run",
+  "preview": "not deployed",
+  "apk": "indisponible",
+  "production": "untouched"
+}
