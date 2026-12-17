@@ -19,6 +19,7 @@ import { getFrenchTranslation } from './src/asset/frenchTranslations';
 import { getArabicTranscription } from './src/asset/arabicTranscriptions';
 import { BAJURI_COMMENTARY_013_015 } from './src/asset/bajuriCommentary013To015';
 import { BAJURI_COMMENTARY_016_020 } from './src/asset/bajuriCommentary016To020';
+import { BAJURI_COMMENTARY_021_023 } from './src/asset/bajuriCommentary021To023';
 import { BAJURI_COMMENTARY_011 } from './src/asset/bajuriCommentary011';
 import { BAJURI_COMMENTARY_012 } from './src/asset/bajuriCommentary012';
 import { loadHistory, saveHistory, type SavedCalculation } from './src/storage';
@@ -159,6 +160,15 @@ function Corpus({ onBack }: { onBack: () => void }) {
           <Text style={viewMode === 'french' ? styles.translation : styles.arabicCorpusText}>{viewMode === 'french' ? item.french : item.arabicCommentary}</Text>
         </View>)}
         <Text style={styles.muted}>Transcription issue du texte arabe indexé. Contrôle visuel du fac-similé et validation indépendante encore en attente.</Text>
+      </Card> : null}
+      {selected === 'burda' && page === 39 ? <Card>
+        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — page 39</Text>
+        {BAJURI_COMMENTARY_021_023.items.map(item => <View key={item.note} style={{ marginBottom: 18 }}>
+          <Text style={styles.label}>Note {item.note} · vers {item.associatedVerse}</Text>
+          <Text style={styles.arabicCorpusText}>{item.arabicVerse}</Text>
+          <Text style={viewMode === 'french' ? styles.translation : styles.arabicCorpusText}>{viewMode === 'french' ? item.french : item.arabicCommentary}</Text>
+        </View>)}
+        <Text style={styles.muted}>Source arabe indexée, page PDF 39. Variantes du témoin conservées; contrôle visuel du fac-similé et validation indépendante en attente.</Text>
       </Card> : null}
       {selected !== 'barhout' && !(arabic && hasFrench) ? <Card>
         <Text style={styles.cardTitle}>Traduction française</Text>
