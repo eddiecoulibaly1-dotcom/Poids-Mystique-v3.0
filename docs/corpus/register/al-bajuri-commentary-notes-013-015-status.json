@@ -3,13 +3,13 @@
   "component": "Mukhtasar Sharh Ibrahim al-Bajuri",
   "source": "Bajuri_Sharh-alBurda_2.pdf",
   "pdfPage": 37,
-  "printedPage": 36,
+  "printedPage": 6,
   "notes": [
     {
       "note": 13,
       "associatedVerse": 13,
       "statuses": {
-        "source": "public_pdf_text_index_located; page_pdf_37_printed_36",
+        "source": "public_pdf_text_index_located; PDF page 37; printed page 6",
         "arabicTranscription": "transcribed_from_arabic_commentary_text; high_resolution_image_check_pending",
         "frenchTranslation": "draft_translated_directly_from_arabic",
         "comparison": "verse_and_commentary_aligned; lexical_grammatical_notes_preserved",
@@ -24,7 +24,7 @@
       "note": 14,
       "associatedVerse": 14,
       "statuses": {
-        "source": "public_pdf_text_index_located; page_pdf_37_printed_36",
+        "source": "public_pdf_text_index_located; PDF page 37; printed page 6",
         "arabicTranscription": "transcribed_from_arabic_commentary_text; high_resolution_image_check_pending",
         "frenchTranslation": "draft_translated_directly_from_arabic",
         "comparison": "verse_and_commentary_aligned; lexical_grammatical_notes_preserved",
@@ -39,7 +39,7 @@
       "note": 15,
       "associatedVerse": 15,
       "statuses": {
-        "source": "public_pdf_text_index_located; page_pdf_37_printed_36",
+        "source": "public_pdf_text_index_located; PDF page 37; printed page 6",
         "arabicTranscription": "transcribed_from_arabic_commentary_text; high_resolution_image_check_pending",
         "frenchTranslation": "draft_translated_directly_from_arabic",
         "comparison": "verse_and_commentary_aligned; lexical_grammatical_notes_preserved",
