@@ -16,6 +16,7 @@ import { ABJAD_MAGHREBI, calculateAbjad, DEFAULT_NORMALIZATION, ELEMENT_ICONS, t
 import { CORPUS } from './src/corpus';
 import { CORPUS_PAGES } from './src/asset/corpusPages';
 import { getFrenchTranslation } from './src/asset/frenchTranslations';
+import { MUDARIYYA_001_016 } from './src/corpus/mudariyyaVerses001To016';
 import { MUDARIYYA_017_041 } from './src/corpus/mudariyyaVerses017To041';
 import { loadHistory, saveHistory, type SavedCalculation } from './src/storage';
 
@@ -117,7 +118,7 @@ function Corpus({ onBack }: { onBack: () => void }) {
   const [page, setPage] = useState(1);
   const [viewMode, setViewMode] = useState<'original' | 'french'>('original');
   const pageImage = CORPUS_PAGES[selected]?.[page];
-  const mudariyyaVerse = selected === 'mudariyya' ? MUDARIYYA_017_041[page + 16] : undefined;
+  const mudariyyaVerse = selected === 'mudariyya' ? (page <= 16 ? MUDARIYYA_001_016[page] : MUDARIYYA_017_041[page]) : undefined;
   const french = selected === 'mudariyya' ? mudariyyaVerse?.french : getFrenchTranslation(selected, page);
   const hasFrench = Boolean(french);
 
@@ -134,7 +135,7 @@ function Corpus({ onBack }: { onBack: () => void }) {
         {selected === 'mudariyya' && mudariyyaVerse?.editorialNote ? <Text style={styles.muted}>Note éditoriale : {mudariyyaVerse.editorialNote}</Text> : null}
         {book.available ? <><View style={styles.pageNav}>
           <Pressable disabled={page <= 1} onPress={() => setPage(p => Math.max(1, p - 1))} style={[styles.navButton, page <= 1 && styles.disabled]}><Text style={styles.navText}>‹</Text></Pressable>
-          <Text style={styles.pageNumber}>{selected === 'mudariyya' ? 'Vers' : 'Page'} {selected === 'mudariyya' ? page + 16 : page} / {selected === 'mudariyya' ? 44 : book.pages}</Text>
+          <Text style={styles.pageNumber}>{selected === 'mudariyya' ? 'Vers' : 'Page'} {selected === 'mudariyya' ? page : page} / {selected === 'mudariyya' ? 44 : book.pages}</Text>
           <Pressable disabled={page >= (book.pages ?? 1)} onPress={() => setPage(p => Math.min(book.pages ?? p, p + 1))} style={[styles.navButton, page >= (book.pages ?? 1) && styles.disabled]}><Text style={styles.navText}>›</Text></Pressable>
         </View>
         <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (book.pages ?? 1)) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} /></> : null}
