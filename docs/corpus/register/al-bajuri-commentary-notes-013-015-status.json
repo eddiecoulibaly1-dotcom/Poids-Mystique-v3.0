@@ -14,8 +14,8 @@
         "frenchTranslation": "draft_translated_directly_from_arabic",
         "comparison": "verse_and_commentary_aligned; lexical_grammatical_notes_preserved",
         "validation": "independent_review_and_facsimile_check_pending",
-        "integration": "dedicated_typescript_module_created_not_wired_to_reader",
-        "tests": "not_run"
+        "integration": "wired_to_App.tsx_Al-Burda_page_37_shared_Original_French_toggle",
+        "tests": "not_run_typecheck_engine_RTL_navigation_selector_regression_pending"
       },
       "countsAsFinalValidated": false,
       "uncertainty": "Source extraction repeats « على في الهوى » twice; preserve pending image collation."
@@ -29,8 +29,8 @@
         "frenchTranslation": "draft_translated_directly_from_arabic",
         "comparison": "verse_and_commentary_aligned; lexical_grammatical_notes_preserved",
         "validation": "independent_review_and_facsimile_check_pending",
-        "integration": "dedicated_typescript_module_created_not_wired_to_reader",
-        "tests": "not_run"
+        "integration": "wired_to_App.tsx_Al-Burda_page_37_shared_Original_French_toggle",
+        "tests": "not_run_typecheck_engine_RTL_navigation_selector_regression_pending"
       },
       "countsAsFinalValidated": false,
       "uncertainty": "Interpretation of « لسابقة القضاء » requires independent theological/philological review."
@@ -44,8 +44,8 @@
         "frenchTranslation": "draft_translated_directly_from_arabic",
         "comparison": "verse_and_commentary_aligned; lexical_grammatical_notes_preserved",
         "validation": "independent_review_and_facsimile_check_pending",
-        "integration": "dedicated_typescript_module_created_not_wired_to_reader",
-        "tests": "not_run"
+        "integration": "wired_to_App.tsx_Al-Burda_page_37_shared_Original_French_toggle",
+        "tests": "not_run_typecheck_engine_RTL_navigation_selector_regression_pending"
       },
       "countsAsFinalValidated": false,
       "uncertainty": "Punctuation and exact visual reading require facsimile check."
