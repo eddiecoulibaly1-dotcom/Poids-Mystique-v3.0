@@ -129,4 +129,4 @@ export const MUDARIYYA_017_041 = {
     french: "Et sur toute la famille, les compagnons et ceux qui les suivent, aussi longtemps que la nuit profonde enveloppe le monde ou que paraît l'aube.",
     status: "draft_pending_review"
   }
-} as const;
+} as Record<number, { arabic: string; french: string; status: string }>;
