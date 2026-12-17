@@ -7,9 +7,9 @@
 export const BAJURI_COMMENTARY_012 = {
   source: "Al-Bourda / extrait arabe du commentaire d'al-Bajuri",
   pdfSource: "Bajuri_Sharh-alBurda_2.pdf",
-  pdfPage: null,
+  pdfPage: 36,
   printedPage: null,
-  sourceLocator: "Extrait Library contenant l'en-tête البيت الثاني عشر; pagination et correspondance exacte avec le PDF à établir.",
+  sourceLocator: "Bajuri_Sharh-alBurda_2.pdf, page PDF 36; le texte indexé de la page contient la note (12). Numéro imprimé non établi.",
   items: [
     {
       note: 12,
