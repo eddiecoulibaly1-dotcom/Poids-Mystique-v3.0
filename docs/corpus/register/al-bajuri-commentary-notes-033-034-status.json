@@ -1,0 +1,37 @@
+{
+  "work": "Al-Burda — commentaire d’Ibrāhīm al-Bājūrī",
+  "source": "Bajuri_Sharh-alBurda_2.pdf",
+  "pdfPage": 42,
+  "printedPage": 40,
+  "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=42",
+  "items": [
+    {
+      "note": 33,
+      "associatedVerse": 35,
+      "source": "Texte arabe indexé du PDF p.42; témoin textuel retrouvé le 17-12-2026.",
+      "arabicTranscription": "complete_from_arabic_index; facsimile_pending",
+      "frenchTranslation": "draft_complete_directly_from_arabic",
+      "comparison": "Arabic wording and gloss structure compared; modern paraphrase not used as source",
+      "validation": "pending_facsimile_and_independent_review",
+      "integration": "module and App.tsx page42 card",
+      "tests": "not_run"
+    },
+    {
+      "note": 34,
+      "associatedVerse": 36,
+      "source": "Texte arabe indexé du PDF p.42; témoin textuel retrouvé le 17-12-2026.",
+      "arabicTranscription": "complete_from_arabic_index; facsimile_pending",
+      "frenchTranslation": "draft_complete_directly_from_arabic",
+      "comparison": "Arabic wording, syntax and quoted report preserved; report attribution not independently authenticated",
+      "validation": "pending_facsimile_hadith_reference_and_independent_review",
+      "integration": "module and App.tsx page42 card",
+      "tests": "not_run"
+    }
+  ],
+  "uncertainties": [
+    "Page imprimée 40 inferred from preceding pagination and must be visually confirmed.",
+    "Note 33 pronoun reference and sentence punctuation need facsimile check.",
+    "Note 34 reported narration attributed in source to al-Hakim and al-Bayhaqi; exact hadith wording and references not independently checked."
+  ],
+  "completion": "Two draft notes only; neither finally validated."
+}
