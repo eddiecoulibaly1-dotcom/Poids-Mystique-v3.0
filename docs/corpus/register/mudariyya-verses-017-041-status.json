@@ -23,7 +23,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 18,
@@ -33,7 +33,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "uncertainty_flagged_pending_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 19,
@@ -43,7 +43,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 20,
@@ -53,7 +53,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement. Variante : DOCX « مد يقضى فيعتبر » ; témoin en ligne « أمد يقضى وينتظر » ; la lecture hybride antérieure a été supprimée.",
       "validation": "variant_documented_pending_editorial_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 21,
@@ -63,7 +63,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 22,
@@ -73,7 +73,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 23,
@@ -83,7 +83,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement. Variante : DOCX « مر من عدد » ; témoin en ligne « منّ من عدد » ; traduction suit la lecture DOCX.",
       "validation": "variant_documented_pending_editorial_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 24,
@@ -93,7 +93,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 25,
@@ -103,7 +103,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 26,
@@ -113,7 +113,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 27,
@@ -123,7 +123,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 28,
@@ -133,7 +133,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 29,
@@ -143,7 +143,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 30,
@@ -153,7 +153,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 31,
@@ -163,7 +163,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "uncertainty_flagged_pending_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 32,
@@ -173,7 +173,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 33,
@@ -183,7 +183,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "uncertainty_flagged_pending_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 34,
@@ -193,7 +193,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 35,
@@ -203,7 +203,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 36,
@@ -213,7 +213,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 37,
@@ -223,7 +223,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 38,
@@ -233,7 +233,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 39,
@@ -243,7 +243,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "uncertainty_flagged_pending_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 40,
@@ -253,7 +253,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "uncertainty_flagged_pending_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     },
     {
       "verse": 41,
@@ -263,7 +263,7 @@
       "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
       "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
-      "tests": "not_run"
+      "tests": "static_key_and_reader_binding_checks_passed; typecheck_engine_navigation_and_device_tests_not_run"
     }
   ],
   "notes": {
@@ -277,7 +277,7 @@
     "validatedVerses": 0,
     "integratedVerses": 25,
     "next": "Collation indépendante et contrôle du fac-similé pour 17–41 ; ensuite intégrer/collationner 1–16 et les recensions additionnelles.",
-    "tests": "not_run",
+    "tests": "Static checks passed: 25 continuous keys, valid JSON, module import/use in App.tsx, verse navigation mapping, editorial-note rendering. npm run typecheck, npm run test:engine, RTL, device navigation and visual selector tests not run.",
     "variantVerses": [
       20,
       23
