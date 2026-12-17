@@ -7,7 +7,7 @@
   "items": [
     {
       "note": 29,
-      "associatedVerse": 29,
+      "associatedVerse": 31,
       "source": "Arabic commentary extraction retrieved",
       "arabicTranscription": "complete_from_arabic_extraction; facsimile_pending",
       "frenchTranslation": "draft_complete_directly_from_arabic",
@@ -18,7 +18,7 @@
     },
     {
       "note": 30,
-      "associatedVerse": 30,
+      "associatedVerse": 32,
       "source": "Arabic commentary extraction retrieved",
       "arabicTranscription": "complete_from_arabic_extraction; facsimile_pending",
       "frenchTranslation": "draft_complete_directly_from_arabic",
@@ -29,7 +29,7 @@
     },
     {
       "note": 31,
-      "associatedVerse": 31,
+      "associatedVerse": 33,
       "source": "Arabic commentary extraction retrieved",
       "arabicTranscription": "complete_from_arabic_extraction; facsimile_pending",
       "frenchTranslation": "draft_complete_directly_from_arabic",
@@ -44,5 +44,10 @@
     "Note 29 phrase لأنه لا ينتقل به remains literal pending grammar review.",
     "Note 31 readings الأخشاء / خشي and متـرف need visual confirmation."
   ],
-  "completion": "Drafts only; none finally validated."
+  "completion": "Drafts only; none finally validated.",
+  "numberingCorrection": {
+    "rule": "Commentary note numbers are not poem verse numbers. For notes 24–31, the associated Burda verse is note number + 2.",
+    "evidence": "The Arabic incipits match the poem sequence: verse 26 واستفرغ الدمع; 27 وخالف النفس; 28 ولا تطع; 29 أستغفر الله; 30 أمرتك الخير; 31 ولا تزودت; 32 ظلمت سنة; 33 وشد من سغب.",
+    "validation": "Cross-reference corrected from poem-text sequence; facsimile pagination and independent editorial validation remain pending."
+  }
 }
