@@ -42,10 +42,10 @@ export const CORPUS: CorpusBook[] = [
   },
   {
     id: 'mudariyya',
-    title: 'Al-Mudariyya — vers 17 à 44 (recension étendue)',
+    title: 'Al-Mudariyya — vers 1 à 44 (deux recensions)',
     subtitle: 'القصيدة المضريّة · continuation documentée',
-    pages: 28,
-    source: 'Vers 17 à 41 transcrits depuis Al Bourda.docx (Library) et collationnés. Vers 42 à 44 ajoutés séparément comme recension étendue d'après Salawat.com ; ils sont absents du témoin Library à 41 vers. Traductions françaises des vers 42 à 44 établies directement depuis l'arabe, en attente de validation indépendante. Les vers 1 à 16 restent à intégrer.',
+    pages: 44,
+    source: 'Vers 1 à 16 transcrits depuis Al Bourda.docx (pages rendues 7–8) et collationnés contre le témoin arabe Mashraba ; traductions françaises rédigées directement depuis l'arabe. Vers 17 à 41 conservés dans le module existant. Vers 42 à 44 conservés séparément comme recension étendue attestée par Salawat.com et absente du témoin Library à 41 vers. Toutes les traductions restent soumises à validation philologique indépendante.',
     file: 'Bajuri_Sharh-alBurda_2.pdf',
     available: true
   },
