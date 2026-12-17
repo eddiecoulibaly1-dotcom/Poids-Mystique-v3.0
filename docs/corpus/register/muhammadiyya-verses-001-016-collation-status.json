@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "work": "Al-Muhammadiyya",
+  "source": {
+    "library": "Al Bourda.docx",
+    "libraryRenderedPage": 9,
+    "libraryTotalRenderedPages": 10,
+    "independentArabicWitness": "https://www.mashraba.org/read/muhammadiyya",
+    "witnessAccessDate": "2026-12-17"
+  },
+  "verses": [
+    {
+      "verse": 1,
+      "source": "retrieved",
+      "arabicTranscription": "present-in-existing-dictionary",
+      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
+      "comparison": "collated",
+      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
+      "tests": "not-run"
+    },
+    {
+      "verse": 2,
+      "source": "retrieved",
+      "arabicTranscription": "present-in-existing-dictionary",
+      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
+      "comparison": "collated",
+      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
+      "tests": "not-run"
+    },
+    {
+      "verse": 3,
+      "source": "retrieved",
+      "arabicTranscription": "present-in-existing-dictionary",
+      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
+      "comparison": "collated",
+      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
+      "tests": "not-run"
+    },
+    {
+      "verse": 4,
+      "source": "retrieved",
+      "arabicTranscription": "present-in-existing-dictionary",
+      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
+      "comparison": "collated",
+      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
+      "tests": "not-run"
+    },
+    {
+      "verse": 5,
+      "source": "retrieved",
+      "arabicTranscription": "present-in-existing-dictionary",
+      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
+      "comparison": "collated",
+      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
+      "tests": "not-run"
+    },
+    {
+      "verse": 6,
+      "source": "retrieved",
+      "arabicTranscription": "present-in-existing-dictionary",
+      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
+      "comparison": "collated",
+      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
+      "tests": "not-run"
+    },
+    {
+      "verse": 7,
+      "source": "retrieved",
+      "arabicTranscription": "present-in-existing-dictionary",
+      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
+      "comparison": "collated",
+      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
+      "tests": "not-run"
+    },
+    {
+      "verse": 8,
+      "source": "retrieved",
+      "arabicTranscription": "present-in-existing-dictionary",
+      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
+      "comparison": "collated",
+      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
+      "tests": "not-run"
+    },
+    {
+      "verse": 9,
+      "source": "retrieved",
+      "arabicTranscription": "present-in-existing-dictionary",
+      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
+      "comparison": "collated",
+      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
+      "tests": "not-run"
+    },
+    {
+      "verse": 10,
+      "source": "retrieved",
+      "arabicTranscription": "present-in-existing-dictionary",
+      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
+      "comparison": "collated",
+      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
+      "tests": "not-run"
+    },
+    {
+      "verse": 11,
+      "source": "retrieved",
+      "arabicTranscription": "present-in-existing-dictionary",
+      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
+      "comparison": "collated",
+      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
+      "tests": "not-run"
+    },
+    {
+      "verse": 12,
+      "source": "retrieved",
+      "arabicTranscription": "present-in-existing-dictionary",
+      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
+      "comparison": "collated",
+      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
+      "tests": "not-run"
+    },
+    {
+      "verse": 13,
+      "source": "retrieved",
+      "arabicTranscription": "revised-after-collation",
+      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
+      "comparison": "collated",
+      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
+      "tests": "not-run"
+    },
+    {
+      "verse": 14,
+      "source": "retrieved",
+      "arabicTranscription": "present-in-existing-dictionary",
+      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
+      "comparison": "collated",
+      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
+      "tests": "not-run"
+    },
+    {
+      "verse": 15,
+      "source": "retrieved",
+      "arabicTranscription": "present-in-existing-dictionary",
+      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
+      "comparison": "collated",
+      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
+      "tests": "not-run"
+    },
+    {
+      "verse": 16,
+      "source": "retrieved",
+      "arabicTranscription": "present-in-existing-dictionary",
+      "frenchTranslation": "existing-draft-reviewed-against-Arabic",
+      "comparison": "collated",
+      "validation": "pending-independent-human-review-and-library-facsimile-check",
+      "integration": "existing-getArabicTranscription/getFrenchTranslation reader; variant notes exposed in App.tsx",
+      "tests": "not-run"
+    }
+  ],
+  "variants": {
+    "2": "جَامِعَةً preferred by independent witness; Library OCR segmentation differs",
+    "5": "Library extraction رويت; independent witness خبيت",
+    "8": "Library ندين به vs independent witness النذير به; both obscure",
+    "9": "Library rawh vs printed dīwān witness ruh; both semantically possible",
+    "12": "text witness supports طاهر من سائر التهم; print variant noted",
+    "13": "revised from مُكْرِمُهُ to مَكْرُمَةً on independent Arabic witness; facsimile confirmation pending"
+  },
+  "summary": {
+    "totalVerses": 16,
+    "arabicKeys": 16,
+    "frenchKeys": 16,
+    "matchingKeys": true,
+    "newTranslationCount": 0,
+    "collationReviewed": 16,
+    "arabicRevisionVerses": [
+      13
+    ],
+    "frenchRevisionVerses": [
+      13
+    ],
+    "newVariantNotes": [
+      2,
+      5,
+      8,
+      9,
+      12,
+      13
+    ]
+  },
+  "branch": "dev/muhammadiyya-verses-001-016-ar-fr-2026-12-17-1452",
+  "policy": {
+    "mainUntouched": true,
+    "releaseUntouched": true,
+    "productionUntouched": true,
+    "releaseApkAuthorized": false
+  }
+}
