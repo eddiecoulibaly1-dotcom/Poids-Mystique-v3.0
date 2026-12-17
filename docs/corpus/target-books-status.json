@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:52:55Z",
+  "updatedAt": "2026-12-17T01:47:00Z",
   "branch": "dev/corpus-integrity-2026-12-07",
   "policy": {
     "production": "untouched",
@@ -453,6 +453,24 @@
         "documentationCommit": "16651660f77435353327a57912ab4d7cec927995",
         "tests": "TypeScript, tests moteur, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
         "countedAsValidated": false
+      },
+      "alMudariyyaLatestReview": {
+        "verses": [
+          29,
+          30
+        ],
+        "source": "Al Bourda.docx, page rendue 8/10; transcription arabe contrôlée visuellement.",
+        "witnesses": [
+          "https://www.markazulfuhum.app/ar/qasidas/245-moudariya",
+          "https://static1.squarespace.com/static/689a83cbf02881473d85d093/t/68c2adf50b2f166b461cee6c/1757588981732/Continual_Blessings_Al_Bu%CC%84s%CC%A3i%CC%84ri%CC%81s_Qas%CC%A3i%CC%84dah_al_Burdah.pdf"
+        ],
+        "arabicTranscription": "2/2 confirmées sur la source primaire et deux témoins secondaires.",
+        "frenchTranslation": "Vers 29 et 30 révisés et intégrés dans FRENCH_TRANSLATIONS.mudariyya.",
+        "comparison": "Vers 29 : بِجَاهِ مَنْ ... سَبَّحَ الْحَجَرُ confirmé; vers 30 : أَعْظِمْ لَنَا أَجْرًا وَمَغْفِرَةً et بحر ليس ينحصر confirmés.",
+        "validation": "Concordance textuelle de deux témoins secondaires constatée; validation stylistique indépendante humaine non réalisée.",
+        "integration": "Clés existantes 29–30 conservées; aucune nouvelle clé.",
+        "tests": "TypeScript, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
+        "updatedAt": "2026-12-17T01:47:00Z"
       }
     },
     {
