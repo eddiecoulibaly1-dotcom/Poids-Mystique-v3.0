@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:58:00Z",
-  "branch": "dev/bajuri-commentary-notes-013-015-ar-fr-2026-12-17-1153",
+  "updatedAt": "2026-12-17T12:45:00Z",
+  "branch": "dev/ajnas-pages-006-008-ar-fr-2026-12-17-1245",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -985,7 +985,8 @@
     "findings": [
       "Cycle 10: Al-Mudariyya verses 16,17,18,24,28 verified against native WordprocessingML text nodes from Al Bourda.docx (paragraphs 203–205, 211, 215), not OCR.",
       "Verse 24 French rendering refined and integrated literally: 'Tout cela est multiplié par le droit qui T’est dû, selon les souffles de Tes créatures, qu’ils soient peu nombreux ou nombreux.' The nuance of بحقك remains flagged for commentary review.",
-      "Verses 16,17,18,28 remain explicitly unvalidated due unresolved ellipsis, lexeme/technical reading, syntax, or implicit subject."
+      "Verses 16,17,18,28 remain explicitly unvalidated due unresolved ellipsis, lexeme/technical reading, syntax, or implicit subject.",
+      "Kitāb al-Ajnās exact filename verified by Library listing: 200-page scanned PDF, not 150. Pages 6–8 rendered at 300 dpi and transcribed/translated from Arabic; page 8 starts al-Laṭīfa al-Ūlā, with its names continuing on the next page."
     ],
     "ci": "Not run in this cycle.",
     "branchHeadBeforeRegistryCommit": "dde72025758a0a2adaa401684d727132edf3e484",
@@ -1460,5 +1461,31 @@
         "printedPage": null
       }
     }
+  },
+  "latestAjnasPages006to008": {
+    "source": "Library exact file کتاب_الاجناس__arbic.pdf, file_id file_000000008090824384ce16fdb0227291; original scan confirmed 200 PDF pages (not 150).",
+    "pdfPages": [
+      6,
+      7,
+      8
+    ],
+    "printedPages": [
+      6,
+      7,
+      8
+    ],
+    "sourceImage": "Pages 6–8 rendered at 300 dpi from the exact Library PDF; visual inspection performed.",
+    "arabicTranscription": "3/3 pages transcribed from scanned images; OCR output corrected against page images; uncertain names and terms preserved.",
+    "frenchTranslation": "3/3 pages translated directly from Arabic; English not used as source.",
+    "comparison": "Page-by-page OCR/image collation; continuation across page 7–8 preserved; opening heading of al-Laṭīfa al-Ūlā stops at colon because the names begin on the next page.",
+    "validation": "Independent specialist review pending; proper names and esoteric technical terms remain transliterated, with explicit uncertainty notes.",
+    "integration": "Pages 6–8 added to ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas; reader lookup uses existing getArabicTranscription/getFrenchTranslation APIs.",
+    "tests": "JSON/TypeScript checks not run in this environment; RTL, navigation, selector and regression pending.",
+    "commitStatus": "documentation and dictionary commits recorded on development branch",
+    "notes": [
+      "User-specified 150-page count conflicts with the exact Library file, which is 200 pages; catalogue retains verified source length 200 and does not silently truncate.",
+      "Page 6 includes a continuation from preceding material and ends with the Ruqāʾīl seal; page 7 continues it.",
+      "Page 8 begins al-Laṭīfa al-Ūlā; the list of names is not present on this page and has not been invented."
+    ]
   }
 }
