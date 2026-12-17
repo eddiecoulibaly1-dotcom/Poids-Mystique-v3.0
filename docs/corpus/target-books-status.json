@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T14:07:00Z",
-  "branch": "dev/bajuri-commentary-notes-021-023-ar-fr-2026-12-17-1405",
+  "updatedAt": "2026-12-17T14:52:00Z",
+  "branch": "dev/muhammadiyya-verses-001-016-ar-fr-2026-12-17-1452",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -891,107 +891,46 @@
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
-    "branchRead": "dev/corpus-integrity-2026-12-07",
-    "verifiedPriorHead": "f922ee9c854ccff92812e1e1a788b3a5e4551d6c",
-    "sourceAudit": {
-      "burda": "Al Bourda.docx retrouvé et relu; source complète contient 161 vers principaux et 7 vers additionnels explicitement marqués comme variantes.",
-      "ajnas": "Catalogue du dépôt indique fichier antérieurement retrouvé et 200 pages; recherche Library de ce cycle n'a pas remonté le fichier exact, aucune nouvelle page intérieure traitée.",
-      "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf retrouvé dans la Library; plusieurs copies identifiées.",
-      "toukhi": "Catalogue antérieur indique 36 pages; recherche Library de ce cycle n'a pas remonté le fichier exact.",
-      "solution18572": "Catalogue antérieur indique 150 pages; recherche Library de ce cycle n'a pas remonté le fichier exact."
+    "work": "Al-Muhammadiyya verses 1-16",
+    "source": "Al Bourda.docx, Library rendered page 9/10; independent Arabic collation witness Mashraba (accessed 2026-12-17)",
+    "findings": [
+      "The application already contained 16 Arabic and 16 French Muhammadiyya dictionary keys; no duplicate translation entries were added.",
+      "All 16 verses were reviewed against an independent Arabic witness.",
+      "Verse 13 Arabic reading revised to مَكْرُمَةً and French wording revised to « Muhammad sourit à son hôte par générosité ; par Dieu, son voisin n’est jamais lésé. »",
+      "Variant notes for verses 2, 5, 8, 9, 12 and 13 are exposed in the reader.",
+      "The DOCX extraction and independent witness differ at verses 5, 8 and 9; source readings are preserved in the variant apparatus.",
+      "The Library DOCX contains 10 rendered pages; page 9 contains the end of al-Muḍariyya and all 16 al-Muḥammadiyya verses. It is not a 73-page facsimile."
+    ],
+    "status": {
+      "source": "retrieved",
+      "arabicTranscription": "16 existing keys; verse 13 revised after collation",
+      "frenchTranslation": "16 existing draft translations reviewed; verse 13 revised",
+      "comparison": "16/16 collated against independent Arabic witness",
+      "validation": "independent human review and Library facsimile verification pending",
+      "integration": "existing dictionary getters plus App.tsx variant-note card",
+      "tests": "not run"
     },
-    "burdaBatch": {
-      "dictionaryKeys": [
-        134,
-        135,
-        136,
-        137,
-        138,
-        139
-      ],
-      "source": "ARABIC_TRANSCRIPTIONS.burda, clés 134–139; texte confronté au commentaire lexical al-ʿUmda fī iʿrāb al-Burda.",
-      "arabicTranscription": "6/6 clés présentes et relues.",
-      "frenchTranslation": "6/6 traductions relues; clé 135 corrigée: البهم (agneaux) / البهم (preux) selon la distinction lexicale du commentaire.",
-      "comparison": "Le commentaire précise aussi الحزم (fermeté/résolution) et الحزم (sangles) au vers 134; la traduction conserve le jeu de mots.",
-      "validation": "Contrôle lexical partiel; validation indépendante globale non acquise.",
-      "integration": "Clé 135 mise à jour dans FRENCH_TRANSLATIONS.burda.",
-      "tests": "TypeScript, RTL, navigation, sélecteur et régression non exécutés."
+    "keyAudit": {
+      "arabic": 16,
+      "french": 16,
+      "matching": true,
+      "range": [
+        1,
+        16
+      ]
     },
     "commits": {
-      "0": "b0cef2d9ec7a363b082fd9d42cc51010b1534e09",
-      "1": "21bc12d613e9dda29bd00fa1f584e8a449f8163c",
-      "2": "7f8ffd1e23f336b0217995ddface85fd7a4b1def",
-      "mudariyyaVerse24": "pending read-back",
-      "mudariyyaXmlReview": "a7419e92221ba63e4894ef4bb86439e3aec70616"
+      "module": "b2e7fcd312c5c77749647100b01e3c2c256085de (removed to avoid duplicate)",
+      "arabic": "df683e2912ba64de318bfad5b981df3e743e7a6b",
+      "french": "360d02a0d53cde91aff0dde5684e9b3bb2525ea7",
+      "variantNotes": "217a0cbaf84f9d1b51007a895cfda7c6f527357c",
+      "app": "6cba6da3aa8467fddf959dabf1dfd3b5ce148b3e",
+      "registry": "e027196b0604e618a7b95a3e1005cd73c7b1f991",
+      "report": "f218883ec2753a1326d5eeaa0180ac3ffae143bd"
     },
-    "preview": "Not verified in this cycle.",
-    "apk": "Not built; unavailable.",
-    "production": "untouched",
-    "note": "Le présent audit ne confirme pas les rapports de commits antérieurs qui ne sont pas retrouvés dans l'historique principal; les deux commits ci-dessus ont été retournés par les écritures GitHub de ce cycle.",
-    "filesRead": [
-      "src/asset/arabicTranscriptions.ts",
-      "src/asset/frenchTranslations.ts",
-      "docs/corpus/target-books-status.json",
-      "src/corpus.ts",
-      "src/asset/arabicTranscriptions.ts",
-      "src/asset/frenchTranslations.ts",
-      "docs/corpus/target-books-status.json",
-      "Al Bourda.docx"
-    ],
-    "jawshanPages142to145": {
-      "source": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
-      "inspectedPdfPages": [
-        142,
-        143,
-        144,
-        145
-      ],
-      "arabicTranscription": "integrated",
-      "frenchTranslation": "integrated",
-      "comparison": "Arabic text visually read from the source page images; French translated from Arabic",
-      "validation": "independent editorial review pending",
-      "tests": "not run",
-      "notes": "142 refrain; 143-145 section 26. Page 144 renders الركن والمقام; French uses Pilier et Station [d’Abraham]."
-    },
-    "jawshanDictionaryAudit": {
-      "arabic": 81,
-      "french": 81,
-      "matchingKeys": true,
-      "ranges": [
-        "21–30",
-        "33–78",
-        "121–145"
-      ],
-      "note": "81 clés communes après ajout des pages 142–145; présence dans les dictionnaires, pas validation éditoriale complète."
-    },
-    "branchHeadAfterCycle": "see latestRegistryCommit",
-    "latestAdditionalVersesBatch": {
-      "work": "Al-Burda",
-      "source": "Al Bourda.docx, paragraphs 178–185; heading explicitly says verses appended in some copies.",
-      "range": "variant keys 162–168",
-      "arabicTranscription": "7/7 transcribed directly from DOCX source text.",
-      "frenchTranslation": "7/7 translated from Arabic and inserted into FRENCH_TRANSLATIONS.burda.",
-      "comparison": "Initial source-to-French comparison completed; independent edition collation pending.",
-      "editorialCaution": "Verse 168 says 160 verses, while the main integrated sequence has 161. Preserved as printed; not reconciled.",
-      "validation": "Pending independent editorial review.",
-      "integration": "Both dictionaries updated; these are source-specific variant entries, not part of the universally attested main sequence.",
-      "commits": {
-        "arabic": "e543d123b2ff84a8686645d0b99bcf7b0e272455",
-        "french": "caebb706d85b086ab087902c6a72065d67a779b2",
-        "documentation": "da66242e2377ea76635fde06ff9b2612a67f0bc7"
-      },
-      "tests": "Not run."
-    },
-    "findings": [
-      "Cycle 10: Al-Mudariyya verses 16,17,18,24,28 verified against native WordprocessingML text nodes from Al Bourda.docx (paragraphs 203–205, 211, 215), not OCR.",
-      "Verse 24 French rendering refined and integrated literally: 'Tout cela est multiplié par le droit qui T’est dû, selon les souffles de Tes créatures, qu’ils soient peu nombreux ou nombreux.' The nuance of بحقك remains flagged for commentary review.",
-      "Verses 16,17,18,28 remain explicitly unvalidated due unresolved ellipsis, lexeme/technical reading, syntax, or implicit subject."
-    ],
-    "ci": "Not run in this cycle.",
-    "branchHeadBeforeRegistryCommit": "dde72025758a0a2adaa401684d727132edf3e484",
-    "sourceLibraryAudit": {
-      "alBourdaDocx": "Library file file_0000000046fc8210abec17c5acd51bc3 materialized; python-docx read 248 paragraphs. Indexed rendered-page metadata reports 10 pages; no rendered page images were returned for this DOCX. Al-Bajuri commentary body not found in extracted paragraphs; the file ends with an invitation to continue its transcription."
-    }
+    "preview": "not deployed",
+    "apk": "unavailable",
+    "production": "untouched"
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
