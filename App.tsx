@@ -18,6 +18,8 @@ import { CORPUS_PAGES } from './src/asset/corpusPages';
 import { getFrenchTranslation } from './src/asset/frenchTranslations';
 import { MUDARIYYA_001_016 } from './src/corpus/mudariyyaVerses001To016';
 import { MUDARIYYA_017_041 } from './src/corpus/mudariyyaVerses017To041';
+import { MUDARIYYA_039_041_LIBRARY } from './src/corpus/mudariyyaVerses039To041Library';
+import { MUDARIYYA_039_044_EXTENDED } from './src/corpus/mudariyyaVerses039To044Extended';
 import { loadHistory, saveHistory, type SavedCalculation } from './src/storage';
 
 const GREEN = '#0D2A22';
@@ -116,9 +118,11 @@ function Corpus({ onBack }: { onBack: () => void }) {
   const [selected, setSelected] = useState(CORPUS[0].id);
   const book = CORPUS.find(b => b.id === selected)!;
   const [page, setPage] = useState(1);
+  const [mudariyyaRecension, setMudariyyaRecension] = useState<'library41' | 'extended44'>('library41');
+  const mudariyyaMaxVerse = mudariyyaRecension === 'library41' ? 41 : 44;
   const [viewMode, setViewMode] = useState<'original' | 'french'>('original');
   const pageImage = CORPUS_PAGES[selected]?.[page];
-  const mudariyyaVerse = selected === 'mudariyya' ? (page <= 16 ? MUDARIYYA_001_016[page] : MUDARIYYA_017_041[page]) : undefined;
+  const mudariyyaVerse = selected === 'mudariyya' ? (page <= 16 ? MUDARIYYA_001_016[page] : page <= 38 ? MUDARIYYA_017_041[page] : mudariyyaRecension === 'library41' ? MUDARIYYA_039_041_LIBRARY[page] : MUDARIYYA_039_044_EXTENDED[page]) : undefined;
   const french = selected === 'mudariyya' ? mudariyyaVerse?.french : getFrenchTranslation(selected, page);
   const hasFrench = Boolean(french);
 
@@ -129,16 +133,17 @@ function Corpus({ onBack }: { onBack: () => void }) {
       <Header title="Corpus" onBack={onBack} />
       <View style={styles.bookTabs}>{CORPUS.map(b => <Pressable key={b.id} onPress={() => setSelected(b.id)} style={[styles.bookTab, selected === b.id && styles.bookTabActive]}><Text style={[styles.bookTabText, selected === b.id && styles.bookTabTextActive]}>{b.title}</Text></Pressable>)}</View>
       <Text style={styles.subtitle}>{book.subtitle}</Text>
+      {selected === 'mudariyya' ? <View style={styles.modeSwitch}><Pressable onPress={() => { setMudariyyaRecension('library41'); setPage(1); }} style={[styles.modeButton, mudariyyaRecension === 'library41' && styles.modeButtonActive]}><Text style={[styles.modeButtonText, mudariyyaRecension === 'library41' && styles.modeButtonTextActive]}>Recension Library · 41 vers</Text></Pressable><Pressable onPress={() => { setMudariyyaRecension('extended44'); setPage(1); }} style={[styles.modeButton, mudariyyaRecension === 'extended44' && styles.modeButtonActive]}><Text style={[styles.modeButtonText, mudariyyaRecension === 'extended44' && styles.modeButtonTextActive]}>Recension étendue · 44 vers</Text></Pressable></View> : null}
       <Card>
         {selected === 'barhout' || selected === 'mudariyya' ? <View style={styles.modeSwitch}><Pressable onPress={() => setViewMode('original')} style={[styles.modeButton, viewMode === 'original' && styles.modeButtonActive]}><Text style={[styles.modeButtonText, viewMode === 'original' && styles.modeButtonTextActive]}>Original</Text></Pressable><Pressable disabled={!hasFrench} onPress={() => setViewMode('french')} style={[styles.modeButton, viewMode === 'french' && styles.modeButtonActive, !hasFrench && styles.modeButtonDisabled]}><Text style={[styles.modeButtonText, viewMode === 'french' && styles.modeButtonTextActive]}>{hasFrench ? 'Français' : 'Français indisponible'}</Text></Pressable></View> : null}
         {(selected === 'barhout' || selected === 'mudariyya') && viewMode === 'french' && french ? <View style={styles.frenchPage}><Text style={styles.translation}>{french}</Text></View> : selected === 'mudariyya' && viewMode === 'original' ? <View style={styles.frenchPage}><Text style={styles.arabicVerse}>{mudariyyaVerse?.arabic ?? 'Texte arabe non disponible.'}</Text></View> : pageImage ? <Image source={pageImage} style={styles.pageImage} resizeMode="contain" /> : <View style={styles.missingBook}><Text style={styles.missingBookTitle}>{book.available ? 'Page non disponible' : 'Document à intégrer'}</Text><Text style={styles.muted}>{book.source}</Text>{book.pages ? <Text style={styles.muted}>{book.pages} pages identifiées, en attente de transfert dans cette application.</Text> : null}</View>}
         {selected === 'mudariyya' && mudariyyaVerse?.editorialNote ? <Text style={styles.muted}>Note éditoriale : {mudariyyaVerse.editorialNote}</Text> : null}
         {book.available ? <><View style={styles.pageNav}>
           <Pressable disabled={page <= 1} onPress={() => setPage(p => Math.max(1, p - 1))} style={[styles.navButton, page <= 1 && styles.disabled]}><Text style={styles.navText}>‹</Text></Pressable>
-          <Text style={styles.pageNumber}>{selected === 'mudariyya' ? 'Vers' : 'Page'} {selected === 'mudariyya' ? page : page} / {selected === 'mudariyya' ? 44 : book.pages}</Text>
-          <Pressable disabled={page >= (book.pages ?? 1)} onPress={() => setPage(p => Math.min(book.pages ?? p, p + 1))} style={[styles.navButton, page >= (book.pages ?? 1) && styles.disabled]}><Text style={styles.navText}>›</Text></Pressable>
+          <Text style={styles.pageNumber}>{selected === 'mudariyya' ? 'Vers' : 'Page'} {selected === 'mudariyya' ? page : page} / {selected === 'mudariyya' ? mudariyyaMaxVerse : book.pages}</Text>
+          <Pressable disabled={page >= (selected === 'mudariyya' ? mudariyyaMaxVerse : (book.pages ?? 1))} onPress={() => setPage(p => Math.min(selected === 'mudariyya' ? mudariyyaMaxVerse : (book.pages ?? p), p + 1))} style={[styles.navButton, page >= (book.pages ?? 1) && styles.disabled]}><Text style={styles.navText}>›</Text></Pressable>
         </View>
-        <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (book.pages ?? 1)) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} /></> : null}
+        <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (selected === 'mudariyya' ? mudariyyaMaxVerse : (book.pages ?? 1))) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} /></> : null}
       </Card>
       {selected !== 'barhout' && selected !== 'mudariyya' ? <Card>
         <Text style={styles.cardTitle}>Traduction française</Text>
