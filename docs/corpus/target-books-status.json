@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updatedAt": "2026-12-17T21:07:00Z",
-  "branch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
+  "branch": "dev/burda-commentary-notes-029-031-ar-fr-2026-12-17-2153",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -1509,7 +1509,7 @@
     "apk": "Indisponible; no build/download/integrity verification.",
     "production": "untouched"
   },
-  "latestRegistryCommit": "pending",
+  "latestRegistryCommit": "a784c339407a373ace5822566885d1a7409aa4cc",
   "commentaryProgress": {
     "alBurdaBajuri": {
       "source": "Bajuri_Sharh-alBurda_2.pdf",
@@ -1610,32 +1610,52 @@
         "tests": "GitHub Actions run 50155808777: TypeScript check, Abjad engine tests and Android JS export SUCCESS; EAS Preview build FAILED due Free-plan quota; APK download/artifact skipped. Last label-only commit d10106b not covered. RTL/navigation/selector visual tests not run.",
         "report": "docs/corpus/burda/al-bajuri-commentary-notes-024-028-ar-fr-2026-12-17.md",
         "register": "docs/corpus/register/al-bajuri-commentary-notes-024-028-status.json"
+      },
+      "notes029031": {
+        "source": "Bajuri_Sharh-alBurda_2.pdf, Arabic extraction lines 905–918; page mapping provisional",
+        "module": "src/asset/bajuriCommentary029To031.ts",
+        "register": "docs/corpus/register/al-bajuri-commentary-notes-029-031-status.json",
+        "arabicTranscription": "3/3 extracted from Arabic source; image comparison pending",
+        "frenchTranslation": "3/3 draft complete directly from Arabic",
+        "comparison": "3/3 commentary and lexical gloss alignment checked",
+        "validation": "pending facsimile and independent philological review",
+        "readerIntegration": "App.tsx page40 Original/French card",
+        "tests": "not run on branch head",
+        "uncertainties": [
+          "Note29 phrase لأنه لا ينتقل به",
+          "Note31 الأخشاء / خشي and متـرف",
+          "page mapping provisional"
+        ]
       }
     }
   },
   "latestCommentaryBatch": {
     "notes": [
-      24,
-      25,
-      26,
-      27,
-      28
+      29,
+      30,
+      31
     ],
     "associatedVerses": [
-      24,
-      25,
-      26,
-      27,
-      28
+      29,
+      30,
+      31
     ],
-    "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page40 / printed page38; note28 continuation at extracted line913",
-    "arabicTranscription": "5/5 from Arabic extraction; image check pending",
-    "frenchTranslation": "5/5 draft translations directly from Arabic",
-    "comparison": "5/5 verse/commentary alignment; note25 syntax and note28 continuation flagged",
-    "validation": "0/5 final",
-    "integration": "App.tsx PDF page40 Original/French; notes21–23 PDF page39",
-    "tests": "Run298: TypeScript, Abjad engine and Android export passed on 5baa3d; EAS failed due monthly Free-plan quota; no APK. Final label-only commit d10106b not included; RTL/navigation/selector visual tests not run.",
-    "report": "docs/corpus/burda/al-bajuri-commentary-notes-024-028-ar-fr-2026-12-17.md",
-    "register": "docs/corpus/register/al-bajuri-commentary-notes-024-028-status.json"
-  }
+    "source": "Bajuri_Sharh-alBurda_2.pdf Arabic extraction lines 905–918; page 40/printed 38 provisional",
+    "arabicTranscription": "3/3 complete from Arabic extraction; visual facsimile pending",
+    "frenchTranslation": "3/3 draft translations directly from Arabic",
+    "comparison": "3/3 verse/commentary alignment and lexical glosses checked",
+    "validation": "0/3 final; independent review and facsimile check pending",
+    "integration": "src/asset/bajuriCommentary029To031.ts and App.tsx Original/French page 40 card",
+    "tests": "Not run on final branch head; prior run 50155808777 does not cover this branch",
+    "report": "docs/corpus/burda/al-bajuri-commentary-notes-029-031-ar-fr.md",
+    "register": "docs/corpus/register/al-bajuri-commentary-notes-029-031-status.json",
+    "commits": {
+      "module": "e512c8717bda89abcc4be11d31c25ece85697816",
+      "registry": "a784c339407a373ace5822566885d1a7409aa4cc",
+      "report": "a74cc67e443fec53536c351118dae7126236f779",
+      "reader": "17719f9b6407f56e0f1bf5ca1ea357209fb49598",
+      "catalog": "6a7514fb354afb06516d6fdce19ad2557e18d65c"
+    }
+  },
+  "latestBranchHead": "6a7514fb354afb06516d6fdce19ad2557e18d65c"
 }
