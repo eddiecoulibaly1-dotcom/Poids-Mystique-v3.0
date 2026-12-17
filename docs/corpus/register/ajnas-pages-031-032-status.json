@@ -1,0 +1,42 @@
+{
+  "work": "Kitāb al-Ajnās",
+  "requested_source_file": "کتاب_الاجناس__arbic.pdf",
+  "source_file_id": "file_000000008090824384ce16fdb0227291",
+  "library_file_id": "libfile_8b6724c08c848191982e5e995cd2258d",
+  "source_size_bytes": 2463569,
+  "physical_pages": 200,
+  "sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e",
+  "source_method": "Images des pages PDF 31 et 32 rendues à 220 dpi depuis le fichier exact; transcription arabe contrôlée visuellement. Traduction réalisée à partir de l'arabe uniquement.",
+  "pages": {
+    "31": {
+      "source": "image originale consultée",
+      "arabic_transcription": "transcription de tout le texte visible; début de phrase repris comme fragment car sa suite est sur la page précédente",
+      "french_translation": "traduction française du texte visible; termes rares conservés et signalés",
+      "comparison": "second témoin non consulté",
+      "validation": "en attente",
+      "integration": "src/asset/arabicTranscriptions.ts et src/asset/frenchTranslations.ts, clé ajnas[31]",
+      "tests": "non exécutés",
+      "uncertainties": [
+        "termes الوفوقات، الزرجر، السرقات، الرفائع à collationner",
+        "incohérence interne du décompte des anges/rois dans le passage",
+        "noms propres des êtres célestes à confirmer",
+        "début de la première phrase hors page"
+      ]
+    },
+    "32": {
+      "source": "image originale consultée",
+      "arabic_transcription": "transcription du texte imprimé visible; annotation manuscrite latine signalée comme illisible",
+      "french_translation": "traduction française du texte visible, depuis l'arabe",
+      "comparison": "second témoin non consulté",
+      "validation": "en attente",
+      "integration": "src/asset/arabicTranscriptions.ts et src/asset/frenchTranslations.ts, clé ajnas[32]",
+      "tests": "non exécutés",
+      "uncertainties": [
+        "début de page fragmentaire",
+        "annotation manuscrite illisible",
+        "terme Jawzahar et formulation وأيما دار à collationner"
+      ]
+    }
+  },
+  "next": "Continuer à la page PDF 33 depuis le même fichier de 200 pages, puis revenir aux pages 27–28 pour les collationner et les intégrer."
+}
