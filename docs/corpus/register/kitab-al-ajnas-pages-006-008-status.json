@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "work": "Kitāb al-Ajnās",
+  "sourceFile": "کتاب_الاجناس__arbic.pdf",
+  "sourceFileId": "file_000000008090824384ce16fdb0227291",
+  "verifiedPdfPages": 200,
+  "userRequestedPages": 150,
+  "pageCountDiscrepancy": "The exact Library file has 200 pages. Do not silently truncate to 150; verify whether the 150-page reference denotes another edition.",
+  "entries": [
+    {
+      "pdfPage": 6,
+      "printedPage": 6,
+      "source": {
+        "status": "image_inspected",
+        "detail": "Rendered from exact Library PDF at 300 dpi."
+      },
+      "arabicTranscription": {
+        "status": "transcribed_from_image",
+        "method": "Tesseract Arabic OCR corrected against the page image."
+      },
+      "frenchTranslation": {
+        "status": "draft_translated_from_arabic",
+        "method": "Direct Arabic-to-French translation; English column not used."
+      },
+      "comparison": {
+        "status": "ocr_image_collated",
+        "detail": "Page breaks and continuation preserved."
+      },
+      "validation": {
+        "status": "pending_independent_review",
+        "uncertainties": [
+          "Mīṭaṭrūn and Ruqāʾīl are transliterated without identification."
+        ]
+      },
+      "integration": {
+        "status": "added_to_arabic_and_french_dictionaries",
+        "readerDisplay": "Not visually verified."
+      },
+      "tests": {
+        "status": "not_run",
+        "items": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "Original/French selector",
+          "regression"
+        ]
+      }
+    },
+    {
+      "pdfPage": 7,
+      "printedPage": 7,
+      "source": {
+        "status": "image_inspected",
+        "detail": "Rendered from exact Library PDF at 300 dpi."
+      },
+      "arabicTranscription": {
+        "status": "transcribed_from_image",
+        "method": "Tesseract Arabic OCR corrected against the page image."
+      },
+      "frenchTranslation": {
+        "status": "draft_translated_from_arabic",
+        "method": "Direct Arabic-to-French translation; English column not used."
+      },
+      "comparison": {
+        "status": "ocr_image_collated",
+        "detail": "Page breaks and continuation preserved."
+      },
+      "validation": {
+        "status": "pending_independent_review",
+        "uncertainties": [
+          "الأسماء النظر",
+          "أسماء النصاب",
+          "Khundush/Naykal and several proper names require specialist review."
+        ]
+      },
+      "integration": {
+        "status": "added_to_arabic_and_french_dictionaries",
+        "readerDisplay": "Not visually verified."
+      },
+      "tests": {
+        "status": "not_run",
+        "items": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "Original/French selector",
+          "regression"
+        ]
+      }
+    },
+    {
+      "pdfPage": 8,
+      "printedPage": 8,
+      "source": {
+        "status": "image_inspected",
+        "detail": "Rendered from exact Library PDF at 300 dpi."
+      },
+      "arabicTranscription": {
+        "status": "transcribed_from_image",
+        "method": "Tesseract Arabic OCR corrected against the page image."
+      },
+      "frenchTranslation": {
+        "status": "draft_translated_from_arabic",
+        "method": "Direct Arabic-to-French translation; English column not used."
+      },
+      "comparison": {
+        "status": "ocr_image_collated",
+        "detail": "Page breaks and continuation preserved."
+      },
+      "validation": {
+        "status": "pending_independent_review",
+        "uncertainties": [
+          "اللطيفة الأولى begins here; the list announced after the colon is on the next page."
+        ]
+      },
+      "integration": {
+        "status": "added_to_arabic_and_french_dictionaries",
+        "readerDisplay": "Not visually verified."
+      },
+      "tests": {
+        "status": "not_run",
+        "items": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "Original/French selector",
+          "regression"
+        ]
+      }
+    }
+  ],
+  "branch": "dev/ajnas-pages-006-008-ar-fr-2026-12-17-1245",
+  "commits": {
+    "arabic": "2d24c9567e20d618a88b99ce14dc6801ed3d9a88",
+    "french": "7978cbcb30e1291b206a743968c335f11ada9202",
+    "catalogue": "3b23c2627f14c9d53fbebcc27e4d7bec336e9c4f"
+  },
+  "preview": "not_deployed",
+  "apk": "indisponible",
+  "production": "untouched",
+  "main": "untouched",
+  "release": "untouched"
+}
