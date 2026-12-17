@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:56:00Z",
+  "updatedAt": "2026-12-17T11:58:00Z",
   "branch": "dev/bajuri-commentary-notes-013-015-ar-fr-2026-12-17-1153",
   "policy": {
     "production": "untouched",
@@ -872,6 +872,21 @@
       "status": "draft_translated; visual collation and reader integration pending",
       "readerIntegration": "App.tsx renders notes 13-15 on Al-Burda corpus page 37; Original/French mode switch selects source Arabic commentary or French draft",
       "readerCommit": "670753eeda2d97ac925f85f4a5198fc48c0e878a"
+    },
+    "bajuriCommentaryNotes011To015": {
+      "branch": "dev/bajuri-commentary-notes-013-015-ar-fr-2026-12-17-1153",
+      "source": "Bajuri_Sharh-alBurda_2.pdf, PDF pages 36-37",
+      "notes": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "readerIntegration": "App.tsx renders notes 11-12 at PDF page 36 and notes 13-15 at PDF page 37; shared Original/French switch selects Arabic commentary or French draft",
+      "uncertainty": "Note 11 has two readings of عدتك حالي; note 13 source index contains anomalous « على في الهوى »; note 12's printed page label is unresolved.",
+      "tests": "No GitHub Actions run found; local typecheck and test:engine not executed.",
+      "apk": "indisponible"
     }
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
@@ -1389,17 +1404,18 @@
         "tests": "not run"
       },
       "note12": {
-        "source": "Al Bourda.docx Library excerpt, heading البيت الثاني عشر; exact page unknown",
+        "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 36; printed page label not established",
         "module": "src/asset/bajuriCommentary012.ts",
         "register": "docs/corpus/register/al-bajuri-commentary-note-012-status.json",
         "report": "docs/corpus/burda/al-bajuri-commentary-note-012-ar-fr.md",
         "arabicTranscription": "excerpt transcribed; facsimile pending",
         "frenchTranslation": "draft complete from Arabic",
         "comparison": "completed",
-        "validation": "pending",
-        "integration": "module added, reader not wired",
+        "validation": "independent review and facsimile image check pending",
+        "integration": "App.tsx renders notes 11 and 12 on Al-Burda PDF page 36; Original/French toggle wired",
         "tests": "not run",
-        "uncertainty": "lexical citation final term صلج / variant صلخ; preserve both until image collation"
+        "uncertainty": "lexical citation final term صلج / variant صلخ; preserve both until image collation",
+        "pdfPage": 36
       },
       "notes013015": {
         "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 37 / printed page 36",
@@ -1415,13 +1431,30 @@
         "frenchTranslation": "3/3 draft translations completed directly from Arabic",
         "comparison": "verse/commentary alignment and lexical/grammatical glosses checked; note 13 anomaly « على في الهوى » retained",
         "validation": "independent review and high-resolution image comparison pending",
-        "integration": "wired into App.tsx Corpus reader for Al-Burda PDF page 37; shared Original/French toggle selects Arabic commentary or French translation",
-        "tests": "static review only; typecheck/test:engine/RTL/navigation/selector/regression not executed in this environment",
+        "integration": "App.tsx renders notes 13-15 on Al-Burda PDF page 37; Original/French toggle wired",
+        "tests": "not run; TypeScript, engine, RTL, navigation, selector and regression remain pending",
         "commits": [
           "5cf33ea336a9ad91947e085229b7943effbd778f",
           "203f719b7c5f80babc20a6084fa9323593905a7b",
           "9861785a129b880d0d7add61479ff2e1928da617",
           "670753eeda2d97ac925f85f4a5198fc48c0e878a"
+        ]
+      },
+      "note11": {
+        "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 36",
+        "module": "src/asset/bajuriCommentary011.ts",
+        "register": "docs/corpus/register/al-bajuri-commentary-note-011-status.json",
+        "report": "docs/corpus/burda/al-bajuri-commentary-note-011-ar-fr-2026-12-17.md",
+        "arabicTranscription": "1/1 transcribed from Arabic commentary text index; facsimile image check pending",
+        "frenchTranslation": "1/1 draft translated directly from Arabic; two readings of « عدتك حالي » preserved",
+        "comparison": "lexical glosses and both readings aligned",
+        "validation": "independent review and high-resolution image comparison pending",
+        "integration": "App.tsx renders notes 11 and 12 on Al-Burda PDF page 36; Original/French toggle wired",
+        "tests": "not run",
+        "commits": [
+          "93cf55a614b1bb6fbe81886d3cfba0f6f3d833e3",
+          "41cadf4875ea519a6dde5a4a6a1921cc2ebd77d0",
+          "b857278a207d325951ed7a2f34fbffe05b4089dd"
         ]
       }
     }
