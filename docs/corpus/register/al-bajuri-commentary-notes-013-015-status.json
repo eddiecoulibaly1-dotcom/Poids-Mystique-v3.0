@@ -1,0 +1,54 @@
+{
+  "work": "Al-Burda",
+  "component": "Mukhtasar Sharh Ibrahim al-Bajuri",
+  "source": "Bajuri_Sharh-alBurda_2.pdf",
+  "pdfPage": 37,
+  "printedPage": 36,
+  "notes": [
+    {
+      "note": 13,
+      "associatedVerse": 13,
+      "statuses": {
+        "source": "public_pdf_text_index_located; page_pdf_37_printed_36",
+        "arabicTranscription": "transcribed_from_arabic_commentary_text; high_resolution_image_check_pending",
+        "frenchTranslation": "draft_translated_directly_from_arabic",
+        "comparison": "verse_and_commentary_aligned; lexical_grammatical_notes_preserved",
+        "validation": "independent_review_and_facsimile_check_pending",
+        "integration": "dedicated_typescript_module_created_not_wired_to_reader",
+        "tests": "not_run"
+      },
+      "countsAsFinalValidated": false,
+      "uncertainty": "Source extraction repeats « على في الهوى » twice; preserve pending image collation."
+    },
+    {
+      "note": 14,
+      "associatedVerse": 14,
+      "statuses": {
+        "source": "public_pdf_text_index_located; page_pdf_37_printed_36",
+        "arabicTranscription": "transcribed_from_arabic_commentary_text; high_resolution_image_check_pending",
+        "frenchTranslation": "draft_translated_directly_from_arabic",
+        "comparison": "verse_and_commentary_aligned; lexical_grammatical_notes_preserved",
+        "validation": "independent_review_and_facsimile_check_pending",
+        "integration": "dedicated_typescript_module_created_not_wired_to_reader",
+        "tests": "not_run"
+      },
+      "countsAsFinalValidated": false,
+      "uncertainty": "Interpretation of « لسابقة القضاء » requires independent theological/philological review."
+    },
+    {
+      "note": 15,
+      "associatedVerse": 15,
+      "statuses": {
+        "source": "public_pdf_text_index_located; page_pdf_37_printed_36",
+        "arabicTranscription": "transcribed_from_arabic_commentary_text; high_resolution_image_check_pending",
+        "frenchTranslation": "draft_translated_directly_from_arabic",
+        "comparison": "verse_and_commentary_aligned; lexical_grammatical_notes_preserved",
+        "validation": "independent_review_and_facsimile_check_pending",
+        "integration": "dedicated_typescript_module_created_not_wired_to_reader",
+        "tests": "not_run"
+      },
+      "countsAsFinalValidated": false,
+      "uncertainty": "Punctuation and exact visual reading require facsimile check."
+    }
+  ]
+}
