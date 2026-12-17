@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T20:58:00Z",
+  "updatedAt": "2026-12-17T21:05:00Z",
   "branch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
   "policy": {
     "production": "untouched",
@@ -220,10 +220,10 @@
       "branch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
       "comparedAgainst": "main",
       "status": "diverged",
-      "aheadBy": 448,
+      "aheadBy": 456,
       "behindBy": 2,
       "baseHead": "d75cbb0b77a6231efd6d5bcf0ce5685e3c9a6eb0",
-      "note": "Branche de développement divergente; aucun merge vers main/release/Production."
+      "note": "Aucune fusion vers main/release/Production; branche de développement séparée."
     }
   },
   "works": [
@@ -593,14 +593,30 @@
       "latestImageReview": {
         "pdfPage": 35,
         "printedPage": 35,
-        "source": "Exact file کتاب_الاجناس__arbic.pdf, rendered locally at 300 dpi from the original PDF",
-        "visualReview": "Arabic page image inspected. Heading «الدعوة العظمى لجميع الأرواح» is legible; body is readable enough for a future Arabic transcription. A handwritten marginal note is present above the heading and must be transcribed or marked uncertain separately.",
-        "arabicTranscription": "not yet performed",
-        "frenchTranslation": "not yet performed",
-        "comparison": "not yet performed",
+        "source": "exact 200-page Library binary; locally rendered at 300 dpi",
+        "visualReview": "image inspected; heading «الدعوة العظمى لجميع الأرواح» and body legible; handwritten marginal note above heading needs separate transcription or uncertainty marker",
+        "arabicTranscription": "not performed",
+        "frenchTranslation": "not performed",
+        "comparison": "not performed",
         "validation": "pending",
         "integration": "not integrated",
-        "tests": "not applicable yet"
+        "tests": "not applicable"
+      },
+      "latestKnownDevelopmentBranch": {
+        "branch": "dev/ajnas-pages-033-034-ar-fr-scan-2026-12-17-1357",
+        "relation": "diverged; 57 commits ahead of the Al-Burda branch and 85 behind at comparison time; do not merge without reconciliation",
+        "verifiedPages": [
+          33,
+          34
+        ],
+        "arabicTranscription": "2/2 from original scans; uncertainties retained",
+        "frenchTranslation": "2/2 draft translations directly from Arabic",
+        "comparison": "visual scan/OCR comparison completed on Ajnas branch",
+        "validation": "independent philological review pending",
+        "integration": "keys 33–34 in Arabic/French dictionaries on that separate branch",
+        "next": "PDF page 35",
+        "report": "docs/corpus/ajnas/kitab-al-ajnas-pages-033-034-ar-fr-2026-12-17.md",
+        "register": "docs/corpus/register/ajnas-pages-033-034-status.json"
       }
     },
     {
@@ -1283,19 +1299,9 @@
     "corpusChangesHead": "5662f04d8e1eb7e672270c73a44c63900294fcb5"
   },
   "latestCycleExecution": {
-    "date": "2026-12-17T20:48:37Z",
-    "work": "Al-Burda — commentaire d'al-Bājūrī, notes 21–28 consolidées; notes 24–28 traduites; pagination Ajnās vérifiée",
+    "date": "2026-12-17T21:05:00Z",
+    "work": "Al-Burda — commentaire d'al-Bājūrī, notes 21–28 consolidées; notes 24–28 traduites; lecteur corrigé; source Ajnas réconciliée",
     "branch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
-    "source": "Bajuri_Sharh-alBurda_2.pdf, Arabic PDF pages 39–40; printed pages 37–38",
-    "arabicTranscription": "notes21–23 reused from existing branch; notes24–28 transcribed from Arabic",
-    "frenchTranslation": "notes24–28 translated directly from Arabic; notes21–23 existing translations reused",
-    "comparison": "verse/commentary mapping checked; variants and uncertain phrases retained",
-    "validation": "pending facsimile visual comparison and independent review",
-    "integration": "App.tsx pages imprimées 36–38; Original/French toggle; note 21–23 and 24–28 integrated",
-    "tests": "Static JSON/import/key/mapping/balance checks passed; GitHub Actions Android Preview run 50155344542 queued; no typecheck/test:engine/RTL/navigation/selector/regression result yet.",
-    "preview": "not deployed",
-    "apk": "indisponible",
-    "production": "untouched",
     "commits": [
       "b633b33ea0fcad0fb4663a260d42881412dc2f03",
       "4a7acee43c32b4ddfc23e2b5f8ad1c91db196d44",
@@ -1305,30 +1311,66 @@
       "a542aa35ceee2b89017ebf3f9c11fd10445e20a0",
       "b9cc003c84506bb8acf7748209c641496ff9a072",
       "aed28391d4d01d1a81b5492158a8a688a2e14f50",
-      "350d8d58205bb65191c8959d932a5c520a2e98fa"
+      "350d8d58205bb65191c8959d932a5c520a2e98fa",
+      "ea92ce79b84a9721c3dc3f7cfcdcfcb262cf984a",
+      "b32e63196520b80f12087019f35532f2b0476a9b",
+      "118c826cb0b2ead28e4cec338dc95b1ac081652e",
+      "d86b6c94734caa5133cf472ea762d5f6ddfc635c",
+      "ef50246774bd7aeca0879f1dad72d57dc14cd4eb",
+      "5baa3d04574a0ad9015738488b2cc14f296c4c55",
+      "d10106b34968fb4b68135ba85b2f3c61d0167948"
+    ],
+    "source": "Bajuri_Sharh-alBurda_2.pdf, PDF pages39–40 / printed pages37–38; Arabic text extraction",
+    "arabicTranscription": "notes21–23 reused from prior branch; notes24–28 transcribed from Arabic",
+    "frenchTranslation": "notes24–28 translated directly from Arabic; notes21–23 reused",
+    "comparison": "verse/commentary alignment checked; note25 and note28 uncertainties retained",
+    "validation": "0/5 new notes final; screenshot/facsimile retrieval failed; independent review pending",
+    "integration": "App.tsx PDF p.39 notes21–23 and PDF p.40 notes24–28; Original/French",
+    "tests": "GitHub Actions run298: install SUCCESS; TypeScript SUCCESS; Abjad engine SUCCESS; Android export SUCCESS; EAS build FAILED due Free-plan monthly Android quota; APK download/artifact skipped. Final label-only App commit not included in run. RTL/navigation/selector visual tests not run.",
+    "workflowRuns": [
+      {
+        "id": 50155344542,
+        "run": 296,
+        "conclusion": "failure",
+        "typecheck": "success",
+        "engine": "success",
+        "export": "success",
+        "eas": "failed_free_plan_android_quota",
+        "artifact": "not_created"
+      },
+      {
+        "id": 50155630428,
+        "run": 297,
+        "conclusion": "cancelled",
+        "typecheck": "success",
+        "engine": "success",
+        "export": "success",
+        "eas": "cancelled_by_concurrency"
+      },
+      {
+        "id": 50155808777,
+        "run": 298,
+        "conclusion": "failure",
+        "testedCommit": "5baa3d04574a0ad9015738488b2cc14f296c4c55",
+        "typecheck": "success",
+        "engine": "success",
+        "export": "success",
+        "eas": "failed_free_plan_android_quota",
+        "artifact": "not_created"
+      }
     ],
     "ajnasSourceAudit": {
       "exactFilePages": 200,
-      "copyPages": 200,
+      "duplicatePages": 200,
       "identicalSha256": true,
       "sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e",
-      "page35": "image rendered and inspected at 300 dpi; not transcribed or translated",
-      "note": "150-page count not supported by either of the two identical Library copies."
+      "page35": "image rendered and inspected, not transcribed or translated"
     },
-    "workflowRun": {
-      "id": 50155344542,
-      "runNumber": 296,
-      "status": "queued",
-      "jobs": [
-        {
-          "name": "Verify and build Android preview APK",
-          "status": "queued"
-        }
-      ],
-      "url": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/50155344542"
-    }
+    "preview": "not deployed",
+    "apk": "indisponible",
+    "production": "untouched"
   },
-  "nextPriority": "Continue Al-Burda commentary at note 29 from the Arabic PDF; keep all notes and qasida recensions distinct. After the priority-one texts/comments are consolidated, resume Kitab al-Ajnas from the exact Library file; its actual page count must be checked against the 150-page user-reported edition before changing the user-facing requirement.",
+  "nextPriority": "Continue Al-Burda commentary at note 29 from the Arabic PDF. Keep the 41/44 Mudariyya recensions separate and validate flagged Al-Muhammadiyya readings. After priority-one consolidation, resume Kitab al-Ajnas from PDF page35 on branch dev/ajnas-pages-033-034-ar-fr-scan-2026-12-17-1357; the two exact-name Library copies are byte-identical 200-page files, not 150 pages.",
   "latestMudariyyaRecensionCollation": {
     "timestamp": "2026-12-10T23:46:00Z",
     "sourceFile": "Al Bourda.docx",
@@ -1471,7 +1513,7 @@
         "readerIntegration": "data_module_added_not_wired",
         "tests": "not_run"
       },
-      "next": "Continue with note 29 from the Arabic PDF; retain exact printed/PDF page mapping and inspect page images whenever extraction is uncertain.",
+      "next": "Continue with note 29 from the Arabic PDF; preserve the corrected PDF/printed-page mapping and inspect page images whenever extraction is uncertain.",
       "notes009010": {
         "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 36; indexed Arabic text retrieved",
         "arabicTranscription": "2/2 transcribed; facsimile check pending",
@@ -1544,8 +1586,8 @@
         "frenchTranslation": "3/3 existing drafts translated directly from Arabic",
         "comparison": "verse/commentary aligned; variants وراعها/وراعاها and التخم/التخخم retained",
         "validation": "visual facsimile and independent review pending",
-        "readerIntegration": "App.tsx page 37 now renders notes 13–23 in Original/French",
-        "tests": "static mapping verified; automated/device tests not run",
+        "readerIntegration": "App.tsx PDF page39 (page imprimée37) renders notes21–23 in Original/French; page37 remains notes13–20.",
+        "tests": "GitHub Actions run 50155808777: TypeScript check, Abjad engine tests and Android JS export SUCCESS; EAS Preview build FAILED due Free-plan quota; APK download/artifact skipped. RTL/navigation/selector visual tests not run.",
         "register": "docs/corpus/register/al-bajuri-commentary-notes-021-023-status.json"
       },
       "notes024028": {
@@ -1555,8 +1597,8 @@
         "frenchTranslation": "5/5 draft translations directly from Arabic",
         "comparison": "5/5 verse/gloss alignment; note25 syntax and note28 continuation flagged",
         "validation": "0/5 final; facsimile and independent review pending",
-        "readerIntegration": "App.tsx page 38 renders notes 24–28 in Original/French",
-        "tests": "static mapping verified; automated/device tests not run",
+        "readerIntegration": "App.tsx PDF page40 (page imprimée38) renders notes24–28 in Original/French.",
+        "tests": "GitHub Actions run 50155808777: TypeScript check, Abjad engine tests and Android JS export SUCCESS; EAS Preview build FAILED due Free-plan quota; APK download/artifact skipped. Last label-only commit d10106b not covered. RTL/navigation/selector visual tests not run.",
         "report": "docs/corpus/burda/al-bajuri-commentary-notes-024-028-ar-fr-2026-12-17.md",
         "register": "docs/corpus/register/al-bajuri-commentary-notes-024-028-status.json"
       }
@@ -1577,21 +1619,14 @@
       27,
       28
     ],
-    "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 40 / printed page 38; note 28 explanatory continuation at extracted line 913",
-    "arabicTranscription": "5/5 transcribed from Arabic text extraction; high-resolution facsimile check pending",
-    "frenchTranslation": "5/5 draft translations completed directly from Arabic; no English source used",
-    "comparison": "5/5 verse/commentary alignment checked; difficult construction in note25 and relocated continuation in note28 explicitly flagged",
-    "validation": "0/5 final; scan-image inspection and independent review pending",
-    "integration": "App.tsx page 38 Original/French reader; notes21–23 also consolidated on page37",
-    "tests": "No current-HEAD workflow run; typecheck, engine, RTL, navigation, selector, regression not executed",
+    "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page40 / printed page38; note28 continuation at extracted line913",
+    "arabicTranscription": "5/5 from Arabic extraction; image check pending",
+    "frenchTranslation": "5/5 draft translations directly from Arabic",
+    "comparison": "5/5 verse/commentary alignment; note25 syntax and note28 continuation flagged",
+    "validation": "0/5 final",
+    "integration": "App.tsx PDF page40 Original/French; notes21–23 PDF page39",
+    "tests": "run298: TypeScript, engine and Android export passed; EAS failed quota; no APK; final label-only change not re-tested",
     "report": "docs/corpus/burda/al-bajuri-commentary-notes-024-028-ar-fr-2026-12-17.md",
-    "register": "docs/corpus/register/al-bajuri-commentary-notes-024-028-status.json",
-    "commits": [
-      "b633b33ea0fcad0fb4663a260d42881412dc2f03",
-      "4a7acee43c32b4ddfc23e2b5f8ad1c91db196d44",
-      "37f134bfe9c58933670b242a8969b21a61ff3898",
-      "832524465e0992e4750829935d63f2ec23d99d4f",
-      "95b9ac8fb6f35ff350f1fb7b09f31497adbee6b0"
-    ]
+    "register": "docs/corpus/register/al-bajuri-commentary-notes-024-028-status.json"
   }
 }
