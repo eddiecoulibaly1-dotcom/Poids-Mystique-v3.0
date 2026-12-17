@@ -1,0 +1,37 @@
+{
+  "work": "Al-Burda",
+  "component": "Mukhtasar Sharh Ibrahim al-Bajuri",
+  "source": "Bajuri_Sharh-alBurda_2.pdf",
+  "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=36",
+  "pdfPage": 36,
+  "printedPage": null,
+  "updatedAt": "2026-12-17",
+  "items": [
+    {
+      "note": 9,
+      "associatedVerse": 9,
+      "source": "Arabic commentary text retrieved from indexed PDF page 36; page image not yet inspected",
+      "arabicTranscription": "transcribed_from_arabic_text",
+      "frenchTranslation": "draft_complete_directly_from_arabic",
+      "comparison": "Commentary gloss aligned with associated Burda verse; lexical distinctions retained",
+      "validation": "pending_image_check_and_independent_review",
+      "integration": "dedicated TypeScript module created; reader connection pending",
+      "tests": "not_run"
+    },
+    {
+      "note": 10,
+      "associatedVerse": 10,
+      "source": "Arabic commentary text retrieved from indexed PDF page 36; page image not yet inspected",
+      "arabicTranscription": "transcribed_from_arabic_text",
+      "frenchTranslation": "draft_complete_directly_from_arabic",
+      "comparison": "Commentary gloss aligned with associated Burda verse; lexical distinctions retained",
+      "validation": "pending_image_check_and_independent_review",
+      "integration": "dedicated TypeScript module created; reader connection pending",
+      "tests": "not_run"
+    }
+  ],
+  "uncertainties": [
+    "Note 10: the poet quoted by al-Bajuri is not identified in this witness; identity intentionally left unspecified."
+  ],
+  "scopeNote": "This lot covers commentary notes 9 and 10 only. Notes 1–8 are not recounted. The Arabic poem verses 9 and 10 are already part of the main Burda corpus and are not duplicated here."
+}
