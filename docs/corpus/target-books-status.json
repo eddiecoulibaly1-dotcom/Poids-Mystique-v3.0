@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:58:00Z",
-  "branch": "dev/bajuri-commentary-notes-013-015-ar-fr-2026-12-17-1153",
+  "updatedAt": "2026-12-17T13:53:00Z",
+  "branch": "dev/bajuri-commentary-notes-016-020-ar-fr-2026-12-17-1353",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -1460,5 +1460,29 @@
         "printedPage": null
       }
     }
+  },
+  "latestCommentaryBatch": {
+    "notes": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "source": "Bajuri_Sharh-alBurda_2.pdf PDF page 37; printed page 36; Arabic text index located",
+    "arabicTranscription": "5/5 transcribed from Arabic index; facsimile visual check pending",
+    "frenchTranslation": "5/5 draft translations completed directly from Arabic",
+    "comparison": "verses and glosses aligned; uncertainties recorded for notes 16, 19 and 20",
+    "validation": "independent review and high-resolution facsimile pending",
+    "integration": "App.tsx page 37 Original/French section includes notes 13-20",
+    "tests": "not run: typecheck, test:engine, RTL, navigation, selector, regression",
+    "report": "docs/corpus/burda/al-bajuri-commentary-notes-016-020-ar-fr-2026-12-17.md",
+    "register": "docs/corpus/register/al-bajuri-commentary-notes-016-020-status.json",
+    "commits": [
+      "1c3bd831a8258cde4cc9623a4e1b751ac2a7731f",
+      "d186c8559229621257e0936bb82684866a3841a0",
+      "d9d3f713c4f6747ceec5848bd8b02089d8551e51",
+      "59186c04782e15f46c96a1cd441c81cac47fff79"
+    ]
   }
 }
