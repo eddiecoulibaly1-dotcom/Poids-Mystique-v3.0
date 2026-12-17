@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T02:48:00Z",
-  "branch": "dev/ajnas-pages-021-022-scan-ar-fr-2026-12-16-0248",
+  "updatedAt": "2026-12-17T13:57:00Z",
+  "branch": "dev/ajnas-pages-033-034-ar-fr-scan-2026-12-17-1357",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -463,7 +463,7 @@
       "coverPage": 2,
       "coverReading": "كتاب الأجناس",
       "authorReadingCandidate": "لاصف بن برخيا",
-      "sourceStatus": "Library source verified: کتاب_الاجناس__arbic.pdf, 200 pages (contrary to the initially reported 150). PDF p.2 cover examined; printed attribution to Āṣif ibn Barkhiyā not authenticated.",
+      "sourceStatus": "Exact requested filename verified; PDF physical page count 200. Library duplicate alias reports 150 pages in metadata but is byte-identical to the exact filename and its raw PDF also has 200 pages.",
       "arabicTranscription": "PDF p.2 cover transcription integrated; p.5 partial transcription only; p.6 image examined but not transcribed.",
       "frenchTranslation": "PDF p.2 cover translation integrated; p.5 partial working translation not integrated; interior translation incomplete.",
       "comparison": "Primary visual comparison performed for cover p.2; partial reading of p.5; no independent witness review.",
@@ -471,7 +471,7 @@
       "applicationIntegration": "Page 2 key added to ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas; catalog page count corrected to 200; available=false.",
       "tests": "TypeScript, RTL, navigation, Original/French selector and regression tests not run.",
       "note": "Do not mark source missing; preserve the 150-page user-specified edition separately from any other pagination.",
-      "sourceFileLibrary": "کتاب_الاجناس__arbic(1).pdf",
+      "sourceFileLibrary": "کتاب_الاجناس__arbic.pdf",
       "lastInspectedPdfPages": [
         1,
         2,
@@ -480,22 +480,30 @@
       "pages": 200,
       "latestBatch": {
         "pdfPages": [
-          21,
-          22
+          33,
+          34
         ],
-        "source": "Library file کتاب_الاجناس__arbic(1).pdf, 150 pages; images of PDF pages 21–22 inspected. This is the Library copy variant; byte identity with the exact requested filename without suffix remains unverified.",
-        "arabicTranscription": "Page 21 transcribed; central non-Arabic string marked illegible. Page 22 incipit transcribed only; remainder requires higher-resolution inspection.",
-        "frenchTranslation": "Page 21 translated, with provisional lexical rendering of يا منسخ. Page 22 not counted as translated.",
-        "comparison": "Page 21 visually compared with scan. Page 22 image inspected but transcription incomplete.",
+        "source": "Exact file کتاب_الاجناس__arbic.pdf; 200 physical pages; SHA-256 932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e; original scans inspected at 300 dpi.",
+        "arabicTranscription": "2/2 transcribed from scan; page 33 opening fragment and engraving verb uncertain; page 34 talismanic names and several words explicitly marked illegible/uncertain.",
+        "frenchTranslation": "2/2 translated directly from Arabic; English column not used.",
+        "comparison": "Visual scan/OCR comparison completed; independent witness comparison pending.",
         "validation": "Independent philological validation pending.",
-        "applicationIntegration": "Not integrated into Original/French dictionaries because the central sequence is illegible and page 22 remains incomplete.",
-        "tests": "TypeScript, test:engine, RTL, navigation, selector and regression not run.",
-        "documentation": "docs/corpus/ajnas/pages-021-ar-fr.md",
-        "registry": "docs/corpus/register/ajnas-pages-021-022-status.json",
-        "commits": {
-          "document": "98e8c00558c1e1281d055fc173f159096b9cc6c7",
-          "pageRegister": "d376f52b18fae2de5e3b61174bcf2351d4157504"
-        }
+        "applicationIntegration": "Keys 33 and 34 added to ARABIC_TRANSCRIPTIONS.ajnas and FRENCH_TRANSLATIONS.ajnas.",
+        "tests": "Android Preview workflow pending; visual RTL/navigation/selector tests pending.",
+        "documentation": "docs/corpus/ajnas/kitab-al-ajnas-pages-033-034-ar-fr-2026-12-17.md",
+        "registry": "docs/corpus/register/ajnas-pages-033-034-status.json",
+        "sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e"
+      },
+      "physicalPages": 200,
+      "libraryCopyReconciliation": {
+        "exactFilename": "کتاب_الاجناس__arbic.pdf",
+        "exactFilenamePages": 200,
+        "duplicateFilename": "کتاب_الاجناس__arbic(1).pdf",
+        "duplicateMetadataPages": 150,
+        "sameRawSha256": true,
+        "sameSizeBytes": true,
+        "physicalPdfInfoPages": 200,
+        "conclusion": "Les deux fichiers Library sont byte-identiques; la métadonnée de 150 pages associée au doublon est erronée. La pagination physique vérifiée est 200."
       }
     },
     {
