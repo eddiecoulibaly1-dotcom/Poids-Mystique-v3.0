@@ -1285,5 +1285,39 @@
     "apk": "Indisponible; no build/download/integrity verification.",
     "production": "untouched"
   },
-  "latestRegistryCommit": "pending"
+  "latestRegistryCommit": "pending",
+  "latestJawshanPages154to160": {
+    "date": "2026-12-17T06:45:00Z",
+    "branch": "dev/jawshan-pages-146-160-preserve-ajnas-latest-2026-12-17-0645",
+    "sourceFile": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+    "sourcePages": 566,
+    "pages": [
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "arabic": "7 page entries transcribed from Arabic witness; PDF OCR garbled on section 28; image assets unavailable from Files page reader",
+    "french": "7 page entries translated directly from Arabic; English column not used",
+    "comparison": "independent Arabic witnesses al-Siraj and Rafed consulted; visual page-image collation pending",
+    "validation": "independent philological review pending",
+    "integration": "Arabic and French dictionaries updated; previous keys 146–153 preserved",
+    "commits": {
+      "arabic": "d2bec8763a5d0774c3c6e014702d5ef8b881fbdc",
+      "french": "2efed84e01425f70edc35b6e2fee7ba038cd611b",
+      "registry": "978d7d49c675ea69fb805a8edd090fd0276a062b",
+      "report": "bee09409c1a9eb7ca47fd02f70e4a07d21e45288"
+    },
+    "tests": "not run",
+    "preview": "not deployed",
+    "apk": "indisponible",
+    "production": "untouched"
+  },
+  "currentSourceBlockers": {
+    "alBajuriNotes4to5": "Primary PDF page 35–36 opened, but the web PDF image renderer failed and Files Library contains only Al Bourda.docx, not the commentary PDF. No transcription or translation invented; resume when page images or exact PDF bytes are available.",
+    "ajnasExactRequestedFile": "This run's Library search did not return کتاب_الاجناس__arbic.pdf. Existing Ajnas page 31–32 branch remains the last documented work; do not guess page 33 from OCR or an unavailable image."
+  }
 }
