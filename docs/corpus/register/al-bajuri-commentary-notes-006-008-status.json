@@ -1,0 +1,53 @@
+{
+  "work": "Al-Burda",
+  "component": "Mukhtasar Sharh Ibrahim al-Bajuri",
+  "source": "Bajuri_Sharh-alBurda_2.pdf",
+  "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+  "printedPage": 33,
+  "webTextLines": [
+    809,
+    811,
+    812,
+    824
+  ],
+  "updatedAt": "2026-12-17",
+  "items": [
+    {
+      "note": 6,
+      "associatedVerse": 6,
+      "source": "Arabic printed text retrieved; image-level check pending",
+      "arabicTranscription": "transcribed_from_arabic_text",
+      "frenchTranslation": "draft_complete_from_arabic",
+      "comparison": "Arabic commentary and associated Burda verse aligned; lexical explanation retained",
+      "validation": "pending_independent_review",
+      "integration": "dedicated TypeScript data module created; reader connection pending",
+      "tests": "not_run"
+    },
+    {
+      "note": 7,
+      "associatedVerse": 7,
+      "source": "Arabic printed text retrieved; image-level check pending",
+      "arabicTranscription": "transcribed_from_arabic_text",
+      "frenchTranslation": "draft_complete_from_arabic",
+      "comparison": "Arabic commentary and associated Burda verse aligned; lexical explanation retained",
+      "validation": "pending_source_image_check_and_independent_review",
+      "integration": "dedicated TypeScript data module created; reader connection pending",
+      "tests": "not_run"
+    },
+    {
+      "note": 8,
+      "associatedVerse": 8,
+      "source": "Arabic printed text retrieved; image-level check pending",
+      "arabicTranscription": "transcribed_from_arabic_text",
+      "frenchTranslation": "draft_complete_from_arabic",
+      "comparison": "Arabic commentary and associated Burda verse aligned; lexical explanation retained",
+      "validation": "pending_independent_review",
+      "integration": "dedicated TypeScript data module created; reader connection pending",
+      "tests": "not_run"
+    }
+  ],
+  "uncertainties": [
+    "Note 7: source extraction reads والسقم يستحقان; syntactic reading uncertain, preserved without emendation."
+  ],
+  "scopeNote": "Notes 6–8 only. Notes 4–5 are not recounted. Notes 9–10 are deferred to a separate verified lot."
+}
