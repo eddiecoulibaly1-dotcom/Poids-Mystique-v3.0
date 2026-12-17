@@ -1,0 +1,84 @@
+{
+  "work": "Al-Burda",
+  "component": "Mukhtasar Sharh Ibrahim al-Bajuri",
+  "source": "Bajuri_Sharh-alBurda_2.pdf",
+  "pdfPage": 37,
+  "printedPage": 36,
+  "notes": [
+    {
+      "note": 16,
+      "associatedVerse": 16,
+      "statuses": {
+        "source": "public PDF Arabic text index located; PDF page 37; printed page 36",
+        "arabicTranscription": "transcribed_from_arabic_text_index; visual_facsimile_check_pending",
+        "frenchTranslation": "draft_translated_directly_from_arabic",
+        "comparison": "verse_and_commentary_aligned; lexical_notes_and_uncertainties_preserved",
+        "validation": "independent_review_and_high_resolution_facsimile_pending",
+        "integration": "wired_to_App.tsx_Al-Burda_page_37_Original_French_toggle",
+        "tests": "not_run_typecheck_engine_RTL_navigation_selector_regression_pending"
+      },
+      "countsAsFinalValidated": false,
+      "uncertainty": "« وترك التمييز » requires visual check."
+    },
+    {
+      "note": 17,
+      "associatedVerse": 17,
+      "statuses": {
+        "source": "public PDF Arabic text index located; PDF page 37; printed page 36",
+        "arabicTranscription": "transcribed_from_arabic_text_index; visual_facsimile_check_pending",
+        "frenchTranslation": "draft_translated_directly_from_arabic",
+        "comparison": "verse_and_commentary_aligned; lexical_notes_and_uncertainties_preserved",
+        "validation": "independent_review_and_high_resolution_facsimile_pending",
+        "integration": "wired_to_App.tsx_Al-Burda_page_37_Original_French_toggle",
+        "tests": "not_run_typecheck_engine_RTL_navigation_selector_regression_pending"
+      },
+      "countsAsFinalValidated": false,
+      "uncertainty": "High-resolution facsimile check pending."
+    },
+    {
+      "note": 18,
+      "associatedVerse": 18,
+      "statuses": {
+        "source": "public PDF Arabic text index located; PDF page 37; printed page 36",
+        "arabicTranscription": "transcribed_from_arabic_text_index; visual_facsimile_check_pending",
+        "frenchTranslation": "draft_translated_directly_from_arabic",
+        "comparison": "verse_and_commentary_aligned; lexical_notes_and_uncertainties_preserved",
+        "validation": "independent_review_and_high_resolution_facsimile_pending",
+        "integration": "wired_to_App.tsx_Al-Burda_page_37_Original_French_toggle",
+        "tests": "not_run_typecheck_engine_RTL_navigation_selector_regression_pending"
+      },
+      "countsAsFinalValidated": false,
+      "uncertainty": "High-resolution facsimile check pending."
+    },
+    {
+      "note": 19,
+      "associatedVerse": 19,
+      "statuses": {
+        "source": "public PDF Arabic text index located; PDF page 37; printed page 36",
+        "arabicTranscription": "transcribed_from_arabic_text_index; visual_facsimile_check_pending",
+        "frenchTranslation": "draft_translated_directly_from_arabic",
+        "comparison": "verse_and_commentary_aligned; lexical_notes_and_uncertainties_preserved",
+        "validation": "independent_review_and_high_resolution_facsimile_pending",
+        "integration": "wired_to_App.tsx_Al-Burda_page_37_Original_French_toggle",
+        "tests": "not_run_typecheck_engine_RTL_navigation_selector_regression_pending"
+      },
+      "countsAsFinalValidated": false,
+      "uncertainty": "« استمتعت » requires contextual review."
+    },
+    {
+      "note": 20,
+      "associatedVerse": 20,
+      "statuses": {
+        "source": "public PDF Arabic text index located; PDF page 37; printed page 36",
+        "arabicTranscription": "transcribed_from_arabic_text_index; visual_facsimile_check_pending",
+        "frenchTranslation": "draft_translated_directly_from_arabic",
+        "comparison": "verse_and_commentary_aligned; lexical_notes_and_uncertainties_preserved",
+        "validation": "independent_review_and_high_resolution_facsimile_pending",
+        "integration": "wired_to_App.tsx_Al-Burda_page_37_Original_French_toggle",
+        "tests": "not_run_typecheck_engine_RTL_navigation_selector_regression_pending"
+      },
+      "countsAsFinalValidated": false,
+      "uncertainty": "« يتقله أو يعبيه » is uncertain OCR; no conjectural correction."
+    }
+  ]
+}
