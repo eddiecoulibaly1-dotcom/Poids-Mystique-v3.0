@@ -264,7 +264,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     5: "La substance originelle de Muhammad fut imprégnée de lumière ; Muhammad est lumière depuis l'origine des temps.",
     6: "Muhammad juge avec équité et noblesse ; Muhammad est la source des bienfaits et de la sagesse.",
     7: "Muhammad est le meilleur des créatures de Dieu parmi les Mudarites ; Muhammad est le meilleur de tous les messagers de Dieu.",
-    8: "La religion de Muhammad est la vérité que nous professons ; Muhammad est, dans son ensemble, une vérité manifeste.",
+    8: "La religion de Muhammad est vérité, et c’est elle que nous professons. Le second hémistiche (مُجْمِلاً حَقّاً عَلَى عَلَمِ) demeure de sens incertain dans le témoin fourni ; sa traduction est suspendue plutôt que conjecturale.",
     9: "L'évocation de Muhammad est une âme vivifiante pour nos êtres ; lui rendre grâce est un devoir pour les communautés.",
     10: "Muhammad est l'ornement et la joie de ce monde ; Muhammad est celui par qui sont dissipées les détresses et les ténèbres.",
     11: "Muhammad est un maître dont les mérites sont excellents ; le Tout-Miséricordieux a façonné Muhammad en le comblant de bienfaits.",
