@@ -155,15 +155,25 @@ function Corpus({ onBack }: { onBack: () => void }) {
       </Card> : null}
       {selected === 'burda' && page === 37 ? <Card>
         <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — page imprimée 37</Text>
-        {[...BAJURI_COMMENTARY_013_015.items, ...BAJURI_COMMENTARY_016_020.items, ...BAJURI_COMMENTARY_021_023.items].map(item => <View key={item.note} style={{ marginBottom: 18 }}>
+        {[...BAJURI_COMMENTARY_013_015.items, ...BAJURI_COMMENTARY_016_020.items].map(item => <View key={item.note} style={{ marginBottom: 18 }}>
           <Text style={styles.label}>Note {item.note} · vers {item.associatedVerse}</Text>
           <Text style={styles.arabicCorpusText}>{item.arabicVerse}</Text>
           <Text style={viewMode === 'french' ? styles.translation : styles.arabicCorpusText}>{viewMode === 'french' ? item.french : item.arabicCommentary}</Text>
         </View>)}
         <Text style={styles.muted}>Transcription issue du texte arabe indexé. Contrôle visuel du fac-similé et validation indépendante encore en attente.</Text>
       </Card> : null}
-      {selected === 'burda' && page === 38 ? <Card>
-        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — page imprimée 38</Text>
+      {selected === 'burda' && page === 39 ? <Card>
+        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — PDF p.39 (page imprimée 37)</Text>
+        {BAJURI_COMMENTARY_021_023.items.map(item => <View key={item.note} style={{ marginBottom: 18 }}>
+          <Text style={styles.label}>Note {item.note} · vers {item.associatedVerse}</Text>
+          <Text style={styles.arabicCorpusText}>{item.arabicVerse}</Text>
+          <Text style={viewMode === 'french' ? styles.translation : styles.arabicCorpusText}>{viewMode === 'french' ? item.french : item.arabicCommentary}</Text>
+          {item.uncertainty ? <Text style={styles.muted}>Réserve : {item.uncertainty}</Text> : null}
+        </View>)}
+        <Text style={styles.muted}>Source : PDF page 39, pagination imprimée 37. Les variantes وراعها/وراعاها et التخم/التخخم sont conservées.</Text>
+      </Card> : null}
+      {selected === 'burda' && page === 40 ? <Card>
+        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — PDF p.40 (page imprimée 38)</Text>
         {BAJURI_COMMENTARY_024_028.items.map(item => <View key={item.note} style={{ marginBottom: 18 }}>
           <Text style={styles.label}>Note {item.note} · vers {item.associatedVerse}</Text>
           <Text style={styles.arabicCorpusText}>{item.arabicVerse}</Text>
