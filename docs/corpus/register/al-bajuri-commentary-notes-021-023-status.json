@@ -13,7 +13,7 @@
       "comparison": "verse/commentary aligned; variant readings retained",
       "validation": "pending facsimile and independent review",
       "integration": "wired into App.tsx printed page 37 Original/French view in this branch",
-      "tests": "not run on current HEAD"
+      "tests": "GitHub Actions run 50155344542: npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because Expo Free-plan monthly Android quota is exhausted until 2027-01-01; APK download/artifact skipped. RTL/navigation/selector visual tests not run. Run 50155630428 on the catalog-updated HEAD is in progress."
     },
     {
       "note": 22,
@@ -23,7 +23,7 @@
       "comparison": "verse/commentary aligned; variant readings retained",
       "validation": "pending facsimile and independent review",
       "integration": "wired into App.tsx printed page 37 Original/French view in this branch",
-      "tests": "not run on current HEAD"
+      "tests": "GitHub Actions run 50155344542: npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because Expo Free-plan monthly Android quota is exhausted until 2027-01-01; APK download/artifact skipped. RTL/navigation/selector visual tests not run. Run 50155630428 on the catalog-updated HEAD is in progress."
     },
     {
       "note": 23,
@@ -33,7 +33,7 @@
       "comparison": "verse/commentary aligned; variant readings retained",
       "validation": "pending facsimile and independent review",
       "integration": "wired into App.tsx printed page 37 Original/French view in this branch",
-      "tests": "not run on current HEAD"
+      "tests": "GitHub Actions run 50155344542: npm install SUCCESS; TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS; EAS Preview build FAILED because Expo Free-plan monthly Android quota is exhausted until 2027-01-01; APK download/artifact skipped. RTL/navigation/selector visual tests not run. Run 50155630428 on the catalog-updated HEAD is in progress."
     }
   ],
   "countsAsFinalValidated": false,
