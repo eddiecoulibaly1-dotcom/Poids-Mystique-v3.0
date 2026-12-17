@@ -123,8 +123,8 @@ function Corpus({ onBack }: { onBack: () => void }) {
   const [page, setPage] = useState(1);
   const [viewMode, setViewMode] = useState<'original' | 'french'>('original');
   const pageImage = CORPUS_PAGES[selected]?.[page];
-  const french = getFrenchTranslation(selected, page);
-  const arabic = getArabicTranscription(selected, page);
+  const french = selected === 'burda' ? undefined : getFrenchTranslation(selected, page);
+  const arabic = selected === 'burda' ? undefined : getArabicTranscription(selected, page);
   const hasFrench = Boolean(french);
 
   useEffect(() => { setPage(1); }, [selected]);
@@ -135,8 +135,8 @@ function Corpus({ onBack }: { onBack: () => void }) {
       <View style={styles.bookTabs}>{CORPUS.map(b => <Pressable key={b.id} onPress={() => setSelected(b.id)} style={[styles.bookTab, selected === b.id && styles.bookTabActive]}><Text style={[styles.bookTabText, selected === b.id && styles.bookTabTextActive]}>{b.title}</Text></Pressable>)}</View>
       <Text style={styles.subtitle}>{book.subtitle}</Text>
       <Card>
-        {selected === 'barhout' || (Boolean(arabic) && hasFrench) ? <View style={styles.modeSwitch}><Pressable onPress={() => setViewMode('original')} style={[styles.modeButton, viewMode === 'original' && styles.modeButtonActive]}><Text style={[styles.modeButtonText, viewMode === 'original' && styles.modeButtonTextActive]}>Original</Text></Pressable><Pressable disabled={!hasFrench} onPress={() => setViewMode('french')} style={[styles.modeButton, viewMode === 'french' && styles.modeButtonActive, !hasFrench && styles.modeButtonDisabled]}><Text style={[styles.modeButtonText, viewMode === 'french' && styles.modeButtonTextActive]}>{hasFrench ? 'Français' : 'Français indisponible'}</Text></Pressable></View> : null}
-        {viewMode === 'french' && french ? <View style={styles.frenchPage}><Text style={styles.translation}>{french}</Text></View> : arabic ? <View style={styles.arabicCorpusPage}><Text style={styles.arabicCorpusText}>{arabic}</Text></View> : pageImage ? <Image source={pageImage} style={styles.pageImage} resizeMode="contain" /> : <View style={styles.missingBook}><Text style={styles.missingBookTitle}>{book.available ? 'Page non disponible' : 'Document à intégrer'}</Text><Text style={styles.muted}>{book.source}</Text>{book.pages ? <Text style={styles.muted}>{book.pages} pages identifiées, en attente de transfert dans cette application.</Text> : null}</View>}
+        {selected === 'barhout' || selected === 'burda' || (Boolean(arabic) && hasFrench) ? <View style={styles.modeSwitch}><Pressable onPress={() => setViewMode('original')} style={[styles.modeButton, viewMode === 'original' && styles.modeButtonActive]}><Text style={[styles.modeButtonText, viewMode === 'original' && styles.modeButtonTextActive]}>Original</Text></Pressable><Pressable disabled={!hasFrench} onPress={() => setViewMode('french')} style={[styles.modeButton, viewMode === 'french' && styles.modeButtonActive, !hasFrench && styles.modeButtonDisabled]}><Text style={[styles.modeButtonText, viewMode === 'french' && styles.modeButtonTextActive]}>{hasFrench ? 'Français' : 'Français indisponible'}</Text></Pressable></View> : null}
+        {selected === 'burda' && viewMode === 'french' ? <View style={styles.frenchPage}><Text style={styles.translation}>Les traductions françaises des gloses d’al-Bājūrī sont affichées dans les sections de commentaires ci-dessous.</Text></View> : viewMode === 'french' && french ? <View style={styles.frenchPage}><Text style={styles.translation}>{french}</Text></View> : arabic ? <View style={styles.arabicCorpusPage}><Text style={styles.arabicCorpusText}>{arabic}</Text></View> : pageImage ? <Image source={pageImage} style={styles.pageImage} resizeMode="contain" /> : <View style={styles.missingBook}><Text style={styles.missingBookTitle}>{book.available ? 'Page non disponible' : 'Document à intégrer'}</Text><Text style={styles.muted}>{book.source}</Text>{book.pages ? <Text style={styles.muted}>{book.pages} pages identifiées, en attente de transfert dans cette application.</Text> : null}</View>}
         {book.available || Boolean(book.pages) ? <><View style={styles.pageNav}>
           <Pressable disabled={page <= 1} onPress={() => setPage(p => Math.max(1, p - 1))} style={[styles.navButton, page <= 1 && styles.disabled]}><Text style={styles.navText}>‹</Text></Pressable>
           <Text style={styles.pageNumber}>Page {page} / {book.pages}</Text>
@@ -145,7 +145,7 @@ function Corpus({ onBack }: { onBack: () => void }) {
         <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (book.pages ?? 1)) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} /></> : null}
       </Card>
       {selected === 'burda' && page === 36 ? <Card>
-        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — page 36</Text>
+        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — page imprimée 36</Text>
         {[...BAJURI_COMMENTARY_011.items, ...BAJURI_COMMENTARY_012.items].map(item => <View key={item.note} style={{ marginBottom: 18 }}>
           <Text style={styles.label}>Note {item.note} · vers {item.associatedVerse}</Text>
           <Text style={styles.arabicCorpusText}>{item.arabicVerse}</Text>
@@ -154,7 +154,7 @@ function Corpus({ onBack }: { onBack: () => void }) {
         <Text style={styles.muted}>La note 11 conserve deux interprétations de « عدتك حالي ». La pagination imprimée de la note 12 reste non établie.</Text>
       </Card> : null}
       {selected === 'burda' && page === 37 ? <Card>
-        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — page 37</Text>
+        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — page imprimée 37</Text>
         {[...BAJURI_COMMENTARY_013_015.items, ...BAJURI_COMMENTARY_016_020.items, ...BAJURI_COMMENTARY_021_023.items].map(item => <View key={item.note} style={{ marginBottom: 18 }}>
           <Text style={styles.label}>Note {item.note} · vers {item.associatedVerse}</Text>
           <Text style={styles.arabicCorpusText}>{item.arabicVerse}</Text>
