@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T20:56:00Z",
+  "updatedAt": "2026-12-17T20:58:00Z",
   "branch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
   "policy": {
     "production": "untouched",
@@ -220,7 +220,7 @@
       "branch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
       "comparedAgainst": "main",
       "status": "diverged",
-      "aheadBy": 446,
+      "aheadBy": 448,
       "behindBy": 2,
       "baseHead": "d75cbb0b77a6231efd6d5bcf0ce5685e3c9a6eb0",
       "note": "Branche de développement divergente; aucun merge vers main/release/Production."
@@ -516,31 +516,6 @@
             "9c7a9ac588be77478322a53202f9148d02f3bfb9"
           ]
         }
-      },
-      "commentaryProgress": {
-        "bajuriNotes21to23": {
-          "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 39 / printed page 37",
-          "arabicTranscription": "3/3 reused from previously documented branch; no new transcription claimed in this run",
-          "frenchTranslation": "3/3 existing direct-from-Arabic drafts reused",
-          "comparison": "verse/commentary aligned; variants وراعها/وراعاها and التخم/التخخم retained",
-          "validation": "facsimile visual check and independent review pending",
-          "integration": "integrated in App.tsx page 37 Original/French view",
-          "tests": "not run on current HEAD",
-          "report": "prior report docs/corpus/burda/al-bajuri-commentary-notes-021-023-ar-fr-2026-12-17.md",
-          "register": "docs/corpus/register/al-bajuri-commentary-notes-021-023-status.json"
-        },
-        "bajuriNotes24to28": {
-          "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 40 / printed page 38; note 28 continuation at extracted line 913",
-          "arabicTranscription": "5/5 transcribed from Arabic PDF text extraction; visual facsimile check pending",
-          "frenchTranslation": "5/5 draft translations completed directly from Arabic",
-          "comparison": "5/5 verse/gloss alignment checked; notes 25 and 28 retain structural uncertainties",
-          "validation": "0/5 final; high-resolution scan and independent philological review pending",
-          "integration": "App.tsx page 38 Original/French view; notes 24–28",
-          "tests": "not run on current HEAD",
-          "report": "docs/corpus/burda/al-bajuri-commentary-notes-024-028-ar-fr-2026-12-17.md",
-          "register": "docs/corpus/register/al-bajuri-commentary-notes-024-028-status.json"
-        },
-        "next": "Continue from note 29 in the Arabic commentary, after checking whether the already documented notes 21–23 and 24–28 are consolidated in the canonical reader branch. Then complete the remaining qasida witness collation."
       }
     },
     {
@@ -1285,7 +1260,7 @@
     "comparison": "verse/commentary mapping checked; variants and uncertain phrases retained",
     "validation": "pending facsimile visual comparison and independent review",
     "integration": "App.tsx pages imprimées 36–38; Original/French toggle; note 21–23 and 24–28 integrated",
-    "tests": "Static source/JSON/key/import/balance checks passed; GitHub workflow runs absent; typecheck/engine/RTL/navigation/selector/regression not run",
+    "tests": "Static JSON/import/key/mapping/balance checks passed; GitHub Actions Android Preview run 50155344542 queued; no typecheck/test:engine/RTL/navigation/selector/regression result yet.",
     "preview": "not deployed",
     "apk": "indisponible",
     "production": "untouched",
@@ -1308,6 +1283,18 @@
       "sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e",
       "verifiedBy": "materialized raw PDF + pdfinfo + sha256sum",
       "verifiedAt": "2026-12-17T20:56:00Z"
+    },
+    "workflowRun": {
+      "id": 50155344542,
+      "runNumber": 296,
+      "status": "queued",
+      "jobs": [
+        {
+          "name": "Verify and build Android preview APK",
+          "status": "queued"
+        }
+      ],
+      "url": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/50155344542"
     }
   },
   "nextPriority": "Continue Al-Burda commentary at note 29 from the Arabic PDF; keep all notes and qasida recensions distinct. After the priority-one texts/comments are consolidated, resume Kitab al-Ajnas from the exact Library file; its actual page count must be checked against the 150-page user-reported edition before changing the user-facing requirement.",
@@ -1453,7 +1440,7 @@
         "readerIntegration": "data_module_added_not_wired",
         "tests": "not_run"
       },
-      "next": "notes 6-10 exist on a separate prior branch; reconcile before further commentary work",
+      "next": "Continue with note 29 from the Arabic PDF; retain exact printed/PDF page mapping and inspect page images whenever extraction is uncertain.",
       "notes009010": {
         "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 36; indexed Arabic text retrieved",
         "arabicTranscription": "2/2 transcribed; facsimile check pending",
@@ -1518,6 +1505,29 @@
           "b857278a207d325951ed7a2f34fbffe05b4089dd"
         ],
         "printedPage": null
+      },
+      "notes021023": {
+        "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 39 / printed page 37",
+        "module": "src/asset/bajuriCommentary021To023.ts",
+        "arabicTranscription": "3/3 reused from prior documented branch; not counted as new transcription this cycle",
+        "frenchTranslation": "3/3 existing drafts translated directly from Arabic",
+        "comparison": "verse/commentary aligned; variants وراعها/وراعاها and التخم/التخخم retained",
+        "validation": "visual facsimile and independent review pending",
+        "readerIntegration": "App.tsx page 37 now renders notes 13–23 in Original/French",
+        "tests": "static mapping verified; automated/device tests not run",
+        "register": "docs/corpus/register/al-bajuri-commentary-notes-021-023-status.json"
+      },
+      "notes024028": {
+        "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 40 / printed page 38",
+        "module": "src/asset/bajuriCommentary024To028.ts",
+        "arabicTranscription": "5/5 from Arabic PDF text extraction; image check pending",
+        "frenchTranslation": "5/5 draft translations directly from Arabic",
+        "comparison": "5/5 verse/gloss alignment; note25 syntax and note28 continuation flagged",
+        "validation": "0/5 final; facsimile and independent review pending",
+        "readerIntegration": "App.tsx page 38 renders notes 24–28 in Original/French",
+        "tests": "static mapping verified; automated/device tests not run",
+        "report": "docs/corpus/burda/al-bajuri-commentary-notes-024-028-ar-fr-2026-12-17.md",
+        "register": "docs/corpus/register/al-bajuri-commentary-notes-024-028-status.json"
       }
     }
   },
