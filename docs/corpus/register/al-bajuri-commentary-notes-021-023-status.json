@@ -15,7 +15,7 @@
         "comparison": "verse and commentary aligned; variant forms preserved",
         "validation": "high-resolution facsimile and independent review pending",
         "integration": "to be wired into App.tsx page 39 Original/French toggle",
-        "tests": "GitHub Actions run 50071170237: npm install SUCCESS; npm run typecheck SUCCESS; npm run test:engine SUCCESS; Expo Android export SUCCESS; EAS build still pending at last check. RTL/navigation/selector visual tests not run."
+        "tests": "GitHub Actions run 50071170237: npm install SUCCESS; typecheck SUCCESS; test:engine SUCCESS; Expo Android export SUCCESS; EAS preview build FAILED because Free plan monthly Android build quota exhausted until 2027-01-01; APK artifact not produced. RTL/navigation/selector visual tests not run."
       },
       "countsAsFinalValidated": false,
       "uncertainties": [
@@ -32,7 +32,7 @@
         "comparison": "verse and commentary aligned; variant forms preserved",
         "validation": "high-resolution facsimile and independent review pending",
         "integration": "to be wired into App.tsx page 39 Original/French toggle",
-        "tests": "GitHub Actions run 50071170237: npm install SUCCESS; npm run typecheck SUCCESS; npm run test:engine SUCCESS; Expo Android export SUCCESS; EAS build still pending at last check. RTL/navigation/selector visual tests not run."
+        "tests": "GitHub Actions run 50071170237: npm install SUCCESS; typecheck SUCCESS; test:engine SUCCESS; Expo Android export SUCCESS; EAS preview build FAILED because Free plan monthly Android build quota exhausted until 2027-01-01; APK artifact not produced. RTL/navigation/selector visual tests not run."
       },
       "countsAsFinalValidated": false,
       "uncertainties": [
@@ -49,7 +49,7 @@
         "comparison": "verse and commentary aligned; variant forms preserved",
         "validation": "high-resolution facsimile and independent review pending",
         "integration": "to be wired into App.tsx page 39 Original/French toggle",
-        "tests": "GitHub Actions run 50071170237: npm install SUCCESS; npm run typecheck SUCCESS; npm run test:engine SUCCESS; Expo Android export SUCCESS; EAS build still pending at last check. RTL/navigation/selector visual tests not run."
+        "tests": "GitHub Actions run 50071170237: npm install SUCCESS; typecheck SUCCESS; test:engine SUCCESS; Expo Android export SUCCESS; EAS preview build FAILED because Free plan monthly Android build quota exhausted until 2027-01-01; APK artifact not produced. RTL/navigation/selector visual tests not run."
       },
       "countsAsFinalValidated": false,
       "uncertainties": [
@@ -63,7 +63,13 @@
     "typecheck": "success",
     "engineTests": "success",
     "expoExport": "success",
-    "easBuild": "pending_at_last_check",
+    "easBuild": "failed_free_plan_android_build_quota_exhausted_until_2027-01-01",
     "artifact": "not_created"
+  },
+  "delivery": {
+    "preview": "No APK preview generated; EAS Free plan quota exhausted until 2027-01-01.",
+    "apk": "indisponible",
+    "release": "not signed or published",
+    "production": "untouched"
   }
 }
