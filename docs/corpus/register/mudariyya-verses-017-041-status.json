@@ -6,10 +6,10 @@
     "count": 25
   },
   "source": {
-    "primary": "Bajuri_Sharh-alBurda_2.pdf, section al-Qaṣīda al-Muḍariyya, PDF pages 30-31",
+    "primary": "Al Bourda.docx, rendu Library pages 8–9 (vers 1–41 de la Muḍariyya), transcription arabe du document fourni.",
     "witnesses": [
-      "Markaz ul-Fuhum, qasida 245 (41 verses)",
-      "Wikisource: يا رب صل على المختار من مضر"
+      "elburda.herokuapp.com/chapters/11/next, lignes 113–254 (41 vers)",
+      "Bajuri_Sharh-alBurda_2.pdf, section al-Qaṣīda al-Muḍariyya, pages PDF 30–31 (pagination à recoller visuellement)"
     ],
     "language": "Arabic",
     "englishUsedAsSource": false
@@ -20,8 +20,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -30,8 +30,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "uncertainty_flagged",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "uncertainty_flagged_pending_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -40,8 +40,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -50,8 +50,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement. Variante : DOCX « مد يقضى فيعتبر » ; témoin en ligne « أمد يقضى وينتظر » ; la lecture hybride antérieure a été supprimée.",
+      "validation": "variant_documented_pending_editorial_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -60,8 +60,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -70,8 +70,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -80,8 +80,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement. Variante : DOCX « مر من عدد » ; témoin en ligne « منّ من عدد » ; traduction suit la lecture DOCX.",
+      "validation": "variant_documented_pending_editorial_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -90,8 +90,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -100,8 +100,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -110,8 +110,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -120,8 +120,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -130,8 +130,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -140,8 +140,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -150,8 +150,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -160,8 +160,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "uncertainty_flagged",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "uncertainty_flagged_pending_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -170,8 +170,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -180,8 +180,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "uncertainty_flagged",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "uncertainty_flagged_pending_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -190,8 +190,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -200,8 +200,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -210,8 +210,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -220,8 +220,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -230,8 +230,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -240,8 +240,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "uncertainty_flagged",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "uncertainty_flagged_pending_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -250,8 +250,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "uncertainty_flagged",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "uncertainty_flagged_pending_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     },
@@ -260,8 +260,8 @@
       "source": "retrieved",
       "arabic_transcription": "collated",
       "french_translation": "draft_complete",
-      "comparison": "two Arabic witnesses compared; printed facsimile visual check pending",
-      "validation": "pending_independent_review",
+      "comparison": "Al Bourda.docx (Library, pages rendues 8–9) comparé au témoin arabe en ligne ; fac-similé imprimé non contrôlé visuellement.",
+      "validation": "pending_visual_facsimile_and_independent_review",
       "integration": "connected_to_Original_French_reader_on_development_branch",
       "tests": "not_run"
     }
@@ -276,7 +276,11 @@
     ],
     "validatedVerses": 0,
     "integratedVerses": 25,
-    "next": "independent review and application integration after repository structure reconciliation",
-    "tests": "not_run"
+    "next": "Collation indépendante et contrôle du fac-similé pour 17–41 ; ensuite intégrer/collationner 1–16 et les recensions additionnelles.",
+    "tests": "not_run",
+    "variantVerses": [
+      20,
+      23
+    ]
   }
 }
