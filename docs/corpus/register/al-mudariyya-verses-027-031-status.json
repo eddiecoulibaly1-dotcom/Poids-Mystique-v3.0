@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T10:45:00Z",
+  "work": "Al-Mudariyya",
+  "source": {
+    "name": "Markaz al-Fuhum — al-Qasida al-Mudariyya",
+    "url": "https://markazulfuhum.app/ar/qasidas/245-moudariya",
+    "type": "public digital Arabic witness",
+    "libraryPrimary": "Al Bourda.docx, rendered page 8/10; cross-check against Library transcription"
+  },
+  "range": {
+    "verses": [
+      27,
+      28,
+      29,
+      30,
+      31
+    ]
+  },
+  "status": {
+    "source": "public Arabic digital witness retrieved; Library DOCX source already catalogued",
+    "arabicTranscription": "5/5 existing keys collated against Markaz Arabic text; no duplicate keys and no transcription edits",
+    "frenchTranslation": "5/5 existing translations revised directly from Arabic; syntax of verse 28 and ellipsis of verse 31 flagged",
+    "comparison": "5/5 Arabic sequences concordant at text level; not a facsimile comparison",
+    "validation": "pending independent philological review and printed witness confirmation",
+    "integration": "existing French dictionary updated; Arabic dictionary unchanged; generic Original/French reader consumes existing keys",
+    "tests": "not_run_in_this_cycle",
+    "preview": "not_deployed",
+    "apk": "indisponible"
+  },
+  "uncertainties": [
+    "Verse 28: antecedent/subject of أتى not explicit in the distich.",
+    "Verse 31: لَهَا الْأَخْلَاقُ ضَائِقَةٌ is elliptical; rendering « débiteurs » is interpretive and awaits commentary confirmation."
+  ],
+  "completion": {
+    "source": 5,
+    "arabicTranscription": 5,
+    "frenchTranslation": 5,
+    "comparison": 5,
+    "validated": 0,
+    "integrated": 5,
+    "tests": 0
+  },
+  "policy": {
+    "main": "not_modified",
+    "release": "not_modified",
+    "production": "untouched",
+    "releaseApk": "not_authorized"
+  }
+}
