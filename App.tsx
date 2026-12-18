@@ -29,6 +29,7 @@ import { BAJURI_COMMENTARY_043_045 } from './src/asset/bajuriCommentary043To045'
 import { BAJURI_COMMENTARY_046 } from './src/asset/bajuriCommentary046';
 import { BAJURI_COMMENTARY_047_051 } from './src/asset/bajuriCommentary047To051';
 import { BAJURI_COMMENTARY_052 } from './src/asset/bajuriCommentary052';
+import { BAJURI_COMMENTARY_058_062 } from './src/asset/bajuriCommentary058To062';
 import { BAJURI_COMMENTARY_011 } from './src/asset/bajuriCommentary011';
 import { BAJURI_COMMENTARY_012 } from './src/asset/bajuriCommentary012';
 import { loadHistory, saveHistory, type SavedCalculation } from './src/storage';
@@ -199,6 +200,17 @@ function Corpus({ onBack }: { onBack: () => void }) {
           {item.uncertainty ? <Text style={styles.muted}>Réserve : {item.uncertainty}</Text> : null}
         </View>)}
         <Text style={styles.muted}>Source : extraction arabe indexée du PDF page 44. Transcription et traduction provisoires; fac-similé et relecture indépendante requis.</Text>
+      </Card> : null}
+      {selected === 'burda' && page === 47 ? <Card>
+        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — PDF pp.47–48 · notes 58–62</Text>
+        {BAJURI_COMMENTARY_058_062.items.map(item => <View key={item.note} style={{ marginBottom: 18 }}>
+          <Text style={styles.label}>Note {item.note} · vers {item.associatedVerse}</Text>
+          <Text style={styles.arabicCorpusText}>{item.arabicVerse}</Text>
+          <Text style={viewMode === 'french' ? styles.translation : styles.arabicCorpusText}>{viewMode === 'french' ? item.french : item.arabicCommentary}</Text>
+          <Text style={styles.muted}>Comparaison : {item.comparison}</Text>
+          <Text style={styles.muted}>Réserve : {item.uncertainty}</Text>
+        </View>)}
+        <Text style={styles.muted}>Source : extraction arabe indexée du PDF primaire, pages 47–48. La dernière partie de la note 61 est raccordée depuis le début de la page 48. Fac-similé et relecture indépendante encore requis.</Text>
       </Card> : null}
       {selected === 'burda' && page === 45 ? <Card>
         <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — PDF p.45 · note 46 (témoin secondaire), puis notes 47–57</Text>
