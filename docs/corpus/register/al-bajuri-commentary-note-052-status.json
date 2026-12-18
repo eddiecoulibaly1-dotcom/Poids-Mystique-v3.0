@@ -37,7 +37,7 @@
       "comparison": "Al-Umda numbering 52 cross-mapped to Al Bourda.docx canonical verses 53–54; Al-Zahra pp.129–130 continuation compared to attributed quotation; primary PDF not visually checked",
       "validation": "pending_primary_pdf_facsimile_and_independent_review",
       "integration": "reader_card_note52_updated_in_App_tsx_Original_French",
-      "tests": "Workflow #347 rerun: TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JavaScript export SUCCESS; EAS CLI installation in progress; EAS Preview build, download and integrity pending.",
+      "tests": "Workflow #347 rerun: TypeScript SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS. EAS Preview build FAILED before build due monthly Free-plan Android build quota exhausted (resets 2027-01-01); APK download and integrity verification skipped.",
       "uncertainty": "Both witnesses are secondary. Primary al-Bajuri PDF page remains unknown. The variant verse quoted from some copies is recorded in commentary only and not inserted into the canonical poem.",
       "associatedVerses": [
         53,
