@@ -1534,6 +1534,7 @@
   },
   "latestCommentaryBatch": {
     "notes": [
+      46,
       47,
       48,
       49,
@@ -1541,35 +1542,33 @@
       51
     ],
     "associatedVerses": [
+      45,
       46,
       47,
       48,
       49,
       50
     ],
-    "pdfPage": 45,
-    "printedPage": 44,
-    "source": "Bajuri_Sharh-alBurda_2.pdf; Arabic indexed extraction consulted 2026-12-18.",
-    "arabicTranscription": "5/5 transcribed from Arabic extraction; facsimile comparison pending.",
-    "frenchTranslation": "5/5 draft translations completed directly from Arabic; English translation not used.",
-    "comparison": "5/5 aligned to corresponding poem verses and compared against Arabic commentary extraction.",
-    "validation": "0/5 finally validated; visual facsimile and independent review pending.",
-    "integration": "src/asset/bajuriCommentary047To051.ts imported in App.tsx; page-45 Original/French commentary card added.",
-    "tests": "Static integration only. TypeScript, RTL, navigation, selector and regression not executed on this branch head.",
-    "register": "docs/corpus/register/al-bajuri-commentary-notes-047-051-status.json",
-    "report": "docs/corpus/burda/al-bajuri-commentary-notes-047-051-ar-fr-2026-12-18.md",
-    "uncertainties": [
-      "Note 47 theological terminology concerning recited/unrecited Qur'an.",
-      "Note 49 rare lexeme المنْتَحِم.",
-      "Note 50 vocalization of أمم.",
-      "Note 51 vocalization of تسلوا and meaning of الحلم.",
-      "All five notes require visual comparison with PDF page 45."
-    ],
-    "countedAsValidated": false,
-    "note46": "Continuation visible at top of PDF p.45, but note begins on previous page; not treated in this batch.",
-    "mappingCorrection": "Note IDs 47–51 refer to poem verses 46–50; prior same-number mapping was incorrect."
+    "note46": {
+      "source": "Secondary Arabic witness al-Zahra fi radd ghuluw al-Burda, PDF p.107, explicitly quoting al-Bajuri and citing Hashiyat al-Bajuri p.28.",
+      "arabicTranscription": "1/1 transcribed from attributed secondary quotation; primary PDF facsimile comparison pending.",
+      "frenchTranslation": "1/1 draft translated directly from Arabic secondary quotation.",
+      "comparison": "Matched to poem verse 45 using independent al-Umda numbering.",
+      "validation": "not validated; do not count as primary transcription",
+      "integration": "src/asset/bajuriCommentary046.ts imported and rendered in App.tsx PDF p.45 card Original/French",
+      "register": "docs/corpus/register/al-bajuri-commentary-note-046-status.json",
+      "report": "docs/corpus/burda/al-bajuri-note-046-secondary-witness-ar-fr-2026-12-18.md"
+    },
+    "notes47to51": {
+      "source": "Bajuri_Sharh-alBurda_2.pdf, Arabic indexed extraction, PDF p.45",
+      "arabicTranscription": "5/5 from indexed Arabic extraction; facsimile check pending",
+      "frenchTranslation": "5/5 draft translations from Arabic",
+      "validation": "0/5 final",
+      "integration": "reader wired; associatedVerse corrected to 46–50"
+    },
+    "tests": "Static key/register checks only; TypeScript, RTL, navigation, selector and regression not executed."
   },
-  "latestBranchHead": "875e5f73a82a03ac28fdadc52deb5b404916f286",
+  "latestBranchHead": "pending",
   "latestBranchHeadNote": "This is the commit immediately preceding the final status-register commit 149ace280aa8494d5c6a2bc70d54e188bea56f87; see branch HEAD for the final ref.",
   "currentDevelopmentBranch": "dev/bajuri-commentary-verse-alignment-audit-2026-12-18-0351",
   "verseAlignmentCorrection": {
