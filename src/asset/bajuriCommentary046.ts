@@ -1,4 +1,4 @@
-/** Note 46 / poem verse 45. Arabic excerpt attributed to al-Bajuri in a secondary witness; primary PDF facsimile comparison pending. */
+/** Note 46 / poem verse 46. Arabic excerpt attributed to al-Bajuri in a secondary witness; primary PDF facsimile comparison pending. */
 export const BAJURI_COMMENTARY_046 = {
   source: "Al-Zahra fi radd ghuluw al-Burda, quoting al-Bajuri; footnote cites Hashiyat al-Bajuri, p.28",
   sourceUrl: "https://www.alhesn.net/upload/الزهرة_في_رد_غلو_البردة.pdf#page=107",
