@@ -40,3 +40,15 @@ La dernière formulation est une variante rapportée par le témoin; elle n'est 
 - Validation : en attente du PDF primaire et d'une relecture indépendante.
 - Intégration : module `bajuriCommentary052.ts` et carte Original/Français de `App.tsx` mis à jour.
 - Tests : assertions ajoutées à `scripts/test-engine.mjs`; résultat CI à confirmer.
+
+## Résultat CI et livraison
+
+- TypeScript `tsc --noEmit` : **réussi**.
+- Tests moteur `npm run test:engine` : **réussis après correction de l'import `readFile`** dans le script de test.
+- Export JavaScript Android `npx expo export --platform android` : **réussi**.
+- EAS Preview : **échec avant lancement du build**. Le compte Expo a épuisé son quota mensuel de builds Android du forfait Free; la réinitialisation est annoncée pour le **1er janvier 2027**.
+- Téléchargement APK et vérification SHA/intégrité : **ignorés**, aucun APK n'a été produit.
+- APK de test : **indisponible**. Aucune Release APK signée ou publiée.
+- RTL, navigation, sélecteur et régression visuelle sur appareil : non exécutés.
+
+Le texte reste intégré au lecteur Original/Français, mais la validation finale de la glose demeure en attente du fac-similé primaire.
