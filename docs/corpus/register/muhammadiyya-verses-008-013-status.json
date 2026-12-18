@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T06:45:00Z",
-  "branch": "dev/muhammadiyya-verses-008-013-ar-fr-collation-2026-12-18-0645",
+  "updatedAt": "2026-12-18T09:50:00Z",
+  "branch": "dev/mudariyya-44-reader-multirecension-2026-12-18-0950",
   "work": "muhammadiyya",
   "range": {
     "verses": [
@@ -12,19 +12,19 @@
       12,
       13
     ],
-    "sourceDocument": "Al Bourda.docx",
+    "sourceDocument": "Al Bourda.docx + Al-Kawākib al-Durriyya / Mukhtaṣar Sharḥ al-Bājūrī, PDF physique p.33 / page imprimée 22",
     "renderedPage": 9,
     "totalRenderedPages": 10
   },
   "items": {
     "8": {
-      "source": "Library DOCX page 9/10",
-      "arabicTranscription": "present; OCR/facsimile comparison pending",
-      "frenchTranslation": "revised",
-      "comparison": "four Arabic witnesses; wording variant retained",
-      "validation": "pending",
-      "integration": "existing reader key; French string revised",
-      "tests": "not run"
+      "source": "DOCX page rendue 9/10 + témoin imprimé primaire PDF p.33 / pagination imprimée p.22",
+      "arabicTranscription": "corrected against print: تَدِينُ بِهِ مُجْمَلًا حَقًّا عَلَى عِلْمِ (DOCX OCR had نَدِينُ بِهِ)",
+      "frenchTranslation": "revised directly from Arabic; lexical caveat retained",
+      "comparison": "primary printed witness plus Masaha, Qasida Collection, Dhikr Hub and Naseem al-Sham",
+      "validation": "Arabic reading confirmed; French interpretation of مُجْمَلًا and عَلَى عِلْمِ pending specialist review",
+      "integration": "Arabic and French dictionaries updated; existing Original/French reader key retained",
+      "tests": "static assertions added; runtime/CI not run"
     },
     "9": {
       "source": "Library DOCX page 9/10",
@@ -63,17 +63,19 @@
       "tests": "not run"
     },
     "13": {
-      "source": "Library DOCX page 9/10",
-      "arabicTranscription": "present; final vocalization uncertain",
-      "frenchTranslation": "revised",
-      "comparison": "four Arabic witnesses; variant retained",
-      "validation": "pending",
-      "integration": "existing reader key; French string revised",
-      "tests": "not run"
+      "source": "DOCX page rendue 9/10 + printed witness PDF p.33 / printed page 22",
+      "arabicTranscription": "confirmed: لَمْ يُضَمْ",
+      "frenchTranslation": "retained with lexical caveat",
+      "comparison": "printed primary witness and multiple Arabic witnesses agree",
+      "validation": "Arabic reading confirmed; lexical nuance pending",
+      "integration": "existing reader key retained; French note updated",
+      "tests": "static assertions added; runtime/CI not run"
     }
   },
   "commits": {
-    "translation": "16c111643cf8d4ee31d562005c4859d29e37f6d3"
+    "primaryPrintCollation": "606a242643ea4148ca5786ab6cb6d48f6f47aa9b",
+    "translation": "68508d1559ca4ec1e0d05c417362d83e131fdf6e",
+    "register": "updated below"
   },
   "delivery": {
     "preview": "not deployed",
