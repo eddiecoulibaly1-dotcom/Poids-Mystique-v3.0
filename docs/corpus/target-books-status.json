@@ -1519,7 +1519,7 @@
         "comparison": "Al-Umda note/verse numbering 52 cross-mapped to Al Bourda.docx canonical verses 53–54; Al-Zahra pp.129–130 consulted",
         "validation": "pending primary PDF facsimile and independent review",
         "readerIntegration": "App.tsx note 52 card updated; Original/French toggle renders extended text",
-        "tests": "TypeScript SUCCESS; Abjad engine SUCCESS; Android JS export SUCCESS; EAS Preview build pending"
+        "tests": "TypeScript SUCCESS; Abjad engine SUCCESS; Android JS export SUCCESS. EAS Preview build blocked by exhausted Expo Free-plan monthly Android build quota (reset 2027-01-01); no APK produced."
       }
     }
   },
@@ -1580,7 +1580,7 @@
       "comparison": "The quoted commentary is aligned to canonical Al-Burda verses 53–54; Al-Zahra printed pages 129–130 checked against its Arabic text.",
       "validation": "pending_primary_pdf_facsimile_and_independent_review",
       "integration": "Module and App.tsx card updated; Original/French toggle displays the expanded text.",
-      "tests": "Workflow #347 rerun: TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JavaScript export SUCCESS; EAS CLI installation in progress; EAS Preview build, download and integrity pending."
+      "tests": "Workflow #347 rerun: TypeScript SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS. EAS Preview build FAILED before build because the Expo Free-plan Android build quota is exhausted for this month (reset 2027-01-01); APK download/integrity skipped."
     }
   },
   "latestBranchHead": "396e1acee5d49b5b55a4329319d50f90253f4cf5",
@@ -1668,5 +1668,17 @@
     "register": "docs/corpus/register/al-bajuri-commentary-note-052-status.json",
     "report": "docs/corpus/burda/al-bajuri-commentary-note-052-continuation-ar-fr-2026-12-18.md",
     "status": "secondary_witness_continuation_transcribed_and_translated; primary_validation_pending"
+  },
+  "androidPreview": {
+    "workflowRun": 50252433243,
+    "runNumber": 347,
+    "typescript": "success",
+    "engineTests": "success",
+    "androidJsExport": "success",
+    "easPreviewBuild": "failed_free_plan_android_build_quota_exhausted",
+    "quotaResetDate": "2027-01-01",
+    "apkDownload": "skipped",
+    "artifact": "none",
+    "apk": "indisponible"
   }
 }
