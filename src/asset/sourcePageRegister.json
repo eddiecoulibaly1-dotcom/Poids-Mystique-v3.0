@@ -23,7 +23,7 @@
           "frenchStatus": "verses_1_to_30_working_translation",
           "comparison": "Verses 21–30 compared against Al Bourda.docx rendered text and independent Shamela poem witness; printed-edition facsimile comparison pending",
           "validation": "not_validated",
-          "integration": "reader_verses_1_to_30",
+          "integration": "reader_partial",
           "verseEntries": [
             {
               "verse": 1,
