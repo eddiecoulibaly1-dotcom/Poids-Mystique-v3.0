@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T03:51:00Z",
+  "updatedAt": "2026-12-18T05:44:00Z",
   "work": "Al-Burda — commentaire d'al-Bājūrī",
   "source": {
     "file": "Bajuri_Sharh-alBurda_2.pdf",
@@ -12,17 +12,6 @@
   "notes": [
     {
       "note": 43,
-      "associatedVerse": 42,
-      "source": "found_in_indexed_arabic_extraction",
-      "arabicTranscription": "transcribed",
-      "frenchTranslation": "draft_translated_from_arabic",
-      "comparison": "compared_to_indexed_source",
-      "validation": "pending_facsimile_and_independent_review",
-      "integration": "module_created_and_reader_wired",
-      "tests": "static_presence_only; automated_tests_pending"
-    },
-    {
-      "note": 44,
       "associatedVerse": 43,
       "source": "found_in_indexed_arabic_extraction",
       "arabicTranscription": "transcribed",
@@ -33,8 +22,19 @@
       "tests": "static_presence_only; automated_tests_pending"
     },
     {
-      "note": 45,
+      "note": 44,
       "associatedVerse": 44,
+      "source": "found_in_indexed_arabic_extraction",
+      "arabicTranscription": "transcribed",
+      "frenchTranslation": "draft_translated_from_arabic",
+      "comparison": "compared_to_indexed_source",
+      "validation": "pending_facsimile_and_independent_review",
+      "integration": "module_created_and_reader_wired",
+      "tests": "static_presence_only; automated_tests_pending"
+    },
+    {
+      "note": 45,
+      "associatedVerse": 45,
       "source": "found_in_indexed_arabic_extraction",
       "arabicTranscription": "transcribed",
       "frenchTranslation": "draft_translated_from_arabic",
@@ -58,22 +58,8 @@
   },
   "completionRule": "No note is counted as finally validated until the Arabic facsimile, transcription, French translation, independent review, reader integration and tests are complete.",
   "alignmentAudit": {
-    "method": "Chaque vers associé a été déterminé par correspondance textuelle exacte entre arabicVerse et la numérotation indépendante de l'édition arabe de l'Umda.",
-    "witness": "Khzanah, al-Umda fi i'rab al-Burda, pages textuelles 5–6, consultées le 18 décembre 2026.",
-    "correctedMapping": [
-      {
-        "note": 43,
-        "associatedVerse": 42
-      },
-      {
-        "note": 44,
-        "associatedVerse": 43
-      },
-      {
-        "note": 45,
-        "associatedVerse": 44
-      }
-    ],
-    "validation": "Les transcriptions et traductions restent des brouillons; cette correction ne vaut pas validation philologique."
+    "source": "Bajuri_Sharh-alBurda_2.pdf, PDF pages 44–45; poem headers and commentary labels explicitly show matching numbers",
+    "finding": "Earlier -1 mapping was erroneous; note number matches the poem verse number for these records.",
+    "status": "corrected; visual facsimile review still pending"
   }
 }
