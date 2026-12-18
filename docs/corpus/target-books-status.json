@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T11:49:00Z",
+  "updatedAt": "2026-12-18T12:48:00Z",
   "branch": "dev/burda-verses-151-168-xml-collation-2026-12-18-1149",
   "policy": {
     "production": "untouched",
@@ -1558,12 +1558,16 @@
   },
   "latestCommentaryBatch": {
     "notes": [
-      46,
       47,
       48,
       49,
       50,
-      51
+      51,
+      53,
+      54,
+      55,
+      56,
+      57
     ],
     "associatedVerses": [
       46,
@@ -1614,6 +1618,16 @@
       "validation": "pending_primary_pdf_facsimile_and_independent_review",
       "integration": "Module and App.tsx card updated; Original/French toggle displays the expanded text.",
       "tests": "Workflow #347 rerun: TypeScript SUCCESS; Abjad engine tests SUCCESS; Android JS export SUCCESS. EAS Preview build FAILED before build because the Expo Free-plan Android build quota is exhausted for this month (reset 2027-01-01); APK download/integrity skipped."
+    },
+    "latestPrimaryPdfNotes53to57": {
+      "source": "Bajuri_Sharh-alBurda_2.pdf, indexed Arabic extraction, PDF p.45 / printed p.44, lines corresponding to notes 53–57; opened and checked against Arabic commentary text.",
+      "arabicTranscription": "5/5 commentary entries transcribed from primary PDF indexed Arabic text; facsimile visual verification still pending.",
+      "frenchTranslation": "5/5 translated directly from Arabic; no English translation used.",
+      "comparison": "Poem verses 53–57 aligned with commentary notes 53–57; lexical and syntactic reservations recorded.",
+      "validation": "0/5 final; visual facsimile and independent philological review pending.",
+      "integration": "App.tsx existing map over BAJURI_COMMENTARY_047_051.items now includes notes 53–57; Original/French toggle reused.",
+      "tests": "Not run in this content update; TypeScript, RTL, navigation, selector and regression pending.",
+      "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=45"
     }
   },
   "latestBranchHead": "396e1acee5d49b5b55a4329319d50f90253f4cf5",
