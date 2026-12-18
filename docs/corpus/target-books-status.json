@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T01:47:43Z",
+  "updatedAt": "2026-12-18T02:51:34Z",
   "branch": "dev/bajuri-commentary-notes-043-045-pdf44-ar-fr-2026-12-18-0147",
   "policy": {
     "production": "untouched",
@@ -1534,33 +1534,41 @@
   },
   "latestCommentaryBatch": {
     "notes": [
-      43,
-      44,
-      45
+      47,
+      48,
+      49,
+      50,
+      51
     ],
     "associatedVerses": [
-      43,
-      44,
-      45
+      47,
+      48,
+      49,
+      50,
+      51
     ],
-    "pdfPage": 44,
-    "printedPage": "43 (indexed)",
-    "source": "Bajuri_Sharh-alBurda_2.pdf, Arabic indexed extraction, consulted 2026-12-18.",
-    "arabicTranscription": "3/3 transcribed from Arabic extraction; facsimile check pending.",
-    "frenchTranslation": "3/3 draft translations completed directly from Arabic.",
-    "comparison": "3/3 aligned to corresponding poem verses; compared against indexed Arabic commentary.",
-    "validation": "0/3 finally validated; facsimile and independent review pending.",
-    "integration": "src/asset/bajuriCommentary043To045.ts and App.tsx PDF page-44 Original/French card.",
-    "tests": "Static integration verified; TypeScript, RTL, navigation and regression tests not run.",
-    "register": "docs/corpus/register/al-bajuri-commentary-notes-043-045-status.json",
-    "report": "docs/corpus/burda/al-bajuri-commentary-notes-043-045-ar-fr.md",
+    "pdfPage": 45,
+    "printedPage": 44,
+    "source": "Bajuri_Sharh-alBurda_2.pdf; Arabic indexed extraction consulted 2026-12-18.",
+    "arabicTranscription": "5/5 transcribed from Arabic extraction; facsimile comparison pending.",
+    "frenchTranslation": "5/5 draft translations completed directly from Arabic; English translation not used.",
+    "comparison": "5/5 aligned to corresponding poem verses and compared against Arabic commentary extraction.",
+    "validation": "0/5 finally validated; visual facsimile and independent review pending.",
+    "integration": "src/asset/bajuriCommentary047To051.ts imported in App.tsx; page-45 Original/French commentary card added.",
+    "tests": "Static integration only. TypeScript, RTL, navigation, selector and regression not executed on this branch head.",
+    "register": "docs/corpus/register/al-bajuri-commentary-notes-047-051-status.json",
+    "report": "docs/corpus/burda/al-bajuri-commentary-notes-047-051-ar-fr-2026-12-18.md",
     "uncertainties": [
-      "Note 43: شطر الحسن and Joseph reference need review.",
-      "Note 44: footnote and hadith attribution need verification.",
-      "All notes need visual facsimile comparison."
+      "Note 47 theological terminology concerning recited/unrecited Qur'an.",
+      "Note 49 rare lexeme المنْتَحِم.",
+      "Note 50 vocalization of أمم.",
+      "Note 51 vocalization of تسلوا and meaning of الحلم.",
+      "All five notes require visual comparison with PDF page 45."
     ],
-    "countedAsValidated": false
+    "countedAsValidated": false,
+    "note46": "Continuation visible at top of PDF p.45, but note begins on previous page; not treated in this batch."
   },
   "latestBranchHead": "875e5f73a82a03ac28fdadc52deb5b404916f286",
-  "latestBranchHeadNote": "This is the commit immediately preceding the final status-register commit 149ace280aa8494d5c6a2bc70d54e188bea56f87; see branch HEAD for the final ref."
+  "latestBranchHeadNote": "This is the commit immediately preceding the final status-register commit 149ace280aa8494d5c6a2bc70d54e188bea56f87; see branch HEAD for the final ref.",
+  "currentDevelopmentBranch": "dev/bajuri-commentary-notes-047-051-pdf45-ar-fr-2026-12-18-0251"
 }
