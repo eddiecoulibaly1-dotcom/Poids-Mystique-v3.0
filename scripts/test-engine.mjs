@@ -88,3 +88,16 @@ assert.ok(mudariyya44App.includes('getMudariyya44Arabic(page)'));
 assert.ok(mudariyya44App.includes('getMudariyya44French(page)'));
 assert.ok(mudariyya44App.includes('Distique'));
 console.log('OK — separate 44-couplet Mudariyya reader, Arabic additions, canonical remapping and French view');
+
+
+// Al-Muhammadiyya verses 8 and 13: printed witness transcription must override degraded DOCX OCR.
+const muhammadiyyaArabic = await readFile(new URL('../src/asset/arabicTranscriptions.ts', import.meta.url), 'utf8');
+const muhammadiyyaFrench = await readFile(new URL('../src/asset/frenchTranslations.ts', import.meta.url), 'utf8');
+const muhammadiyyaRegister = JSON.parse(await readFile(new URL('../docs/corpus/register/muhammadiyya-verses-008-013-status.json', import.meta.url), 'utf8'));
+assert.ok(muhammadiyyaArabic.includes('مُحَمَّدٌ دِينُهُ حَقٌّ تَدِينُ بِهِ مُحَمَّدٌ مُجْمَلًا حَقًّا عَلَى عِلْمِ'));
+assert.ok(!muhammadiyyaArabic.includes('مُحَمَّدٌ دِينُهُ حَقٌّ نَدِينُ بِهِ'));
+assert.ok(muhammadiyyaArabic.includes('مُحَمَّدٌ جَارُهُ وَاللهِ لَمْ يُضَمِ'));
+assert.ok(muhammadiyyaFrench.includes('Sa religion est vérité, et c’est à elle que l’on adhère'));
+assert.ok(muhammadiyyaRegister.items['8'].source.includes('témoin imprimé primaire'));
+assert.ok(muhammadiyyaRegister.items['13'].arabicTranscription.includes('لَمْ يُضَمْ'));
+console.log('OK — Al-Muhammadiyya verse 8 primary print reading and verse 13 witness confirmation');
