@@ -56,3 +56,17 @@ assert.equal(allLetters.total, Object.values(ABJAD).reduce((a,b)=>a+b,0));
 assert.equal(Object.values(allLetters.by).reduce((a,b)=>a+b,0), allLetters.total);
 
 console.log('OK — contrôles Abjad : 28 valeurs, répartition élémentaire, shadda, normalisation et réduction.');
+
+
+// Al-Burda / al-Bajuri commentary note 52: secondary continuation, canonical verses 53–54.
+const bajuriNote52Module = await readFile(new URL('../src/asset/bajuriCommentary052.ts', import.meta.url), 'utf8');
+const bajuriNote52Register = JSON.parse(await readFile(new URL('../docs/corpus/register/al-bajuri-commentary-note-052-status.json', import.meta.url), 'utf8'));
+const appForBajuriNote52 = await readFile(new URL('../App.tsx', import.meta.url), 'utf8');
+assert.ok(bajuriNote52Module.includes('associatedVerses: [53, 54]'));
+assert.ok(bajuriNote52Module.includes('فَإِنَّهُ شَمْسُ فَضْلٍ'));
+assert.ok(bajuriNote52Module.includes('حتى إذا طلعت في الأفق'));
+assert.ok(bajuriNote52Module.includes('Continuation attribuée à al-Bājūrī'));
+assert.deepEqual(bajuriNote52Register.notes[0].associatedVerses, [53,54]);
+assert.equal(bajuriNote52Register.notes[0].validation, 'pending_primary_pdf_facsimile_and_independent_review');
+assert.ok(appForBajuriNote52.includes('vers 53–54 du poème'));
+console.log('OK — al-Bajuri note 52 continuation, verse mapping, French reader and register');
