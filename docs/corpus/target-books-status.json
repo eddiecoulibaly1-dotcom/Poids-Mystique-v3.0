@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T00:49:19Z",
+  "updatedAt": "2026-12-18T01:47:43Z",
   "branch": "dev/bajuri-commentary-notes-035-040-page42-ar-fr-2026-12-18-0049",
   "policy": {
     "production": "untouched",
@@ -1534,45 +1534,32 @@
   },
   "latestCommentaryBatch": {
     "notes": [
-      35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41,
-      42
+      43,
+      44,
+      45
     ],
     "associatedVerses": [
-      35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41,
-      42
+      43,
+      44,
+      45
     ],
-    "pdfPage": 42,
-    "printedPage": "40 (provisional)",
-    "source": "Bajuri_Sharh-alBurda_2.pdf, indexed Arabic extraction lines 941–983, consulted 2026-12-18.",
-    "arabicTranscription": "8/8 transcribed from Arabic extraction; facsimile check pending.",
-    "frenchTranslation": "8/8 draft translations completed directly from Arabic.",
-    "comparison": "Lexical and grammatical explanations retained. Notes 35–42 mapped to same-numbered verses after direct inspection; previous +2 mapping corrected for notes 24–31 and 33–42.",
-    "validation": "0/8 finally validated; facsimile and independent review pending",
-    "integration": "Module extended through notes 41–42; App.tsx page-42 Original/French card displays notes 33–42.",
-    "tests": "No Actions run for final commit; local/CI tests not executed",
-    "register": "docs/corpus/register/al-bajuri-commentary-notes-035-040-status.json",
-    "report": "docs/corpus/burda/al-bajuri-commentary-notes-035-040-ar-fr.md",
-    "crossReferenceCorrection": "docs/corpus/burda/bajuri-commentary-note-verse-numbering-correction-2026-12-18.md",
+    "pdfPage": 44,
+    "printedPage": "43 (indexed)",
+    "source": "Bajuri_Sharh-alBurda_2.pdf, Arabic indexed extraction, consulted 2026-12-18.",
+    "arabicTranscription": "3/3 transcribed from Arabic extraction; facsimile check pending.",
+    "frenchTranslation": "3/3 draft translations completed directly from Arabic.",
+    "comparison": "3/3 aligned to corresponding poem verses; compared against indexed Arabic commentary.",
+    "validation": "0/3 finally validated; facsimile and independent review pending.",
+    "integration": "src/asset/bajuriCommentary043To045.ts and App.tsx PDF page-44 Original/French card.",
+    "tests": "Static integration verified; TypeScript, RTL, navigation and regression tests not run.",
+    "register": "docs/corpus/register/al-bajuri-commentary-notes-043-045-status.json",
+    "report": "docs/corpus/burda/al-bajuri-commentary-notes-043-045-ar-fr.md",
     "uncertainties": [
-      "Note 35 OCR string لثقلان الأرض requires facsimile check.",
-      "Note 37 intercession taxonomy requires independent review.",
-      "Note 40 al-Qamus lemma spelling requires facsimile check.",
-      "Note 41 شكلة translated provisionally as mark.",
-      "Note 42 indexed poem text reads ثم معناه; transcription normalized provisionally to تم معناه pending image check."
+      "Note 43: شطر الحسن and Joseph reference need review.",
+      "Note 44: footnote and hadith attribution need verification.",
+      "All notes need visual facsimile comparison."
     ],
     "countedAsValidated": false
   },
-  "latestBranchHead": "862b863121ef21427f809152a404f5b589872430"
+  "latestBranchHead": "pending_after_final_commit"
 }
