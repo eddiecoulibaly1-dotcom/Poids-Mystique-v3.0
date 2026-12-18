@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T02:51:34Z",
+  "updatedAt": "2026-12-18T03:51:00Z",
   "branch": "dev/bajuri-commentary-notes-043-045-pdf44-ar-fr-2026-12-18-0147",
   "policy": {
     "production": "untouched",
@@ -1541,11 +1541,11 @@
       51
     ],
     "associatedVerses": [
+      46,
       47,
       48,
       49,
-      50,
-      51
+      50
     ],
     "pdfPage": 45,
     "printedPage": 44,
@@ -1566,9 +1566,46 @@
       "All five notes require visual comparison with PDF page 45."
     ],
     "countedAsValidated": false,
-    "note46": "Continuation visible at top of PDF p.45, but note begins on previous page; not treated in this batch."
+    "note46": "Continuation visible at top of PDF p.45, but note begins on previous page; not treated in this batch.",
+    "mappingCorrection": "Note IDs 47–51 refer to poem verses 46–50; prior same-number mapping was incorrect."
   },
   "latestBranchHead": "875e5f73a82a03ac28fdadc52deb5b404916f286",
   "latestBranchHeadNote": "This is the commit immediately preceding the final status-register commit 149ace280aa8494d5c6a2bc70d54e188bea56f87; see branch HEAD for the final ref.",
-  "currentDevelopmentBranch": "dev/bajuri-commentary-notes-047-051-pdf45-ar-fr-2026-12-18-0251"
+  "currentDevelopmentBranch": "dev/bajuri-commentary-verse-alignment-audit-2026-12-18-0351",
+  "verseAlignmentCorrection": {
+    "updatedAt": "2026-12-18T03:51:00Z",
+    "source": "Al-Umda fi I'rab al-Burda, Khzanah text pages 5–6",
+    "finding": "Les champs associatedVerse des modules de commentaires 35–42, 43–45 et 47–51 étaient décalés d'un vers. Les numéros de notes ne sont pas les numéros des vers.",
+    "correctedModules": [
+      "src/asset/bajuriCommentary035To040.ts",
+      "src/asset/bajuriCommentary043To045.ts",
+      "src/asset/bajuriCommentary047To051.ts"
+    ],
+    "mapping": {
+      "35": "34",
+      "36": "35",
+      "37": "36",
+      "38": "37",
+      "39": "38",
+      "40": "39",
+      "41": "40",
+      "42": "41",
+      "43": "42",
+      "44": "43",
+      "45": "44",
+      "46": "45 (commentaire non encore transcrit)",
+      "47": "46",
+      "48": "47",
+      "49": "48",
+      "50": "49",
+      "51": "50"
+    },
+    "status": "cross-reference correction committed; commentary note 46 still missing; no new translation counted; all affected notes remain unvalidated pending facsimile and independent review."
+  },
+  "latestBranchAudit": {
+    "branch": "dev/bajuri-commentary-verse-alignment-audit-2026-12-18-0351",
+    "baseBranch": "dev/bajuri-commentary-notes-047-051-pdf45-ar-fr-2026-12-18-0251",
+    "purpose": "Correct note-to-poem-verse cross-references using independent Arabic numbering",
+    "status": "development only; no merge; main/release/production untouched"
+  }
 }
