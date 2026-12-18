@@ -17,6 +17,7 @@ import { CORPUS } from './src/corpus';
 import { CORPUS_PAGES } from './src/asset/corpusPages';
 import { getFrenchTranslation } from './src/asset/frenchTranslations';
 import { getArabicTranscription } from './src/asset/arabicTranscriptions';
+import { getMudariyya44Arabic, getMudariyya44French } from './src/asset/mudariyyaRecension44';
 import { BAJURI_COMMENTARY_013_015 } from './src/asset/bajuriCommentary013To015';
 import { BAJURI_COMMENTARY_016_020 } from './src/asset/bajuriCommentary016To020';
 import { BAJURI_COMMENTARY_021_023 } from './src/asset/bajuriCommentary021To023';
@@ -130,8 +131,8 @@ function Corpus({ onBack }: { onBack: () => void }) {
   const [page, setPage] = useState(1);
   const [viewMode, setViewMode] = useState<'original' | 'french'>('original');
   const pageImage = CORPUS_PAGES[selected]?.[page];
-  const french = selected === 'burda' ? undefined : getFrenchTranslation(selected, page);
-  const arabic = selected === 'burda' ? undefined : getArabicTranscription(selected, page);
+  const french = selected === 'burda' ? undefined : selected === 'mudariyya-witness-44' ? getMudariyya44French(page) : getFrenchTranslation(selected, page);
+  const arabic = selected === 'burda' ? undefined : selected === 'mudariyya-witness-44' ? getMudariyya44Arabic(page) : getArabicTranscription(selected, page);
   const hasFrench = Boolean(french);
 
   useEffect(() => { setPage(1); }, [selected]);
@@ -146,7 +147,7 @@ function Corpus({ onBack }: { onBack: () => void }) {
         {selected === 'burda' && viewMode === 'french' ? <View style={styles.frenchPage}><Text style={styles.translation}>Les traductions françaises des gloses d’al-Bājūrī sont affichées dans les sections de commentaires ci-dessous.</Text></View> : viewMode === 'french' && french ? <View style={styles.frenchPage}><Text style={styles.translation}>{french}</Text></View> : arabic ? <View style={styles.arabicCorpusPage}><Text style={styles.arabicCorpusText}>{arabic}</Text></View> : pageImage ? <Image source={pageImage} style={styles.pageImage} resizeMode="contain" /> : <View style={styles.missingBook}><Text style={styles.missingBookTitle}>{book.available ? 'Page non disponible' : 'Document à intégrer'}</Text><Text style={styles.muted}>{book.source}</Text>{book.pages ? <Text style={styles.muted}>{book.pages} pages identifiées, en attente de transfert dans cette application.</Text> : null}</View>}
         {book.available || Boolean(book.pages) ? <><View style={styles.pageNav}>
           <Pressable disabled={page <= 1} onPress={() => setPage(p => Math.max(1, p - 1))} style={[styles.navButton, page <= 1 && styles.disabled]}><Text style={styles.navText}>‹</Text></Pressable>
-          <Text style={styles.pageNumber}>Page {page} / {book.pages}</Text>
+          <Text style={styles.pageNumber}>{selected === 'mudariyya-witness-44' ? 'Distique' : 'Page'} {page} / {book.pages}</Text>
           <Pressable disabled={page >= (book.pages ?? 1)} onPress={() => setPage(p => Math.min(book.pages ?? p, p + 1))} style={[styles.navButton, page >= (book.pages ?? 1) && styles.disabled]}><Text style={styles.navText}>›</Text></Pressable>
         </View>
         <TextInput value={String(page)} onChangeText={v => { const n = Number(v.replace(/\D/g, '')); if (n >= 1 && n <= (book.pages ?? 1)) setPage(n); }} keyboardType="number-pad" style={styles.pageInput} /></> : null}
