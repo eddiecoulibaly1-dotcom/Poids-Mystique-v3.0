@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T01:47:43Z",
+  "work": "Al-Burda — commentaire d'al-Bājūrī",
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "pdfPage": 44,
+    "printedPage": "43 (indexé)",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=44",
+    "evidence": "Extraction arabe indexée, résultats de recherche web consultés le 18 décembre 2026."
+  },
+  "notes": [
+    {
+      "note": 43,
+      "associatedVerse": 43,
+      "source": "found_in_indexed_arabic_extraction",
+      "arabicTranscription": "transcribed",
+      "frenchTranslation": "draft_translated_from_arabic",
+      "comparison": "compared_to_indexed_source",
+      "validation": "pending_facsimile_and_independent_review",
+      "integration": "module_created_and_reader_wired",
+      "tests": "static_presence_only; automated_tests_pending"
+    },
+    {
+      "note": 44,
+      "associatedVerse": 44,
+      "source": "found_in_indexed_arabic_extraction",
+      "arabicTranscription": "transcribed",
+      "frenchTranslation": "draft_translated_from_arabic",
+      "comparison": "compared_to_indexed_source",
+      "validation": "pending_facsimile_and_independent_review",
+      "integration": "module_created_and_reader_wired",
+      "tests": "static_presence_only; automated_tests_pending"
+    },
+    {
+      "note": 45,
+      "associatedVerse": 45,
+      "source": "found_in_indexed_arabic_extraction",
+      "arabicTranscription": "transcribed",
+      "frenchTranslation": "draft_translated_from_arabic",
+      "comparison": "compared_to_indexed_source",
+      "validation": "pending_facsimile_and_independent_review",
+      "integration": "module_created_and_reader_wired",
+      "tests": "static_presence_only; automated_tests_pending"
+    }
+  ],
+  "summary": {
+    "transcribed": 3,
+    "translated": 3,
+    "compared": 3,
+    "finallyValidated": 0,
+    "integrated": 3,
+    "uncertainties": [
+      "Note 43: expression شطر الحسن and Joseph reference require source review.",
+      "Note 44: footnote and hadith attribution require verification.",
+      "All three notes require visual comparison with the page image."
+    ]
+  },
+  "completionRule": "No note is counted as finally validated until the Arabic facsimile, transcription, French translation, independent review, reader integration and tests are complete."
+}
