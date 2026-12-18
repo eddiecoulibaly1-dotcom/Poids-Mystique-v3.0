@@ -236,11 +236,11 @@ function Corpus({ onBack }: { onBack: () => void }) {
         <Text style={styles.muted}>Source : PDF page 40, pagination imprimée 38. La continuation explicative de la note 28 est rattachée au vers correspondant; vérification visuelle encore requise.</Text>
       </Card> : null}
       {selected === 'burda' ? <Card>
-        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — note 52 · vers 52 · témoin secondaire</Text>
+        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — note 52 · vers 53–54 du poème · témoins secondaires</Text>
         <Text style={styles.label}>Pagination du PDF primaire non établie</Text>
         <Text style={styles.arabicCorpusText}>{BAJURI_COMMENTARY_052.arabicVerse}</Text>
         <Text style={styles.arabicCorpusText}>{viewMode === 'french' ? BAJURI_COMMENTARY_052.french : BAJURI_COMMENTARY_052.arabicCommentary}</Text>
-        <Text style={styles.muted}>Source secondaire : Nafahāt al-Azhār, vol. 12, p. 201, citant al-Bājūrī. Extrait partiel; comparaison avec le PDF primaire et validation indépendante en attente. La suite non retrouvée n’est pas complétée.</Text>
+        <Text style={styles.muted}>Témoins secondaires : Nafahāt al-Azhār, vol. 12, p. 201, et Al-Zahra, p. 129–130, citant al-Bājūrī. La numérotation du témoin Al-Umda (52) diffère de celle du poème de la Library (53–54). La page du PDF primaire n’est pas établie; comparaison du fac-similé et validation indépendante en attente.</Text>
       </Card> : null}
       {selected !== 'barhout' && selected !== 'burda' && !(arabic && hasFrench) ? <Card>
         <Text style={styles.cardTitle}>Traduction française</Text>
