@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T03:51:00Z",
+  "updatedAt": "2026-12-18T05:44:00Z",
   "work": "Al-Burda — commentaire d’al-Bājūrī",
   "note": 46,
-  "associatedVerse": 45,
+  "associatedVerse": 46,
   "source": {
     "primary": "Bajuri_Sharh-alBurda_2.pdf; expected continuation begins on preceding page and continues at PDF p.45; exact primary page transcription pending.",
     "secondary": "Al-Zahra fi radd ghuluw al-Burda, PDF p.107; explicitly attributes the Arabic passage to al-Bājūrī and cites Hashiyat al-Bajuri p.28.",
@@ -16,5 +16,10 @@
   "validation": "not_validated",
   "integration": "src/asset/bajuriCommentary046.ts; App.tsx PDF p.45 card, Original/French",
   "tests": "static_presence_only; automated_tests_pending",
-  "uncertainty": "Do not treat the secondary quotation as a completed primary transcription. Confirm exact wording and extent against Bajuri_Sharh-alBurda_2.pdf."
+  "uncertainty": "Do not treat the secondary quotation as a completed primary transcription. Confirm exact wording and extent against Bajuri_Sharh-alBurda_2.pdf.",
+  "alignmentAudit": {
+    "source": "Bajuri_Sharh-alBurda_2.pdf, PDF pages 44–45; poem headers and commentary labels explicitly show matching numbers",
+    "finding": "Earlier -1 mapping was erroneous; note number matches the poem verse number for these records.",
+    "status": "corrected; visual facsimile review still pending"
+  }
 }
