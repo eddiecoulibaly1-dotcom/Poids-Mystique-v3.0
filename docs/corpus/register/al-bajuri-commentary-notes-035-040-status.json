@@ -8,7 +8,7 @@
   "items": [
     {
       "note": 35,
-      "associatedVerse": 37,
+      "associatedVerse": 35,
       "source": "PDF p.42, ligne 941",
       "arabicTranscription": "complete_from_indexed_arabic; facsimile_pending",
       "frenchTranslation": "draft_complete_directly_from_arabic",
@@ -19,7 +19,7 @@
     },
     {
       "note": 36,
-      "associatedVerse": 38,
+      "associatedVerse": 36,
       "source": "PDF p.42, lines 943 and 956",
       "arabicTranscription": "complete_from_indexed_arabic",
       "frenchTranslation": "draft_complete_directly_from_arabic",
@@ -30,7 +30,7 @@
     },
     {
       "note": 37,
-      "associatedVerse": 39,
+      "associatedVerse": 37,
       "source": "PDF p.42, line 957–958",
       "arabicTranscription": "complete_from_indexed_arabic",
       "frenchTranslation": "draft_complete_directly_from_arabic",
@@ -41,7 +41,7 @@
     },
     {
       "note": 38,
-      "associatedVerse": 40,
+      "associatedVerse": 38,
       "source": "PDF p.42, line 959",
       "arabicTranscription": "complete_from_indexed_arabic",
       "frenchTranslation": "draft_complete_directly_from_arabic",
@@ -52,7 +52,7 @@
     },
     {
       "note": 39,
-      "associatedVerse": 41,
+      "associatedVerse": 39,
       "source": "PDF p.42, line 961",
       "arabicTranscription": "complete_from_indexed_arabic",
       "frenchTranslation": "draft_complete_directly_from_arabic",
@@ -63,7 +63,7 @@
     },
     {
       "note": 40,
-      "associatedVerse": 42,
+      "associatedVerse": 40,
       "source": "PDF p.42, lines 962 and 966",
       "arabicTranscription": "complete_from_indexed_arabic",
       "frenchTranslation": "draft_complete_directly_from_arabic",
@@ -71,6 +71,30 @@
       "validation": "pending_facsimile_and_lexical_review",
       "integration": "module and App.tsx PDF page 42",
       "tests": "not_run"
+    },
+    {
+      "note": 41,
+      "associatedVerse": 41,
+      "source": "PDF p.42, indexed Arabic lines 967 and 980–981",
+      "arabicTranscription": "complete_from_indexed_arabic; facsimile_pending",
+      "frenchTranslation": "draft_complete_directly_from_arabic",
+      "comparison": "Les deux interprétations du référent de la science et du jugement sont maintenues. L'explication graphique du point et de la marque est traduite sans la réduire.",
+      "validation": "pending_facsimile_visual_check_and_independent_review",
+      "integration": "module and App.tsx PDF page 42",
+      "tests": "not_run",
+      "uncertainty": "Le terme شكلة est rendu par « marque » de façon provisoire; vérifier la terminologie calligraphique sur le fac-similé."
+    },
+    {
+      "note": 42,
+      "associatedVerse": 42,
+      "source": "PDF p.42, indexed Arabic lines 967 and 980–981",
+      "arabicTranscription": "complete_from_indexed_arabic; facsimile_pending",
+      "frenchTranslation": "draft_complete_directly_from_arabic",
+      "comparison": "La distinction entre qualités intérieures (khuluq) et qualités extérieures (ṣūra) est conservée. La graphie du vers est normalisée en « تم » selon la lecture poétique connue; l'extraction indexée donne une séquence OCR ambiguë (« ثم »), signalée ci-dessous.",
+      "validation": "pending_facsimile_visual_check_and_independent_review",
+      "integration": "module and App.tsx PDF page 42",
+      "tests": "not_run",
+      "uncertainty": "L'extraction indexée de l'hémistiche donne « ثم معناه » au lieu de « تم معناه »; la transcription du vers doit être vérifiée sur l'image avant validation."
     }
   ],
   "uncertainties": [
@@ -79,5 +103,5 @@
     "Note 37's list of intercessions requires independent theological review.",
     "Note 40's al-Qamus lemma spelling requires visual check."
   ],
-  "completion": "Six new draft notes transcribed and translated from Arabic; none finally validated."
+  "completion": "Eight draft notes (35–42) transcribed and translated from Arabic; none finally validated."
 }
