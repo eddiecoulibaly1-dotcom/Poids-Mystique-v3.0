@@ -1,4 +1,4 @@
-/** Al-Bajuri commentary notes 47–51, Arabic indexed extraction, PDF p.45 / printed p.44. Facsimile comparison pending. */
+/** Al-Bajuri commentary notes 47–57, Arabic indexed extraction, PDF p.45 / printed p.44. Facsimile comparison pending. */
 export const BAJURI_COMMENTARY_047_051 = {
   source: "Bajuri_Sharh-alBurda_2.pdf",
   pdfPage: 45,
@@ -54,6 +54,58 @@ export const BAJURI_COMMENTARY_047_051 = {
       comparison: "La réserve « dans ce monde » et son opposition à l'au-delà sont conservées. La glose de الحلم est traduite comme une comparaison au rêve, conformément à l'explication fournie.",
       validation: "pending_facsimile_visual_check_and_independent_review",
       uncertainty: "La vocalisation de تسلوا et la portée exacte de الحلم demandent un contrôle sur l'image de la page."
+    }
+
+    ,
+    {
+      note: 53,
+      associatedVerse: 53,
+      arabicVerse: "وَكُلُّ آيٍ أَتَى الرُّسُلُ الْكِرَامُ بِهَا فَإِنَّمَا اتَّصَلَتْ مِنْ نُورِهِمِ",
+      arabicCommentary: "قوله: «وكل أتى الرسل إلخ» جمع آية بمعنى المعجزة، والرسل: جمع رسول، والكرام: جمع كريم، والمراد بنوره معجزاته، ويصح حمله على النور المحمدي الذي هو أصل المخلوقات كلها.",
+      french: "À propos de « tous les signes que les nobles messagers ont apportés », le commentateur précise que āy désigne les miracles, pluriel de āya au sens de miracle ; rusul est le pluriel de rasūl et al-kirām celui de karīm. Par « sa lumière », il entend ses miracles. Il indique également qu'on peut comprendre cette expression comme la Lumière muhammadienne, qu'il présente comme l'origine de toutes les créatures.",
+      comparison: "Transcription tirée de l'extraction arabe du PDF primaire, PDF p.45 / pagination imprimée p.44. Le commentaire distingue explicitement le sens de miracle et l'interprétation par la Lumière muhammadienne.",
+      validation: "primary_indexed_text_transcribed; visual_facsimile_and_independent_review_pending",
+      uncertainty: "La proposition sur la Lumière muhammadienne est rapportée comme une interprétation possible du commentateur, non comme une formulation unanimement établie."
+    },
+    {
+      note: 54,
+      associatedVerse: 54,
+      arabicVerse: "فَإِنَّهُ شَمْسُ فَضْلٍ هُمْ كَوَاكِبُهَا يُظْهِرْنَ أَنْوَارَهَا لِلنَّاسِ فِي الظُّلَمِ",
+      arabicCommentary: "أي فإنه كالشمس في الفضل، وقوله: «هم كواكبها» أي الرسل: كواكب الشمس، أي مثل كواكبها، وكما أن الشمس إذا بدت لم يبق أثر للكواكب، فكذلك شريعته صلى الله عليه وسلم لما بدت نسخت غيرها من سائر الشرائع.",
+      french: "Le commentateur explique : il est semblable au soleil par son excellence. L'expression « ils sont ses astres » désigne les messagers, comparés aux astres du soleil. De même que, lorsque le soleil apparaît, les astres ne laissent plus voir leur trace, de même sa Loi ﷺ, lorsqu'elle s'est manifestée, a abrogé les autres lois.",
+      comparison: "Le commentaire primaire confirme la comparaison soleil/astres et explicite le rapport avec les autres messagers et leurs lumières. La traduction suit le texte arabe sans recours à une traduction anglaise.",
+      validation: "primary_indexed_text_transcribed_and_translated; visual_facsimile_and_independent_review_pending",
+      uncertainty: "La portée historique et théologique de l'affirmation sur l'abrogation des autres lois est attribuée au commentateur."
+    },
+    {
+      note: 55,
+      associatedVerse: 55,
+      arabicVerse: "أَكْرِمْ بِخَلْقِ نَبِيٍّ زَانَهُ خُلُقٌ بِالْحُسْنِ مُشْتَمِلٌ بِالْبِشْرِ مُتَّسِمِ",
+      arabicCommentary: "قوله: «أكرم بخلق نبي إلخ» أي ما أكرم خلق نبي إلخ، وهو الخلق بفتح الخاء وسكون اللام، وقوله: «زانه خلق» أي حسنته خلق بضم الخاء واللام، بمعنى زاده حسنا. وقوله: «بالحسن مشتمل بالبشر متسم» أي متصف بالحسن، فاشتماله به من اشتمال الموصوف بالصفة، متصف بالبشر، وهو بشاشة الوجه وطلاقة.",
+      french: "À propos de « quelle noble apparence que celle d'un prophète qu'une qualité morale embellit », le commentateur explique que le premier khulq, avec khāʾ ouverte et lām quiescent, désigne la forme et l'apparence ; le second khuluq, avec les deux lettres vocalisées, désigne le caractère. « Une qualité morale l'a embelli » signifie qu'elle a accru sa beauté. « Enveloppé de beauté et marqué par la bonne humeur » signifie qu'il est caractérisé par la beauté et par la gaieté : visage radieux et expression avenante.",
+      comparison: "Les deux sens de خلق sont distingués selon la vocalisation indiquée par le commentaire : apparence physique puis caractère. بشر est rendu ici par la gaieté et l'amabilité du visage.",
+      validation: "primary_indexed_text_transcribed_and_translated; visual_facsimile_and_independent_review_pending",
+      uncertainty: "La vocalisation du premier et du second خلق doit être contrôlée sur le fac-similé."
+    },
+    {
+      note: 56,
+      associatedVerse: 56,
+      arabicVerse: "كَالزَّهْرِ فِي تَرَفٍ وَالْبَدْرِ فِي شَرَفٍ وَالْبَحْرِ فِي كَرَمٍ وَالدَّهْرِ فِي هِمَمِ",
+      arabicCommentary: "الزهر: نور النبات بفتح النون، والترف: بفتح التاء والراء: النعومة، والبدْر: هو القمر ليلة كماله، وهي ليلة أربعة عشر. والشرف بفتح الشين والراء: العلو. وكرم البحر المذكور في قوله تعالى: «وهو الذي سخر البحر لتأكلوا منه لحما طريا وتستخرجوا منه حلية تلبسونها»، والدهر: الزمن، والهمم: جمع همة وهي العزم على الشيء والإرادة له.",
+      french: "Al-zahr désigne la fleur ou l'éclat de la végétation ; al-taraf, ici vocalisé avec fatḥa sur le tāʾ et le rāʾ, signifie la douceur et la délicatesse. Al-badr est la pleine lune, celle de la quatorzième nuit ; al-sharaf signifie l'élévation. La générosité de la mer est illustrée par le verset évoquant les biens que l'on en tire : nourriture et parure. Al-dahr désigne le temps, et al-himam est le pluriel de himma : résolution et volonté tendues vers une chose.",
+      comparison: "Les définitions lexicales sont conservées dans l'ordre du commentaire : fleur, délicatesse, pleine lune, élévation, générosité marine, temps, résolution.",
+      validation: "primary_indexed_text_transcribed_and_translated; visual_facsimile_and_independent_review_pending",
+      uncertainty: "Le premier terme est transmis dans l'extraction comme الزهر ; sa vocalisation exacte et la nuance entre fleur et éclat végétal restent à vérifier visuellement."
+    },
+    {
+      note: 57,
+      associatedVerse: 57,
+      arabicVerse: "كَأَنَّهُ وَهْوَ فَرْدٌ مِنْ جَلَالَتِهِ فِي عَسْكَرٍ حِينَ تَلْقَاهُ وَفِي حَشَمِ",
+      arabicCommentary: "وتقدير البيت: كأنه حين تلقاه وهو فرد مثل حاله وهو محاط بجيشه وحشمه، وذلك من مهابته. جلالته: العظمة، والعسكر: الجيش، والحشم: الخدم.",
+      french: "La construction sous-entendue du vers est : lorsque tu le rencontres seul, il semble être dans le même état que lorsqu'il est entouré de son armée et de sa suite ; cela tient à l'impression de majesté qu'il inspire. Jalālatuhu signifie sa grandeur ; al-ʿaskar, l'armée ; et al-ḥasham, les serviteurs ou membres de sa suite.",
+      comparison: "Le commentateur explicite la comparaison implicite entre sa présence solitaire et celle d'un homme entouré de son armée et de sa suite. Les trois termes lexicaux sont traduits séparément.",
+      validation: "primary_indexed_text_transcribed_and_translated; visual_facsimile_and_independent_review_pending",
+      uncertainty: "La traduction de حشم par « suite » est contextuelle ; le commentaire le définit littéralement comme les serviteurs."
     }
   ]
 } as const;
