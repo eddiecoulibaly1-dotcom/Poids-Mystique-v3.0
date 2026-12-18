@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T03:51:00Z",
+  "updatedAt": "2026-12-18T04:46:00Z",
   "branch": "dev/bajuri-commentary-notes-043-045-pdf44-ar-fr-2026-12-18-0147",
   "policy": {
     "production": "untouched",
@@ -1566,11 +1566,21 @@
       "validation": "0/5 final",
       "integration": "reader wired; associatedVerse corrected to 46–50"
     },
-    "tests": "Static key/register checks only; TypeScript, RTL, navigation, selector and regression not executed."
+    "tests": "Static source and reader wiring only; automated TypeScript, RTL, navigation, selector and regression tests not run.",
+    "note52": {
+      "source": "Nafahat al-Azhar, vol.12, p.201, quoting al-Bajuri; primary PDF page not established",
+      "associatedVerse": 52,
+      "arabicTranscription": "partial secondary-witness transcription",
+      "frenchTranslation": "draft translated directly from Arabic",
+      "comparison": "verse 52 confirmed against al-Umda text page 6; quote matched to secondary witness",
+      "validation": "pending primary PDF facsimile and independent review",
+      "integration": "module rendered in App.tsx as a separately labelled secondary-witness card; no primary page number assigned",
+      "tests": "not run"
+    }
   },
   "latestBranchHead": "pending",
   "latestBranchHeadNote": "This is the commit immediately preceding the final status-register commit 149ace280aa8494d5c6a2bc70d54e188bea56f87; see branch HEAD for the final ref.",
-  "currentDevelopmentBranch": "dev/bajuri-commentary-verse-alignment-audit-2026-12-18-0351",
+  "currentDevelopmentBranch": "dev/bajuri-note-052-secondary-witness-ar-fr-2026-12-18-0446",
   "verseAlignmentCorrection": {
     "updatedAt": "2026-12-18T03:51:00Z",
     "source": "Al-Umda fi I'rab al-Burda, Khzanah text pages 5–6",
@@ -1602,9 +1612,8 @@
     "status": "cross-reference correction committed; commentary note 46 still missing; no new translation counted; all affected notes remain unvalidated pending facsimile and independent review."
   },
   "latestBranchAudit": {
-    "branch": "dev/bajuri-commentary-verse-alignment-audit-2026-12-18-0351",
-    "baseBranch": "dev/bajuri-commentary-notes-047-051-pdf45-ar-fr-2026-12-18-0251",
-    "purpose": "Correct note-to-poem-verse cross-references using independent Arabic numbering",
+    "branch": "dev/bajuri-note-052-secondary-witness-ar-fr-2026-12-18-0446",
+    "baseBranch": "dev/bajuri-commentary-verse-alignment-audit-2026-12-18-0351",
     "status": "development only; no merge; main/release/production untouched"
   }
 }
