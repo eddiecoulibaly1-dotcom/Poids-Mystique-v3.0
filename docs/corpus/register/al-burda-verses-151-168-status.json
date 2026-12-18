@@ -44,7 +44,7 @@
       "comparison": "primary_docx_plus_secondary_arabic_witnesses",
       "validation": "pending_independent_editorial_review",
       "integration": "existing_original_french_dictionary_reader",
-      "tests": "not_run"
+      "tests": "GitHub Actions run 50289525751: npm install succeeded; npm run typecheck succeeded; npm run test:engine succeeded; Android export in progress; RTL/navigation/visual selector/regression not covered by workflow."
     },
     "152": {
       "source": "found_native_docx_xml",
@@ -53,7 +53,7 @@
       "comparison": "primary_docx_plus_secondary_arabic_witnesses",
       "validation": "pending_independent_editorial_review",
       "integration": "existing_original_french_dictionary_reader",
-      "tests": "not_run"
+      "tests": "GitHub Actions run 50289525751: npm install succeeded; npm run typecheck succeeded; npm run test:engine succeeded; Android export in progress; RTL/navigation/visual selector/regression not covered by workflow."
     },
     "153": {
       "source": "found_native_docx_xml",
@@ -62,7 +62,7 @@
       "comparison": "primary_docx_plus_secondary_arabic_witnesses",
       "validation": "pending_independent_editorial_review",
       "integration": "existing_original_french_dictionary_reader",
-      "tests": "not_run"
+      "tests": "GitHub Actions run 50289525751: npm install succeeded; npm run typecheck succeeded; npm run test:engine succeeded; Android export in progress; RTL/navigation/visual selector/regression not covered by workflow."
     },
     "154": {
       "source": "found_native_docx_xml",
@@ -71,7 +71,7 @@
       "comparison": "primary_docx_plus_secondary_arabic_witnesses",
       "validation": "pending_independent_editorial_review",
       "integration": "existing_original_french_dictionary_reader",
-      "tests": "not_run"
+      "tests": "GitHub Actions run 50289525751: npm install succeeded; npm run typecheck succeeded; npm run test:engine succeeded; Android export in progress; RTL/navigation/visual selector/regression not covered by workflow."
     },
     "155": {
       "source": "found_native_docx_xml",
@@ -80,7 +80,7 @@
       "comparison": "primary_docx_plus_secondary_arabic_witnesses",
       "validation": "pending_independent_editorial_review",
       "integration": "existing_original_french_dictionary_reader",
-      "tests": "not_run"
+      "tests": "GitHub Actions run 50289525751: npm install succeeded; npm run typecheck succeeded; npm run test:engine succeeded; Android export in progress; RTL/navigation/visual selector/regression not covered by workflow."
     },
     "156": {
       "source": "found_native_docx_xml",
@@ -89,7 +89,7 @@
       "comparison": "primary_docx_plus_secondary_arabic_witnesses",
       "validation": "pending_independent_editorial_review",
       "integration": "existing_original_french_dictionary_reader",
-      "tests": "not_run"
+      "tests": "GitHub Actions run 50289525751: npm install succeeded; npm run typecheck succeeded; npm run test:engine succeeded; Android export in progress; RTL/navigation/visual selector/regression not covered by workflow."
     },
     "157": {
       "source": "found_native_docx_xml",
@@ -98,7 +98,7 @@
       "comparison": "primary_docx_plus_secondary_arabic_witnesses",
       "validation": "pending_independent_editorial_review",
       "integration": "existing_original_french_dictionary_reader",
-      "tests": "not_run"
+      "tests": "GitHub Actions run 50289525751: npm install succeeded; npm run typecheck succeeded; npm run test:engine succeeded; Android export in progress; RTL/navigation/visual selector/regression not covered by workflow."
     },
     "158": {
       "source": "found_native_docx_xml",
@@ -107,7 +107,7 @@
       "comparison": "primary_docx_plus_secondary_arabic_witnesses",
       "validation": "pending_independent_editorial_review",
       "integration": "existing_original_french_dictionary_reader",
-      "tests": "not_run"
+      "tests": "GitHub Actions run 50289525751: npm install succeeded; npm run typecheck succeeded; npm run test:engine succeeded; Android export in progress; RTL/navigation/visual selector/regression not covered by workflow."
     },
     "159": {
       "source": "found_native_docx_xml",
@@ -116,7 +116,7 @@
       "comparison": "primary_docx_plus_secondary_arabic_witnesses",
       "validation": "pending_independent_editorial_review",
       "integration": "existing_original_french_dictionary_reader",
-      "tests": "not_run"
+      "tests": "GitHub Actions run 50289525751: npm install succeeded; npm run typecheck succeeded; npm run test:engine succeeded; Android export in progress; RTL/navigation/visual selector/regression not covered by workflow."
     },
     "160": {
       "source": "found_native_docx_xml",
@@ -125,7 +125,7 @@
       "comparison": "primary_docx_plus_secondary_arabic_witnesses",
       "validation": "pending_independent_editorial_review",
       "integration": "existing_original_french_dictionary_reader",
-      "tests": "not_run"
+      "tests": "GitHub Actions run 50289525751: npm install succeeded; npm run typecheck succeeded; npm run test:engine succeeded; Android export in progress; RTL/navigation/visual selector/regression not covered by workflow."
     },
     "161": {
       "source": "found_native_docx_xml",
@@ -134,7 +134,7 @@
       "comparison": "primary_docx_plus_secondary_arabic_witnesses",
       "validation": "pending_independent_editorial_review",
       "integration": "existing_original_french_dictionary_reader",
-      "tests": "not_run"
+      "tests": "GitHub Actions run 50289525751: npm install succeeded; npm run typecheck succeeded; npm run test:engine succeeded; Android export in progress; RTL/navigation/visual selector/regression not covered by workflow."
     }
   },
   "additionalVerses": {
@@ -233,5 +233,14 @@
   },
   "preview": "not deployed",
   "apk": "unavailable; no build/download/integrity check",
-  "production": "untouched"
+  "production": "untouched",
+  "workflow": {
+    "runId": 50289525751,
+    "url": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/50289525751",
+    "typecheck": "success",
+    "engineTests": "success",
+    "androidExport": "in_progress",
+    "easBuild": "pending",
+    "apkDownload": "pending"
+  }
 }
