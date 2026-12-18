@@ -224,7 +224,13 @@
     "https://thahabi.org/book/6896/read/202",
     "https://poetsgate.com/poem.php?pm=14575"
   ],
-  "commits": {},
+  "commits": {
+    "initialFrenchRestore": "cbdb58e4173922e406b6d9ffe792c82d1dd1c532",
+    "finalFrenchRefinement": "021fe5a7c660b0558ecb5c7bf0605a18df7f12d9",
+    "report": "f5659578d314dcaadcf7ce3997413b0a222b0169",
+    "register": "effd64924bc26951178ff43704d6dafd3ebc3f7e",
+    "generalRegister": "3a3e25958764c9affe01d104dbfd8681d2c36647"
+  },
   "preview": "not deployed",
   "apk": "unavailable; no build/download/integrity check",
   "production": "untouched"
