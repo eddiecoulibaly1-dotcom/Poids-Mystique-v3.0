@@ -37,7 +37,7 @@ export const CORPUS: CorpusBook[] = [
     title: 'Al-Burda',
     subtitle: 'الكواكب الدرية في مدح خير البرية — القصيدة البردة',
     pages: 73,
-    source: 'Al Bourda.docx — Al-Burda, 161 vers principaux et 7 vers additionnels (168 clés dictionnaire). Commentaire d’al-Bājūrī : notes 11–62 documentées; note 52 étendue aux vers 53–54 à partir de témoins secondaires; notes 53–57 et 58–62 transcrites/traduites depuis les extractions arabes indexées du PDF primaire, intégrées dans le lecteur Original/Français aux pages PDF 45 et 47–48. La note 61 est raccordée sur deux pages. Fac-similés et relecture indépendante restent à confirmer pour ces lots; note 46 à reprendre car sa glose commence sur la page précédente; les notes manquantes et le commentaire complet restent à intégrer et valider. Poème intégral et commentaire complet restent à intégrer et valider.',
+    source: 'Al Bourda.docx — Al-Burda, 161 vers principaux et 7 vers additionnels (168 clés dictionnaire). Commentaire d’al-Bājūrī : notes 11–62 documentées; note 52 étendue aux vers 53–54 à partir de témoins secondaires; notes 53–57, 58–62 et 63–67 transcrites/traduites depuis les extractions arabes indexées du PDF primaire, intégrées dans le lecteur Original/Français aux pages PDF 45 et 47–49. La note 61 est raccordée sur deux pages. Fac-similés et relecture indépendante restent à confirmer pour ces lots; note 46 à reprendre car sa glose commence sur la page précédente; les notes manquantes et le commentaire complet restent à intégrer et valider. Poème intégral et commentaire complet restent à intégrer et valider.',
     file: 'Al Bourda.docx',
     available: false
   },
