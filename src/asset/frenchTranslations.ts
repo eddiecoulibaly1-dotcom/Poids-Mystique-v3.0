@@ -234,7 +234,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     18: "Autant que Dieu réduit à néant ce qui existe et fait exister ce qui n’existait pas : une prière perpétuelle, sans limite.",
     19: "Une prière qui embrasse le dénombrement et l’ensemble des âges, qui circonscrit toute limite sans rien omettre ni laisser.",
     20: "Elle n’a ni terme ni fin, ô Magnifique ; elle n’a aucune échéance qui puisse être atteinte et comptée.",
-    21: "Et autant que plusieurs fois le nombre déjà mentionné, multiplié encore par ses multiples, ô Toi qui détiens la puissance.",
+    21: "Et autant que le nombre des multiples de tout ce qui a déjà été dénombré, augmenté du double de ces multiples, ô Toi qui détiens la puissance.",
     22: "Selon ce que Tu aimes et agrées, mon Seigneur, et conformément à l’ordre que Tu nous as donné de prier ; Tu en as le pouvoir.",
     23: "Ajoute-y les salutations, selon le nombre déjà évoqué, mon Seigneur ; multiplie ces deux dons, car Ta grâce est immense.",
     24: "Tout cela est multiplié par le droit qui T’est dû, selon les souffles de Tes créatures, qu’ils soient peu nombreux ou nombreux. (Traduction littérale de مضروب بحقك في أنفاس خلقك ; la portée exacte de بحقك reste à vérifier dans un commentaire.)",
