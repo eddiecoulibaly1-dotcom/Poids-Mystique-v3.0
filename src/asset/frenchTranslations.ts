@@ -25,6 +25,17 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     18: 'Ne cherche donc pas à briser son appétit par les péchés : la nourriture ne fait qu’accroître l’appétit du glouton.',
     19: 'L’âme est comme un enfant : si tu le laisses sans discipline, il grandit en aimant la tétée ; si tu le sevrer, il se laisse sevrer.',
     20: 'Détourne donc son désir et prends garde à ne pas lui en confier la conduite : le désir, lorsqu’il domine, rend sourd ou déshonore. [Le double emploi de يُصِمْ / يَصِمِ est à confirmer.]'
+    // Vers 21–30 : traduction de travail établie depuis l'arabe ; nuances lexicales signalées dans le registre.
+    21: 'Surveille-la tandis qu’elle paît dans les œuvres ; si elle trouve le pâturage à son goût, ne la laisse pas s’y livrer.',
+    22: 'Que de plaisirs séduisants pour l’homme se révèlent meurtriers, sans qu’il se rende compte que le poison se cache dans la graisse.',
+    23: 'Méfie-toi des pièges subtils de la faim comme de la satiété : une faim extrême peut être pire que la surcharge.',
+    24: 'Fais couler les larmes d’un œil rempli de choses interdites et impose-toi la diète du remords.',
+    25: 'Oppose-toi à l’âme et à Satan, désobéis-leur ; même s’ils te prodiguent un conseil sincère, tiens-les pour suspects.',
+    26: 'Ne leur obéis ni comme à une partie adverse ni comme à un arbitre : tu connais la ruse de l’adversaire et celle de l’arbitre.',
+    27: 'Je demande pardon à Dieu pour une parole sans acte : par elle, j’ai attribué une descendance à celui qui est stérile. [Image poétique conservée littéralement.]',
+    28: 'Je t’ai ordonné le bien sans m’y conformer ; je ne me suis pas tenu droit : comment ma parole pourrait-elle te dire de l’être ?',
+    29: 'Je n’ai pas pris de provisions surérogatoires avant la mort ; je n’ai accompli que les prières obligatoires et je n’ai pas jeûné.',
+    30: 'J’ai lésé la tradition de celui qui veillait dans l’obscurité, jusqu’à ce que ses pieds se plaignent de douleur et enflent.'
   },
   'al-mudariyya': {
     1: "Ô Seigneur, répands Tes bénédictions sur l’Élu issu de Muḍar, sur les prophètes et sur tous les messagers, aussi longtemps qu’ils sont évoqués.",
