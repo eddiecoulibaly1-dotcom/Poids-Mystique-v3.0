@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "work": "Al-Burda — commentaire d'al-Bājūrī",
+  "range": {
+    "notes": [
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "associatedVerses": [
+      68,
+      69,
+      70,
+      71,
+      72
+    ]
+  },
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "pdfPages": [
+      49,
+      50
+    ],
+    "printedPages": [
+      48,
+      49
+    ],
+    "method": "extraction arabe indexée; comparaison visuelle du fac-similé en attente",
+    "urls": [
+      "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=49",
+      "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=50"
+    ]
+  },
+  "entries": [
+    {
+      "note": 68,
+      "source": "extraction arabe indexée du PDF primaire",
+      "arabicTranscription": "effectuée",
+      "frenchTranslation": "traduite directement depuis l’arabe",
+      "comparison": "alignée au vers correspondant",
+      "validation": "en attente de collation visuelle et relecture philologique indépendante",
+      "integration": "documentation de lot uniquement; lecteur non modifié",
+      "tests": "non exécutés"
+    },
+    {
+      "note": 69,
+      "source": "extraction arabe indexée du PDF primaire",
+      "arabicTranscription": "effectuée",
+      "frenchTranslation": "traduite directement depuis l’arabe",
+      "comparison": "alignée au vers correspondant",
+      "validation": "en attente de collation visuelle et relecture philologique indépendante",
+      "integration": "documentation de lot uniquement; lecteur non modifié",
+      "tests": "non exécutés"
+    },
+    {
+      "note": 70,
+      "source": "extraction arabe indexée du PDF primaire",
+      "arabicTranscription": "effectuée",
+      "frenchTranslation": "traduite directement depuis l’arabe",
+      "comparison": "alignée au vers correspondant",
+      "validation": "en attente de collation visuelle et relecture philologique indépendante",
+      "integration": "documentation de lot uniquement; lecteur non modifié",
+      "tests": "non exécutés"
+    },
+    {
+      "note": 71,
+      "source": "extraction arabe indexée du PDF primaire",
+      "arabicTranscription": "effectuée",
+      "frenchTranslation": "traduite directement depuis l’arabe",
+      "comparison": "alignée au vers correspondant",
+      "validation": "en attente de collation visuelle et relecture philologique indépendante",
+      "integration": "documentation de lot uniquement; lecteur non modifié",
+      "tests": "non exécutés"
+    },
+    {
+      "note": 72,
+      "source": "extraction arabe indexée du PDF primaire",
+      "arabicTranscription": "effectuée",
+      "frenchTranslation": "traduite directement depuis l’arabe",
+      "comparison": "alignée au vers correspondant",
+      "validation": "en attente de collation visuelle et relecture philologique indépendante",
+      "integration": "documentation de lot uniquement; lecteur non modifié",
+      "tests": "non exécutés"
+    }
+  ],
+  "summary": {
+    "source": 5,
+    "arabicTranscription": 5,
+    "frenchTranslation": 5,
+    "comparison": 5,
+    "validated": 0,
+    "integrated": 0,
+    "tests": "non exécutés"
+  },
+  "caveats": [
+    "La traduction reprend les affirmations du commentateur comme contenu de sa glose, non comme validation historique indépendante.",
+    "Fac-similé non collationné visuellement."
+  ]
+}
