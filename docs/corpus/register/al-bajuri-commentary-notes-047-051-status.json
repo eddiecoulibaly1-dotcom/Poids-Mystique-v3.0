@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T02:51:34Z",
+  "work": "Al-Burda — commentaire d'al-Bājūrī",
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "pdfPage": 45,
+    "printedPage": 44,
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=45",
+    "evidence": "Extraction arabe indexée consultée le 18 décembre 2026; résultat contenant les gloses 47–51."
+  },
+  "notes": [
+    {
+      "note": 47,
+      "associatedVerse": 47,
+      "source": "found_in_indexed_arabic_extraction",
+      "arabicTranscription": "transcribed_from_arabic_extraction",
+      "frenchTranslation": "draft_translated_directly_from_arabic",
+      "comparison": "compared_to_indexed_arabic_commentary_and_poem_verse",
+      "validation": "pending_facsimile_visual_check_and_independent_review",
+      "integration": "module_created_and_App_tsx_page45_original_french_card_wired",
+      "tests": "static_presence_only; automated_typecheck_RTL_navigation_selector_regression_pending"
+    },
+    {
+      "note": 48,
+      "associatedVerse": 48,
+      "source": "found_in_indexed_arabic_extraction",
+      "arabicTranscription": "transcribed_from_arabic_extraction",
+      "frenchTranslation": "draft_translated_directly_from_arabic",
+      "comparison": "compared_to_indexed_arabic_commentary_and_poem_verse",
+      "validation": "pending_facsimile_visual_check_and_independent_review",
+      "integration": "module_created_and_App_tsx_page45_original_french_card_wired",
+      "tests": "static_presence_only; automated_typecheck_RTL_navigation_selector_regression_pending"
+    },
+    {
+      "note": 49,
+      "associatedVerse": 49,
+      "source": "found_in_indexed_arabic_extraction",
+      "arabicTranscription": "transcribed_from_arabic_extraction",
+      "frenchTranslation": "draft_translated_directly_from_arabic",
+      "comparison": "compared_to_indexed_arabic_commentary_and_poem_verse",
+      "validation": "pending_facsimile_visual_check_and_independent_review",
+      "integration": "module_created_and_App_tsx_page45_original_french_card_wired",
+      "tests": "static_presence_only; automated_typecheck_RTL_navigation_selector_regression_pending"
+    },
+    {
+      "note": 50,
+      "associatedVerse": 50,
+      "source": "found_in_indexed_arabic_extraction",
+      "arabicTranscription": "transcribed_from_arabic_extraction",
+      "frenchTranslation": "draft_translated_directly_from_arabic",
+      "comparison": "compared_to_indexed_arabic_commentary_and_poem_verse",
+      "validation": "pending_facsimile_visual_check_and_independent_review",
+      "integration": "module_created_and_App_tsx_page45_original_french_card_wired",
+      "tests": "static_presence_only; automated_typecheck_RTL_navigation_selector_regression_pending"
+    },
+    {
+      "note": 51,
+      "associatedVerse": 51,
+      "source": "found_in_indexed_arabic_extraction",
+      "arabicTranscription": "transcribed_from_arabic_extraction",
+      "frenchTranslation": "draft_translated_directly_from_arabic",
+      "comparison": "compared_to_indexed_arabic_commentary_and_poem_verse",
+      "validation": "pending_facsimile_visual_check_and_independent_review",
+      "integration": "module_created_and_App_tsx_page45_original_french_card_wired",
+      "tests": "static_presence_only; automated_typecheck_RTL_navigation_selector_regression_pending"
+    }
+  ],
+  "summary": {
+    "transcribed": 5,
+    "translated": 5,
+    "compared": 5,
+    "finallyValidated": 0,
+    "integrated": 5,
+    "uncertainties": [
+      "Note 47: theological passage on recited and unrecited Qur'an requires philological review.",
+      "Note 49: rare lexeme المنْتَحِم and its vocalization require lexicon/facsimile check.",
+      "Note 50: vocalization of أمم requires image check.",
+      "Note 51: vocalization of تسلوا and meaning of الحلم require image check.",
+      "All five notes need visual comparison against page 45 facsimile."
+    ]
+  },
+  "completionRule": "No note is finally validated until facsimile comparison, independent review, application integration and relevant tests are complete."
+}
