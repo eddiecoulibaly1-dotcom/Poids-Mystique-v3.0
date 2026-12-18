@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T20:46:00Z",
+  "work": "Al-Burda — commentaire d'al-Bājūrī",
+  "source": {
+    "primary": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=50",
+    "pdfPage": 50,
+    "printedPage": 49,
+    "sourceMode": "indexed Arabic extraction; facsimile comparison pending"
+  },
+  "entries": [
+    {
+      "note": 73,
+      "associatedVerse": 73,
+      "source": "primary PDF indexed extraction retrieved",
+      "arabicTranscription": "complete_from_indexed_extraction",
+      "frenchTranslation": "translated directly from Arabic",
+      "comparison": "aligned to verse and commentary",
+      "validation": "pending_visual_facsimile_and_independent_review",
+      "integration": "documentation only; app pending",
+      "tests": "not run"
+    },
+    {
+      "note": 74,
+      "associatedVerse": 74,
+      "source": "primary PDF indexed extraction retrieved",
+      "arabicTranscription": "complete_from_indexed_extraction",
+      "frenchTranslation": "translated directly from Arabic",
+      "comparison": "aligned to verse and commentary",
+      "validation": "pending_visual_facsimile_and_independent_review",
+      "integration": "documentation only; app pending",
+      "tests": "not run"
+    },
+    {
+      "note": 75,
+      "associatedVerse": 75,
+      "source": "primary PDF indexed extraction truncated",
+      "arabicTranscription": "partial; source stops after في أي",
+      "frenchTranslation": "partial; continuation withheld",
+      "comparison": "partial only",
+      "validation": "blocked_by_missing_continuation",
+      "integration": "documentation only; app pending",
+      "tests": "not run"
+    }
+  ],
+  "summary": {
+    "source": "2 complete notes + 1 partial extract",
+    "arabicTranscription": "2 complete; 1 partial",
+    "frenchTranslation": "2 complete; 1 partial",
+    "comparison": "2 complete; 1 partial",
+    "finallyValidated": 0,
+    "integrated": 0,
+    "tests": "not run"
+  },
+  "uncertainties": [
+    "Note 75 extraction ends abruptly after في أي; do not infer continuation.",
+    "Notes 76–77 not retrieved.",
+    "All notes require image-based facsimile collation."
+  ]
+}
