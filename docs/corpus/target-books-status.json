@@ -1645,15 +1645,12 @@
     "report": "docs/corpus/burda/bajuri-note-verse-alignment-reversal-correction-2026-12-18.md"
   },
   "latestBranchAudit": {
-    "branch": "dev/mudariyya-verses-022-026-source-review-2026-12-18-0845",
-    "baseCommit": "709fab023ebab013ec41991d047e60aab6c69217",
+    "branch": "dev/mudariyya-verses-027-031-ar-fr-collation-2026-12-18-1045",
+    "baseBranch": "dev/mudariyya-44-reader-multirecension-2026-12-18-0950",
+    "baseCommit": "54168389c51374b695dc08b6eabb1520fa45dcd1",
     "comparedAgainst": "main",
-    "status": "diverged",
-    "aheadBy": 581,
-    "behindBy": 5,
     "noMerge": true,
-    "production": "untouched",
-    "main": "not modified in this cycle"
+    "production": "untouched"
   },
   "latestMudariyyaBatch": {
     "verses": [
@@ -1718,5 +1715,25 @@
       "Verse 23 dual pronoun in وضاعفهما likely refers to prayer and salutation; commentary confirmation pending.",
       "Verse 24 construction مضروب بحقك retained literally pending commentary."
     ]
+  },
+  "latestMudariyyaBatch027031": {
+    "verses": [
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "source": "Markaz al-Fuhum public Arabic digital witness, https://markazulfuhum.app/ar/qasidas/245-moudariya; cross-checked against existing Library Al Bourda.docx page 8/10",
+    "arabicTranscription": "5/5 existing Arabic keys collated; no duplicate keys and no transcription changes",
+    "frenchTranslation": "5/5 existing French entries revised directly from Arabic; syntax of verse 28 and ellipsis of verse 31 explicitly reserved",
+    "comparison": "5/5 text-level concordance with Markaz; no claim of printed-facsimile verification",
+    "validation": "0/5 final; independent philological review and printed witness comparison pending",
+    "integration": "French dictionary updated; Arabic dictionary unchanged; generic Original/French reader already consumes these keys",
+    "report": "docs/corpus/burda/al-mudariyya-verses-027-031-ar-fr-collation-2026-12-18.md",
+    "register": "docs/corpus/register/al-mudariyya-verses-027-031-status.json",
+    "tests": "not run in this documentation-and-translation cycle",
+    "preview": "not deployed",
+    "apk": "indisponible"
   }
 }
