@@ -952,9 +952,18 @@
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
     "branch": "dev/mudariyya-44-reader-multirecension-2026-12-18-0950",
-    "work": "Integrated the 44-couplet Mudariyya witness separately; corrected Al-Muhammadiyya verse 8 against printed primary witness and confirmed verse 13.",
-    "status": "code and reports committed; CI not triggered; no Preview or APK.",
-    "muhammadiyyaPrimaryPrint": "PDF physical page 33 / printed page 22; verse 8 reading تَدِينُ بِهِ مُجْمَلًا حَقًّا عَلَى عِلْمِ; verse 13 لَمْ يُضَمْ."
+    "work": "Integrated the 44-couplet Mudariyya witness as a separate Original/French reader; corrected Al-Muhammadiyya verse 8 and vocalization of verse 13 from a printed primary witness.",
+    "source": "Al-Kawākib al-Durriyya / Mukhtaṣar Sharḥ al-Bājūrī, PDF physical p.33 / printed p.22; Library Al Bourda.docx audited separately.",
+    "commits": {
+      "mudariyyaReader": "ee24b55bb8b631d6c15e1713bbc0a15f999e7017",
+      "muhammadiyyaArabic": "4f450c56cf4f0d97b0b0855b2c725aea57c85a82",
+      "muhammadiyyaTests": "dfe6d90954b29ada8005fbbc63bd327ce2b94871",
+      "muhammadiyyaRegister": "a45e96e7ce9c9f644e0b3bc9375c236bf03bc891"
+    },
+    "tests": "Static assertions added but not executed; no push-triggered workflow run found.",
+    "preview": "not deployed",
+    "apk": "indisponible",
+    "production": "untouched"
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
