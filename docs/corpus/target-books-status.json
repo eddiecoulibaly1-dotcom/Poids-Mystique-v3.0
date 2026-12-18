@@ -248,9 +248,10 @@
         "documentation": "docs/corpus/burda/al-burda-verses-151-161-ar-fr-collation-2026-12-18.md",
         "register": "docs/corpus/register/al-burda-verses-151-168-status.json",
         "commits": {
-          "french": "cbdb58e4173922e406b6d9ffe792c82d1dd1c532",
+          "french": "021fe5a7c660b0558ecb5c7bf0605a18df7f12d9",
           "report": "f5659578d314dcaadcf7ce3997413b0a222b0169",
-          "register": "effd64924bc26951178ff43704d6dafd3ebc3f7e"
+          "verseRegister": "6e199fff9a3d17a4846566534086191edfd2f3ca",
+          "generalRegister": "3a3e25958764c9affe01d104dbfd8681d2c36647"
         },
         "preview": "not deployed",
         "apk": "unavailable",
