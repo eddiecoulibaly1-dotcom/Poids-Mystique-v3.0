@@ -2,7 +2,7 @@
 
 Date : 18 décembre 2026.
 
-Le vers 45 de la qasida est : « فإن فضل رسول الله ليس له حد فيعرب عنه ناطق بفم ». La correspondance est confirmée par la numérotation indépendante d’al-ʿUmda, page textuelle 5.
+Le vers 46 de la qasida est : « فإن فضل رسول الله ليس له حد فيعرب عنه ناطق بفم ». La correspondance est confirmée par la numérotation indépendante d’al-ʿUmda, page textuelle 5.
 
 Un extrait arabe attribué explicitement à al-Bājūrī a été retrouvé dans *al-Zahra fi radd ghuluw al-Burda*, PDF p.107. La note de bas de page de ce témoin renvoie à *Hashiyat al-Bajuri*, p.28.
 
