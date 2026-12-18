@@ -24,6 +24,7 @@ import { BAJURI_COMMENTARY_024_028 } from './src/asset/bajuriCommentary024To028'
 import { BAJURI_COMMENTARY_029_031 } from './src/asset/bajuriCommentary029To031';
 import { BAJURI_COMMENTARY_033_034 } from './src/asset/bajuriCommentary033To034';
 import { BAJURI_COMMENTARY_035_040 } from './src/asset/bajuriCommentary035To040';
+import { BAJURI_COMMENTARY_043_045 } from './src/asset/bajuriCommentary043To045';
 import { BAJURI_COMMENTARY_011 } from './src/asset/bajuriCommentary011';
 import { BAJURI_COMMENTARY_012 } from './src/asset/bajuriCommentary012';
 import { loadHistory, saveHistory, type SavedCalculation } from './src/storage';
@@ -184,6 +185,16 @@ function Corpus({ onBack }: { onBack: () => void }) {
           {item.uncertainty ? <Text style={styles.muted}>Réserve : {item.uncertainty}</Text> : null}
         </View>)}
         <Text style={styles.muted}>Source : PDF page 42, extraction arabe indexée. Notes 33–42; pagination imprimée 40 et graphies incertaines à confirmer sur fac-similé. Les attributions de récits sont rapportées comme données du commentateur, non authentifiées ici.</Text>
+      </Card> : null}
+      {selected === 'burda' && page === 44 ? <Card>
+        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — PDF p.44 (page imprimée 43) · notes 43–45</Text>
+        {BAJURI_COMMENTARY_043_045.items.map(item => <View key={item.note} style={{ marginBottom: 18 }}>
+          <Text style={styles.label}>Note {item.note} · vers {item.associatedVerse}</Text>
+          <Text style={styles.arabicCorpusText}>{item.arabicVerse}</Text>
+          <Text style={viewMode === 'french' ? styles.translation : styles.arabicCorpusText}>{viewMode === 'french' ? item.french : item.arabicCommentary}</Text>
+          {item.uncertainty ? <Text style={styles.muted}>Réserve : {item.uncertainty}</Text> : null}
+        </View>)}
+        <Text style={styles.muted}>Source : extraction arabe indexée du PDF page 44. Transcription et traduction provisoires; fac-similé et relecture indépendante requis.</Text>
       </Card> : null}
       {selected === 'burda' && page === 40 ? <Card>
         <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — PDF p.40 (page imprimée 38) · notes 29–31</Text>
