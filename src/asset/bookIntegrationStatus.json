@@ -50,8 +50,9 @@
             "comparison": "Textual collation done; visual comparison with printed edition remains pending.",
             "validation": "not_validated",
             "integration": "Existing generic Original/French dictionary reader; no duplicate keys.",
-            "tests": "Not run in this cycle; TypeScript, RTL, navigation, selector and regression pending."
-          }
+            "tests": "GitHub Actions quality run #482 concluded failure; workflow jobs endpoint returned no jobs, so step-level TypeScript/engine results are unavailable."
+          },
+          "tests": "GitHub Actions quality run #482 concluded failure; workflow jobs endpoint returned no jobs, so step-level TypeScript/engine results are unavailable."
         },
         {
           "id": "al-mudariyya",
