@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "work": "Al-Burda",
+  "segment": {
+    "verses": [
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161
+    ],
+    "additionalVersesPreviouslyReviewed": [
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168
+    ]
+  },
+  "source": {
+    "libraryFile": "Al Bourda.docx",
+    "libraryFileId": "libfile_fc1ba2e8df8c81919875a3a4a3aa5d95",
+    "part": "word/document.xml",
+    "wordParagraphs": [
+      167,
+      177
+    ],
+    "extraction": "native w:t nodes; not OCR reconstruction",
+    "renderedPage": "7/10; OCR degraded"
+  },
+  "statuses": {
+    "151": {
+      "source": "found_native_docx_xml",
+      "arabicTranscription": "present_and_compared",
+      "frenchTranslation": "existing_reviewed",
+      "comparison": "primary_docx_plus_secondary_arabic_witnesses",
+      "validation": "pending_independent_editorial_review",
+      "integration": "existing_original_french_dictionary_reader",
+      "tests": "not_run"
+    },
+    "152": {
+      "source": "found_native_docx_xml",
+      "arabicTranscription": "present_and_compared",
+      "frenchTranslation": "existing_reviewed",
+      "comparison": "primary_docx_plus_secondary_arabic_witnesses",
+      "validation": "pending_independent_editorial_review",
+      "integration": "existing_original_french_dictionary_reader",
+      "tests": "not_run"
+    },
+    "153": {
+      "source": "found_native_docx_xml",
+      "arabicTranscription": "present_and_compared",
+      "frenchTranslation": "existing_reviewed",
+      "comparison": "primary_docx_plus_secondary_arabic_witnesses",
+      "validation": "pending_independent_editorial_review",
+      "integration": "existing_original_french_dictionary_reader",
+      "tests": "not_run"
+    },
+    "154": {
+      "source": "found_native_docx_xml",
+      "arabicTranscription": "present_and_compared",
+      "frenchTranslation": "existing_reviewed",
+      "comparison": "primary_docx_plus_secondary_arabic_witnesses",
+      "validation": "pending_independent_editorial_review",
+      "integration": "existing_original_french_dictionary_reader",
+      "tests": "not_run"
+    },
+    "155": {
+      "source": "found_native_docx_xml",
+      "arabicTranscription": "present_and_compared",
+      "frenchTranslation": "revised_and_integrated",
+      "comparison": "primary_docx_plus_secondary_arabic_witnesses",
+      "validation": "pending_independent_editorial_review",
+      "integration": "existing_original_french_dictionary_reader",
+      "tests": "not_run"
+    },
+    "156": {
+      "source": "found_native_docx_xml",
+      "arabicTranscription": "present_and_compared",
+      "frenchTranslation": "existing_reviewed",
+      "comparison": "primary_docx_plus_secondary_arabic_witnesses",
+      "validation": "pending_independent_editorial_review",
+      "integration": "existing_original_french_dictionary_reader",
+      "tests": "not_run"
+    },
+    "157": {
+      "source": "found_native_docx_xml",
+      "arabicTranscription": "present_and_compared",
+      "frenchTranslation": "revised_and_integrated",
+      "comparison": "primary_docx_plus_secondary_arabic_witnesses",
+      "validation": "pending_independent_editorial_review",
+      "integration": "existing_original_french_dictionary_reader",
+      "tests": "not_run"
+    },
+    "158": {
+      "source": "found_native_docx_xml",
+      "arabicTranscription": "present_and_compared",
+      "frenchTranslation": "existing_reviewed",
+      "comparison": "primary_docx_plus_secondary_arabic_witnesses",
+      "validation": "pending_independent_editorial_review",
+      "integration": "existing_original_french_dictionary_reader",
+      "tests": "not_run"
+    },
+    "159": {
+      "source": "found_native_docx_xml",
+      "arabicTranscription": "present_and_compared",
+      "frenchTranslation": "existing_reviewed",
+      "comparison": "primary_docx_plus_secondary_arabic_witnesses",
+      "validation": "pending_independent_editorial_review",
+      "integration": "existing_original_french_dictionary_reader",
+      "tests": "not_run"
+    },
+    "160": {
+      "source": "found_native_docx_xml",
+      "arabicTranscription": "present_and_compared",
+      "frenchTranslation": "existing_reviewed",
+      "comparison": "primary_docx_plus_secondary_arabic_witnesses",
+      "validation": "pending_independent_editorial_review",
+      "integration": "existing_original_french_dictionary_reader",
+      "tests": "not_run"
+    },
+    "161": {
+      "source": "found_native_docx_xml",
+      "arabicTranscription": "present_and_compared",
+      "frenchTranslation": "existing_reviewed",
+      "comparison": "primary_docx_plus_secondary_arabic_witnesses",
+      "validation": "pending_independent_editorial_review",
+      "integration": "existing_original_french_dictionary_reader",
+      "tests": "not_run"
+    }
+  },
+  "additionalVerses": {
+    "162": {
+      "source": "DOCX section الأبيات الملحقة في بعض النسخ",
+      "arabicTranscription": "existing_and_previously_collated",
+      "frenchTranslation": "existing_and_previously_collated",
+      "comparison": "prior_batch; not counted again in this run",
+      "validation": "pending",
+      "integration": "dictionary keys already present",
+      "tests": "not run"
+    },
+    "163": {
+      "source": "DOCX section الأبيات الملحقة في بعض النسخ",
+      "arabicTranscription": "existing_and_previously_collated",
+      "frenchTranslation": "existing_and_previously_collated",
+      "comparison": "prior_batch; not counted again in this run",
+      "validation": "pending",
+      "integration": "dictionary keys already present",
+      "tests": "not run"
+    },
+    "164": {
+      "source": "DOCX section الأبيات الملحقة في بعض النسخ",
+      "arabicTranscription": "existing_and_previously_collated",
+      "frenchTranslation": "existing_and_previously_collated",
+      "comparison": "prior_batch; not counted again in this run",
+      "validation": "pending",
+      "integration": "dictionary keys already present",
+      "tests": "not run"
+    },
+    "165": {
+      "source": "DOCX section الأبيات الملحقة في بعض النسخ",
+      "arabicTranscription": "existing_and_previously_collated",
+      "frenchTranslation": "existing_and_previously_collated",
+      "comparison": "prior_batch; not counted again in this run",
+      "validation": "pending",
+      "integration": "dictionary keys already present",
+      "tests": "not run"
+    },
+    "166": {
+      "source": "DOCX section الأبيات الملحقة في بعض النسخ",
+      "arabicTranscription": "existing_and_previously_collated",
+      "frenchTranslation": "existing_and_previously_collated",
+      "comparison": "prior_batch; not counted again in this run",
+      "validation": "pending",
+      "integration": "dictionary keys already present",
+      "tests": "not run"
+    },
+    "167": {
+      "source": "DOCX section الأبيات الملحقة في بعض النسخ",
+      "arabicTranscription": "existing_and_previously_collated",
+      "frenchTranslation": "existing_and_previously_collated",
+      "comparison": "prior_batch; not counted again in this run",
+      "validation": "pending",
+      "integration": "dictionary keys already present",
+      "tests": "not run"
+    },
+    "168": {
+      "source": "DOCX section الأبيات الملحقة في بعض النسخ",
+      "arabicTranscription": "existing_and_previously_collated",
+      "frenchTranslation": "existing_and_previously_collated",
+      "comparison": "prior_batch; not counted again in this run",
+      "validation": "pending",
+      "integration": "dictionary keys already present",
+      "tests": "not run"
+    }
+  },
+  "revisions": {
+    "155": {
+      "old": "Car ce monde et son pendant relèvent de ta générosité, et la connaissance de la Table et du Calame fait partie des connaissances qui te sont accordées.",
+      "new": "Car ce monde et son pendant relèvent de ta générosité ; et, parmi tes connaissances, figure celle de la Table et du Calame.",
+      "uncertainty": "ضرتها rendered as « son pendant »; referent to be confirmed by commentary."
+    },
+    "157": {
+      "new": "Peut-être la miséricorde de mon Seigneur, lorsqu’Il la répartira, me sera-t-elle accordée selon la part de désobéissance prise en compte dans cette répartition.",
+      "uncertainty": "Exact force of في القسم remains uncertain."
+    }
+  },
+  "uncertainVerses": [
+    154,
+    155,
+    157,
+    159
+  ],
+  "secondaryWitnesses": [
+    "https://sirajmunir.net/ar/madih/burda/",
+    "https://thahabi.org/book/6896/read/202",
+    "https://poetsgate.com/poem.php?pm=14575"
+  ],
+  "commits": {},
+  "preview": "not deployed",
+  "apk": "unavailable; no build/download/integrity check",
+  "production": "untouched"
+}
