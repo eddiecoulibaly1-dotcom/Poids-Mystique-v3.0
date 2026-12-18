@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T13:52:00Z",
+  "work": "Al-Burda — commentaire d'al-Bājūrī",
+  "nextSegment": {"notes": [58, 59, 60, 61, 62], "status": "blocked_pending_primary_text"},
+  "lastExistingSegment": {
+    "notes": [53, 54, 55, 56, 57],
+    "branch": "dev/bajuri-notes-053-057-primary-ar-fr-2026-12-18-1248",
+    "commit": "5304f356504ae339a957fe6ee04392ab81f6d65d",
+    "transcription": "indexed_arabic_extraction_available",
+    "translation": "drafts_integrated",
+    "facsimileValidation": "pending",
+    "tests": "not_run"
+  },
+  "primaryWitness": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://data.nur.nu/Kutub/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+    "availability": "directory_listing_confirmed; binary_download_failed_in_this_run",
+    "pagination": {"pdfPage45": "printedPage44", "nextExpectedPdfPage": 46}
+  },
+  "alternativeWitnessesLocated": [
+    {
+      "institution": "Qatar National Library Digital Repository",
+      "item": "QNL:00004104",
+      "url": "https://ediscovery.qnl.qa/islandora/object/QNL:00004104",
+      "description": "Arabic printed edition, 1866/1282 AH, 240 pages; catalogue metadata and cover image accessible, interior page images not retrieved in this run.",
+      "role": "potential_collation_witness_not_yet_transcribed"
+    },
+    {
+      "institution": "IslHornAfr manuscript database",
+      "url": "https://islhornafr.tors.sc.ku.dk/backend/manuscript_parts/89",
+      "description": "Manuscript record for Ḥāšiyat al-Bājūrī ʻalā al-Burda, folios 2v–78v; metadata and incipit/explicit indexed, but not the required printed-page 46 text.",
+      "role": "bibliographic_and_future_collation_lead"
+    }
+  ],
+  "entries": [
+    {"note": 58, "source": "pending", "arabicTranscription": "not_started", "frenchTranslation": "not_started", "comparison": "not_started", "validation": "not_started", "integration": "not_started", "tests": "not_run"},
+    {"note": 59, "source": "pending", "arabicTranscription": "not_started", "frenchTranslation": "not_started", "comparison": "not_started", "validation": "not_started", "integration": "not_started", "tests": "not_run"},
+    {"note": 60, "source": "pending", "arabicTranscription": "not_started", "frenchTranslation": "not_started", "comparison": "not_started", "validation": "not_started", "integration": "not_started", "tests": "not_run"},
+    {"note": 61, "source": "pending", "arabicTranscription": "not_started", "frenchTranslation": "not_started", "comparison": "not_started", "validation": "not_started", "integration": "not_started", "tests": "not_run"},
+    {"note": 62, "source": "pending", "arabicTranscription": "not_started", "frenchTranslation": "not_started", "comparison": "not_started", "validation": "not_started", "integration": "not_started", "tests": "not_run"}
+  ],
+  "libraryAudit": {
+    "burdaPrimaryPdf": "not_found_in_library_search_results",
+    "jawshanPdf": "found; retained for later priority stage",
+    "ajnasPdf": "not_found_in_returned_results"
+  },
+  "statusByDimension": {
+    "source": "primary PDF page 46 text not retrieved",
+    "arabicTranscription": "not_started",
+    "frenchTranslation": "not_started",
+    "comparison": "not_started",
+    "validation": "not_started",
+    "integration": "not_started",
+    "tests": "not_run"
+  },
+  "nextAction": "Retrieve a readable scan or extracted Arabic text of the primary edition's next page; then transcribe and translate notes 58–62 without inferring missing wording."
+}
