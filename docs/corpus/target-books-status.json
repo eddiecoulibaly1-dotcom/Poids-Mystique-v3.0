@@ -244,7 +244,7 @@
         ],
         "validation": "Independent editorial validation pending; no verse declared definitively validated.",
         "readerIntegration": "All 11 keys already existed in the generic Original/French dictionaries; two French values updated. No duplicate key or UI rewrite.",
-        "tests": "TypeScript and app tests not run in this cycle; RTL/navigation/selector/regression not run.",
+        "tests": "GitHub Actions run 50289525751: dependency installation, TypeScript check and Abjad engine tests succeeded; Android export in progress; RTL/navigation/visual selector/regression not covered.",
         "documentation": "docs/corpus/burda/al-burda-verses-151-161-ar-fr-collation-2026-12-18.md",
         "register": "docs/corpus/register/al-burda-verses-151-168-status.json",
         "commits": {
@@ -256,7 +256,8 @@
         "preview": "not deployed",
         "apk": "unavailable",
         "production": "untouched",
-        "countedAsValidated": false
+        "countedAsValidated": false,
+        "workflowRun": "https://github.com/eddiecoulibaly1-dotcom/Poids-Mystique-v3.0/actions/runs/50289525751"
       },
       "latestWorkingDraft": {
         "verses": [
