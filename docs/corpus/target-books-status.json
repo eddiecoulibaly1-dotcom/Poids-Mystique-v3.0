@@ -1549,11 +1549,11 @@
       "comparison": "The quoted commentary is aligned to canonical Al-Burda verses 53–54; Al-Zahra printed pages 129–130 checked against its Arabic text.",
       "validation": "pending_primary_pdf_facsimile_and_independent_review",
       "integration": "Module and App.tsx card updated; Original/French toggle displays the expanded text.",
-      "tests": "GitHub Actions run pending; no visual RTL/navigation/selector tests yet."
+      "tests": "Android Preview workflow run #347 queued after code changes; earlier runs #344–346 cancelled by same-branch concurrency. Await final TypeScript/engine result."
     }
   },
-  "latestBranchHead": "1b70ddf801b2596ad784d26320fb690f29d6765f",
-  "latestBranchHeadNote": "Expanded al-Bajuri note 52 from two attributed Arabic secondary witnesses; canonical Al-Burda verses 53-54 aligned; primary facsimile pending.",
+  "latestBranchHead": "2e4a0ea0a7e9d74721cd34ce675e74d3e44c2305",
+  "latestBranchHeadNote": "Note 52 extended with the al-Bajuri sun/planets comparison from Al-Zahra pp.129–130; canonical poem verses 53–54; TypeScript/engine CI run #347 pending.",
   "currentDevelopmentBranch": "dev/bajuri-note-052-sun-commentary-continuation-2026-12-18-0749",
   "verseAlignmentCorrection": {
     "updatedAt": "2026-12-18T05:44:00Z",
