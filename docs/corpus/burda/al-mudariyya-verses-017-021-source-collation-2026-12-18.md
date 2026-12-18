@@ -8,7 +8,7 @@ Source primaire disponible dans la Library : **Al Bourda.docx**, page rendue 8/1
 مِلْءَ السَّمَوَاتِ وَالأَرْضِينَ مَعْ جَبَلٍ وَالفَرْشِ وَالعَرْشِ وَالكُرْسِيِّ وَمَا حَصَرُوا
 
 **Français**  
-« À la mesure de ce qui remplit les cieux et les terres, avec la montagne, al-farsh [terme conservé en arabe, identification à confirmer], le Trône, le Piédestal et tout ce qu'ils peuvent dénombrer. »
+« À la mesure de ce qui remplit les cieux et les terres, avec la montagne, al-farsh, interprété dans un témoin comme l'étendue déployée de la terre; cette identification reste à confirmer, le Trône, le Piédestal et tout ce qu'ils peuvent dénombrer. »
 
 **Note** : la leçon الفرش est conservée sans la réduire arbitrairement à un terme cosmologique précis.
 
@@ -61,3 +61,17 @@ Comparaison : primaire documentaire ↔ dictionnaire effectuée; second témoin 
 Validation : en attente.  
 Intégration : clés déjà raccordées au lecteur Original/Français.  
 Tests : non exécutés.
+
+## Collation externe ajoutée le 18 décembre 2026
+
+Le témoin Mashraba donne pour le vers 17 la glose anglaise « the spread of the earth » pour الفرش, tout en marquant explicitement cette lecture comme incertaine. Le témoin Siraj Munir propose également « l'étendue de la terre ». La traduction française du vers 17 rend maintenant cette interprétation comme hypothèse, et conserve le terme arabe entre parenthèses.
+
+Le témoin Salawat (PDF, page 6) confirme les vers 19–21 et la lecture « مع ضعف أضعافه ». Le site Wikisource donne également ce dernier hémistiche. La formulation française du vers 21 est donc précisée : « le nombre des multiples ... avec le double de ces multiples ».
+
+Une variante de vers 20 est observée dans le témoin Wikisource : « ولا لها أمد يقضى وينتظر », alors que la Library et le témoin Salawat portent « ولا لها أمد يقضى فيعتبر ». La leçon Library est conservée dans le dictionnaire de référence; la variante n'est pas substituée.
+
+Témoins consultés :
+- https://www.mashraba.org/read/mudariyya
+- https://salawat.com/qasida-mudariyya/
+- https://ar.wikisource.org/wiki/يا_رب_صل_على_المختار_من_مضر
+- https://sirajmunir.net/fr/madih/mudariyya/
