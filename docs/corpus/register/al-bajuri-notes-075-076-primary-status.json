@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T22:52:00Z",
+  "work": "Al-Burda — commentaire d'al-Bājūrī, notes 75–76",
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "pdfPage": 50,
+    "printedPage": 49,
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=50",
+    "status": "indexed primary text recovered"
+  },
+  "entries": [
+    {
+      "unit": "note-75",
+      "verse": 75,
+      "source": "primary_pdf_page_50",
+      "arabic": "transcribed_complete_from_indexed_primary_extraction",
+      "french": "translated_from_arabic_complete",
+      "comparison": "textual_alignment_checked_against_primary_extraction",
+      "validation": "visual_facsimile_and_independent_review_pending",
+      "integration": "documentation_only_not_reader",
+      "tests": "not_run"
+    },
+    {
+      "unit": "note-76",
+      "verse": 76,
+      "source": "primary_pdf_page_50",
+      "arabic": "transcribed_complete_from_indexed_primary_extraction",
+      "french": "translated_from_arabic_complete",
+      "comparison": "textual_alignment_checked_against_primary_extraction",
+      "validation": "visual_facsimile_and_independent_review_pending",
+      "integration": "documentation_only_not_reader",
+      "tests": "not_run"
+    }
+  ],
+  "secondaryWitnessRule": "The secondary witness for verse 75 was not used to complete the primary commentary.",
+  "next": "Recover and translate note 77 onward from the primary PDF."
+}
