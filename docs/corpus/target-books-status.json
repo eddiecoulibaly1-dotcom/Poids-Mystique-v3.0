@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T04:46:00Z",
+  "updatedAt": "2026-12-18T05:44:00Z",
   "branch": "dev/bajuri-commentary-notes-043-045-pdf44-ar-fr-2026-12-18-0147",
   "policy": {
     "production": "untouched",
@@ -1580,7 +1580,7 @@
   },
   "latestBranchHead": "pending",
   "latestBranchHeadNote": "This is the commit immediately preceding the final status-register commit 149ace280aa8494d5c6a2bc70d54e188bea56f87; see branch HEAD for the final ref.",
-  "currentDevelopmentBranch": "dev/bajuri-note-052-secondary-witness-ar-fr-2026-12-18-0446",
+  "currentDevelopmentBranch": "dev/mudariyya-verses-017-021-source-collation-2026-12-18-0544",
   "verseAlignmentCorrection": {
     "updatedAt": "2026-12-18T03:51:00Z",
     "source": "Al-Umda fi I'rab al-Burda, Khzanah text pages 5–6",
@@ -1612,8 +1612,28 @@
     "status": "cross-reference correction committed; commentary note 46 still missing; no new translation counted; all affected notes remain unvalidated pending facsimile and independent review."
   },
   "latestBranchAudit": {
-    "branch": "dev/bajuri-note-052-secondary-witness-ar-fr-2026-12-18-0446",
-    "baseBranch": "dev/bajuri-commentary-verse-alignment-audit-2026-12-18-0351",
+    "branch": "dev/mudariyya-verses-017-021-source-collation-2026-12-18-0544",
+    "baseBranch": "dev/bajuri-note-052-secondary-witness-ar-fr-2026-12-18-0446",
+    "baseCommit": "fae326354e7eccefbb5ae993cd88edec38ae65c1",
+    "purpose": "Al-Mudariyya verses 17-21 source collation and French verse 21 revision",
     "status": "development only; no merge; main/release/production untouched"
+  },
+  "latestMudariyyaBatch": {
+    "verses": [
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "source": "Al Bourda.docx, rendered page 8/10",
+    "arabicTranscription": "5 existing keys compared to Library transcription; no duplicate keys added",
+    "frenchTranslation": "5 existing translations reviewed; verse 21 revised",
+    "comparison": "Library Arabic text compared with dictionary; independent witness/facsimile pending",
+    "validation": "0/5 final",
+    "integration": "5/5 keys already present in generic Original/French reader",
+    "tests": "not run",
+    "report": "docs/corpus/burda/al-mudariyya-verses-017-021-source-collation-2026-12-18.md",
+    "register": "docs/corpus/register/al-mudariyya-verses-017-021-status.json"
   }
 }
