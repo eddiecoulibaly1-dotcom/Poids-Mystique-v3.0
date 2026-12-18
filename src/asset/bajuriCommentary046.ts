@@ -5,7 +5,7 @@ export const BAJURI_COMMENTARY_046 = {
   primarySource: "Bajuri_Sharh-alBurda_2.pdf",
   primarySourcePage: null,
   note: 46,
-  associatedVerse: 45,
+      associatedVerse: 46,
   arabicVerse: "فَإِنَّ فَضْلَ رَسُولِ اللَّهِ لَيْسَ لَهُ حَدٌّ فَيُعْرَبَ عَنْهُ نَاطِقٌ بِفَمِ",
   arabicCommentary: "فقد وجدت للقول بابا واسعا؛ فإن فضل رسول الله صلى الله عليه وسلم ليست له غاية يوقف عندها فيبينها ناطق فمه، فأوصافه لا تحصى، وفضائله لا تستقصى.",
   french: "La voie de l’éloge s’est ainsi largement ouverte : le mérite du Messager de Dieu ﷺ n’a pas de terme auquel on puisse s’arrêter pour qu’un orateur le décrive de sa bouche. Ses qualités ne se laissent pas dénombrer et ses vertus ne peuvent être épuisées.",
