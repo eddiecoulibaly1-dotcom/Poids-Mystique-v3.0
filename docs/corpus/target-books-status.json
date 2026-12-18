@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T09:50:00Z",
-  "branch": "dev/mudariyya-44-reader-multirecension-2026-12-18-0950",
+  "updatedAt": "2026-12-18T11:49:00Z",
+  "branch": "dev/burda-verses-151-168-xml-collation-2026-12-18-1149",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -175,16 +175,13 @@
       "apk": "unavailable until actual artifact download and integrity check",
       "production": "untouched"
     },
-    "currentDevelopmentBranch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
+    "currentDevelopmentBranch": "dev/burda-verses-151-168-xml-collation-2026-12-18-1149",
     "latestBranchAudit": {
-      "branch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
+      "branch": "dev/burda-verses-151-168-xml-collation-2026-12-18-1149",
       "comparedAgainst": "main",
-      "status": "diverged",
-      "aheadBy": 461,
-      "behindBy": 2,
-      "headBeforeFinalRegisterUpdate": "8c8a1771f31821b0d3506fed959be572afe231aa",
-      "mainHead": "d75cbb0b77a6231efd6d5bcf0ce5685e3c9a6eb0",
-      "note": "Ahead count 460 was verified immediately before this final register commit; this commit adds one further development commit. No merge or production change."
+      "status": "development branch created from previously audited dev branch; comparison pending final HEAD",
+      "baseBranch": "dev/mudariyya-verses-027-031-ar-fr-collation-2026-12-18-1045",
+      "policy": "no main/release/Production writes"
     },
     "mainIncident": {
       "date": "2026-12-18",
@@ -221,36 +218,44 @@
       "sourceContents": "Source DOCX full text read; 161 principal verses plus 7 additional verses explicitly marked as variant copies. Current branch dictionaries contain 161/161 Arabic/French. Independent comparison and validation pending.",
       "latestBatch": {
         "verses": [
-          144,
-          145,
-          146,
-          147,
-          148,
-          149,
-          150
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161
         ],
-        "source": "Al Bourda.docx, word/document.xml, paragraphes Word 160–166; extraction directe des nœuds w:t depuis le fichier DOCX matérialisé. L’OCR rendu de la page 7 est dégradé et n’a pas servi à reconstituer le texte.",
-        "arabicTranscription": "7/7 leçons confrontées au XML natif; dictionnaire arabe inchangé car les clés 144–150 étaient déjà présentes.",
-        "frenchTranslation": "7/7 relues; vers 144 et 145 corrigés dans FRENCH_TRANSLATIONS.burda; vers 146–150 conservés après comparaison.",
-        "comparison": "Comparaison arabe/français effectuée pour 7/7. Les vers 144–145 ont été éclairés par des commentaires grammaticaux secondaires; divergences de numérotation entre témoins notées.",
+        "source": "Al Bourda.docx, word/document.xml, Word paragraphs 167–177; extracted directly from native w:t nodes. Rendered page 7 OCR is degraded and was not used to reconstruct the Arabic.",
+        "arabicTranscription": "11/11 existing dictionary keys compared against native DOCX XML; no duplicate keys added.",
+        "frenchTranslation": "11/11 reviewed; verses 155 and 157 refined in FRENCH_TRANSLATIONS.burda; other translations retained with explicit uncertainty notes.",
+        "comparison": "Primary DOCX XML compared against Arabic witnesses Siraj Munir, Thahabi and Poets Gate. Secondary numbering is not assumed to match the DOCX numbering.",
         "reviewNotes": [
-          "144 : لم تسم — commentaire grammatical consulté : ne pas vouloir l’achat et ne pas l’entreprendre. Ancienne traduction « ne pas la mettre en vente » incorrecte; correction vers « n’a même pas voulu en entreprendre l’acquisition ».",
-          "145 : السلم — contrat de salam, prix payé d’avance et livraison différée. Ancienne formule « comptant ou à terme » trop vague; précision ajoutée.",
-          "146–150 : traductions existantes comparées à la leçon arabe du DOCX et conservées sans modification."
+          "151: تربت is an idiom for poverty; الحيا is rain and الأكم are elevated hills; French rendering keeps the rain analogy.",
+          "152: Zuhayr and Haram are retained as proper names; historical allusion checked against Arabic commentary.",
+          "154: theological scope of منتقم in the line remains open.",
+          "155: ضرتها literally denotes a co-wife; rendered as « son pendant » pending clarification of the referent; Table and Pen phrase made more literal.",
+          "157: في القسم remains semantically uncertain; translation flags rather than silently resolving it.",
+          "159: implicit subject of ينهزم requires commentary confirmation."
         ],
-        "validation": "Comparaison primaire XML et éclairage de témoins secondaires effectués; validation éditoriale indépendante finale encore en attente.",
-        "readerIntegration": "Clés 144–150 présentes dans les dictionnaires; traductions françaises 144–145 mises à jour. Rendu des vues Original/Français non testé.",
-        "tests": "TypeScript, test:engine, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
-        "documentation": "docs/corpus/burda/al-burda-verses-144-150-source-collation-2026-12-11.md",
+        "validation": "Independent editorial validation pending; no verse declared definitively validated.",
+        "readerIntegration": "All 11 keys already existed in the generic Original/French dictionaries; two French values updated. No duplicate key or UI rewrite.",
+        "tests": "TypeScript and app tests not run in this cycle; RTL/navigation/selector/regression not run.",
+        "documentation": "docs/corpus/burda/al-burda-verses-151-161-ar-fr-collation-2026-12-18.md",
+        "register": "docs/corpus/register/al-burda-verses-151-168-status.json",
         "commits": {
-          "french": "e75421f687a2cf93d68603d027e241a865b065ab",
-          "documentation": "e008e5a1895b9c34fd842c71d8b043a0895741f9"
+          "french": "cbdb58e4173922e406b6d9ffe792c82d1dd1c532",
+          "report": "f5659578d314dcaadcf7ce3997413b0a222b0169",
+          "register": "effd64924bc26951178ff43704d6dafd3ebc3f7e"
         },
-        "ci": "Non vérifiée.",
-        "preview": "Non vérifiée; aucun déploiement déclenché.",
-        "apk": "Indisponible; aucun APK compilé et vérifié.",
-        "production": "intacte",
-        "countedAsValidated": "source-to-translation comparison only; not final independent editorial validation"
+        "preview": "not deployed",
+        "apk": "unavailable",
+        "production": "untouched",
+        "countedAsValidated": false
       },
       "latestWorkingDraft": {
         "verses": [
@@ -478,7 +483,8 @@
         "frenchCommit": "8f3bbc35719f226c693d188404ecb474fc6f6b5d",
         "documentationCommit": "16651660f77435353327a57912ab4d7cec927995",
         "tests": "TypeScript, tests moteur, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
-        "countedAsValidated": false
+        "countedAsValidated": false,
+        "status": "previously collated; retained; not counted as new work in this cycle"
       },
       "commentary": {
         "source": "Bajuri_Sharh-alBurda_2.pdf",
