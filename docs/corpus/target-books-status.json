@@ -274,7 +274,7 @@
         "applicationIntegration": "Identifiant catalogue distinct muhammadiyya ajouté; available=true.",
         "tests": "CI Android Preview en attente; RTL/navigation/sélecteur/régression non encore testés.",
         "latestSourceReview": {
-          "source": "Al Bourda.docx, word/document.xml, paragraphes Word 230–245; extraction directe des nœuds w:t après matérialisation du DOCX.",
+          "source": "Al Bourda.docx, paragraphes Word 230–245, confrontés au témoin imprimé Al-Kawākib al-Durriyya / Mukhtaṣar Sharḥ al-Bājūrī, PDF physique p.33 (pagination imprimée p.22), lignes du texte de la qaṣīda 1–16.",
           "versesReviewed": [
             1,
             2,
@@ -293,17 +293,16 @@
             15,
             16
           ],
-          "arabicTranscription": "16/16 extraites du XML natif; OCR dégradé écarté comme source de transcription.",
-          "frenchTranslation": "16/16 entrées déjà présentes dans FRENCH_TRANSLATIONS.muhammadiyya; aucune nouvelle traduction ajoutée.",
-          "comparison": "Comparaison primaire arabe XML ↔ français effectuée sur les 16 vers.",
+          "arabicTranscription": "16/16 présentes; vers 8 corrigé selon le témoin imprimé : تَدِينُ بِهِ مُجْمَلًا حَقًّا عَلَى عِلْمِ. Vers 13 confirmé : مُحَمَّدٌ جَارَهُ وَاللَّهُ لَمْ يُضَمْ.",
+          "frenchTranslation": "Vers 8 révisé depuis l'arabe imprimé : « Sa religion est vérité, et c’est à elle que l’on adhère ; Muhammad, en somme, est une vérité affirmée en pleine connaissance. » Réserve lexicale maintenue. Vers 13 actualisé avec le témoin imprimé.",
+          "comparison": "Le témoin imprimé primaire confirme la leçon du vers 8 تَدِينُ بِهِ, tandis que l'OCR du DOCX donnait نَدِينُ بِهِ. Il confirme aussi مُجْمَلًا حَقًّا عَلَى عِلْمِ et la leçon لَمْ يُضَمْ au vers 13. Convergence avec Masaha, Qasida Collection, Dhikr Hub et Naseem al-Sham.",
           "uncertain": [
             8
           ],
           "uncertaintyNotes": [
-            "V8 : مُجْمِلاً حَقّاً عَلَى عَلَمِ — syntaxe/sens de la seconde proposition à éclaircir; traduction actuelle conservée provisoirement.",
-            "V13 : لَمْ يُضَمِ — lecture finale incertaine dans la copie; formulation française existante non validée."
+            "V8 : transcription désormais fixée sur le témoin imprimé ; l'analyse sémantique de مُجْمَلًا et عَلَى عِلْمِ reste à faire valider par un commentateur arabophone."
           ],
-          "validation": "Verse 13 reading independently confirmed; verse 8 remains uncertain.",
+          "validation": "Source imprimée primaire consultée pour les leçons arabes des vers 8 et 13; validation finale de la traduction française du vers 8 en attente.",
           "applicationIntegration": "16 clés arabes et 16 françaises déjà présentes; identifiant muhammadiyya distinct dans le catalogue. Pas de modification du dictionnaire durant ce lot.",
           "reviewDocument": "docs/corpus/burda/al-muhammadiyya-verses-001-016-source-review.md",
           "tests": "TypeScript, RTL, navigation, sélecteur Original/Français et régression non exécutés.",
@@ -315,7 +314,14 @@
           "resolved": [
             13
           ],
-          "verse13Note": "Witness confirms لم يضم; neighbor not wronged. First hemistich vocalization differs from the DOCX; retain variant."
+          "verse13Note": "Le témoin imprimé PDF physique p.33 / pagination imprimée p.22 confirme la leçon لَمْ يُضَمْ ; le sens rendu par « son voisin n'a jamais subi de tort » est conservé, sous réserve lexicale.",
+          "primaryPrintWitness": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=33",
+          "secondaryWitnesses": [
+            "https://www.masaha.org/book/view/3022/page/557",
+            "https://www.qasidacollection.com/ca/qasida/fteiUwlAmQWAaOrCeEnE",
+            "https://adehad.github.io/dhikr-hub/qasidas/qasida_muhammadiyya/",
+            "https://naseemalsham.com/subjects/view/1460"
+          ]
         }
       },
       "alMudariyya": {
@@ -946,10 +952,9 @@
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
     "branch": "dev/mudariyya-44-reader-multirecension-2026-12-18-0950",
-    "baseBranch": "dev/mudariyya-verses-022-026-source-review-2026-12-18-0845",
-    "sourceAudit": "Al Bourda.docx Library file read: 10 rendered pages; includes poem texts, introduction and additional Burda verses; no 73-page Bajuri commentary body in current Library file.",
-    "work": "Integrated existing 44-couplet Salawat recension as a separate reader without duplicating canonical dictionary keys.",
-    "status": "code and documentation committed; CI not yet verified; no Preview or APK."
+    "work": "Integrated the 44-couplet Mudariyya witness separately; corrected Al-Muhammadiyya verse 8 against printed primary witness and confirmed verse 13.",
+    "status": "code and reports committed; CI not triggered; no Preview or APK.",
+    "muhammadiyyaPrimaryPrint": "PDF physical page 33 / printed page 22; verse 8 reading تَدِينُ بِهِ مُجْمَلًا حَقًّا عَلَى عِلْمِ; verse 13 لَمْ يُضَمْ."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
