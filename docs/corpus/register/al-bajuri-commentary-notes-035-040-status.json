@@ -105,43 +105,9 @@
   ],
   "completion": "Eight draft notes (35–42) transcribed and translated from Arabic; none finally validated.",
   "alignmentAudit": {
-    "method": "Chaque vers associé a été déterminé par correspondance textuelle exacte entre arabicVerse et la numérotation indépendante de l'édition arabe de l'Umda.",
-    "witness": "Khzanah, al-Umda fi i'rab al-Burda, pages textuelles 5–6, consultées le 18 décembre 2026.",
-    "correctedMapping": [
-      {
-        "note": 35,
-        "associatedVerse": 34
-      },
-      {
-        "note": 36,
-        "associatedVerse": 35
-      },
-      {
-        "note": 37,
-        "associatedVerse": 36
-      },
-      {
-        "note": 38,
-        "associatedVerse": 37
-      },
-      {
-        "note": 39,
-        "associatedVerse": 38
-      },
-      {
-        "note": 40,
-        "associatedVerse": 39
-      },
-      {
-        "note": 41,
-        "associatedVerse": 40
-      },
-      {
-        "note": 42,
-        "associatedVerse": 41
-      }
-    ],
-    "validation": "Les transcriptions et traductions restent des brouillons; cette correction ne vaut pas validation philologique."
+    "source": "Bajuri_Sharh-alBurda_2.pdf; poem and commentary numbering rechecked against PDF pages 44-45",
+    "finding": "Earlier -1 mapping was erroneous; note numbers match poem verse numbers in this sequence.",
+    "status": "corrected; facsimile visual review pending"
   },
-  "updatedAt": "2026-12-18T03:51:00Z"
+  "updatedAt": "2026-12-18T05:44:00Z"
 }
