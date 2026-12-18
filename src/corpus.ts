@@ -64,7 +64,7 @@ export const CORPUS: CorpusBook[] = [
     title: 'Al-Muhammadiyya',
     subtitle: 'القصيدة المحمدية للإمام البوصيري',
     pages: 16,
-    source: 'Al Bourda.docx, paragraphes Word 229–244. 16 vers arabes et français intégrés aux dictionnaires ; comparaison indépendante et validation éditoriale en attente.',
+    source: 'Al Bourda.docx, paragraphes Word 229–244, recollation du vers 8 au témoin imprimé Al-Kawākib al-Durriyya, PDF physique p.33 / pagination imprimée p.22. Le texte imprimé confirme تَدِينُ بِهِ et مُجْمَلًا حَقًّا عَلَى عِلْمِ ; le vers 13 confirme لَمْ يُضَمْ. Traduction du vers 8 révisée avec réserves lexicales explicites ; validation indépendante française encore en attente.',
     file: 'Al Bourda.docx',
     available: true
   },
