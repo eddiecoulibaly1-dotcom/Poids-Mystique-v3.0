@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T14:52:00Z",
+  "work": "Al-Burda — commentaire d'al-Bājūrī",
+  "source": {
+    "primary": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+    "pdfPages": [47, 48],
+    "printedPages": [46, 47],
+    "sourceMode": "indexed Arabic extraction from the primary PDF; visual facsimile not yet reviewed"
+  },
+  "entries": [
+    { "note": 58, "associatedVerse": 58, "source": "primary PDF indexed Arabic extraction, p.47", "arabicTranscription": "transcribed", "frenchTranslation": "translated directly from Arabic", "comparison": "aligned to poem verse and lexical gloss", "validation": "pending_facsimile_and_independent_review", "integration": "App.tsx page 47 Original/French", "tests": "not run" },
+    { "note": 59, "associatedVerse": 59, "source": "primary PDF indexed Arabic extraction, p.47", "arabicTranscription": "transcribed", "frenchTranslation": "translated directly from Arabic", "comparison": "aligned; explanatory citations retained as reported by commentator", "validation": "pending_facsimile_hadith_source_and_independent_review", "integration": "App.tsx page 47 Original/French", "tests": "not run" },
+    { "note": 60, "associatedVerse": 60, "source": "primary PDF indexed Arabic extraction, p.47", "arabicTranscription": "transcribed", "frenchTranslation": "translated directly from Arabic", "comparison": "genealogical interpretation and reported birth narrative preserved", "validation": "pending_facsimile_vocalization_and_independent_review", "integration": "App.tsx page 47 Original/French", "tests": "not run" },
+    { "note": 61, "associatedVerse": 61, "source": "primary PDF indexed Arabic extraction, pp.47–48; continuation joined across page boundary", "arabicTranscription": "transcribed_with_cross_page_join", "frenchTranslation": "translated directly from Arabic", "comparison": "rhetorical, grammatical and lexical glosses aligned", "validation": "pending_visual_confirmation_of_cross_page_join_and_independent_review", "integration": "App.tsx page 47 Original/French", "tests": "not run" },
+    { "note": 62, "associatedVerse": 62, "source": "primary PDF indexed Arabic extraction, p.48", "arabicTranscription": "transcribed", "frenchTranslation": "translated directly from Arabic", "comparison": "architectural, historical and grammatical glosses aligned", "validation": "pending_facsimile_vocalization_and_independent_review", "integration": "App.tsx page 47 Original/French", "tests": "not run" }
+  ],
+  "summary": { "source": 5, "arabicTranscription": 5, "frenchTranslation": 5, "comparison": 5, "finallyValidated": 0, "integrated": 5, "tests": "not run" },
+  "uncertainties": [
+    "Note 58: vocalization and syntax of معدني and its metaphorical sense need facsimile confirmation.",
+    "Note 59: the exact reading and sense of الملتثم, plus hadith references, need independent verification.",
+    "Note 60: the phrase الفتح بفتح التاءين / الختم and the genealogy wording require facsimile collation.",
+    "Note 61: etymological explanation of الفرس and the final غمة / غمّة gloss need collation; text joined across PDF pp.47–48.",
+    "Note 62: verse reading كشملا and its vocalization require visual confirmation."
+  ],
+  "completionRule": "Indexed extraction and integration do not constitute final validation. Do not mark any entry final until compared against page images and independently reviewed."
+}
