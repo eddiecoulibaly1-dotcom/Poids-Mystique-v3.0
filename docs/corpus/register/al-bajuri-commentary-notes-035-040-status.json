@@ -1,0 +1,83 @@
+{
+  "work": "Al-Burda — commentaire d’Ibrāhīm al-Bājūrī",
+  "source": "Bajuri_Sharh-alBurda_2.pdf",
+  "pdfPage": 42,
+  "printedPage": 40,
+  "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=42",
+  "sourceEvidence": "Texte intégral indexé du PDF p.42, lignes 941–962 de l'extraction web consultée le 18-12-2026; la note 36 se poursuit aux lignes 943 et 956.",
+  "items": [
+    {
+      "note": 35,
+      "associatedVerse": 37,
+      "source": "PDF p.42, ligne 941",
+      "arabicTranscription": "complete_from_indexed_arabic; facsimile_pending",
+      "frenchTranslation": "draft_complete_directly_from_arabic",
+      "comparison": "Lexical explanations and both etymological possibilities for al-thaqalayn preserved",
+      "validation": "pending_facsimile_and_independent_review",
+      "integration": "module and App.tsx PDF page 42",
+      "tests": "not_run"
+    },
+    {
+      "note": 36,
+      "associatedVerse": 38,
+      "source": "PDF p.42, lines 943 and 956",
+      "arabicTranscription": "complete_from_indexed_arabic",
+      "frenchTranslation": "draft_complete_directly_from_arabic",
+      "comparison": "Honorific annexation and divine source of command/prohibition retained",
+      "validation": "pending_facsimile_and_independent_review",
+      "integration": "module and App.tsx PDF page 42",
+      "tests": "not_run"
+    },
+    {
+      "note": 37,
+      "associatedVerse": 39,
+      "source": "PDF p.42, line 957–958",
+      "arabicTranscription": "complete_from_indexed_arabic",
+      "frenchTranslation": "draft_complete_directly_from_arabic",
+      "comparison": "All intercession categories retained in source order",
+      "validation": "pending_facsimile_and_independent_review",
+      "integration": "module and App.tsx PDF page 42",
+      "tests": "not_run"
+    },
+    {
+      "note": 38,
+      "associatedVerse": 40,
+      "source": "PDF p.42, line 959",
+      "arabicTranscription": "complete_from_indexed_arabic",
+      "frenchTranslation": "draft_complete_directly_from_arabic",
+      "comparison": "Lexical sense of rope/cause and faṣm retained",
+      "validation": "pending_facsimile_and_lexical_review",
+      "integration": "module and App.tsx PDF page 42",
+      "tests": "not_run"
+    },
+    {
+      "note": 39,
+      "associatedVerse": 41,
+      "source": "PDF p.42, line 961",
+      "arabicTranscription": "complete_from_indexed_arabic",
+      "frenchTranslation": "draft_complete_directly_from_arabic",
+      "comparison": "Khalq/khuluq vocalic and semantic distinction retained",
+      "validation": "pending_facsimile_and_lexical_review",
+      "integration": "module and App.tsx PDF page 42",
+      "tests": "not_run"
+    },
+    {
+      "note": 40,
+      "associatedVerse": 42,
+      "source": "PDF p.42, lines 962 and 966",
+      "arabicTranscription": "complete_from_indexed_arabic",
+      "frenchTranslation": "draft_complete_directly_from_arabic",
+      "comparison": "Sea/rain metaphor and lexicon footnote retained",
+      "validation": "pending_facsimile_and_lexical_review",
+      "integration": "module and App.tsx PDF page 42",
+      "tests": "not_run"
+    }
+  ],
+  "uncertainties": [
+    "The PDF page is established as p.42; printed page 40 remains inferred pending visual inspection.",
+    "Note 35 indexed wording لثقلان الأرض may contain OCR or grammatical corruption; preserved pending facsimile.",
+    "Note 37's list of intercessions requires independent theological review.",
+    "Note 40's al-Qamus lemma spelling requires visual check."
+  ],
+  "completion": "Six new draft notes transcribed and translated from Arabic; none finally validated."
+}
