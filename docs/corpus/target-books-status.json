@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T07:49:00Z",
+  "updatedAt": "2026-12-18T07:49:20Z",
   "branch": "dev/bajuri-note-052-sun-commentary-continuation-2026-12-18-0749",
   "policy": {
     "production": "untouched",
@@ -1552,8 +1552,8 @@
       "tests": "GitHub Actions run pending; no visual RTL/navigation/selector tests yet."
     }
   },
-  "latestBranchHead": "c18d4d6e28352358537dd0422dc72d4d9d58a8c8",
-  "latestBranchHeadNote": "Dernier commit vérifié après correction des renvois des notes 35-51 et mise à jour du rapport de la note 46.",
+  "latestBranchHead": "1b70ddf801b2596ad784d26320fb690f29d6765f",
+  "latestBranchHeadNote": "Expanded al-Bajuri note 52 from two attributed Arabic secondary witnesses; canonical Al-Burda verses 53-54 aligned; primary facsimile pending.",
   "currentDevelopmentBranch": "dev/bajuri-note-052-sun-commentary-continuation-2026-12-18-0749",
   "verseAlignmentCorrection": {
     "updatedAt": "2026-12-18T05:44:00Z",
