@@ -201,7 +201,7 @@ function Corpus({ onBack }: { onBack: () => void }) {
         <Text style={styles.muted}>Source : extraction arabe indexée du PDF page 44. Transcription et traduction provisoires; fac-similé et relecture indépendante requis.</Text>
       </Card> : null}
       {selected === 'burda' && page === 45 ? <Card>
-        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — PDF p.45 · note 46 (témoin secondaire), puis notes 47–51</Text>
+        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — PDF p.45 · note 46 (témoin secondaire), puis notes 47–57</Text>
         <View style={{ marginBottom: 18 }}>
           <Text style={styles.label}>Note {BAJURI_COMMENTARY_046.note} · vers {BAJURI_COMMENTARY_046.associatedVerse}</Text>
           <Text style={styles.arabicCorpusText}>{BAJURI_COMMENTARY_046.arabicVerse}</Text>
