@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T02:51:34Z",
+  "updatedAt": "2026-12-18T03:51:00Z",
   "work": "Al-Burda — commentaire d'al-Bājūrī",
   "source": {
     "file": "Bajuri_Sharh-alBurda_2.pdf",
@@ -12,7 +12,7 @@
   "notes": [
     {
       "note": 47,
-      "associatedVerse": 47,
+      "associatedVerse": 46,
       "source": "found_in_indexed_arabic_extraction",
       "arabicTranscription": "transcribed_from_arabic_extraction",
       "frenchTranslation": "draft_translated_directly_from_arabic",
@@ -23,7 +23,7 @@
     },
     {
       "note": 48,
-      "associatedVerse": 48,
+      "associatedVerse": 47,
       "source": "found_in_indexed_arabic_extraction",
       "arabicTranscription": "transcribed_from_arabic_extraction",
       "frenchTranslation": "draft_translated_directly_from_arabic",
@@ -34,7 +34,7 @@
     },
     {
       "note": 49,
-      "associatedVerse": 49,
+      "associatedVerse": 48,
       "source": "found_in_indexed_arabic_extraction",
       "arabicTranscription": "transcribed_from_arabic_extraction",
       "frenchTranslation": "draft_translated_directly_from_arabic",
@@ -45,7 +45,7 @@
     },
     {
       "note": 50,
-      "associatedVerse": 50,
+      "associatedVerse": 49,
       "source": "found_in_indexed_arabic_extraction",
       "arabicTranscription": "transcribed_from_arabic_extraction",
       "frenchTranslation": "draft_translated_directly_from_arabic",
@@ -56,7 +56,7 @@
     },
     {
       "note": 51,
-      "associatedVerse": 51,
+      "associatedVerse": 50,
       "source": "found_in_indexed_arabic_extraction",
       "arabicTranscription": "transcribed_from_arabic_extraction",
       "frenchTranslation": "draft_translated_directly_from_arabic",
@@ -80,5 +80,32 @@
       "All five notes need visual comparison against page 45 facsimile."
     ]
   },
-  "completionRule": "No note is finally validated until facsimile comparison, independent review, application integration and relevant tests are complete."
+  "completionRule": "No note is finally validated until facsimile comparison, independent review, application integration and relevant tests are complete.",
+  "alignmentAudit": {
+    "method": "Chaque vers associé a été déterminé par correspondance textuelle exacte entre arabicVerse et la numérotation indépendante de l'édition arabe de l'Umda.",
+    "witness": "Khzanah, al-Umda fi i'rab al-Burda, pages textuelles 5–6, consultées le 18 décembre 2026.",
+    "correctedMapping": [
+      {
+        "note": 47,
+        "associatedVerse": 46
+      },
+      {
+        "note": 48,
+        "associatedVerse": 47
+      },
+      {
+        "note": 49,
+        "associatedVerse": 48
+      },
+      {
+        "note": 50,
+        "associatedVerse": 49
+      },
+      {
+        "note": 51,
+        "associatedVerse": 50
+      }
+    ],
+    "validation": "Les transcriptions et traductions restent des brouillons; cette correction ne vaut pas validation philologique."
+  }
 }
