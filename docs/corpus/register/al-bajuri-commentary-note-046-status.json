@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T03:51:00Z",
+  "work": "Al-Burda — commentaire d’al-Bājūrī",
+  "note": 46,
+  "associatedVerse": 45,
+  "source": {
+    "primary": "Bajuri_Sharh-alBurda_2.pdf; expected continuation begins on preceding page and continues at PDF p.45; exact primary page transcription pending.",
+    "secondary": "Al-Zahra fi radd ghuluw al-Burda, PDF p.107; explicitly attributes the Arabic passage to al-Bājūrī and cites Hashiyat al-Bajuri p.28.",
+    "url": "https://www.alhesn.net/upload/الزهرة_في_رد_غلو_البردة.pdf#page=107"
+  },
+  "sourceStatus": "secondary_witness_found; primary_facsimile_not_yet_compared",
+  "arabicTranscription": "transcribed_from_explicit_secondary_quotation",
+  "frenchTranslation": "draft_translated_directly_from_arabic_secondary_quotation",
+  "comparison": "Arabic quotation and verse 45 matched; primary-source collation pending",
+  "validation": "not_validated",
+  "integration": "src/asset/bajuriCommentary046.ts; App.tsx PDF p.45 card, Original/French",
+  "tests": "static_presence_only; automated_tests_pending",
+  "uncertainty": "Do not treat the secondary quotation as a completed primary transcription. Confirm exact wording and extent against Bajuri_Sharh-alBurda_2.pdf."
+}
