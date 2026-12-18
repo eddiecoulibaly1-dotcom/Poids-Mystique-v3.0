@@ -12,18 +12,21 @@
           "id": "al-burda",
           "pages": [],
           "status": "candidate_unverified",
-          "note": "DOCX Al Bourda.docx reçu et lu directement. Vers 1–20 : transcription arabe candidate ajoutée dans arabicTranscriptions.ts et traduction française de travail déjà alignée dans frenchTranslations.ts. Les paragraphes Word présentent des glyphes/diacritiques RTL déplacés ; la vocalisation, les variantes et la comparaison avec le scan imprimé restent non validées. Numéros = vers, pas pages imprimées. Vérification du lecteur : les vers 6–10 (paragraphes Word 22–26) sont également présents dans les deux fichiers linguistiques ; le registre est aligné sur les dix vers candidats effectivement intégrés. Vers 11–20 extraits des paragraphes Word 27–36 et traduits en français de travail ; les vers 16 et 20 portent des notes d'incertitude lexicale.",
+          "note": "Verses 1–20 existed before this batch. Verses 21–30 added from Al Bourda.docx rendered pages 2–3; DOCX OCR has displaced RTL glyphs, so an independent Shamela witness was used to resolve the Arabic reading. No printed-edition facsimile was available for final visual comparison.",
           "sourceParagraphRange": [
             17,
-            177
+            46
           ],
-          "sourceDocumentPages": [],
-          "sourcePageMapping": "not_established",
-          "arabicStatus": "candidate_unverified",
-          "frenchStatus": "verses_1_to_20_working_translation",
-          "comparison": "not_compared",
+          "sourceDocumentPages": [
+            2,
+            3
+          ],
+          "sourcePageMapping": "rendered_DOCX_pages_not_printed_edition_pages",
+          "arabicStatus": "verses_1_to_30_transcribed_candidate",
+          "frenchStatus": "verses_1_to_30_working_translation",
+          "comparison": "Verses 21–30 compared against Al Bourda.docx rendered text and independent Shamela poem witness; printed-edition facsimile comparison pending",
           "validation": "not_validated",
-          "integration": "reader_partial",
+          "integration": "reader_verses_1_to_30",
           "verseEntries": [
             {
               "verse": 1,
@@ -202,6 +205,106 @@
               "arabic": "transcribed_candidate",
               "french": "working_translation",
               "comparison": "not_compared_to_printed_scan",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 21,
+              "sourceDocumentPage": 2,
+              "sourceParagraph": 36,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "compared_to_DOCX_text_and_independent_Shamela_witness_not_printed_facsimile",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 22,
+              "sourceDocumentPage": 2,
+              "sourceParagraph": 37,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "compared_to_DOCX_text_and_independent_Shamela_witness_not_printed_facsimile",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 23,
+              "sourceDocumentPage": 2,
+              "sourceParagraph": 38,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "compared_to_DOCX_text_and_independent_Shamela_witness_not_printed_facsimile",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 24,
+              "sourceDocumentPage": 2,
+              "sourceParagraph": 39,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "compared_to_DOCX_text_and_independent_Shamela_witness_not_printed_facsimile",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 25,
+              "sourceDocumentPage": 2,
+              "sourceParagraph": 40,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "compared_to_DOCX_text_and_independent_Shamela_witness_not_printed_facsimile",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 26,
+              "sourceDocumentPage": 2,
+              "sourceParagraph": 41,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "compared_to_DOCX_text_and_independent_Shamela_witness_not_printed_facsimile",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 27,
+              "sourceDocumentPage": 2,
+              "sourceParagraph": 42,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "compared_to_DOCX_text_and_independent_Shamela_witness_not_printed_facsimile",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 28,
+              "sourceDocumentPage": 3,
+              "sourceParagraph": 43,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "compared_to_DOCX_text_and_independent_Shamela_witness_not_printed_facsimile",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 29,
+              "sourceDocumentPage": 3,
+              "sourceParagraph": 44,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "compared_to_DOCX_text_and_independent_Shamela_witness_not_printed_facsimile",
+              "validation": "not_validated",
+              "integration": "reader_original_french"
+            },
+            {
+              "verse": 30,
+              "sourceDocumentPage": 3,
+              "sourceParagraph": 45,
+              "arabic": "transcribed_candidate",
+              "french": "working_translation",
+              "comparison": "compared_to_DOCX_text_and_independent_Shamela_witness_not_printed_facsimile",
               "validation": "not_validated",
               "integration": "reader_original_french"
             }
