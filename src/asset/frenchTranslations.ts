@@ -230,7 +230,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     14: "Et autant que la mesure de son rang sublime, par lequel les prophètes et les anges ont été honorés et se sont distingués.",
     15: "Et autant que tout ce qui a existé dans les mondes, ô mon Soutien, et tout ce qui existera jusqu’au moment où retentira la Trompe.",
     16: "À chaque clignement d’œil des habitants des cieux et des terres — ou lorsqu’ils s’en abstiennent. (La coordination introduite par أو et la portée de يذروا demeurent grammaticalement incertaines dans cette copie.)",
-    17: "À la mesure de ce que contiennent les cieux et les terres, la montagne, al-farsh [terme non identifié avec certitude], le Trône, le Piédestal et tout ce qu’ils peuvent dénombrer.",
+    17: "À la mesure de ce qui remplit les cieux et les terres, avec la montagne, l’étendue déployée de la terre (al-farsh, interprétation à confirmer), le Trône, le Piédestal et tout ce qu’ils ont dénombré.",
     18: "Autant que Dieu réduit à néant ce qui existe et fait exister ce qui n’existait pas : une prière perpétuelle, sans limite.",
     19: "Une prière qui embrasse le dénombrement et l’ensemble des âges, qui circonscrit toute limite sans rien omettre ni laisser.",
     20: "Elle n’a ni terme ni fin, ô Magnifique ; elle n’a aucune échéance qui puisse être atteinte et comptée.",
