@@ -176,14 +176,14 @@ function Corpus({ onBack }: { onBack: () => void }) {
         <Text style={styles.muted}>Source : PDF page 39, pagination imprimée 37. Les variantes وراعها/وراعاها et التخم/التخخم sont conservées.</Text>
       </Card> : null}
       {selected === 'burda' && page === 42 ? <Card>
-        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — PDF p.42 (page imprimée 40) · notes 33–40</Text>
+        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — PDF p.42 (page imprimée 40) · notes 33–42</Text>
         {[...BAJURI_COMMENTARY_033_034.items, ...BAJURI_COMMENTARY_035_040.items].map(item => <View key={item.note} style={{ marginBottom: 18 }}>
           <Text style={styles.label}>Note {item.note} · vers {item.associatedVerse}</Text>
           <Text style={styles.arabicCorpusText}>{item.arabicVerse}</Text>
           <Text style={viewMode === 'french' ? styles.translation : styles.arabicCorpusText}>{viewMode === 'french' ? item.french : item.arabicCommentary}</Text>
           {item.uncertainty ? <Text style={styles.muted}>Réserve : {item.uncertainty}</Text> : null}
         </View>)}
-        <Text style={styles.muted}>Source : PDF page 42, extraction arabe indexée. Notes 33–40; pagination imprimée 40 et graphies incertaines à confirmer sur fac-similé. Les attributions de récits sont rapportées comme données du commentateur, non authentifiées ici.</Text>
+        <Text style={styles.muted}>Source : PDF page 42, extraction arabe indexée. Notes 33–42; pagination imprimée 40 et graphies incertaines à confirmer sur fac-similé. Les attributions de récits sont rapportées comme données du commentateur, non authentifiées ici.</Text>
       </Card> : null}
       {selected === 'burda' && page === 40 ? <Card>
         <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — PDF p.40 (page imprimée 38) · notes 29–31</Text>
