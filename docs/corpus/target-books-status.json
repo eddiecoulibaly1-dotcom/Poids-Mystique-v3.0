@@ -1564,7 +1564,7 @@
       "comparison": "The quoted commentary is aligned to canonical Al-Burda verses 53–54; Al-Zahra printed pages 129–130 checked against its Arabic text.",
       "validation": "pending_primary_pdf_facsimile_and_independent_review",
       "integration": "Module and App.tsx card updated; Original/French toggle displays the expanded text.",
-      "tests": "Workflow #347 TypeScript check passed. Engine test initially failed because readFile was not imported; import added in commit 75b88013 and failed job rerun requested. Final rerun result pending."
+      "tests": "Android Preview workflow run #347 rerun: TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JS export in progress; EAS build and APK download/integrity pending."
     }
   },
   "latestBranchHead": "75b88013d49d349f5e0a2e2b89d7bb67919775f5",
