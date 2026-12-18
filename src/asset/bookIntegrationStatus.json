@@ -21,15 +21,12 @@
           "integration": "reader_verses_1_to_30",
           "sourceParagraphRange": [
             17,
-            46
+            177
           ],
-          "sourceDocumentPages": [
-            2,
-            3
-          ],
-          "sourcePageMapping": "rendered_DOCX_pages_not_printed_edition_pages",
+          "sourceDocumentPages": [],
+          "sourcePageMapping": "not_established",
           "arabicSourceStatus": "candidate_unverified",
-          "frenchTranslationStatus": "verses_1_to_20_working_translation",
+          "frenchTranslationStatus": "verses_1_to_30_working_translation",
           "visualComparisonStatus": "not_compared",
           "pageValidationStatus": "not_validated",
           "integrationStatus": "reader_verses_1_to_20",
