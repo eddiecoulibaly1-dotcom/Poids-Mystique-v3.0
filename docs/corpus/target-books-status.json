@@ -1542,29 +1542,37 @@
       51
     ],
     "associatedVerses": [
-      45,
       46,
       47,
       48,
       49,
-      50
+      50,
+      51
     ],
     "note46": {
       "source": "Secondary Arabic witness al-Zahra fi radd ghuluw al-Burda, PDF p.107, explicitly quoting al-Bajuri and citing Hashiyat al-Bajuri p.28.",
       "arabicTranscription": "1/1 transcribed from attributed secondary quotation; primary PDF facsimile comparison pending.",
       "frenchTranslation": "1/1 draft translated directly from Arabic secondary quotation.",
-      "comparison": "Matched to poem verse 45 using independent al-Umda numbering.",
+      "comparison": "Secondary Arabic witness attributed to al-Bajuri matched to poem verse 46; primary transcription pending.",
       "validation": "not validated; do not count as primary transcription",
       "integration": "src/asset/bajuriCommentary046.ts imported and rendered in App.tsx PDF p.45 card Original/French",
       "register": "docs/corpus/register/al-bajuri-commentary-note-046-status.json",
-      "report": "docs/corpus/burda/al-bajuri-note-046-secondary-witness-ar-fr-2026-12-18.md"
+      "report": "docs/corpus/burda/al-bajuri-note-046-secondary-witness-ar-fr-2026-12-18.md",
+      "associatedVerse": 46
     },
     "notes47to51": {
       "source": "Bajuri_Sharh-alBurda_2.pdf, Arabic indexed extraction, PDF p.45",
       "arabicTranscription": "5/5 from indexed Arabic extraction; facsimile check pending",
       "frenchTranslation": "5/5 draft translations from Arabic",
       "validation": "0/5 final",
-      "integration": "reader wired; associatedVerse corrected to 46–50"
+      "integration": "reader wired; associatedVerse corrected to 47–51",
+      "associatedVerses": [
+        47,
+        48,
+        49,
+        50,
+        51
+      ]
     },
     "tests": "Static source and reader wiring only; automated TypeScript, RTL, navigation, selector and regression tests not run.",
     "note52": {
@@ -1582,34 +1590,37 @@
   "latestBranchHeadNote": "This is the commit immediately preceding the final status-register commit 149ace280aa8494d5c6a2bc70d54e188bea56f87; see branch HEAD for the final ref.",
   "currentDevelopmentBranch": "dev/mudariyya-verses-017-021-source-collation-2026-12-18-0544",
   "verseAlignmentCorrection": {
-    "updatedAt": "2026-12-18T03:51:00Z",
-    "source": "Al-Umda fi I'rab al-Burda, Khzanah text pages 5–6",
-    "finding": "Les champs associatedVerse des modules de commentaires 35–42, 43–45 et 47–51 étaient décalés d'un vers. Les numéros de notes ne sont pas les numéros des vers.",
+    "updatedAt": "2026-12-18T05:44:00Z",
+    "source": "Bajuri_Sharh-alBurda_2.pdf, PDF pages 44-45; explicit poem and commentary labels",
+    "finding": "The previously reported -1 offset was incorrect. On PDF p.44 verses 41-46 are followed by commentary notes (41)-(46); on PDF p.45 verses 47-51 are followed by notes (47)-(51). The note number matches the poem verse number.",
     "correctedModules": [
       "src/asset/bajuriCommentary035To040.ts",
       "src/asset/bajuriCommentary043To045.ts",
+      "src/asset/bajuriCommentary046.ts",
       "src/asset/bajuriCommentary047To051.ts"
     ],
     "mapping": {
-      "35": "34",
-      "36": "35",
-      "37": "36",
-      "38": "37",
-      "39": "38",
-      "40": "39",
-      "41": "40",
-      "42": "41",
-      "43": "42",
-      "44": "43",
-      "45": "44",
-      "46": "45 (commentaire non encore transcrit)",
-      "47": "46",
-      "48": "47",
-      "49": "48",
-      "50": "49",
-      "51": "50"
+      "35": "35",
+      "36": "36",
+      "37": "37",
+      "38": "38",
+      "39": "39",
+      "40": "40",
+      "41": "41",
+      "42": "42",
+      "43": "43",
+      "44": "44",
+      "45": "45",
+      "46": "46",
+      "47": "47",
+      "48": "48",
+      "49": "49",
+      "50": "50",
+      "51": "51",
+      "52": "52"
     },
-    "status": "cross-reference correction committed; commentary note 46 still missing; no new translation counted; all affected notes remain unvalidated pending facsimile and independent review."
+    "status": "prior one-verse offset correction explicitly superseded; module and individual-register metadata restored; facsimile visual check and automated tests still pending",
+    "report": "docs/corpus/burda/bajuri-note-verse-alignment-reversal-correction-2026-12-18.md"
   },
   "latestBranchAudit": {
     "branch": "dev/mudariyya-verses-017-021-source-collation-2026-12-18-0544",
@@ -1618,13 +1629,15 @@
     "purpose": "Al-Mudariyya verses 17-21 source collation and French verse 21 revision",
     "status": "development only; no merge; main/release/production untouched",
     "latestCommits": [
-      "0b2f2774e7631a0e0b6e9a7683f37b9b0f9ed5c0",
-      "c551fed6cc0375a543dea70e3df5afb2dc9bab68",
-      "d653a9d24d95a6b15278b41cc715abeb13882d75",
-      "0273b0905cce5b1084b1b4e4370ba5fea63137d3",
-      "4b3483655247b2ee89f5606bc7a0e74e96fca150",
-      "6a77603599690ab79d21fa76682361b99323fc0d",
-      "53919272390e1cd94265c6fc2c6c6ad3f14877a3"
+      "a9a44516d63a58f231ca514729dfb0ac20e6d5be",
+      "a8c2d29fba5e47ba00320186b8d62f271579a71c",
+      "9f9593ab6bd1dc2f756f140adbcd5fbe32f423a1",
+      "ba10b3969e1b6668a019d8b03c53d48c80d22afd",
+      "1b92206bccf37d9829040a9dd24ca248ffb279ea",
+      "340e75abb7028a84f9a84287595149f6d02ca21a",
+      "4b558a16afb62fba52b5efe61e391bb18556c480",
+      "fb09b53d4e7ae0950769c4e053a9d9f5feb44284",
+      "dd7d56551a6b3e2e2d04cd6a95e7f289ab05d603"
     ]
   },
   "latestMudariyyaBatch": {
