@@ -27,6 +27,7 @@ import { BAJURI_COMMENTARY_035_040 } from './src/asset/bajuriCommentary035To040'
 import { BAJURI_COMMENTARY_043_045 } from './src/asset/bajuriCommentary043To045';
 import { BAJURI_COMMENTARY_046 } from './src/asset/bajuriCommentary046';
 import { BAJURI_COMMENTARY_047_051 } from './src/asset/bajuriCommentary047To051';
+import { BAJURI_COMMENTARY_052 } from './src/asset/bajuriCommentary052';
 import { BAJURI_COMMENTARY_011 } from './src/asset/bajuriCommentary011';
 import { BAJURI_COMMENTARY_012 } from './src/asset/bajuriCommentary012';
 import { loadHistory, saveHistory, type SavedCalculation } from './src/storage';
@@ -233,6 +234,13 @@ function Corpus({ onBack }: { onBack: () => void }) {
           {item.uncertainty ? <Text style={styles.muted}>Réserve : {item.uncertainty}</Text> : null}
         </View>)}
         <Text style={styles.muted}>Source : PDF page 40, pagination imprimée 38. La continuation explicative de la note 28 est rattachée au vers correspondant; vérification visuelle encore requise.</Text>
+      </Card> : null}
+      {selected === 'burda' ? <Card>
+        <Text style={styles.cardTitle}>Commentaire d’al-Bājūrī — note 52 · vers 52 · témoin secondaire</Text>
+        <Text style={styles.label}>Pagination du PDF primaire non établie</Text>
+        <Text style={styles.arabicCorpusText}>{BAJURI_COMMENTARY_052.arabicVerse}</Text>
+        <Text style={styles.arabicCorpusText}>{viewMode === 'french' ? BAJURI_COMMENTARY_052.french : BAJURI_COMMENTARY_052.arabicCommentary}</Text>
+        <Text style={styles.muted}>Source secondaire : Nafahāt al-Azhār, vol. 12, p. 201, citant al-Bājūrī. Extrait partiel; comparaison avec le PDF primaire et validation indépendante en attente. La suite non retrouvée n’est pas complétée.</Text>
       </Card> : null}
       {selected !== 'barhout' && selected !== 'burda' && !(arabic && hasFrench) ? <Card>
         <Text style={styles.cardTitle}>Traduction française</Text>
