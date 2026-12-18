@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T07:49:20Z",
+  "updatedAt": "2026-12-18T08:45:00Z",
   "branch": "dev/bajuri-note-052-sun-commentary-continuation-2026-12-18-0749",
   "policy": {
     "production": "untouched",
@@ -1585,7 +1585,7 @@
   },
   "latestBranchHead": "396e1acee5d49b5b55a4329319d50f90253f4cf5",
   "latestBranchHeadNote": "Expanded al-Bajuri note 52, corrected canonical verse range 53–54, and recorded passing TypeScript, engine and Android JS export checks; EAS Preview build pending.",
-  "currentDevelopmentBranch": "dev/bajuri-note-052-sun-commentary-continuation-2026-12-18-0749",
+  "currentDevelopmentBranch": "dev/mudariyya-verses-022-026-source-review-2026-12-18-0845",
   "verseAlignmentCorrection": {
     "updatedAt": "2026-12-18T05:44:00Z",
     "source": "Bajuri_Sharh-alBurda_2.pdf, PDF pages 44-45; explicit poem and commentary labels",
@@ -1620,24 +1620,15 @@
     "report": "docs/corpus/burda/bajuri-note-verse-alignment-reversal-correction-2026-12-18.md"
   },
   "latestBranchAudit": {
-    "branch": "dev/mudariyya-verses-017-021-source-collation-2026-12-18-0544",
-    "baseBranch": "dev/bajuri-note-052-secondary-witness-ar-fr-2026-12-18-0446",
-    "baseCommit": "fae326354e7eccefbb5ae993cd88edec38ae65c1",
-    "purpose": "Al-Mudariyya verses 17-21 source collation and French verse 21 revision",
-    "status": "development only; no merge; main/release/production untouched",
-    "latestCommits": [
-      "a9a44516d63a58f231ca514729dfb0ac20e6d5be",
-      "a8c2d29fba5e47ba00320186b8d62f271579a71c",
-      "9f9593ab6bd1dc2f756f140adbcd5fbe32f423a1",
-      "ba10b3969e1b6668a019d8b03c53d48c80d22afd",
-      "1b92206bccf37d9829040a9dd24ca248ffb279ea",
-      "340e75abb7028a84f9a84287595149f6d02ca21a",
-      "4b558a16afb62fba52b5efe61e391bb18556c480",
-      "fb09b53d4e7ae0950769c4e053a9d9f5feb44284",
-      "dd7d56551a6b3e2e2d04cd6a95e7f289ab05d603",
-      "8323e67247b67b88aed8db5974fe071ebaff1d88",
-      "c18d4d6e28352358537dd0422dc72d4d9d58a8c8"
-    ]
+    "branch": "dev/mudariyya-verses-022-026-source-review-2026-12-18-0845",
+    "baseCommit": "709fab023ebab013ec41991d047e60aab6c69217",
+    "comparedAgainst": "main",
+    "status": "diverged",
+    "aheadBy": 581,
+    "behindBy": 5,
+    "noMerge": true,
+    "production": "untouched",
+    "main": "not modified in this cycle"
   },
   "latestMudariyyaBatch": {
     "verses": [
@@ -1680,5 +1671,27 @@
     "apkDownload": "skipped",
     "artifact": "none",
     "apk": "indisponible"
+  },
+  "latestMudariyyaBatch022026": {
+    "verses": [
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "source": "Al Bourda.docx, Library rendered page 8/10, section القصيدة المضرية",
+    "arabicTranscription": "5/5 existing Arabic keys compared with source text; no duplicate keys or transcription edits",
+    "frenchTranslation": "5/5 existing French entries reviewed directly from Arabic; verse 23 nuance clarified in report; verse 24 literal construction retained with reservation",
+    "comparison": "5/5 source/dictionary concordance at text level; vocalization and punctuation remain unverified from extraction",
+    "validation": "0/5 final; independent review and high-resolution facsimile comparison pending",
+    "integration": "All 5 keys already exist in Arabic/French dictionaries and generic Original/French reader; no code change needed",
+    "tests": "Not run; documentation/register-only commit",
+    "report": "docs/corpus/burda/al-mudariyya-verses-022-026-source-review-2026-12-18.md",
+    "register": "docs/corpus/register/al-mudariyya-verses-022-026-status.json",
+    "uncertainties": [
+      "Verse 23 dual pronoun in وضاعفهما likely refers to prayer and salutation; commentary confirmation pending.",
+      "Verse 24 construction مضروب بحقك retained literally pending commentary."
+    ]
   }
 }
