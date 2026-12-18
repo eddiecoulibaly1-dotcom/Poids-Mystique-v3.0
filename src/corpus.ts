@@ -1,5 +1,5 @@
 export type CorpusBook = {
-  id: 'barhout' | 'idrisiyya' | 'burda' | 'mudariyya' | 'muhammadiyya' | 'ajnas' | 'jawshan' | 'toukhi' | 'solution-18572';
+  id: 'barhout' | 'idrisiyya' | 'burda' | 'mudariyya' | 'mudariyya-witness-44' | 'muhammadiyya' | 'ajnas' | 'jawshan' | 'toukhi' | 'solution-18572';
   title: string;
   subtitle: string;
   pages: number | null;
@@ -48,6 +48,15 @@ export const CORPUS: CorpusBook[] = [
     pages: 41,
     source: 'Al Bourda.docx, paragraphes Word 186–227. 41 vers arabes et français intégrés aux dictionnaires ; comparaison indépendante et validation éditoriale en attente.',
     file: 'Al Bourda.docx',
+    available: true
+  },
+  {
+    id: 'mudariyya-witness-44',
+    title: 'Al-Mudariyya — recension à 44 distiques',
+    subtitle: 'Témoin Salawat — variante distincte de la recension principale à 41 vers',
+    pages: 44,
+    source: 'Salawat.com, Qasida Mudariyya (44 distiques), confronté au témoin arabe Qasida Collection et au PDF imprimé Salawat Hub. Les positions 39–40 sont additionnelles; 41–43 correspondent aux vers canoniques 39–41; 44 est une clôture propre à ce témoin. Traduction française des positions 39, 40 et 44 établie depuis l’arabe. Ne pas fusionner avec les clés de la recension à 41 vers.',
+    file: 'Salawat.com — Qasida Mudariyya (témoin web et PDF)',
     available: true
   },
   {
