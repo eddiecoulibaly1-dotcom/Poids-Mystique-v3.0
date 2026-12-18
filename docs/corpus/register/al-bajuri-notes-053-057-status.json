@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T12:48:00Z",
+  "work": "Al-Burda — commentaire d'al-Bājūrī",
+  "source": {
+    "primary": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=45",
+    "pdfPage": 45,
+    "printedPage": 44,
+    "sourceMode": "indexed Arabic extraction; visual facsimile review pending"
+  },
+  "entries": [
+    {
+      "note": 53,
+      "associatedVerse": 53,
+      "source": "primary PDF indexed Arabic extraction",
+      "arabicTranscription": "transcribed",
+      "frenchTranslation": "translated directly from Arabic",
+      "comparison": "aligned to corresponding poem verse and Arabic gloss",
+      "validation": "pending_visual_facsimile_and_independent_philological_review",
+      "integration": "App.tsx commentary list Original/French",
+      "tests": "not run"
+    },
+    {
+      "note": 54,
+      "associatedVerse": 54,
+      "source": "primary PDF indexed Arabic extraction",
+      "arabicTranscription": "transcribed",
+      "frenchTranslation": "translated directly from Arabic",
+      "comparison": "aligned to corresponding poem verse and Arabic gloss",
+      "validation": "pending_visual_facsimile_and_independent_philological_review",
+      "integration": "App.tsx commentary list Original/French",
+      "tests": "not run"
+    },
+    {
+      "note": 55,
+      "associatedVerse": 55,
+      "source": "primary PDF indexed Arabic extraction",
+      "arabicTranscription": "transcribed",
+      "frenchTranslation": "translated directly from Arabic",
+      "comparison": "aligned to corresponding poem verse and Arabic gloss",
+      "validation": "pending_visual_facsimile_and_independent_philological_review",
+      "integration": "App.tsx commentary list Original/French",
+      "tests": "not run"
+    },
+    {
+      "note": 56,
+      "associatedVerse": 56,
+      "source": "primary PDF indexed Arabic extraction",
+      "arabicTranscription": "transcribed",
+      "frenchTranslation": "translated directly from Arabic",
+      "comparison": "aligned to corresponding poem verse and Arabic gloss",
+      "validation": "pending_visual_facsimile_and_independent_philological_review",
+      "integration": "App.tsx commentary list Original/French",
+      "tests": "not run"
+    },
+    {
+      "note": 57,
+      "associatedVerse": 57,
+      "source": "primary PDF indexed Arabic extraction",
+      "arabicTranscription": "transcribed",
+      "frenchTranslation": "translated directly from Arabic",
+      "comparison": "aligned to corresponding poem verse and Arabic gloss",
+      "validation": "pending_visual_facsimile_and_independent_philological_review",
+      "integration": "App.tsx commentary list Original/French",
+      "tests": "not run"
+    }
+  ],
+  "summary": {
+    "source": 5,
+    "arabicTranscription": 5,
+    "frenchTranslation": 5,
+    "comparison": 5,
+    "finallyValidated": 0,
+    "integrated": 5,
+    "tests": "not run"
+  },
+  "uncertainties": [
+    "Note 53: نور محمدي interpretation is presented as one permissible reading in the commentator's text.",
+    "Note 55: vocalization distinction between خلق / خُلُق requires facsimile confirmation.",
+    "Note 56: exact vocalization and nuance of الزهر require visual confirmation.",
+    "Note 57: حشم literally glossed as servants; suite is contextual."
+  ],
+  "completionRule": "Indexed Arabic text does not equal final facsimile validation; do not mark final until visual comparison and independent review."
+}
