@@ -1586,8 +1586,8 @@
       "tests": "not run"
     }
   },
-  "latestBranchHead": "pending",
-  "latestBranchHeadNote": "This is the commit immediately preceding the final status-register commit 149ace280aa8494d5c6a2bc70d54e188bea56f87; see branch HEAD for the final ref.",
+  "latestBranchHead": "c18d4d6e28352358537dd0422dc72d4d9d58a8c8",
+  "latestBranchHeadNote": "Dernier commit vérifié après correction des renvois des notes 35-51 et mise à jour du rapport de la note 46.",
   "currentDevelopmentBranch": "dev/mudariyya-verses-017-021-source-collation-2026-12-18-0544",
   "verseAlignmentCorrection": {
     "updatedAt": "2026-12-18T05:44:00Z",
@@ -1637,7 +1637,9 @@
       "340e75abb7028a84f9a84287595149f6d02ca21a",
       "4b558a16afb62fba52b5efe61e391bb18556c480",
       "fb09b53d4e7ae0950769c4e053a9d9f5feb44284",
-      "dd7d56551a6b3e2e2d04cd6a95e7f289ab05d603"
+      "dd7d56551a6b3e2e2d04cd6a95e7f289ab05d603",
+      "8323e67247b67b88aed8db5974fe071ebaff1d88",
+      "c18d4d6e28352358537dd0422dc72d4d9d58a8c8"
     ]
   },
   "latestMudariyyaBatch": {
