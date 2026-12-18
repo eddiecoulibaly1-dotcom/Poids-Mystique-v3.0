@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T06:47:00Z",
-  "branch": "dev/muhammadiyya-verses-008-013-ar-fr-collation-2026-12-18-0645",
+  "updatedAt": "2026-12-18T07:49:00Z",
+  "branch": "dev/bajuri-note-052-sun-commentary-continuation-2026-12-18-0749",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -1536,19 +1536,25 @@
     },
     "tests": "Static source and reader wiring only; automated TypeScript, RTL, navigation, selector and regression tests not run.",
     "note52": {
-      "source": "Nafahat al-Azhar, vol.12, p.201, quoting al-Bajuri; primary PDF page not established",
-      "associatedVerse": 52,
-      "arabicTranscription": "partial secondary-witness transcription",
-      "frenchTranslation": "draft translated directly from Arabic",
-      "comparison": "verse 52 confirmed against al-Umda text page 6; quote matched to secondary witness",
-      "validation": "pending primary PDF facsimile and independent review",
-      "integration": "module rendered in App.tsx as a separately labelled secondary-witness card; no primary page number assigned",
-      "tests": "not run"
+      "source": "Nafahat al-Azhar vol.12 p.201 and Al-Zahra fi radd ghuluw al-Burda, printed pp.129–130, both quoting al-Bajuri; primary PDF page unknown",
+      "noteNumber": 52,
+      "associatedVerse": 53,
+      "associatedVerses": [
+        53,
+        54
+      ],
+      "noteNumberingWitness": "Al-Umda labels the first quoted verse 52; Al Bourda.docx sequence identifies it as verse 53, followed by verse 54. The note label 52 is retained as witness numbering.",
+      "arabicTranscription": "Initial gloss plus sun/planets comparison continuation transcribed from two secondary witnesses; primary PDF not visually checked.",
+      "frenchTranslation": "Full working translation of both Arabic excerpts, including the comparison and manuscript variant.",
+      "comparison": "The quoted commentary is aligned to canonical Al-Burda verses 53–54; Al-Zahra printed pages 129–130 checked against its Arabic text.",
+      "validation": "pending_primary_pdf_facsimile_and_independent_review",
+      "integration": "Module and App.tsx card updated; Original/French toggle displays the expanded text.",
+      "tests": "GitHub Actions run pending; no visual RTL/navigation/selector tests yet."
     }
   },
   "latestBranchHead": "c18d4d6e28352358537dd0422dc72d4d9d58a8c8",
   "latestBranchHeadNote": "Dernier commit vérifié après correction des renvois des notes 35-51 et mise à jour du rapport de la note 46.",
-  "currentDevelopmentBranch": "dev/mudariyya-verses-017-021-source-collation-2026-12-18-0544",
+  "currentDevelopmentBranch": "dev/bajuri-note-052-sun-commentary-continuation-2026-12-18-0749",
   "verseAlignmentCorrection": {
     "updatedAt": "2026-12-18T05:44:00Z",
     "source": "Bajuri_Sharh-alBurda_2.pdf, PDF pages 44-45; explicit poem and commentary labels",
@@ -1619,5 +1625,17 @@
     "tests": "not run",
     "report": "docs/corpus/burda/al-mudariyya-verses-017-021-source-collation-2026-12-18.md",
     "register": "docs/corpus/register/al-mudariyya-verses-017-021-status.json"
+  },
+  "latestCommentaryContinuation": {
+    "note": 52,
+    "associatedVerses": [
+      53,
+      54
+    ],
+    "source": "Al-Zahra, printed pages 129–130, quoting al-Bajuri",
+    "module": "src/asset/bajuriCommentary052.ts",
+    "register": "docs/corpus/register/al-bajuri-commentary-note-052-status.json",
+    "report": "docs/corpus/burda/al-bajuri-commentary-note-052-continuation-ar-fr-2026-12-18.md",
+    "status": "secondary_witness_continuation_transcribed_and_translated; primary_validation_pending"
   }
 }
