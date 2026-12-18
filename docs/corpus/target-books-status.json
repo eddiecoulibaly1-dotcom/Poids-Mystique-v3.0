@@ -1400,7 +1400,7 @@
         "readerIntegration": "data_module_added_not_wired",
         "tests": "not_run"
       },
-      "next": "Continue with note 29 from the Arabic PDF; preserve the corrected PDF/printed-page mapping and inspect page images whenever extraction is uncertain.",
+      "next": "Obtain and visually compare the primary Bajuri_Sharh-alBurda_2.pdf page for note 52; then continue from the next unprocessed al-Bajuri note in the primary Arabic PDF. Keep secondary quotations explicitly provisional.",
       "notes009010": {
         "source": "Bajuri_Sharh-alBurda_2.pdf, PDF page 36; indexed Arabic text retrieved",
         "arabicTranscription": "2/2 transcribed; facsimile check pending",
@@ -1504,6 +1504,22 @@
           "Note31 الأخشاء / خشي and متـرف",
           "page mapping provisional"
         ]
+      },
+      "note52": {
+        "source": "Nafahat al-Azhar vol.12 p.201 and Al-Zahra printed pp.129–130, both attributing passages to al-Bajuri; primary PDF page unknown",
+        "module": "src/asset/bajuriCommentary052.ts",
+        "register": "docs/corpus/register/al-bajuri-commentary-note-052-status.json",
+        "report": "docs/corpus/burda/al-bajuri-commentary-note-052-continuation-ar-fr-2026-12-18.md",
+        "associatedVerses": [
+          53,
+          54
+        ],
+        "arabicTranscription": "two secondary excerpts transcribed; primary-PDF transcription not certified",
+        "frenchTranslation": "full working translation of both excerpts directly from Arabic",
+        "comparison": "Al-Umda note/verse numbering 52 cross-mapped to Al Bourda.docx canonical verses 53–54; Al-Zahra pp.129–130 consulted",
+        "validation": "pending primary PDF facsimile and independent review",
+        "readerIntegration": "App.tsx note 52 card updated; Original/French toggle renders extended text",
+        "tests": "TypeScript SUCCESS; Abjad engine SUCCESS; Android JS export SUCCESS; EAS Preview build pending"
       }
     }
   },
@@ -1567,8 +1583,8 @@
       "tests": "Workflow #347 rerun: TypeScript check SUCCESS; Abjad engine tests SUCCESS; Android JavaScript export SUCCESS; EAS CLI installation in progress; EAS Preview build, download and integrity pending."
     }
   },
-  "latestBranchHead": "75b88013d49d349f5e0a2e2b89d7bb67919775f5",
-  "latestBranchHeadNote": "Note 52 continuation integrated; TypeScript passed in workflow #347; engine test harness import corrected in commit 75b88013; rerun pending.",
+  "latestBranchHead": "396e1acee5d49b5b55a4329319d50f90253f4cf5",
+  "latestBranchHeadNote": "Expanded al-Bajuri note 52, corrected canonical verse range 53–54, and recorded passing TypeScript, engine and Android JS export checks; EAS Preview build pending.",
   "currentDevelopmentBranch": "dev/bajuri-note-052-sun-commentary-continuation-2026-12-18-0749",
   "verseAlignmentCorrection": {
     "updatedAt": "2026-12-18T05:44:00Z",
