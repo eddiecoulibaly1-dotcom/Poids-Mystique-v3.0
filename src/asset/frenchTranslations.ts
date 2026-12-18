@@ -198,7 +198,7 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     152: "Je ne convoite pas la fleur de ce monde que les mains de Zuhayr ont cueillie en faisant l’éloge de Haram.",
     153: "Ô le plus généreux des messagers, je n’ai personne d’autre que toi auprès de qui chercher refuge lorsque survient la calamité qui enveloppe tous les êtres.",
     154: "Ton rang, ô Messager de Dieu, ne saurait se resserrer au point de me refuser, lorsque le Généreux se pare du nom d’al-Muntaqim, Celui qui rétribue avec justice. [La portée théologique de cette épithète dans le vers reste à examiner.]",
-    155: "Car ce monde et son pendant sont issus de ta générosité ; et, parmi tes connaissances, figurent celles de la Table et du Calame. [Le référent de « ضرتها » demeure à éclaircir par le commentaire.] ",
+    155: "Car ce monde et son pendant relèvent de ta générosité ; et, parmi tes connaissances, figure celle de la Table et du Calame. [Le référent de « ضرتها » demeure à éclaircir par le commentaire.]",
     156: "Ô mon âme, ne désespère pas à cause d’une faute, même grave : les grands péchés, au regard du pardon, sont comme les fautes légères (al-lamam).",
     157: "Peut-être la miséricorde de mon Seigneur, lorsqu’Il la répartira, me parviendra-t-elle selon la part de désobéissance prise en compte dans cette répartition. [Le sens précis de « في القسم » reste incertain.]",
     158: "Seigneur, fais que mon espérance auprès de Toi ne soit pas renversée, et que mon compte ne comporte aucune lacune.",
