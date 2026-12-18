@@ -71,3 +71,20 @@ assert.deepEqual(bajuriNote52Register.notes[0].associatedVerses, [53,54]);
 assert.equal(bajuriNote52Register.notes[0].validation, 'pending_primary_pdf_facsimile_and_independent_review');
 assert.ok(appForBajuriNote52.includes('vers 53–54 du poème'));
 console.log('OK — al-Bajuri note 52 continuation, verse mapping, French reader and register');
+
+
+// Al-Mudariyya: separate 44-couplet witness must not collide with canonical 41-verse keys.
+const mudariyya44Module = await readFile(new URL('../src/asset/mudariyyaRecension44.ts', import.meta.url), 'utf8');
+const mudariyya44Catalog = await readFile(new URL('../src/corpus.ts', import.meta.url), 'utf8');
+const mudariyya44App = await readFile(new URL('../App.tsx', import.meta.url), 'utf8');
+assert.ok(mudariyya44Module.includes('كَذَا خَدِيجَتُنَا الْكُبْرَى'));
+assert.ok(mudariyya44Module.includes('وَالطَّاهِرَاتُ نِسَاءُ الْمُصْطَفَى'));
+assert.ok(mudariyya44Module.includes('مَعَ الرِّضَا مِنْكَ فِي عَفْوٍ'));
+assert.ok(mudariyya44Module.includes('position - 2'));
+assert.ok(mudariyya44Module.includes("getArabicTranscription('mudariyya', canonical)"));
+assert.ok(mudariyya44Module.includes("getFrenchTranslation('mudariyya', canonical)"));
+assert.ok(mudariyya44Catalog.includes("id: 'mudariyya-witness-44'"));
+assert.ok(mudariyya44App.includes('getMudariyya44Arabic(page)'));
+assert.ok(mudariyya44App.includes('getMudariyya44French(page)'));
+assert.ok(mudariyya44App.includes('Distique'));
+console.log('OK — separate 44-couplet Mudariyya reader, Arabic additions, canonical remapping and French view');
