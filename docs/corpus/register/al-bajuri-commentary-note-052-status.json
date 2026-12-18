@@ -1,34 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T04:46:00Z",
+  "updatedAt": "2026-12-18T07:49:00Z",
   "work": "Al-Burda — commentaire d'al-Bājūrī",
   "source": {
     "primary": "Bajuri_Sharh-alBurda_2.pdf",
     "primaryPdfPage": null,
     "secondary": "Nafahat al-Azhar, vol.12, p.201",
     "secondaryUrl": "https://najafdesertlibrary.com/book/نفحات-الأزهار/v/12/p/201",
-    "verseWitness": "Al-Umda fi I'rab al-Burda, text page 6"
+    "verseWitness": "Al-Umda fi I'rab al-Burda, text page 6",
+    "secondaryWitnesses": [
+      {
+        "title": "Nafahat al-Azhar",
+        "volume": 12,
+        "page": 201,
+        "url": "https://najafdesertlibrary.com/book/نفحات-الأزهار/v/12/p/201",
+        "role": "first attributed quotation"
+      },
+      {
+        "title": "Al-Zahra fi radd ghuluw al-Burda",
+        "printedPages": [
+          129,
+          130
+        ],
+        "url": "https://www.alhesn.net/upload/الزهرة_في_رد_غلو_البردة.pdf",
+        "role": "continuation quoting al-Bajuri on the sun/planets comparison"
+      }
+    ]
   },
   "notes": [
     {
       "note": 52,
-      "associatedVerse": 52,
-      "source": "secondary_attributed_quotation_found",
-      "arabicTranscription": "partial_transcription_from_secondary_witness",
-      "frenchTranslation": "draft_translated_directly_from_arabic",
-      "comparison": "verse_number_checked_against_al-Umda; commentary compared to attributed quotation",
-      "validation": "pending_primary_facsimile_and_independent_review",
-      "integration": "pending_reader_wiring",
-      "tests": "not_run",
-      "uncertainty": "The primary al-Bajuri PDF page and the continuation after the quoted passage are not established; excerpt is incomplete."
+      "associatedVerse": 53,
+      "source": "two_secondary_attributed_quotations_found",
+      "arabicTranscription": "initial_gloss_and_sun_comparison_continuation_transcribed_from_two_secondary_witnesses",
+      "frenchTranslation": "full_working_translation_of_both_arabic_excerpts",
+      "comparison": "Al-Umda numbering 52 cross-mapped to Al Bourda.docx canonical verses 53–54; Al-Zahra pp.129–130 continuation compared to attributed quotation; primary PDF not visually checked",
+      "validation": "pending_primary_pdf_facsimile_and_independent_review",
+      "integration": "reader_card_note52_updated_in_App_tsx_Original_French",
+      "tests": "GitHub Actions Android Preview workflow triggered by source/test changes; results pending",
+      "uncertainty": "Both witnesses are secondary. Primary al-Bajuri PDF page remains unknown. The variant verse quoted from some copies is recorded in commentary only and not inserted into the canonical poem.",
+      "associatedVerses": [
+        53,
+        54
+      ]
     }
   ],
   "summary": {
-    "transcribed": 1,
-    "translated": 1,
-    "compared": 1,
+    "transcribed": 2,
+    "translated": 2,
+    "compared": 2,
     "finallyValidated": 0,
-    "integrated": 0
+    "integrated": 1,
+    "notes": 1
   },
   "completionRule": "Secondary quotations must remain explicitly attributed and cannot count as primary-source validation."
 }
