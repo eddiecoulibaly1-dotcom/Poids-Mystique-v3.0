@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T08:45:00Z",
-  "branch": "dev/bajuri-note-052-sun-commentary-continuation-2026-12-18-0749",
+  "updatedAt": "2026-12-18T09:50:00Z",
+  "branch": "dev/mudariyya-44-reader-multirecension-2026-12-18-0950",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -426,6 +426,16 @@
             "verse27": "وَقَدْ أَتَيْتُ ذُنُوبًا (first person, confirmed)",
             "verse28": "وَقَدْ أَتَى خَاضِعًا (third person in both consulted witnesses)"
           }
+        },
+        "recension44": {
+          "witness": "Salawat — 44 distiques",
+          "readerId": "mudariyya-witness-44",
+          "status": "integrated_as_separate_reader",
+          "mapping": "1–38 canonical; 39–40 additional; 41–43 map to canonical 39–41; 44 additional closing couplet",
+          "validation": "independent French review pending",
+          "tests": "static assertions added; CI pending",
+          "source": "https://salawat.com/qasida-mudariyya/",
+          "report": "docs/corpus/burda/al-mudariyya-44-recension-reader-integration-2026-12-18.md"
         }
       },
       "previousIntegratedBatch": {
@@ -935,10 +945,11 @@
   },
   "sourceAudit": "docs/corpus/source-cover-audit-2026-12-08.md",
   "latestCycleAudit": {
-    "date": "2026-12-18",
-    "branch": "dev/bajuri-commentary-notes-035-040-page42-ar-fr-2026-12-18-0049",
-    "head": "a071c8fdf00093091ecfbcc2bcf0fae843328932",
-    "mainHead": "d75cbb0b77a6231efd6d5bcf0ce5685e3c9a6eb0"
+    "branch": "dev/mudariyya-44-reader-multirecension-2026-12-18-0950",
+    "baseBranch": "dev/mudariyya-verses-022-026-source-review-2026-12-18-0845",
+    "sourceAudit": "Al Bourda.docx Library file read: 10 rendered pages; includes poem texts, introduction and additional Burda verses; no 73-page Bajuri commentary body in current Library file.",
+    "work": "Integrated existing 44-couplet Salawat recension as a separate reader without duplicating canonical dictionary keys.",
+    "status": "code and documentation committed; CI not yet verified; no Preview or APK."
   },
   "burdaVerses131to140ArabicCommit": "39026985be8e5254236b4c2e904459bf8a51ec59",
   "burdaVerses131to140FrenchCommit": "206c3dfe6a799cad3bfa882020d99c9b9885f63c",
@@ -1585,7 +1596,7 @@
   },
   "latestBranchHead": "396e1acee5d49b5b55a4329319d50f90253f4cf5",
   "latestBranchHeadNote": "Expanded al-Bajuri note 52, corrected canonical verse range 53–54, and recorded passing TypeScript, engine and Android JS export checks; EAS Preview build pending.",
-  "currentDevelopmentBranch": "dev/mudariyya-verses-022-026-source-review-2026-12-18-0845",
+  "currentDevelopmentBranch": "dev/mudariyya-44-reader-multirecension-2026-12-18-0950",
   "verseAlignmentCorrection": {
     "updatedAt": "2026-12-18T05:44:00Z",
     "source": "Bajuri_Sharh-alBurda_2.pdf, PDF pages 44-45; explicit poem and commentary labels",
