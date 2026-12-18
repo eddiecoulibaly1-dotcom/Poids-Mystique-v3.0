@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T09:50:00Z",
+  "work": "Al-Mudariyya",
+  "witness": "Salawat — recension à 44 distiques",
+  "readerId": "mudariyya-witness-44",
+  "source": {
+    "primaryLibrary": "Al Bourda.docx — recension principale à 41 vers",
+    "secondaryWitness": "https://salawat.com/qasida-mudariyya/",
+    "arabicWitness": "https://salawat.com/ar/القصيدة-المضرية/",
+    "comparisonWitness": "https://www.qasidacollection.com/qasida/ed9txcA0XrDVrbXuanGr",
+    "printedPdf": "https://salawat.com/wp-content/uploads/2020/12/Qasida-Mudariyya.pdf#page=12",
+    "auditedAt": "2026-12-18"
+  },
+  "structure": {
+    "positions1to38": "Reuse canonical Mudariyya positions 1–38",
+    "position39": "Additional Khadija couplet",
+    "position40": "Additional wives/children couplet",
+    "positions41to43": "Canonical positions 39–41 mapped without changing their keys",
+    "position44": "Additional closing couplet"
+  },
+  "items": {
+    "39": {
+      "arabic": "كَذَا خَدِيجَتُنَا الْكُبْرَى الَّتِي بَذَلَتْ أَمْوَالَهَا لِرَسُولِ اللَّهِ يَنْتَصِرُ",
+      "french": "De même, notre Khadīja al-Kubrā, qui consacra ses biens au Messager de Dieu afin de soutenir sa mission.",
+      "source": "Salawat Arabic witness",
+      "arabicTranscription": "existing transcription reused",
+      "frenchTranslation": "existing draft reused; translated from Arabic",
+      "comparison": "reported concordant with Qasida Collection",
+      "validation": "pending independent French review; syntax elliptic",
+      "integration": "new reader position 39",
+      "tests": "assertions added; CI pending"
+    },
+    "40": {
+      "arabic": "وَالطَّاهِرَاتُ نِسَاءُ الْمُصْطَفَى وَكَذَا بَنَاتُهُ وَبَنُوهُ كُلَّمَا ذُكِرُوا",
+      "french": "Et les épouses pures de l’Élu, ainsi que ses filles et ses fils, chaque fois qu’ils sont évoqués.",
+      "source": "Salawat Arabic witness",
+      "arabicTranscription": "existing transcription reused",
+      "frenchTranslation": "existing draft reused; translated from Arabic",
+      "comparison": "reported concordant with Qasida Collection",
+      "validation": "pending independent French review",
+      "integration": "new reader position 40",
+      "tests": "assertions added; CI pending"
+    },
+    "44": {
+      "arabic": "مَعَ الرِّضَا مِنْكَ فِي عَفْوٍ وَعَافِيَةٍ وَحُسْنِ خَاتِمَةٍ إِنْ يَنْقَضِي الْعُمُرُ",
+      "french": "Avec l’agrément venant de Toi, dans le pardon et la préservation de tout mal, et avec une belle fin lorsque la vie arrivera à son terme.",
+      "source": "Salawat, Qasida Collection and printed PDF",
+      "arabicTranscription": "existing transcription reused",
+      "frenchTranslation": "existing draft reused; translated from Arabic",
+      "comparison": "concordance reported across three witnesses",
+      "validation": "pending independent French review",
+      "integration": "new reader position 44",
+      "tests": "assertions added; CI pending"
+    }
+  },
+  "statuses": {
+    "source": "found",
+    "arabicTranscription": "reused from prior documented Arabic collation",
+    "frenchTranslation": "reused from prior Arabic-based drafts",
+    "comparison": "witness structure and three unique couplets documented",
+    "validation": "pending",
+    "integration": "reader Original/French integrated as separate recension; canonical 41 keys unchanged",
+    "tests": "static assertions added to scripts/test-engine.mjs; runtime/CI pending",
+    "preview": "not_deployed",
+    "apk": "indisponible"
+  },
+  "policy": {
+    "main": "not_modified",
+    "release": "not_modified",
+    "production": "untouched",
+    "releaseApk": "not_authorized"
+  }
+}
