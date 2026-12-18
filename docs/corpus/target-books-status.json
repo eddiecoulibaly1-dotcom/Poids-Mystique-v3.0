@@ -185,6 +185,21 @@
       "headBeforeFinalRegisterUpdate": "8c8a1771f31821b0d3506fed959be572afe231aa",
       "mainHead": "d75cbb0b77a6231efd6d5bcf0ce5685e3c9a6eb0",
       "note": "Ahead count 460 was verified immediately before this final register commit; this commit adds one further development commit. No merge or production change."
+    },
+    "mainIncident": {
+      "date": "2026-12-18",
+      "issue": "One GitHub update_file call omitted its branch argument and temporarily created/modified src/asset/bajuriCommentary052.ts on main.",
+      "remediation": [
+        "Restored the file to the original blob",
+        "Deleted the unintended file from main",
+        "Verified that fetching this path from main now returns 404, matching its pre-run absence"
+      ],
+      "mainCommits": [
+        "2f504d7773a95dc572d669b12a47198ce701e901",
+        "459c6e0b44128bec87724d9e269a05028d7e510b",
+        "3847988a9da92409b51022146d8118733bfc1ad7"
+      ],
+      "residual": "No corpus file remains changed on main from this incident, but the main commit history contains three cleanup commits. No other files, release branch, production deployment or APK were changed. Do not describe main history as untouched."
     }
   },
   "works": [
