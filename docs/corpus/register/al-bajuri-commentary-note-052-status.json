@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T04:46:00Z",
+  "work": "Al-Burda — commentaire d'al-Bājūrī",
+  "source": {
+    "primary": "Bajuri_Sharh-alBurda_2.pdf",
+    "primaryPdfPage": null,
+    "secondary": "Nafahat al-Azhar, vol.12, p.201",
+    "secondaryUrl": "https://najafdesertlibrary.com/book/نفحات-الأزهار/v/12/p/201",
+    "verseWitness": "Al-Umda fi I'rab al-Burda, text page 6"
+  },
+  "notes": [
+    {
+      "note": 52,
+      "associatedVerse": 52,
+      "source": "secondary_attributed_quotation_found",
+      "arabicTranscription": "partial_transcription_from_secondary_witness",
+      "frenchTranslation": "draft_translated_directly_from_arabic",
+      "comparison": "verse_number_checked_against_al-Umda; commentary compared to attributed quotation",
+      "validation": "pending_primary_facsimile_and_independent_review",
+      "integration": "pending_reader_wiring",
+      "tests": "not_run",
+      "uncertainty": "The primary al-Bajuri PDF page and the continuation after the quoted passage are not established; excerpt is incomplete."
+    }
+  ],
+  "summary": {
+    "transcribed": 1,
+    "translated": 1,
+    "compared": 1,
+    "finallyValidated": 0,
+    "integrated": 0
+  },
+  "completionRule": "Secondary quotations must remain explicitly attributed and cannot count as primary-source validation."
+}
