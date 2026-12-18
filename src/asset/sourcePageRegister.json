@@ -15,13 +15,10 @@
           "note": "Verses 1–20 existed before this batch. Verses 21–30 added from Al Bourda.docx rendered pages 2–3; DOCX OCR has displaced RTL glyphs, so an independent Shamela witness was used to resolve the Arabic reading. No printed-edition facsimile was available for final visual comparison.",
           "sourceParagraphRange": [
             17,
-            46
+            177
           ],
-          "sourceDocumentPages": [
-            2,
-            3
-          ],
-          "sourcePageMapping": "rendered_DOCX_pages_not_printed_edition_pages",
+          "sourceDocumentPages": [],
+          "sourcePageMapping": "not_established",
           "arabicStatus": "verses_1_to_30_transcribed_candidate",
           "frenchStatus": "verses_1_to_30_working_translation",
           "comparison": "Verses 21–30 compared against Al Bourda.docx rendered text and independent Shamela poem witness; printed-edition facsimile comparison pending",
