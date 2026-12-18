@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T06:45:00Z",
+  "branch": "dev/muhammadiyya-verses-008-013-ar-fr-collation-2026-12-18-0645",
+  "work": "muhammadiyya",
+  "range": {
+    "verses": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "sourceDocument": "Al Bourda.docx",
+    "renderedPage": 9,
+    "totalRenderedPages": 10
+  },
+  "items": {
+    "8": {
+      "source": "Library DOCX page 9/10",
+      "arabicTranscription": "present; OCR/facsimile comparison pending",
+      "frenchTranslation": "revised",
+      "comparison": "four Arabic witnesses; wording variant retained",
+      "validation": "pending",
+      "integration": "existing reader key; French string revised",
+      "tests": "not run"
+    },
+    "9": {
+      "source": "Library DOCX page 9/10",
+      "arabicTranscription": "present",
+      "frenchTranslation": "reviewed unchanged",
+      "comparison": "cross-checked with online witnesses",
+      "validation": "pending",
+      "integration": "existing",
+      "tests": "not run"
+    },
+    "10": {
+      "source": "Library DOCX page 9/10",
+      "arabicTranscription": "present",
+      "frenchTranslation": "reviewed unchanged",
+      "comparison": "cross-checked with online witnesses",
+      "validation": "pending",
+      "integration": "existing",
+      "tests": "not run"
+    },
+    "11": {
+      "source": "Library DOCX page 9/10",
+      "arabicTranscription": "present",
+      "frenchTranslation": "reviewed unchanged",
+      "comparison": "cross-checked with online witnesses",
+      "validation": "pending",
+      "integration": "existing",
+      "tests": "not run"
+    },
+    "12": {
+      "source": "Library DOCX page 9/10",
+      "arabicTranscription": "present",
+      "frenchTranslation": "reviewed unchanged",
+      "comparison": "cross-checked with online witnesses",
+      "validation": "pending",
+      "integration": "existing",
+      "tests": "not run"
+    },
+    "13": {
+      "source": "Library DOCX page 9/10",
+      "arabicTranscription": "present; final vocalization uncertain",
+      "frenchTranslation": "revised",
+      "comparison": "four Arabic witnesses; variant retained",
+      "validation": "pending",
+      "integration": "existing reader key; French string revised",
+      "tests": "not run"
+    }
+  },
+  "commits": {
+    "translation": "16c111643cf8d4ee31d562005c4859d29e37f6d3"
+  },
+  "delivery": {
+    "preview": "not deployed",
+    "apk": "unavailable",
+    "production": "untouched"
+  }
+}
