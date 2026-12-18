@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T05:44:00Z",
-  "branch": "dev/bajuri-commentary-notes-043-045-pdf44-ar-fr-2026-12-18-0147",
+  "updatedAt": "2026-12-18T06:47:00Z",
+  "branch": "dev/muhammadiyya-verses-008-013-ar-fr-collation-2026-12-18-0645",
   "policy": {
     "production": "untouched",
     "releaseApk": "not authorized; do not sign or publish",
@@ -143,77 +143,37 @@
       }
     },
     "latestCycleAudit": {
-      "branchRead": "dev/corpus-integrity-2026-12-07",
-      "branchHeadAfterCycle": "pending",
-      "filesRead": [
-        "src/corpus.ts",
-        "src/asset/arabicTranscriptions.ts",
-        "src/asset/frenchTranslations.ts",
-        "docs/corpus/target-books-status.json"
-      ],
+      "branchRead": "dev/mudariyya-verses-017-021-source-collation-2026-12-18-0544",
+      "branchHeadBeforeCycle": "5c7be7eaba48b3b8122f908727d3a649b65bb321",
       "sourceLibraryAudit": {
-        "pdfFilesListed": 26,
-        "ajnas": "کتاب_الاجناس__arbic.pdf found; 200 pages confirmed",
-        "jawshan": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf found; duplicate copies also present",
-        "toukhi": "Exact Library file Toukhi utilisation des lettres et guerisons .(1).pdf verified; num_pages=36.",
-        "solution18572": "Livre solution 18572.pdf found; catalogue records 150 pages",
-        "burda": "Al Bourda.docx materialized and inspected; 248 Word paragraphs. Paragraphs 10–14 translated as editorial foreword. The full al-Bajuri commentary is not present; document ends with a prompt to continue its transcription."
+        "burdaDocx": "Al Bourda.docx read; 10 rendered pages. Page 9 inspected for Al-Muhammadiyya verses 1–16.",
+        "priorityDecision": "Continued priority-1 qasida work; no Ajnas/Jawshan work performed in this cycle."
       },
       "findings": [
-        "The Ajnas PDF is 200 pages, not 150; catalog corrected to actual file length.",
-        "Ajnas PDF page 2 cover translated and integrated; page 5 partial working reading; page 6 image inspected but not transcribed.",
-        "Ajnas cover attribution to Asif ibn Barkhiya is printed on the cover but not authenticated.",
-        "Jawshan pages 143–145 images inspected; not translated or integrated in this cycle because Ajnas precedes Jawshan in the user's priority order.",
-        "The three qasida dictionaries already contain the stated Arabic/French keys; outstanding work is source comparison, independent validation and reader integration/testing.",
-        "Toukhi and Livre Solution 18572 exact source files have now been located and their page counts confirmed (36 and 150 respectively); no interior translation started in this cycle.",
-        "Al-Burda editorial foreword paragraphs 10–14 translated from the native DOCX text and committed separately; not counted as verse-dictionary entries.",
-        "The available DOCX contains the editorial description of al-Bajuri's abridged commentary but not the actual commentary pages; previous assertion that this file exposes all 73 pages is not supported by its extracted content.",
-        "Audit corrigé : les dictionnaires Al-Burda contiennent 168 clés chacun (161 vers principaux + 7 vers additionnels), et non 161 clés au total. Les clés 162–168 ont été recomptées directement dans les fichiers de la branche.",
-        "Les sept vers additionnels ont été collationnés à la section source dédiée; la clé 164 a reçu une révision française. Le vers 168 annonce textuellement 160 vers; divergence avec le décompte de 161 vers principaux conservée comme réserve.",
-        "Al-Burda verses 151–161 extracted directly from Al Bourda.docx native Word paragraphs 167–177; all eleven Arabic dictionary keys compared with source.",
-        "French translations 151–161 revised and integrated; unresolved notes explicitly retained for verses 154, 155, 157 and 159.",
-        "Detected and repaired missing comma after French dictionary key 143, which had made the object literal syntactically invalid."
+        "Al-Muhammadiyya verses 8–13 already existed in Arabic/French dictionaries; no duplicate keys added.",
+        "Four Arabic witnesses consulted for verses 8–13. Verse 8 has a wording/orthography divergence around مجملا حقا على علم; the French wording now explicitly marks the uncertainty.",
+        "Verse 13 is confirmed as محمد ضاحك للضيف مكرمه * محمد جاره والله لم يضم; French translation refined and final verb vocalization remains flagged.",
+        "Verses 9–12 reviewed and retained unchanged.",
+        "The DOCX OCR extraction of page 9 is degraded in diacritics; source-image comparison remains required before definitive validation."
       ],
-      "commits": {
-        "french": "a967a0ddf773f33a24e7d86b9e7059998e8ff83a",
-        "arabic": "3fa65cfcba87dd785ea681a5de3fdb07ff5d69c5",
-        "catalog": "bb33b039e11b008e782361f5117ac5e3018ab748",
-        "documentation": "4694ca30c1b671a6fa0ee0eb55834c9ca87b29f7",
-        "additionalFrench": "8f3bbc35719f226c693d188404ecb474fc6f6b5d",
-        "additionalCollation": "16651660f77435353327a57912ab4d7cec927995"
+      "range": "Al-Muhammadiyya verses 8–13",
+      "statuses": {
+        "source": "found; page 9/10",
+        "arabicTranscription": "existing keys; facsimile comparison pending",
+        "frenchTranslation": "verses 8 and 13 revised; 9–12 reviewed unchanged",
+        "comparison": "four Arabic witnesses",
+        "validation": "pending",
+        "integration": "existing generic Original/French reader; dictionary revisions committed",
+        "tests": "GitHub Android Preview workflow in progress at time of registry update"
       },
-      "ci": "Non exécutée dans ce cycle.",
-      "preview": "Non vérifiée; aucun déploiement déclenché.",
-      "apk": "Indisponible; aucun APK compilé et vérifié.",
-      "production": "intacte",
-      "solution18572": "Exact Library file Livre solution 18572.pdf verified; num_pages=150; requested title/author retained.",
-      "registryCommit": "c332a43c5e5fbe68ac5cdfafd3617e4898aa65af",
-      "branchHeadAfterContentChanges": "16651660f77435353327a57912ab4d7cec927995",
-      "branchHeadAfterCorpusChanges": "5662f04d8e1eb7e672270c73a44c63900294fcb5",
-      "commentaryBatch": {
-        "notes": [
-          1,
-          2,
-          3
-        ],
-        "associatedVerses": [
-          1,
-          2,
-          3
-        ],
-        "arabicTranscription": "3/3 notes transcribed from Arabic printed edition",
-        "frenchTranslation": "3/3 draft translations completed directly from Arabic",
-        "comparison": "Arabic text and lexical glosses compared; note 2 retains orthographic uncertainty around الإياض/الإيضاض",
-        "validation": "independent French review pending; note 2 facsimile verification pending",
-        "integration": "not integrated into Original/French reader",
-        "tests": "not run",
-        "report": "docs/corpus/burda/al-bajuri-commentary-notes-001-003-ar-fr-2026-12-17.md",
-        "register": "docs/corpus/register/al-bajuri-commentary-notes-001-003-status.json",
-        "commits": [
-          "7cf5f763a8083e560497534925a42f4ff279e99c",
-          "9c7a9ac588be77478322a53202f9148d02f3bfb9"
-        ]
-      }
+      "commits": {
+        "translation": "16c111643cf8d4ee31d562005c4859d29e37f6d3",
+        "report": "24c7358ee2a38b05df5c1db873974e8e39b53714",
+        "register": "4f2b20d837686f59a66c1a28701f6fc59323e674"
+      },
+      "preview": "not deployed",
+      "apk": "unavailable until actual artifact download and integrity check",
+      "production": "untouched"
     },
     "currentDevelopmentBranch": "dev/bajuri-commentary-notes-021-028-ar-fr-2026-12-17-2048",
     "latestBranchAudit": {
