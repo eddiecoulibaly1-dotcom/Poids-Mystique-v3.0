@@ -19,7 +19,7 @@
   "items": {
     "8": {
       "source": "DOCX page rendue 9/10 + témoin imprimé primaire PDF p.33 / pagination imprimée p.22",
-      "arabicTranscription": "corrected against print: تَدِينُ بِهِ مُجْمَلًا حَقًّا عَلَى عِلْمِ (DOCX OCR had نَدِينُ بِهِ)",
+      "arabicTranscription": "confirmed and corrected in dictionary: تَدِينُ بِهِ مُجْمَلًا حَقًّا عَلَى عِلْمِ",
       "frenchTranslation": "revised directly from Arabic; lexical caveat retained",
       "comparison": "primary printed witness plus Masaha, Qasida Collection, Dhikr Hub and Naseem al-Sham",
       "validation": "Arabic reading confirmed; French interpretation of مُجْمَلًا and عَلَى عِلْمِ pending specialist review",
@@ -64,10 +64,10 @@
     },
     "13": {
       "source": "DOCX page rendue 9/10 + printed witness PDF p.33 / printed page 22",
-      "arabicTranscription": "confirmed: لَمْ يُضَمْ",
+      "arabicTranscription": "confirmed and normalized in dictionary: لَمْ يُضَمْ",
       "frenchTranslation": "retained with lexical caveat",
       "comparison": "printed primary witness and multiple Arabic witnesses agree",
-      "validation": "Arabic reading confirmed; lexical nuance pending",
+      "validation": "printed Arabic reading confirmed; lexical interpretation remains open",
       "integration": "existing reader key retained; French note updated",
       "tests": "static assertions added; runtime/CI not run"
     }
@@ -75,7 +75,10 @@
   "commits": {
     "primaryPrintCollation": "606a242643ea4148ca5786ab6cb6d48f6f47aa9b",
     "translation": "68508d1559ca4ec1e0d05c417362d83e131fdf6e",
-    "register": "updated below"
+    "register": "updated below",
+    "arabicTranscription": "4f450c56cf4f0d97b0b0855b2c725aea57c85a82",
+    "frenchTranslation": "68508d1559ca4ec1e0d05c417362d83e131fdf6e",
+    "testAssertions": "dfe6d90954b29ada8005fbbc63bd327ce2b94871"
   },
   "delivery": {
     "preview": "not deployed",
