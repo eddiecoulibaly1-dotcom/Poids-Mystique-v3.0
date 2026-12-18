@@ -1616,7 +1616,16 @@
     "baseBranch": "dev/bajuri-note-052-secondary-witness-ar-fr-2026-12-18-0446",
     "baseCommit": "fae326354e7eccefbb5ae993cd88edec38ae65c1",
     "purpose": "Al-Mudariyya verses 17-21 source collation and French verse 21 revision",
-    "status": "development only; no merge; main/release/production untouched"
+    "status": "development only; no merge; main/release/production untouched",
+    "latestCommits": [
+      "0b2f2774e7631a0e0b6e9a7683f37b9b0f9ed5c0",
+      "c551fed6cc0375a543dea70e3df5afb2dc9bab68",
+      "d653a9d24d95a6b15278b41cc715abeb13882d75",
+      "0273b0905cce5b1084b1b4e4370ba5fea63137d3",
+      "4b3483655247b2ee89f5606bc7a0e74e96fca150",
+      "6a77603599690ab79d21fa76682361b99323fc0d",
+      "53919272390e1cd94265c6fc2c6c6ad3f14877a3"
+    ]
   },
   "latestMudariyyaBatch": {
     "verses": [
@@ -1628,8 +1637,8 @@
     ],
     "source": "Al Bourda.docx, rendered page 8/10",
     "arabicTranscription": "5 existing keys compared to Library transcription; no duplicate keys added",
-    "frenchTranslation": "5 existing translations reviewed; verse 21 revised",
-    "comparison": "Library Arabic text compared with dictionary; independent witness/facsimile pending",
+    "frenchTranslation": "Verses 17–21 reviewed; verses 17 and 21 revised; no duplicate keys added.",
+    "comparison": "Library DOCX and application dictionary compared with independent Arabic witnesses: Mashraba, Salawat PDF p.6, Wikisource and Siraj Munir. Verse 17 al-farsh remains uncertain; verse 20 variant وينتظر recorded, Library reading فيعتبر retained.",
     "validation": "0/5 final",
     "integration": "5/5 keys already present in generic Original/French reader",
     "tests": "not run",
