@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T16:51:00Z",
+  "work": "Al-Burda — commentaire d'al-Bājūrī",
+  "source": {
+    "primary": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=48",
+    "pdfPages": [
+      48,
+      49
+    ],
+    "printedPages": [
+      47,
+      48
+    ],
+    "sourceMode": "primary PDF indexed Arabic extraction; page 48 contains notes 63-66, page 49 note 67 and continuation of note 66"
+  },
+  "entries": [
+    {
+      "note": 63,
+      "associatedVerse": 63,
+      "source": "primary PDF indexed Arabic extraction",
+      "arabicTranscription": "transcribed",
+      "frenchTranslation": "translated directly from Arabic",
+      "comparison": "poem verse and lexical/rhetorical/grammatical gloss aligned",
+      "validation": "pending_visual_facsimile_and_independent_review",
+      "integration": "src/asset/bajuriCommentary063To067.ts and App.tsx PDF page 48 Original/French card",
+      "tests": "not run"
+    },
+    {
+      "note": 64,
+      "associatedVerse": 64,
+      "source": "primary PDF indexed Arabic extraction",
+      "arabicTranscription": "transcribed",
+      "frenchTranslation": "translated directly from Arabic",
+      "comparison": "poem verse and lexical/rhetorical/grammatical gloss aligned",
+      "validation": "pending_visual_facsimile_and_independent_review",
+      "integration": "src/asset/bajuriCommentary063To067.ts and App.tsx PDF page 48 Original/French card",
+      "tests": "not run"
+    },
+    {
+      "note": 65,
+      "associatedVerse": 65,
+      "source": "primary PDF indexed Arabic extraction",
+      "arabicTranscription": "transcribed",
+      "frenchTranslation": "translated directly from Arabic",
+      "comparison": "poem verse and lexical/rhetorical/grammatical gloss aligned",
+      "validation": "pending_visual_facsimile_and_independent_review",
+      "integration": "src/asset/bajuriCommentary063To067.ts and App.tsx PDF page 48 Original/French card",
+      "tests": "not run"
+    },
+    {
+      "note": 66,
+      "associatedVerse": 66,
+      "source": "primary PDF indexed Arabic extraction",
+      "arabicTranscription": "transcribed_with_page_boundary_continuation",
+      "frenchTranslation": "translated directly from Arabic",
+      "comparison": "poem verse and lexical/rhetorical/grammatical gloss aligned",
+      "validation": "pending_visual_facsimile_and_independent_review",
+      "integration": "src/asset/bajuriCommentary063To067.ts and App.tsx PDF page 48 Original/French card",
+      "tests": "not run"
+    },
+    {
+      "note": 67,
+      "associatedVerse": 67,
+      "source": "primary PDF indexed Arabic extraction",
+      "arabicTranscription": "transcribed",
+      "frenchTranslation": "translated directly from Arabic",
+      "comparison": "poem verse and lexical/rhetorical/grammatical gloss aligned",
+      "validation": "pending_visual_facsimile_and_independent_review",
+      "integration": "src/asset/bajuriCommentary063To067.ts and App.tsx PDF page 48 Original/French card",
+      "tests": "not run"
+    }
+  ],
+  "summary": {
+    "source": 5,
+    "arabicTranscription": 5,
+    "frenchTranslation": 5,
+    "comparison": 5,
+    "finallyValidated": 0,
+    "integrated": 5,
+    "tests": "not run"
+  },
+  "uncertainties": [
+    "Note 63: referent of عليه is explicitly left open by commentators.",
+    "Note 64: nuance of الملاسبة requires facsimile/philological review.",
+    "Note 65: inversion of fire and water is a poetic image; preserve figurative reading.",
+    "Note 66: report attributed to Āmina is transmitted by the commentator and not independently authenticated; text continues across PDF pp.48-49.",
+    "Note 67: syntax of لم تسمع / لم تشم follows the commentator's gloss; facsimile review required."
+  ],
+  "completionRule": "Indexed extraction and app integration are not final validation. Do not mark any entry final until visually collated with page images and independently reviewed."
+}
