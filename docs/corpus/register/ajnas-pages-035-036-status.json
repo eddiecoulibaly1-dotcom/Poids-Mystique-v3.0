@@ -1,0 +1,46 @@
+{
+  "work": "Kitāb al-Ajnās",
+  "requestedSourceFile": "کتاب_الاجناس__arbic.pdf",
+  "sourceFileId": "file_000000008090824384ce16fdb0227291",
+  "physicalPages": 200,
+  "sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e",
+  "sourcePages": [
+    35,
+    36
+  ],
+  "rendering": "Original PDF pages rendered at 300 dpi and visually inspected; OCR not used as authoritative source.",
+  "pages": {
+    "35": {
+      "source": "exact Library PDF; scan inspected at 300 dpi",
+      "arabicTranscription": "transcribed; one unclear word marked [لفظ غير واضح]",
+      "frenchTranslation": "translated directly from Arabic",
+      "comparison": "visual scan comparison performed",
+      "validation": "independent philological review pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.ajnas[35] and FRENCH_TRANSLATIONS.ajnas[35]",
+      "tests": "not run"
+    },
+    "36": {
+      "source": "exact Library PDF; scan inspected at 300 dpi",
+      "arabicTranscription": "main prose transcribed; formulaic names partly uncertain and explicitly bracketed",
+      "frenchTranslation": "translated directly from readable Arabic; uncertain formula names preserved/transliterated, not interpreted",
+      "comparison": "visual scan comparison performed",
+      "validation": "independent philological review pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.ajnas[36] and FRENCH_TRANSLATIONS.ajnas[36]",
+      "tests": "not run"
+    }
+  },
+  "summary": {
+    "source": 2,
+    "arabicTranscription": 2,
+    "frenchTranslation": 2,
+    "comparison": 2,
+    "finallyValidated": 0,
+    "integrated": 2,
+    "tests": "not run"
+  },
+  "uncertainties": [
+    "Page 35: برازته unclear in the phrase describing creation of earth.",
+    "Page 36: long formulaic name sequences are partly illegible; transcription marks uncertainty; no silent reconstruction."
+  ],
+  "next": "Continue PDF pages 37-38 from the same verified 200-page binary."
+}
