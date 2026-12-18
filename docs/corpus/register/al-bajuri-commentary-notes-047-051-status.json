@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T03:51:00Z",
+  "updatedAt": "2026-12-18T05:44:00Z",
   "work": "Al-Burda — commentaire d'al-Bājūrī",
   "source": {
     "file": "Bajuri_Sharh-alBurda_2.pdf",
@@ -12,17 +12,6 @@
   "notes": [
     {
       "note": 47,
-      "associatedVerse": 46,
-      "source": "found_in_indexed_arabic_extraction",
-      "arabicTranscription": "transcribed_from_arabic_extraction",
-      "frenchTranslation": "draft_translated_directly_from_arabic",
-      "comparison": "compared_to_indexed_arabic_commentary_and_poem_verse",
-      "validation": "pending_facsimile_visual_check_and_independent_review",
-      "integration": "module_created_and_App_tsx_page45_original_french_card_wired",
-      "tests": "static_presence_only; automated_typecheck_RTL_navigation_selector_regression_pending"
-    },
-    {
-      "note": 48,
       "associatedVerse": 47,
       "source": "found_in_indexed_arabic_extraction",
       "arabicTranscription": "transcribed_from_arabic_extraction",
@@ -33,7 +22,7 @@
       "tests": "static_presence_only; automated_typecheck_RTL_navigation_selector_regression_pending"
     },
     {
-      "note": 49,
+      "note": 48,
       "associatedVerse": 48,
       "source": "found_in_indexed_arabic_extraction",
       "arabicTranscription": "transcribed_from_arabic_extraction",
@@ -44,7 +33,7 @@
       "tests": "static_presence_only; automated_typecheck_RTL_navigation_selector_regression_pending"
     },
     {
-      "note": 50,
+      "note": 49,
       "associatedVerse": 49,
       "source": "found_in_indexed_arabic_extraction",
       "arabicTranscription": "transcribed_from_arabic_extraction",
@@ -55,8 +44,19 @@
       "tests": "static_presence_only; automated_typecheck_RTL_navigation_selector_regression_pending"
     },
     {
-      "note": 51,
+      "note": 50,
       "associatedVerse": 50,
+      "source": "found_in_indexed_arabic_extraction",
+      "arabicTranscription": "transcribed_from_arabic_extraction",
+      "frenchTranslation": "draft_translated_directly_from_arabic",
+      "comparison": "compared_to_indexed_arabic_commentary_and_poem_verse",
+      "validation": "pending_facsimile_visual_check_and_independent_review",
+      "integration": "module_created_and_App_tsx_page45_original_french_card_wired",
+      "tests": "static_presence_only; automated_typecheck_RTL_navigation_selector_regression_pending"
+    },
+    {
+      "note": 51,
+      "associatedVerse": 51,
       "source": "found_in_indexed_arabic_extraction",
       "arabicTranscription": "transcribed_from_arabic_extraction",
       "frenchTranslation": "draft_translated_directly_from_arabic",
@@ -82,30 +82,8 @@
   },
   "completionRule": "No note is finally validated until facsimile comparison, independent review, application integration and relevant tests are complete.",
   "alignmentAudit": {
-    "method": "Chaque vers associé a été déterminé par correspondance textuelle exacte entre arabicVerse et la numérotation indépendante de l'édition arabe de l'Umda.",
-    "witness": "Khzanah, al-Umda fi i'rab al-Burda, pages textuelles 5–6, consultées le 18 décembre 2026.",
-    "correctedMapping": [
-      {
-        "note": 47,
-        "associatedVerse": 46
-      },
-      {
-        "note": 48,
-        "associatedVerse": 47
-      },
-      {
-        "note": 49,
-        "associatedVerse": 48
-      },
-      {
-        "note": 50,
-        "associatedVerse": 49
-      },
-      {
-        "note": 51,
-        "associatedVerse": 50
-      }
-    ],
-    "validation": "Les transcriptions et traductions restent des brouillons; cette correction ne vaut pas validation philologique."
+    "source": "Bajuri_Sharh-alBurda_2.pdf, PDF pages 44–45; poem headers and commentary labels explicitly show matching numbers",
+    "finding": "Earlier -1 mapping was erroneous; note number matches the poem verse number for these records.",
+    "status": "corrected; visual facsimile review still pending"
   }
 }
