@@ -43,3 +43,39 @@ Témoin consulté : Mashraba, « The Muḥammadiyya », 16 vers, https://www.mas
 - La page Mashraba indique que l'ordre et le nombre des vers peuvent varier selon les récitations; le présent corpus conserve les 16 vers et l'ordre du document fourni.
 
 Mise à jour du statut : 16/16 comparaisons primaires; vers 13 confirmé par un témoin indépendant; vers 8 toujours incertain; validation française spécialisée finale en attente.
+
+
+## Recolation sur le témoin imprimé — vers 8 et 13 (18 décembre 2026)
+
+Source imprimée : Al-Kawākib al-Durriyya fī Madḥ Khayr al-Bariyya, avec Mukhtaṣar Sharḥ al-Bājūrī, PDF physique p.33, pagination imprimée p.22 :
+https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=33
+
+Le texte imprimé donne explicitement :
+
+**Vers 8**
+
+مُحَمَّدٌ دِينُهُ حَقٌّ تَدِينُ بِهِ  
+مُحَمَّدٌ مُجْمَلًا حَقًّا عَلَى عِلْمِ
+
+La première proposition porte تَدِينُ بِهِ (et non نَدِينُ بِهِ, leçon issue de l'extraction/OCR du DOCX). Le second hémistiche porte مُجْمَلًا حَقًّا عَلَى عِلْمِ. La transcription arabe du dictionnaire a été corrigée sur ce témoin imprimé.
+
+Traduction française révisée depuis l'arabe :
+
+« Sa religion est vérité, et c’est à elle que l’on adhère ; Muhammad, en somme, est une vérité affirmée en pleine connaissance. »
+
+Réserve : la nuance exacte de مُجْمَلًا et le rapport de عَلَى عِلْمِ restent à faire valider par un spécialiste de l'arabe classique. La traduction n'est pas déclarée définitivement validée.
+
+**Vers 13**
+
+مُحَمَّدٌ ضَاحِكٌ لِلضَّيْفِ مُكْرِمُهُ  
+مُحَمَّدٌ جَارَهُ وَاللَّهُ لَمْ يُضَمْ
+
+La leçon لَمْ يُضَمْ est confirmée par le témoin imprimé. Le sens retenu demeure : « par Dieu, son voisin n'a jamais subi de tort », avec réserve lexicale.
+
+Témoins secondaires concordants consultés :
+- https://www.masaha.org/book/view/3022/page/557
+- https://www.qasidacollection.com/ca/qasida/fteiUwlAmQWAaOrCeEnE
+- https://adehad.github.io/dhikr-hub/qasidas/qasida_muhammadiyya/
+- https://naseemalsham.com/subjects/view/1460
+
+Décision : transcription arabe du vers 8 corrigée ; traduction française révisée ; vers 13 confirmé. Validation indépendante de la nuance française du vers 8 encore en attente.
