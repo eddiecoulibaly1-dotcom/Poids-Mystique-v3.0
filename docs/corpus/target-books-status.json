@@ -1559,9 +1559,9 @@
     "arabicTranscription": "8/8 transcribed from Arabic extraction; facsimile check pending.",
     "frenchTranslation": "8/8 draft translations completed directly from Arabic.",
     "comparison": "Lexical and grammatical explanations retained. Notes 35–42 mapped to same-numbered verses after direct inspection; previous +2 mapping corrected for notes 24–31 and 33–42.",
-    "validation": "0/8 finally validated; facsimile and independent review pending.",
+    "validation": "0/8 finally validated; facsimile and independent review pending",
     "integration": "Module extended through notes 41–42; App.tsx page-42 Original/French card displays notes 33–42.",
-    "tests": "No final-commit CI yet; TypeScript, engine, RTL, navigation, selector and regression unverified.",
+    "tests": "No Actions run for final commit; local/CI tests not executed",
     "register": "docs/corpus/register/al-bajuri-commentary-notes-035-040-status.json",
     "report": "docs/corpus/burda/al-bajuri-commentary-notes-035-040-ar-fr.md",
     "crossReferenceCorrection": "docs/corpus/burda/bajuri-commentary-note-verse-numbering-correction-2026-12-18.md",
@@ -1574,5 +1574,5 @@
     ],
     "countedAsValidated": false
   },
-  "latestBranchHead": "a071c8fdf00093091ecfbcc2bcf0fae843328932"
+  "latestBranchHead": "862b863121ef21427f809152a404f5b589872430"
 }
