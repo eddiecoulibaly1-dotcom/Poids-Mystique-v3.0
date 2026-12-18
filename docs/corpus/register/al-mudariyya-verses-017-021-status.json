@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T05:44:00Z",
+  "work": "Al-Mudariyya — recension Library de 41 vers",
+  "source": {
+    "libraryFile": "Al Bourda.docx",
+    "libraryFileId": "libfile_fc1ba2e8df8c81919875a3a4a3aa5d95",
+    "renderedPage": 8,
+    "totalRenderedPages": 10,
+    "section": "القصيدة المضرية في الصلاة على خير البرية",
+    "sourceType": "transcribed DOCX text; facsimile comparison pending"
+  },
+  "verses": [
+    {
+      "verse": 17,
+      "source": "present_in_library_docx_page_8",
+      "arabicTranscription": "present_and_compared_to_library_text",
+      "frenchTranslation": "present_existing_translation_reviewed",
+      "comparison": "library_arabic_text_compared_with_arabic_dictionary; independent_witness_pending",
+      "validation": "pending_independent_editorial_review_and_facsimile",
+      "integration": "already_present_in_ARABIC_TRANSCRIPTIONS.mudariyya_and_FRENCH_TRANSLATIONS.mudariyya; generic Original/French reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 18,
+      "source": "present_in_library_docx_page_8",
+      "arabicTranscription": "present_and_compared_to_library_text",
+      "frenchTranslation": "present_existing_translation_reviewed",
+      "comparison": "library_arabic_text_compared_with_arabic_dictionary; independent_witness_pending",
+      "validation": "pending_independent_editorial_review_and_facsimile",
+      "integration": "already_present_in_ARABIC_TRANSCRIPTIONS.mudariyya_and_FRENCH_TRANSLATIONS.mudariyya; generic Original/French reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 19,
+      "source": "present_in_library_docx_page_8",
+      "arabicTranscription": "present_and_compared_to_library_text",
+      "frenchTranslation": "present_existing_translation_reviewed",
+      "comparison": "library_arabic_text_compared_with_arabic_dictionary; independent_witness_pending",
+      "validation": "pending_independent_editorial_review_and_facsimile",
+      "integration": "already_present_in_ARABIC_TRANSCRIPTIONS.mudariyya_and_FRENCH_TRANSLATIONS.mudariyya; generic Original/French reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 20,
+      "source": "present_in_library_docx_page_8",
+      "arabicTranscription": "present_and_compared_to_library_text",
+      "frenchTranslation": "present_existing_translation_reviewed",
+      "comparison": "library_arabic_text_compared_with_arabic_dictionary; independent_witness_pending",
+      "validation": "pending_independent_editorial_review_and_facsimile",
+      "integration": "already_present_in_ARABIC_TRANSCRIPTIONS.mudariyya_and_FRENCH_TRANSLATIONS.mudariyya; generic Original/French reader",
+      "tests": "not_run"
+    },
+    {
+      "verse": 21,
+      "source": "present_in_library_docx_page_8",
+      "arabicTranscription": "present_and_compared_to_library_text",
+      "frenchTranslation": "present_revised_this_cycle",
+      "comparison": "library_arabic_text_compared_with_arabic_dictionary; independent_witness_pending",
+      "validation": "pending_independent_editorial_review_and_facsimile",
+      "integration": "already_present_in_ARABIC_TRANSCRIPTIONS.mudariyya_and_FRENCH_TRANSLATIONS.mudariyya; generic Original/French reader",
+      "tests": "not_run"
+    }
+  ],
+  "summary": {
+    "sourcePages": [
+      8
+    ],
+    "verses": [
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "newArabicKeys": 0,
+    "newFrenchKeys": 0,
+    "frenchKeysRevised": [
+      21
+    ],
+    "finallyValidated": 0,
+    "alreadyIntegrated": 5,
+    "tests": "not run"
+  }
+}
