@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T21:52:00Z",
+  "work": "Al-Burda — collation secondaire de la note 75 d'al-Bājūrī",
+  "primarySource": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "pdfPage": 50,
+    "printedPage": 49,
+    "status": "partial; indexed extraction stops after في أي"
+  },
+  "secondaryWitness": {
+    "title": "al-ʿUmda fī Iʿrāb al-Burda",
+    "url": "https://khzanah.com/books/23652?pageIndex=18",
+    "status": "located; grammatical analysis translated for comparison only"
+  },
+  "entries": [
+    {
+      "unit": "verse_on_cloud",
+      "arabic": "available_from_secondary_witness",
+      "french": "working_translation_of_poem_verse_only",
+      "comparison": "pending_primary_facsimile",
+      "validation": "not_validated_as_al_Bajuri_commentary",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "rule": "Never merge the secondary witness into the primary al-Bajuri text or use it to silently complete the missing continuation."
+}
