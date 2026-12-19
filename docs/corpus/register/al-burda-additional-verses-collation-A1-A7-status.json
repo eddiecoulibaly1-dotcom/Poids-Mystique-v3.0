@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "work": "Al-Burda — sept vers additionnels signalés dans certains exemplaires",
+  "sources": [
+    {
+      "id": "A",
+      "file": "Al Bourda.docx",
+      "location": "page documentaire 7, rubrique الأبيات الملحقة في بعض النسخ",
+      "access": "Library extraction"
+    },
+    {
+      "id": "B",
+      "title": "Al-Qawl al-Mufīd, édition arabe annotée par le Mukhtaṣar d'al-Bājūrī",
+      "url": "https://data.nur.nu/Kutub/Arabic/Bajuri_Sharh-alBurda.pdf",
+      "location": "page imprimée 27, PDF lines 606–628",
+      "accessedAt": "2026-12-19"
+    }
+  ],
+  "units": [
+    {
+      "unit": "A1",
+      "source": "two witnesses textually concordant",
+      "arabic_transcription": "transcribed; vowel marks require facsimile check",
+      "french_translation": "draft revised from Arabic",
+      "comparison": "textual comparison complete",
+      "validation": "visual collation pending",
+      "integration": "documentation_only",
+      "tests": "JSON only"
+    },
+    {
+      "unit": "A2",
+      "source": "two witnesses textually concordant",
+      "arabic_transcription": "transcribed; vowel marks require facsimile check",
+      "french_translation": "draft revised from Arabic",
+      "comparison": "textual comparison complete",
+      "validation": "visual collation pending",
+      "integration": "documentation_only",
+      "tests": "JSON only"
+    },
+    {
+      "unit": "A3",
+      "source": "two witnesses textually concordant",
+      "arabic_transcription": "transcribed; vowel marks require facsimile check",
+      "french_translation": "draft revised from Arabic",
+      "comparison": "textual comparison complete",
+      "validation": "visual collation pending",
+      "integration": "documentation_only",
+      "tests": "JSON only"
+    },
+    {
+      "unit": "A4",
+      "source": "two witnesses textually concordant",
+      "arabic_transcription": "transcribed; vowel marks require facsimile check",
+      "french_translation": "draft revised from Arabic",
+      "comparison": "textual comparison complete",
+      "validation": "visual collation pending",
+      "integration": "documentation_only",
+      "tests": "JSON only"
+    },
+    {
+      "unit": "A5",
+      "source": "two witnesses textually concordant",
+      "arabic_transcription": "transcribed; vowel marks require facsimile check",
+      "french_translation": "draft revised from Arabic",
+      "comparison": "textual comparison complete",
+      "validation": "visual collation pending",
+      "integration": "documentation_only",
+      "tests": "JSON only"
+    },
+    {
+      "unit": "A6",
+      "source": "two witnesses textually concordant",
+      "arabic_transcription": "transcribed; vowel marks require facsimile check",
+      "french_translation": "draft revised from Arabic",
+      "comparison": "textual comparison complete",
+      "validation": "visual collation pending",
+      "integration": "documentation_only",
+      "tests": "JSON only"
+    },
+    {
+      "unit": "A7",
+      "source": "two witnesses",
+      "arabic_transcription": "two distinct readings retained: فرج بها كربنا (DOCX) / فرح بها كاتبنا (PDF)",
+      "french_translation": "two separate translations; no conflation",
+      "comparison": "lexical-semantic variant identified",
+      "validation": "visual collation pending",
+      "integration": "documentation_only",
+      "tests": "JSON only"
+    }
+  ],
+  "commentary": {
+    "arabic": "يوجد في بعض النسخ أبيات لم يشرح عليها أحد من الشارحين، لكن لا بأس بها وهي",
+    "french": "On trouve, dans certains exemplaires, des vers sur lesquels aucun des commentateurs n'a donné d'explication ; il n'y a toutefois pas d'inconvénient à les reproduire. Les voici.",
+    "status": "transcribed_and_translated; visual verification pending"
+  },
+  "note": "These seven verses are additional material in some witnesses, not silently merged into the main 161-verse numbering.",
+  "next": "Collate the two A7 readings against page images, then resume independent validation of Al-Mudariyya and Al-Muhammadiyya."
+}
