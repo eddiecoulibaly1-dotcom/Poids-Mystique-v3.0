@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19T16:48:00Z",
+  "work": "Al-Burda — commentaire d'al-Bājūrī, notes 79–82",
+  "source": {
+    "file": "Bajuri_Sharh-alBurda.pdf",
+    "pdfPage": 52,
+    "url": "https://data.nur.nu/Kutub/Arabic/Bajuri_Sharh-alBurda.pdf#page=52",
+    "status": "primary_indexed_text_recovered_visual_facsimile_pending"
+  },
+  "entries": [
+    {
+      "unit": "note-79",
+      "verse": 79,
+      "source": "primary_pdf_page_52",
+      "arabic": "transcribed_from_indexed_primary_text",
+      "french": "translated_from_arabic",
+      "comparison": "text_translation_alignment_checked",
+      "validation": "visual_facsimile_and_independent_review_pending",
+      "integration": "documentation_only_not_reader",
+      "tests": "not_run",
+      "uncertainties": []
+    },
+    {
+      "unit": "note-80",
+      "verse": 80,
+      "source": "primary_pdf_page_52",
+      "arabic": "transcribed_from_indexed_primary_text",
+      "french": "translated_from_arabic",
+      "comparison": "text_translation_alignment_checked",
+      "validation": "visual_facsimile_and_independent_review_pending",
+      "integration": "documentation_only_not_reader",
+      "tests": "not_run",
+      "uncertainties": []
+    },
+    {
+      "unit": "note-81",
+      "verse": 81,
+      "source": "primary_pdf_page_52",
+      "arabic": "transcribed_from_indexed_primary_text",
+      "french": "translated_from_arabic",
+      "comparison": "variant_damanni_vs_samani_flagged",
+      "validation": "visual_facsimile_and_independent_review_pending",
+      "integration": "documentation_only_not_reader",
+      "tests": "not_run",
+      "uncertainties": [
+        "Source index reads ضامني; variant سامني appears in other witnesses; retain source reading pending facsimile collation."
+      ]
+    },
+    {
+      "unit": "note-82",
+      "verse": 82,
+      "source": "primary_pdf_page_52",
+      "arabic": "transcribed_from_indexed_primary_text",
+      "french": "translated_from_arabic",
+      "comparison": "text_translation_alignment_checked",
+      "validation": "visual_facsimile_and_independent_review_pending",
+      "integration": "documentation_only_not_reader",
+      "tests": "not_run",
+      "uncertainties": []
+    }
+  ],
+  "next": "Continue notes 83–86 from PDF page 53 after collating the verse-81 reading."
+}
