@@ -1,0 +1,31 @@
+{
+  "corpus": "Jawshan al-Kabir",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "source_page_count": 566,
+  "section": 50,
+  "pages": {
+    "275": {
+      "source": "verified_pdf_page_275",
+      "arabic_transcription": "transcribed_from_300dpi_image",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "visual_comparison_done",
+      "validation": "pending_independent_review",
+      "integration": "integrated_shared_key_275",
+      "tests": "pending_ci"
+    },
+    "276": {
+      "source": "verified_pdf_page_276",
+      "arabic_transcription": "transcribed_from_300dpi_image",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "visual_comparison_done",
+      "validation": "pending_independent_review",
+      "integration": "integrated_shared_key_276",
+      "tests": "pending_ci"
+    }
+  },
+  "notes": [
+    "English captions were not used as the translation source.",
+    "Arabic was read from the page images because extracted OCR was defective.",
+    "No independent validation or test success is claimed."
+  ]
+}
