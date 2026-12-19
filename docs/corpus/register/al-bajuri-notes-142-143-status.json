@@ -1,0 +1,47 @@
+{
+  "work": "Al-Burda — commentaire d’Ibrāhīm al-Bājūrī",
+  "source": {
+    "title": "Al-Qawl al-Mufīd",
+    "url": "https://data.nur.nu/Kutub/Arabic/Bajuri_Sharh-alBurda.pdf",
+    "locator": "pagination imprimée p. 65",
+    "method": "texte arabe indexé; image haute résolution non vérifiée"
+  },
+  "segments": {
+    "142": {
+      "source": "located",
+      "arabic_transcription": "completed_from_arabic_text",
+      "french_translation": "completed_from_arabic",
+      "comparison": "text_alignment_checked; facsimile_pending",
+      "validation": "pending_independent_review",
+      "integration": "documentation_only; reader_wiring_pending",
+      "tests": "not_run"
+    },
+    "143": {
+      "source": "located",
+      "arabic_transcription": "provisional_due_to_ocr_variant",
+      "french_translation": "provisional_from_arabic_commentary",
+      "comparison": "pending_facsimile_collation",
+      "validation": "pending",
+      "integration": "documentation_only; reader_wiring_pending",
+      "tests": "not_run",
+      "uncertainty": {
+        "verse_extraction": "أطعت في الصبا في الحالتين",
+        "provisional_reading": "أطفأت غي الصبا في الحالتين",
+        "commentary_word_extraction": "الغنى",
+        "provisional_reading": "الغي",
+        "reason": "the commentary glosses the term as the opposite of guidance; the page image was unavailable for visual confirmation"
+      }
+    }
+  },
+  "application": {
+    "original_view": "not_integrated",
+    "french_view": "not_integrated",
+    "typescript_keys": "not_checked",
+    "rtl_navigation_selector_regression": "not_run"
+  },
+  "preview": "not_deployed",
+  "test_apk": "unavailable",
+  "production_touched": false,
+  "main_touched": false,
+  "release_touched": false
+}
