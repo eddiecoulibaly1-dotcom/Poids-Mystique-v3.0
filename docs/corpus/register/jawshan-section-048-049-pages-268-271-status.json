@@ -1,0 +1,14 @@
+{
+  "work": "Jawshan al-Kabir",
+  "pdf": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "pdf_total_pages": 566,
+  "section_range": [48, 49],
+  "segments": [
+    {"pdf_page":268,"section":48,"source":"available; original PDF page rendered at 300 dpi and image inspected","arabic_transcription":"completed","french_translation":"completed directly from Arabic","comparison":"visually compared with original page image","validation":"pending independent philological review","integration":"added to src/asset/arabicTranscriptions.ts and src/asset/frenchTranslations.ts; Original/French selector consumes both dictionaries","tests":"not yet run"},
+    {"pdf_page":269,"section":48,"source":"available; original PDF page rendered at 300 dpi and image inspected","arabic_transcription":"completed","french_translation":"completed directly from Arabic","comparison":"visually compared with original page image","validation":"pending independent philological review","integration":"added to src/asset/arabicTranscriptions.ts and src/asset/frenchTranslations.ts; Original/French selector consumes both dictionaries","tests":"not yet run"},
+    {"pdf_page":270,"section":48,"source":"available; original PDF page rendered at 300 dpi and image inspected","arabic_transcription":"completed","french_translation":"completed directly from Arabic","comparison":"visually compared with original page image","validation":"pending independent philological review","integration":"added to src/asset/arabicTranscriptions.ts and src/asset/frenchTranslations.ts; Original/French selector consumes both dictionaries","tests":"not yet run"},
+    {"pdf_page":271,"section":49,"source":"available; original PDF page rendered at 300 dpi and image inspected","arabic_transcription":"completed","french_translation":"completed directly from Arabic","comparison":"visually compared with original page image","validation":"pending independent philological review","integration":"added to src/asset/arabicTranscriptions.ts and src/asset/frenchTranslations.ts; Original/French selector consumes both dictionaries","tests":"not yet run"}
+  ],
+  "method":"French translated from Arabic page images only; adjacent English gloss and transliteration were not used as the translation source.",
+  "next_segment":"PDF page 272, section 49"
+}
