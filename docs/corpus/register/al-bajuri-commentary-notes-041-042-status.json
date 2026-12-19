@@ -1,0 +1,49 @@
+{
+  "work": "Al-Burda — commentaire abrégé d'Ibrahim al-Bajuri",
+  "source": {
+    "title": "Al-Qawl al-Mufid",
+    "url": "https://data.nur.nu/Kutub/Arabic/Bajuri_Sharh-alBurda.pdf",
+    "pdf_pages": [
+      43,
+      44
+    ],
+    "printed_pages": [
+      42,
+      43
+    ],
+    "accessed": "2026-12-19"
+  },
+  "entries": [
+    {
+      "id": "bajuri-note-041",
+      "verse": 41,
+      "source": "identified",
+      "arabic_transcription": "completed_from_indexed_arabic_text",
+      "french_translation": "completed",
+      "comparison": "textual_alignment_done",
+      "validation": "pending_facsimile",
+      "integration": "documentation_only",
+      "tests": "not_run"
+    },
+    {
+      "id": "bajuri-note-042",
+      "verse": 42,
+      "source": "identified",
+      "arabic_transcription": "completed_from_indexed_arabic_text",
+      "french_translation": "completed",
+      "comparison": "textual_alignment_done",
+      "validation": "pending_facsimile",
+      "integration": "documentation_only",
+      "tests": "not_run"
+    }
+  ],
+  "warnings": [
+    "No high-resolution facsimile collation performed in this run.",
+    "The lexical explanation of النسم is preserved as the commentator's own explanation and not independently normalized."
+  ],
+  "protected_branches": [
+    "main",
+    "release",
+    "production"
+  ]
+}
