@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "work": "Al-Burda — commentaire abrégé d’Ibrāhīm al-Bājūrī",
+  "source": {
+    "title": "Al-Qawl al-Mufīd",
+    "url": "https://data.nur.nu/Kutub/Arabic/Bajuri_Sharh-alBurda.pdf",
+    "printedPage": 67,
+    "pdfTextLines": "1435–1461",
+    "accessedAt": "2026-12-19"
+  },
+  "units": [
+    {
+      "unit": 153,
+      "source": "transcription indexée arabe disponible",
+      "arabic_transcription": "completed_from_arabic_text_extraction",
+      "french_translation": "completed_from_arabic",
+      "comparison": "textual_alignment_done_visual_facsimile_pending",
+      "validation": "pending_independent_and_visual_review",
+      "integration": "documentation_only_not_reader_ui",
+      "tests": "not_run"
+    },
+    {
+      "unit": 154,
+      "source": "transcription indexée arabe disponible",
+      "arabic_transcription": "completed_from_arabic_text_extraction",
+      "french_translation": "completed_from_arabic",
+      "comparison": "textual_alignment_done_visual_facsimile_pending",
+      "validation": "pending_independent_and_visual_review",
+      "integration": "documentation_only_not_reader_ui",
+      "tests": "not_run"
+    },
+    {
+      "unit": 155,
+      "source": "transcription indexée arabe disponible",
+      "arabic_transcription": "completed_from_arabic_text_extraction",
+      "french_translation": "completed_from_arabic",
+      "comparison": "textual_alignment_done_visual_facsimile_pending",
+      "validation": "pending_independent_and_visual_review",
+      "integration": "documentation_only_not_reader_ui",
+      "tests": "not_run"
+    },
+    {
+      "unit": 156,
+      "source": "transcription indexée arabe disponible",
+      "arabic_transcription": "completed_from_arabic_text_extraction",
+      "french_translation": "completed_from_arabic",
+      "comparison": "textual_alignment_done_visual_facsimile_pending",
+      "validation": "pending_independent_and_visual_review",
+      "integration": "documentation_only_not_reader_ui",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "La transcription repose sur l'extraction textuelle du PDF ; les images haute résolution de la page imprimée 67 n'ont pas été collationnées.",
+    "Le commentaire du vers 155 expose une discussion théologique ; traduction attribuée au commentateur.",
+    "Aucune variante non établie n'a été fusionnée."
+  ],
+  "next": "Collation visuelle des notes 153–156, puis vérifier les lacunes du commentaire et les intégrations des poèmes dans le lecteur."
+}
