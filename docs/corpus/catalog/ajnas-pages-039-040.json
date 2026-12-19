@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "bookId": "ajnas",
+  "title": "Kitāb al-Ajnās",
+  "sourceFile": "کتاب_الاجناس__arbic.pdf",
+  "physicalPages": 200,
+  "pageRange": {
+    "start": 39,
+    "end": 40
+  },
+  "languageViews": [
+    "Original (Arabic)",
+    "Français"
+  ],
+  "readerKeys": {
+    "arabic": "ARABIC_TRANSCRIPTIONS.ajnas[39..40]",
+    "french": "FRENCH_TRANSLATIONS.ajnas[39..40]"
+  },
+  "status": "transcribed-translated-integrated; independent philological validation pending",
+  "note": "The Library PDF contains 200 physical pages. The separately requested 150-page extent remains to be reconciled against edition identity; this entry does not silently change that requirement."
+}
