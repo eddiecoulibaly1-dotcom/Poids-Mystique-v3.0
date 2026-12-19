@@ -1,0 +1,30 @@
+{
+  "work": "jawshan",
+  "section": 50,
+  "pdf": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "pdf_pages": 566,
+  "entries": [
+    {
+      "page": 277,
+      "source": "verified",
+      "arabic_transcription": "completed",
+      "french_translation": "completed_from_arabic",
+      "comparison": "visual_comparison_completed",
+      "validation": "pending_independent_review",
+      "integration": "integrated_in_arabicTranscriptions_and_frenchTranslations",
+      "tests": "pending"
+    },
+    {
+      "page": 278,
+      "source": "verified",
+      "arabic_transcription": "completed",
+      "french_translation": "completed_from_arabic",
+      "comparison": "visual_comparison_completed",
+      "validation": "pending_independent_review",
+      "integration": "integrated_in_arabicTranscriptions_and_frenchTranslations",
+      "tests": "pending"
+    }
+  ],
+  "preview": "not_deployed",
+  "test_apk": "unavailable"
+}
