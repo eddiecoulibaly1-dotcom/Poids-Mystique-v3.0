@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19T02:49:00Z",
+  "work": "Kitāb al-Ajnās — pages 39–40",
+  "source": {
+    "file": "کتاب_الاجناس__arbic.pdf",
+    "physicalPages": 200,
+    "sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e",
+    "evidence": "Library PDF; pages 39–40 rendered at 300 dpi and inspected visually."
+  },
+  "pages": {
+    "39": {
+      "source": "verified; scan inspected",
+      "arabicTranscription": "readable prose transcribed; formulaic names and upper fragment marked uncertain",
+      "frenchTranslation": "translated directly from Arabic; uncertain formulas not interpreted",
+      "comparison": "scan compared with extracted text; scan governs",
+      "validation": "independent philological review pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.ajnas[39] and FRENCH_TRANSLATIONS.ajnas[39]",
+      "tests": "not run"
+    },
+    "40": {
+      "source": "verified; scan inspected",
+      "arabicTranscription": "readable prose transcribed; long formula sequence marked unreadable",
+      "frenchTranslation": "translated directly from Arabic; no English intermediary",
+      "comparison": "visual scan comparison; uncertain formula names explicitly marked",
+      "validation": "independent philological review pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.ajnas[40] and FRENCH_TRANSLATIONS.ajnas[40]",
+      "tests": "not run"
+    }
+  },
+  "summary": {
+    "source": 2,
+    "arabicTranscription": 2,
+    "frenchTranslation": 2,
+    "comparison": 2,
+    "finallyValidated": 0,
+    "integrated": 2,
+    "tests": "not run"
+  },
+  "uncertainties": [
+    "Page 39 upper continuation contains multiple unreadable formulaic names.",
+    "A handwritten Latin marginal annotation on page 39 is illegible and not interpreted.",
+    "Page 40 contains a long sequence of formulaic names whose orthography cannot be established confidently."
+  ],
+  "next": "Continue at page 41 with the continuation of the Sunday section; compare formulaic names with a second witness."
+}
