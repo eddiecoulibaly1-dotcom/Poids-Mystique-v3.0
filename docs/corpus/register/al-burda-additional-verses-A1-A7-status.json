@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "work": "Al-Burda — vers additionnels signalés comme présents dans certaines versions",
+  "source": {
+    "file": "Al Bourda.docx",
+    "libraryPage": 7,
+    "section": "الأبيات الملحقة في بعض النسخ",
+    "accessedAt": "2026-12-19"
+  },
+  "units": [
+    {
+      "unit": "A1",
+      "source": "Library DOCX extraction; facsimile comparison pending",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "internal_alignment_done; independent_witness_pending",
+      "validation": "pending_visual_and_independent_review",
+      "integration": "documentation_only_not_reader_ui",
+      "tests": "not_run"
+    },
+    {
+      "unit": "A2",
+      "source": "Library DOCX extraction; facsimile comparison pending",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "internal_alignment_done; independent_witness_pending",
+      "validation": "pending_visual_and_independent_review",
+      "integration": "documentation_only_not_reader_ui",
+      "tests": "not_run"
+    },
+    {
+      "unit": "A3",
+      "source": "Library DOCX extraction; facsimile comparison pending",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "internal_alignment_done; independent_witness_pending",
+      "validation": "pending_visual_and_independent_review",
+      "integration": "documentation_only_not_reader_ui",
+      "tests": "not_run"
+    },
+    {
+      "unit": "A4",
+      "source": "Library DOCX extraction; facsimile comparison pending",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "internal_alignment_done; independent_witness_pending",
+      "validation": "pending_visual_and_independent_review",
+      "integration": "documentation_only_not_reader_ui",
+      "tests": "not_run"
+    },
+    {
+      "unit": "A5",
+      "source": "Library DOCX extraction; facsimile comparison pending",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "internal_alignment_done; independent_witness_pending",
+      "validation": "pending_visual_and_independent_review",
+      "integration": "documentation_only_not_reader_ui",
+      "tests": "not_run"
+    },
+    {
+      "unit": "A6",
+      "source": "Library DOCX extraction; facsimile comparison pending",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "internal_alignment_done; independent_witness_pending",
+      "validation": "pending_visual_and_independent_review",
+      "integration": "documentation_only_not_reader_ui",
+      "tests": "not_run"
+    },
+    {
+      "unit": "A7",
+      "source": "Library DOCX extraction; facsimile comparison pending",
+      "arabic_transcription": "transcribed_from_extracted_arabic_text",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "internal_alignment_done; independent_witness_pending",
+      "validation": "pending_visual_and_independent_review",
+      "integration": "documentation_only_not_reader_ui",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "These are additional verses explicitly marked as belonging to some copies; they are not merged into the main poem numbering.",
+    "A7 preserves the source's literal count of 160 (one hundred plus sixty), without harmonizing it to the separately stated 161 principal verses.",
+    "The source DOCX has RTL/OCR defects; vocalization requires facsimile collation."
+  ],
+  "next": "Collate A1–A7 against page image and independent witnesses, then integrate into separate additional-verses view."
+}
