@@ -4,13 +4,21 @@
   "title": "Kitāb al-Ajnās",
   "sourceFile": "کتاب_الاجناس__arbic(1).pdf",
   "sourceLibraryFileId": "file_000000002bf48246a955bc9cd2ce5a72",
-  "physicalPages": 150,
-  "pageRange": {"start": 41, "end": 42},
-  "languageViews": ["Original (Arabic)", "Français"],
+  "physicalPages": 200,
+  "pageRange": {
+    "start": 41,
+    "end": 42
+  },
+  "languageViews": [
+    "Original (Arabic)",
+    "Français"
+  ],
   "readerKeys": {
     "arabic": "ARABIC_TRANSCRIPTIONS.ajnas[41..42]",
     "french": "FRENCH_TRANSLATIONS.ajnas[41..42]"
   },
   "status": "transcribed-translated-integrated; independent philological validation pending",
-  "note": "This Library copy is the requested 150-page edition. Earlier 200-page metadata was an incorrect assumption about a different/unverified copy and is superseded for this source."
+  "note": "Les pages 41-42 sont celles de la copie PDF de 200 pages. Ne pas présenter cette copie comme l'édition de 150 pages.",
+  "requestedEditionPages": 150,
+  "editionDiscrepancy": "Correction après contrôle du PDF exact dans la Library et de pdfinfo : ce fichier compte 200 pages physiques, et non 150. L'édition de 150 pages demandée reste à identifier."
 }
