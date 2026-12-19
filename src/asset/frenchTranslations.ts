@@ -365,6 +365,14 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     276: "Ô Celui qui guide sans être guidé ! Ô Celui qui donne la vie sans recevoir la vie !",
     277: "Ô Celui qui est sollicité sans être Lui-même sollicité ! Ô Celui qui nourrit sans être nourri !",
     278: "Ô Celui qui accorde protection sans être soumis à une protection ! Ô Celui qui décide sans que décision soit prise contre Lui !"
+    279: "Ô Celui qui juge sans que nul ne puisse prononcer de jugement contre Lui ! Ô Celui qui n’a pas engendré et n’a pas été engendré !",
+    280: "Et nul n’est égal à Lui.",
+    281: "Gloire à Toi ! Nulle divinité hormis Toi. Le secours, le secours ! Délivre-nous du Feu, Seigneur.",
+    282: "Ô Excellent Comptable, ô Excellent Guérisseur !",
+    283: "Ô Excellent Gardien, ô Excellent Proche !",
+    284: "Ô Excellent Répondant, ô Excellent Bien-Aimé !",
+    285: "Ô Excellent Garant, ô Excellent Protecteur !",
+    286: "Ô Excellent Maître, ô Excellent Secoureur !",
   },
   idrisiyya: {},
   ajnas: {
