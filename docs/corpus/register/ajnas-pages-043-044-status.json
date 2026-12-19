@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "bookId": "ajnas",
+  "title": "Kitāb al-Ajnās",
+  "sourceFile": "کتاب_الاجناس__arbic.pdf",
+  "sourceLibraryFileId": "file_000000008090824384ce16fdb0227291",
+  "physicalPages": 200,
+  "requestedEditionPages": 150,
+  "editionDiscrepancy": "The exact Library file requested by name has 200 physical PDF pages (pdfinfo verified). The requested 150-page edition has not yet been identified; do not silently truncate or relabel this source.",
+  "pageRange": {
+    "start": 43,
+    "end": 44
+  },
+  "languageViews": [
+    "Original (Arabic)",
+    "Français"
+  ],
+  "pages": {
+    "43": {
+      "source": "verified; PDF page image rendered at 400 dpi and inspected",
+      "arabicTranscription": "readable headings and prose transcribed; formula names and final vocables marked uncertain",
+      "frenchTranslation": "translated directly from Arabic; uncertain technical categories and proper names qualified",
+      "comparison": "visual scan used as authority; uncertain readings bracketed",
+      "validation": "independent philological review pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.ajnas[43] and FRENCH_TRANSLATIONS.ajnas[43]",
+      "tests": "not run"
+    },
+    "44": {
+      "source": "verified; PDF page image rendered at 400 dpi and inspected",
+      "arabicTranscription": "readable prose transcribed; seal diagram lettering not reconstructed; proper names marked uncertain",
+      "frenchTranslation": "translated directly from Arabic; diagram lettering excluded pending reliable reading",
+      "comparison": "visual scan used as authority",
+      "validation": "independent philological review pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.ajnas[44] and FRENCH_TRANSLATIONS.ajnas[44]",
+      "tests": "not run"
+    }
+  },
+  "summary": {
+    "source": 2,
+    "arabicTranscription": 2,
+    "frenchTranslation": 2,
+    "comparison": 2,
+    "finallyValidated": 0,
+    "integrated": 2,
+    "tests": "not run"
+  },
+  "uncertainties": [
+    "Page 43: formula names, technical categories and several final vocables.",
+    "Page 44: name of the circular figure, several names of auxiliaries, and lettering inside both seal diagrams."
+  ],
+  "next": "Continue at PDF page 45 after inspecting the scan. Resolve the 150-versus-200-page edition discrepancy before claiming complete coverage of the requested edition."
+}
