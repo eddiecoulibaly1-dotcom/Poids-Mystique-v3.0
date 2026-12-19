@@ -1,0 +1,11 @@
+{
+  "work": "Jawshan al-Kabir",
+  "pdf": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "pdf_total_pages": 566,
+  "segments": [
+    {"pdf_page":266,"section":48,"source":"available; original image inspected","arabic_transcription":"completed","french_translation":"completed from Arabic","comparison":"visual comparison completed","validation":"pending independent philological review","integration":"not integrated into Original/French application views","tests":"not run"},
+    {"pdf_page":267,"section":48,"source":"available; original image inspected","arabic_transcription":"completed","french_translation":"completed from Arabic","comparison":"visual comparison completed","validation":"pending independent philological review","integration":"not integrated into Original/French application views","tests":"not run"}
+  ],
+  "method": "French translated directly from the Arabic lettering visible on the original page images; adjacent English gloss and transliteration were not used as source.",
+  "next_segment": "PDF page 268, section 48"
+}
