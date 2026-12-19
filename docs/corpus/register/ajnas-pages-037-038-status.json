@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19T01:49:00Z",
+  "work": "Kitāb al-Ajnās — pages 37–38",
+  "source": {
+    "file": "کتاب_الاجناس__arbic.pdf",
+    "fileId": "file_000000008090824384ce16fdb0227291",
+    "physicalPages": 200,
+    "sha256": "932c928586e8032ec4dd8c25e9089c935dc82a4fa7d2954219c6993aee59fb2e",
+    "rendering": "Original PDF pages 37–38 rendered at 300 dpi and visually inspected; Arabic OCR used only as auxiliary."
+  },
+  "pages": {
+    "37": {
+      "source": "verified source PDF; scan inspected",
+      "arabicTranscription": "transcribed in order; formulaic vocables preserved; uncertain readings bracketed",
+      "frenchTranslation": "translated directly from readable Arabic; formulaic names not interpreted",
+      "comparison": "visual scan/OCR comparison performed; uncertain sequences flagged",
+      "validation": "independent philological review pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.ajnas[37] and FRENCH_TRANSLATIONS.ajnas[37]",
+      "tests": "not run"
+    },
+    "38": {
+      "source": "verified source PDF; scan inspected",
+      "arabicTranscription": "transcribed in order; sections 4–5; uncertain vocables preserved/bracketed",
+      "frenchTranslation": "translated directly from readable Arabic; page-ending continuation explicitly marked",
+      "comparison": "visual scan/OCR comparison performed; uncertain sequences flagged",
+      "validation": "independent philological review pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.ajnas[38] and FRENCH_TRANSLATIONS.ajnas[38]",
+      "tests": "not run"
+    }
+  },
+  "summary": {
+    "source": 2,
+    "arabicTranscription": 2,
+    "frenchTranslation": 2,
+    "comparison": 2,
+    "finallyValidated": 0,
+    "integrated": 2,
+    "tests": "not run"
+  },
+  "uncertainties": [
+    "Page 37: first lines are continuation of prior section and contain unclear formulaic names.",
+    "Pages 37–38: non-Arabic or formulaic sequences have uncertain orthography; no silent reconstruction.",
+    "Page 38: section 5 continues on page 39."
+  ],
+  "next": "Continue from PDF page 39, preserving the section 5 invocation and comparing its formulaic names against a second witness."
+}
