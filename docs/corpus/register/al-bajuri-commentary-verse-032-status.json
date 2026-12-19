@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "work": "Al-Burda — commentaire d’al-Bājūrī du vers 32",
+  "source": {
+    "title": "Al-Qawl al-Mufīd",
+    "url": "https://data.nur.nu/Kutub/Arabic/Bajuri_Sharh-alBurda.pdf#page=41",
+    "pdfPage": 41,
+    "printedPage": 40,
+    "unit": "commentary note 32",
+    "basis": "Arabic indexed extraction"
+  },
+  "units": [
+    {
+      "id": "burda-commentary-032",
+      "source": "retrieved",
+      "arabic_transcription": "transcribed_from_primary_arabic_extraction",
+      "french_translation": "translated_directly_from_arabic",
+      "comparison": "text-and-translation-aligned; extraction checked",
+      "validation": "provisional_visual_facsimile_and_independent_review_pending",
+      "integration": "documentation_only_not_in_reader",
+      "tests": "no_app_tests; documentation only"
+    }
+  ],
+  "reservations": [
+    "The extraction's diacritics/punctuation in فأراها شمماً أي شمم require visual collation.",
+    "The commentator's claim about authentic reports is translated as his claim; hadith chains were not independently authenticated.",
+    "Footnote (1) is preserved; its bibliographic attributions have not been independently checked."
+  ],
+  "next": "Collate PDF page 41 visually, then continue to the next undocumented commentary unit in sequence."
+}
