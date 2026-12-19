@@ -1,0 +1,50 @@
+{
+  "work": "Duʿāʾ al-Jawshan al-Kabīr",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "source_pdf_pages": 566,
+  "processed_pages": [288, 289, 290, 291],
+  "source": {
+    "status": "located_and_visually_inspected",
+    "method": "original PDF page images rendered at 300 dpi",
+    "english_translation_used_as_source": false
+  },
+  "pages": {
+    "288": {
+      "arabic_transcription": "completed",
+      "french_translation": "completed_from_arabic",
+      "image_comparison": "completed",
+      "independent_validation": "pending",
+      "integration": "standalone_typescript_modules_created_ui_wiring_pending",
+      "tests": "pending"
+    },
+    "289": {
+      "arabic_transcription": "completed",
+      "french_translation": "completed_from_arabic",
+      "image_comparison": "completed",
+      "independent_validation": "pending",
+      "integration": "standalone_typescript_modules_created_ui_wiring_pending",
+      "tests": "pending"
+    },
+    "290": {
+      "arabic_transcription": "completed",
+      "french_translation": "completed_from_arabic",
+      "image_comparison": "completed",
+      "independent_validation": "pending",
+      "integration": "standalone_typescript_modules_created_ui_wiring_pending",
+      "tests": "pending"
+    },
+    "291": {
+      "arabic_transcription": "completed",
+      "french_translation": "completed_from_arabic",
+      "image_comparison": "completed",
+      "independent_validation": "pending",
+      "integration": "standalone_typescript_modules_created_ui_wiring_pending",
+      "tests": "pending"
+    }
+  },
+  "notes": [
+    "The source's section heading is printed in English only and was not used as Arabic source text.",
+    "No uncertain Arabic glyphs were observed in the four rendered page images.",
+    "The existing application reader wiring has not been modified or claimed complete."
+  ]
+}
