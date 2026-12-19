@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "bookId": "ajnas",
+  "title": "Kitāb al-Ajnās",
+  "sourceFile": "کتاب_الاجناس__arbic(1).pdf",
+  "sourceLibraryFileId": "file_000000002bf48246a955bc9cd2ce5a72",
+  "physicalPages": 150,
+  "pageRange": {"start": 41, "end": 42},
+  "languageViews": ["Original (Arabic)", "Français"],
+  "pages": {
+    "41": {
+      "source": "verified; Library PDF page 41 image inspected",
+      "arabicTranscription": "readable printed prose transcribed; handwritten seal names marked uncertain",
+      "frenchTranslation": "translated directly from Arabic; unclear technical phrase and name sequence not reconstructed",
+      "comparison": "visual page image used as authority; uncertain readings explicitly bracketed",
+      "validation": "independent philological review pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.ajnas[41] and FRENCH_TRANSLATIONS.ajnas[41]",
+      "tests": "not run"
+    },
+    "42": {
+      "source": "verified; Library PDF page 42 image inspected",
+      "arabicTranscription": "readable headings and prose transcribed; handwritten formula and lower lines marked unreadable",
+      "frenchTranslation": "translated directly from Arabic; handwritten formula and verse-like lines omitted pending clearer image",
+      "comparison": "visual page image used as authority; no English intermediary",
+      "validation": "independent philological review pending",
+      "integration": "ARABIC_TRANSCRIPTIONS.ajnas[42] and FRENCH_TRANSLATIONS.ajnas[42]",
+      "tests": "not run"
+    }
+  },
+  "summary": {
+    "source": 2,
+    "arabicTranscription": 2,
+    "frenchTranslation": 2,
+    "comparison": 2,
+    "finallyValidated": 0,
+    "integrated": 2,
+    "tests": "not run"
+  },
+  "uncertainties": [
+    "Page 41 contains handwritten talismanic names and one unclear word in the instruction for engraving.",
+    "Page 42 contains handwritten names, a diagram/formula, a partially unclear lineage, and two overlapping handwritten lines at the foot of the page."
+  ],
+  "next": "Continue at page 43, beginning with the continuation of the chapter on the groups between heaven and earth; inspect page images before transcribing."
+}
