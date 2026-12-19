@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19T13:50:00Z",
+  "work": "Jawshan al-Kabīr — pages PDF 279–286",
+  "source": {
+    "file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+    "pages": 566,
+    "processedPages": [
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286
+    ],
+    "status": "source PDF materialized; original page images rendered at 300 dpi and visually inspected"
+  },
+  "entries": [
+    {
+      "pdfPage": 279,
+      "source": "verified_pdf_page_image",
+      "arabic": "transcribed_from_arabic_image",
+      "french": "translated_directly_from_arabic",
+      "comparison": "visual_comparison_performed",
+      "validation": "independent_second_witness_pending",
+      "integration": "integrated_in_arabicTranscriptions_and_frenchTranslations",
+      "tests": "typecheck_and_reader_tests_not_run"
+    },
+    {
+      "pdfPage": 280,
+      "source": "verified_pdf_page_image",
+      "arabic": "transcribed_from_arabic_image",
+      "french": "translated_directly_from_arabic",
+      "comparison": "visual_comparison_performed",
+      "validation": "independent_second_witness_pending",
+      "integration": "integrated_in_arabicTranscriptions_and_frenchTranslations",
+      "tests": "typecheck_and_reader_tests_not_run"
+    },
+    {
+      "pdfPage": 281,
+      "source": "verified_pdf_page_image",
+      "arabic": "transcribed_from_arabic_image",
+      "french": "translated_directly_from_arabic",
+      "comparison": "visual_comparison_performed",
+      "validation": "independent_second_witness_pending",
+      "integration": "integrated_in_arabicTranscriptions_and_frenchTranslations",
+      "tests": "typecheck_and_reader_tests_not_run"
+    },
+    {
+      "pdfPage": 282,
+      "source": "verified_pdf_page_image",
+      "arabic": "transcribed_from_arabic_image",
+      "french": "translated_directly_from_arabic",
+      "comparison": "visual_comparison_performed",
+      "validation": "independent_second_witness_pending",
+      "integration": "integrated_in_arabicTranscriptions_and_frenchTranslations",
+      "tests": "typecheck_and_reader_tests_not_run"
+    },
+    {
+      "pdfPage": 283,
+      "source": "verified_pdf_page_image",
+      "arabic": "transcribed_from_arabic_image",
+      "french": "translated_directly_from_arabic",
+      "comparison": "visual_comparison_performed",
+      "validation": "independent_second_witness_pending",
+      "integration": "integrated_in_arabicTranscriptions_and_frenchTranslations",
+      "tests": "typecheck_and_reader_tests_not_run"
+    },
+    {
+      "pdfPage": 284,
+      "source": "verified_pdf_page_image",
+      "arabic": "transcribed_from_arabic_image",
+      "french": "translated_directly_from_arabic",
+      "comparison": "visual_comparison_performed",
+      "validation": "independent_second_witness_pending",
+      "integration": "integrated_in_arabicTranscriptions_and_frenchTranslations",
+      "tests": "typecheck_and_reader_tests_not_run"
+    },
+    {
+      "pdfPage": 285,
+      "source": "verified_pdf_page_image",
+      "arabic": "transcribed_from_arabic_image",
+      "french": "translated_directly_from_arabic",
+      "comparison": "visual_comparison_performed",
+      "validation": "independent_second_witness_pending",
+      "integration": "integrated_in_arabicTranscriptions_and_frenchTranslations",
+      "tests": "typecheck_and_reader_tests_not_run"
+    },
+    {
+      "pdfPage": 286,
+      "source": "verified_pdf_page_image",
+      "arabic": "transcribed_from_arabic_image",
+      "french": "translated_directly_from_arabic",
+      "comparison": "visual_comparison_performed",
+      "validation": "independent_second_witness_pending",
+      "integration": "integrated_in_arabicTranscriptions_and_frenchTranslations",
+      "tests": "typecheck_and_reader_tests_not_run"
+    }
+  ],
+  "reader": {
+    "arabicKeys": [
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286
+    ],
+    "frenchKeys": [
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286
+    ],
+    "duplicateCheck": "pre-insertion check found no existing keys 279–286"
+  },
+  "next": "Continue at PDF page 287 after verifying the section 51 refrain and subsequent section."
+}
