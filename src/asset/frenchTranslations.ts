@@ -362,7 +362,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     273: "Ô Celui qui favorise, ô Celui qui prodigue largement, ô Celui qui accorde un délai, ô Celui qui embellit.",
     274: "Gloire à Toi ! Nulle divinité que Toi. Au secours, au secours ! Délivre-nous du Feu, Seigneur.",
     275: "Ô Celui qui voit sans être vu ! Ô Celui qui crée sans être créé !",
-    276: "Ô Celui qui guide sans être guidé ! Ô Celui qui donne la vie sans recevoir la vie !"
+    276: "Ô Celui qui guide sans être guidé ! Ô Celui qui donne la vie sans recevoir la vie !",
+    277: "Ô Celui qui est sollicité sans être Lui-même sollicité ! Ô Celui qui nourrit sans être nourri !",
+    278: "Ô Celui qui accorde protection sans être soumis à une protection ! Ô Celui qui décide sans que décision soit prise contre Lui !"
   },
   idrisiyya: {},
   ajnas: {
