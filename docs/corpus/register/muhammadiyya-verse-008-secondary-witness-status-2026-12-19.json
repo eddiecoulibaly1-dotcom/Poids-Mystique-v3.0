@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19T09:50:00Z",
+  "branch": "dev/muhammadiyya-v8-secondary-witness-check-2026-12-19-0950",
+  "work": "muhammadiyya",
+  "range": {"verses":[8]},
+  "items": {
+    "8": {
+      "source": "Al Bourda.docx Library p.9/10; independent PDF witness p.33 (printed p.22); Qasida Collection; Kasnazan",
+      "arabicTranscription": "existing key retained; variants عِلْم / عَلَم and نَدِينُ / تَدِينُ documented",
+      "frenchTranslation": "existing provisional translation retained; no unsupported semantic normalization",
+      "comparison": "supplemental comparison completed 2026-12-19",
+      "validation": "pending lexical and syntactic adjudication of مُجْمَلًا حَقًّا عَلَى عِلْمٍ / عَلَمٍ",
+      "integration": "existing Original/French dictionary keys unchanged; no duplicate",
+      "tests": "not run; documentation-only change"
+    }
+  },
+  "commits": {"documentation":"pending","register":"pending"},
+  "delivery": {"preview":"not deployed","apk":"unavailable","production":"untouched"}
+}
