@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "bookId": "ajnas",
+  "title": "Kitāb al-Ajnās",
+  "sourceFile": "کتاب_الاجناس__arbic.pdf",
+  "sourceLibraryFileId": "file_000000008090824384ce16fdb0227291",
+  "physicalPages": 200,
+  "requestedEditionPages": 150,
+  "editionDiscrepancy": "Exact Library file has 200 pages; the 150-page edition requested by the user is not yet identified.",
+  "pageRange": {
+    "start": 43,
+    "end": 44
+  },
+  "readerKeys": {
+    "arabic": "ARABIC_TRANSCRIPTIONS.ajnas[43..44]",
+    "french": "FRENCH_TRANSLATIONS.ajnas[43..44]"
+  },
+  "status": "transcribed-translated-integrated; independent validation pending"
+}
