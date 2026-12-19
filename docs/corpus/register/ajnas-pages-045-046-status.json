@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "bookId": "ajnas",
+  "title": "Kitāb al-Ajnās",
+  "sourceFile": "کتاب_الاجناس__arbic.pdf",
+  "sourceLibraryFileId": "file_000000008090824384ce16fdb0227291",
+  "physicalPages": 200,
+  "requestedEditionPages": 150,
+  "editionDiscrepancy": "Le fichier exact demandé par nom contient 200 pages PDF physiques. L'édition de 150 pages demandée n'est pas identifiée; ne pas tronquer ni renommer cette source.",
+  "pageRange": {
+    "start": 45,
+    "end": 46
+  },
+  "languageViews": [
+    "Original (Arabic)",
+    "Français"
+  ],
+  "pages": {
+    "45": {
+      "source": "PDF page image rendered at 300 dpi and visually inspected",
+      "arabicTranscription": "Readable headings and prose transcribed; invocation names and some words marked uncertain",
+      "frenchTranslation": "Work translation directly from Arabic; proper names kept provisional",
+      "comparison": "Visual scan compared with Arabic OCR; scan authoritative",
+      "validation": "independent philological review pending",
+      "integration": "documentation only; reader dictionaries not updated",
+      "tests": "not run"
+    },
+    "46": {
+      "source": "PDF page image rendered at 300 dpi and visually inspected",
+      "arabicTranscription": "Partial; diagrams and marginal/handwritten strings not reliably readable",
+      "frenchTranslation": "Partial; uncertain names and diagram labels omitted/marked",
+      "comparison": "Visual scan compared with Arabic OCR; scan authoritative",
+      "validation": "independent philological review pending",
+      "integration": "documentation only; reader dictionaries not updated",
+      "tests": "not run"
+    }
+  },
+  "summary": {
+    "source": 2,
+    "arabicTranscription": 2,
+    "frenchTranslation": 2,
+    "comparison": 2,
+    "validated": 0,
+    "integrated": 0,
+    "tests": "not run"
+  },
+  "uncertainties": [
+    "Page 45: Mars epithet, invocation proper names, handwritten sequence, some engraved names and formula.",
+    "Page 46: opening line, magical signs, many proper names, labels around circular figure, names placed on limbs; continuation to page 47."
+  ],
+  "next": "Continue page 47 only after inspecting its scan; separately locate exact 150-page edition and actual dictionary paths before claiming app integration."
+}
