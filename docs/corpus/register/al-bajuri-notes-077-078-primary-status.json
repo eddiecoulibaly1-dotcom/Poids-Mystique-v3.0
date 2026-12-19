@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-19T15:48:00Z",
+  "work": "Al-Burda — commentaire d'al-Bājūrī, notes 77–78",
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "pdfPage": 50,
+    "printedPage": 49,
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=50",
+    "secondaryUrl": "https://data.nur.nu/Kutub/Arabic/Bajuri_Sharh-alBurda.pdf#page=50",
+    "status": "indexed_primary_text_recovered_visual_facsimile_pending"
+  },
+  "entries": [
+    {
+      "unit": "note-77",
+      "verse": 77,
+      "source": "primary_pdf_page_50",
+      "arabic": "transcribed_from_indexed_primary_extraction_with_one_ambiguous_clause_flagged",
+      "french": "translated_from_arabic",
+      "comparison": "text_translation_alignment_checked",
+      "validation": "visual_facsimile_and_independent_philological_review_pending",
+      "integration": "documentation_only_not_reader",
+      "tests": "not_run",
+      "uncertainties": [
+        "فابتدأه عن رسول الله"
+      ]
+    },
+    {
+      "unit": "note-78",
+      "verse": 78,
+      "source": "primary_pdf_page_50",
+      "arabic": "transcribed_from_indexed_primary_extraction",
+      "french": "translated_from_arabic",
+      "comparison": "text_translation_alignment_checked",
+      "validation": "visual_facsimile_and_independent_philological_review_pending",
+      "integration": "documentation_only_not_reader",
+      "tests": "not_run",
+      "uncertainties": [
+        "Morphological explanation of لم يرما requires visual collation"
+      ]
+    }
+  ],
+  "context": {
+    "unit": "cave_narrative",
+    "source": "primary_pdf_page_50",
+    "arabic": "transcribed",
+    "french": "translated_from_arabic",
+    "validation": "pending"
+  },
+  "next": "Continue with note 79 onward from the same primary PDF, after visually checking the ambiguous readings in notes 77–78."
+}
