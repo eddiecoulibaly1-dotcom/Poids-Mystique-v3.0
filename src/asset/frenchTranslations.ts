@@ -358,6 +358,9 @@ export const FRENCH_TRANSLATIONS: Record<string, Record<number, string>> = {
     269: "Ô Toi dont le souvenir est doux, ô Toi dont la faveur est universelle.",
     270: "Gloire à Toi ! Nulle divinité hormis Toi. Au secours, au secours ! Délivre-nous du Feu, Seigneur.",
     271: "Ô Allah, je T’implore par Ton Nom : ô Celui qui facilite, ô Celui qui distingue.",
+    272: "Ô Celui qui transforme, ô Celui qui abaisse, ô Celui qui fait descendre, ô Celui qui accorde.",
+    273: "Ô Celui qui favorise, ô Celui qui prodigue largement, ô Celui qui accorde un délai, ô Celui qui embellit.",
+    274: "Gloire à Toi ! Nulle divinité que Toi. Au secours, au secours ! Délivre-nous du Feu, Seigneur.",
   },
   idrisiyya: {},
   ajnas: {
