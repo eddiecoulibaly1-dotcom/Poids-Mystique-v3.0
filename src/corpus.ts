@@ -73,7 +73,7 @@ export const CORPUS: CorpusBook[] = [
     title: 'Duʿāʾ al-Jawshan al-Kabīr',
     subtitle: 'دعاء الجوشن الكبير',
     pages: 566,
-    source: 'PDF Library retrouvé : Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf (566 pages). Les dictionnaires contiennent des segments discontinus ; pages 268–276 documentées dans les branches de développement, pages 275–276 transcrites depuis les fac-similés à 300 dpi et traduites depuis l’arabe. Validation indépendante et couverture intégrale des 566 pages en attente.' ,
+    source: 'PDF Library retrouvé : Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf (566 pages). Les dictionnaires contiennent des segments discontinus ; pages 268–278 documentées dans des branches de développement. Pages 275–278 transcrites depuis les fac-similés à 300 dpi et traduites directement depuis l’arabe. Validation indépendante et couverture intégrale des 566 pages en attente.' ,
     file: 'Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf',
     available: false
   },
