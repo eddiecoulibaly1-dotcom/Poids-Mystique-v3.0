@@ -1,0 +1,43 @@
+{
+  "ouvrage": "Al-Burda — commentaire abrégé d'Ibrāhīm al-Bājūrī",
+  "source_de_travail": {
+    "titre": "Al-Qawl al-Mufīd",
+    "url": "https://data.nur.nu/Kutub/Arabic/Bajuri_Sharh-alBurda.pdf",
+    "lignes_pdf": "770-775",
+    "source_type": "PDF arabe avec extraction textuelle",
+    "comparaison_temoins": "La notice British Library EAP1216/2/2/38 identifie un autre témoin lithographié de 34 folios, daté de 1891; collation textuelle avec ses 68 TIFF non encore effectuée."
+  },
+  "segments": {
+    "note_001": {
+      "vers": 1,
+      "source": "présente",
+      "transcription_arabe": "présente",
+      "traduction_francaise": "présente",
+      "comparaison": "OCR extrait; contrôle visuel du fac-similé en attente",
+      "validation": "en_attente",
+      "integration": "documentation_seule",
+      "tests": "non_executes"
+    },
+    "note_002": {
+      "vers": 2,
+      "source": "présente",
+      "transcription_arabe": "présente",
+      "traduction_francaise": "présente",
+      "comparaison": "OCR extrait; contrôle visuel du fac-similé en attente",
+      "validation": "en_attente",
+      "integration": "documentation_seule",
+      "tests": "non_executes"
+    },
+    "note_003": {
+      "vers": 3,
+      "source": "présente",
+      "transcription_arabe": "présente",
+      "traduction_francaise": "présente",
+      "comparaison": "OCR extrait; contrôle visuel du fac-similé en attente",
+      "validation": "en_attente",
+      "integration": "documentation_seule",
+      "tests": "non_executes"
+    }
+  },
+  "next_segment": "commentaire du vers 4"
+}
