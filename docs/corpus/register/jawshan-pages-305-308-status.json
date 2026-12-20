@@ -1,0 +1,64 @@
+{
+  "ouvrage": "Jawshan al-Kabīr",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "source_pages_total": 566,
+  "lot": {
+    "physical_pages": [
+      305,
+      306,
+      307,
+      308
+    ],
+    "section": 55,
+    "invocations": 8
+  },
+  "pages": {
+    "305": {
+      "source": "retrouvée; image du fac-similé consultée",
+      "arabic_transcription": "transcrite depuis l'image; OCR non utilisé comme autorité",
+      "french_translation": "traduite directement depuis l'arabe",
+      "comparison": "collation visuelle effectuée",
+      "validation": "relecture philologique indépendante en attente",
+      "integration": "non intégrée au lecteur Original/Français",
+      "tests": "non exécutés"
+    },
+    "306": {
+      "source": "retrouvée; image du fac-similé consultée",
+      "arabic_transcription": "transcrite depuis l'image; OCR non utilisé comme autorité",
+      "french_translation": "traduite directement depuis l'arabe",
+      "comparison": "collation visuelle effectuée",
+      "validation": "relecture philologique indépendante en attente",
+      "integration": "non intégrée au lecteur Original/Français",
+      "tests": "non exécutés"
+    },
+    "307": {
+      "source": "retrouvée; image du fac-similé consultée",
+      "arabic_transcription": "transcrite depuis l'image; OCR non utilisé comme autorité",
+      "french_translation": "traduite directement depuis l'arabe",
+      "comparison": "collation visuelle effectuée",
+      "validation": "relecture philologique indépendante en attente",
+      "integration": "non intégrée au lecteur Original/Français",
+      "tests": "non exécutés"
+    },
+    "308": {
+      "source": "retrouvée; image du fac-similé consultée",
+      "arabic_transcription": "transcrite depuis l'image; OCR non utilisé comme autorité",
+      "french_translation": "traduite directement depuis l'arabe",
+      "comparison": "collation visuelle effectuée",
+      "validation": "relecture philologique indépendante en attente",
+      "integration": "non intégrée au lecteur Original/Français",
+      "tests": "non exécutés"
+    }
+  },
+  "global_status": {
+    "preview": "non déployée",
+    "apk": "indisponible",
+    "production_touched": false,
+    "main_touched": false,
+    "release_touched": false
+  },
+  "notes": [
+    "La rubrique anglaise « (55) To Cure Pain in Ribs » est une métadonnée imprimée, pas une preuve d'efficacité médicale.",
+    "Pages physiques 301–304 restent à recontrôler sur images avant validation définitive; ce lot 305–308 ne les remplace pas."
+  ]
+}
