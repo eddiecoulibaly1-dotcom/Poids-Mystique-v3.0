@@ -1,0 +1,42 @@
+{
+  "work": "Kitāb al-Ajnās",
+  "source_file": "کتاب_الاجناس__arbic(1).pdf",
+  "pages": {
+    "51": {
+      "source": "retrieved",
+      "source_image": "reviewed_300dpi",
+      "arabic_transcription": "complete_with_uncertain_group_names_and_unreadable_talismanic_diagram_marked",
+      "french_translation": "working_translation_complete_with_nonlexical_names_preserved",
+      "comparison": "image_to_transcription_reviewed",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "52": {
+      "source": "retrieved",
+      "source_image": "reviewed_300dpi",
+      "arabic_transcription": "complete_with_nonlexical_incantatory_sequences_preserved",
+      "french_translation": "working_translation_complete; nonlexical_sequences_not_semantically_interpreted",
+      "comparison": "image_to_transcription_reviewed",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  },
+  "pagination_discrepancy": {
+    "requested_count": 150,
+    "library_reader_reported_count": 150,
+    "pdfinfo_physical_count": 200,
+    "status": "unresolved; printed page numbers 51 and 52 are visible"
+  },
+  "unresolved": [
+    "Page 51: several spirit/group names have uncertain readings.",
+    "Page 51: handwritten/seal diagram is not reliably decipherable.",
+    "Page 52: phonetic incantatory sequences are retained without invented semantic translation."
+  ],
+  "preview": "not_deployed",
+  "apk": "unavailable",
+  "production_touched": false,
+  "main_touched": false,
+  "release_touched": false
+}
