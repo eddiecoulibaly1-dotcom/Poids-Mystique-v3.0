@@ -1,0 +1,32 @@
+{
+  "work": "Poids Mystique v3.0",
+  "work_id": "burda",
+  "source": {
+    "title": "Al-Qawl al-Mufid — abrégé du commentaire d'Ibrahim al-Bajuri",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+    "printed_page": 44
+  },
+  "segment": {
+    "commentary_note": 53,
+    "verse_number": 53
+  },
+  "statuses": {
+    "source": "located_and_text_extracted",
+    "arabic_transcription": "provisional_needs_visual_collation",
+    "french_translation": "draft_complete_needs_review",
+    "comparison": "textual_extraction_compared_visual_pending",
+    "validation": "pending",
+    "integration": "not_integrated_into_reader",
+    "tests": "not_run"
+  },
+  "uncertainties": [
+    "The verse's exact segmentation and second-hemistich pronouns require visual confirmation against the page image.",
+    "The French verse rendering is provisional; commentary translation follows the extracted Arabic wording."
+  ],
+  "production_safety": {
+    "main_modified": false,
+    "release_modified": false,
+    "production_deployed": false,
+    "apk": "unavailable"
+  }
+}
