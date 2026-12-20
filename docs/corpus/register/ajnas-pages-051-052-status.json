@@ -5,8 +5,8 @@
     "51": {
       "source": "retrieved",
       "source_image": "reviewed_300dpi",
-      "arabic_transcription": "complete_with_uncertain_group_names_and_unreadable_talismanic_diagram_marked",
-      "french_translation": "working_translation_complete_with_nonlexical_names_preserved",
+      "arabic_transcription": "partial_transcription_with_uncertain_group_names_and_unreadable_talismanic_diagram_marked",
+      "french_translation": "partial_working_translation; proper names and obscure group labels not fully rendered",
       "comparison": "image_to_transcription_reviewed",
       "validation": "pending_independent_review",
       "integration": "not_integrated",
@@ -15,8 +15,8 @@
     "52": {
       "source": "retrieved",
       "source_image": "reviewed_300dpi",
-      "arabic_transcription": "complete_with_nonlexical_incantatory_sequences_preserved",
-      "french_translation": "working_translation_complete; nonlexical_sequences_not_semantically_interpreted",
+      "arabic_transcription": "partial_transcription; phonetic sequences retained and some readings uncertain",
+      "french_translation": "partial_working_translation; nonlexical incantatory sequences not semantically interpreted",
       "comparison": "image_to_transcription_reviewed",
       "validation": "pending_independent_review",
       "integration": "not_integrated",
@@ -30,9 +30,10 @@
     "status": "unresolved; printed page numbers 51 and 52 are visible"
   },
   "unresolved": [
-    "Page 51: several spirit/group names have uncertain readings.",
-    "Page 51: handwritten/seal diagram is not reliably decipherable.",
-    "Page 52: phonetic incantatory sequences are retained without invented semantic translation."
+    "Page 51: several group names are uncertain and not yet fully transliterated in French.",
+    "Page 51: seal diagram is not reliably decipherable.",
+    "Page 52: phonetic incantatory sequences require line-by-line transliteration and review; they have not been assigned invented meanings.",
+    "French rendering on both pages is partial and must not be treated as complete."
   ],
   "preview": "not_deployed",
   "apk": "unavailable",
