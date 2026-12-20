@@ -1,0 +1,54 @@
+{
+  "work": "Duʿāʾ al-Jawshan al-Kabīr",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "physical_pdf_pages": 566,
+  "branch": "dev/jawshan-pages-309-312-ar-fr-facsimile-2026-12-20-1550",
+  "pages": [
+    {
+      "page": 309,
+      "section": 55,
+      "source": "PDF original retrouvé; page rendue à 220 dpi; fac-similé examiné",
+      "arabic_transcription": "transcrite depuis l’image; comparaison visuelle effectuée",
+      "french_translation": "traduite directement depuis l’arabe",
+      "comparison": "image arabe comparée à la transcription; anglais exclu comme source",
+      "validation": "validation philologique indépendante en attente",
+      "integration": "non intégrée aux vues Original/Français",
+      "tests": "non exécutés"
+    },
+    {
+      "page": 310,
+      "section": 55,
+      "source": "PDF original retrouvé; page rendue à 220 dpi; fac-similé examiné",
+      "arabic_transcription": "formule de clôture transcrite depuis l’image",
+      "french_translation": "traduite directement depuis l’arabe",
+      "comparison": "image arabe comparée à la transcription; translittération imprimée utilisée comme contrôle secondaire",
+      "validation": "validation philologique indépendante en attente",
+      "integration": "non intégrée aux vues Original/Français",
+      "tests": "non exécutés"
+    },
+    {
+      "page": 311,
+      "section": 56,
+      "source": "PDF original retrouvé; page rendue à 220 dpi; fac-similé examiné",
+      "arabic_transcription": "transcrite depuis l’image; comparaison visuelle effectuée",
+      "french_translation": "traduite directement depuis l’arabe",
+      "comparison": "image arabe comparée à la transcription; translittération imprimée utilisée comme contrôle secondaire",
+      "validation": "validation philologique indépendante en attente",
+      "integration": "non intégrée aux vues Original/Français",
+      "tests": "non exécutés"
+    },
+    {
+      "page": 312,
+      "section": 56,
+      "source": "PDF original retrouvé; page rendue à 220 dpi; fac-similé examiné",
+      "arabic_transcription": "transcrite depuis l’image; comparaison visuelle effectuée",
+      "french_translation": "traduite directement depuis l’arabe",
+      "comparison": "image arabe comparée à la transcription; translittération imprimée utilisée comme contrôle secondaire",
+      "validation": "validation philologique indépendante en attente",
+      "integration": "non intégrée aux vues Original/Français",
+      "tests": "non exécutés"
+    }
+  ],
+  "editorial_note": "Les intitulés anglais imprimés sont conservés comme métadonnées de l’édition et ne constituent pas une preuve d’efficacité médicale.",
+  "status": "transcription_and_translation_documented; independent_validation_and_reader_integration_pending"
+}
