@@ -1,0 +1,44 @@
+{
+  "work": "Al-Mudariyya — source map and verses 9–11 verification",
+  "source": {
+    "file": "Al Bourda.docx",
+    "library_ref": "turn2file0",
+    "pages": "extraction pages 8–9 of 10",
+    "status": "read directly; OCR extraction; facsimile collation pending"
+  },
+  "segments": {
+    "9": {
+      "source": "identified",
+      "arabic_transcription": "normalized_working_draft",
+      "french_translation": "draft_existing",
+      "comparison": "facsimile_required",
+      "validation": "pending",
+      "integration": "not_integrated_into_reader",
+      "tests": "not_run"
+    },
+    "10": {
+      "source": "identified",
+      "arabic_transcription": "normalized_working_draft_uncertain_readings",
+      "french_translation": "draft_existing",
+      "comparison": "facsimile_required",
+      "validation": "pending",
+      "integration": "not_integrated_into_reader",
+      "tests": "not_run"
+    },
+    "11": {
+      "source": "identified",
+      "arabic_transcription": "normalized_working_draft_uncertain_readings",
+      "french_translation": "draft_existing",
+      "comparison": "facsimile_required",
+      "validation": "pending",
+      "integration": "not_integrated_into_reader",
+      "tests": "not_run"
+    }
+  },
+  "next_action": "Consolidate existing development branches covering verses 11–41 and their variants before adding further verses; obtain printed facsimile for verses 9–11.",
+  "preview": "not_deployed",
+  "apk": "indisponible",
+  "production_touched": false,
+  "main_touched": false,
+  "release_touched": false
+}
