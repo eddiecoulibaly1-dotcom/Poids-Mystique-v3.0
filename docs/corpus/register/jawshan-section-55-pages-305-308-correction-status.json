@@ -6,40 +6,40 @@
   "pages": [
     {
       "page": 305,
-      "source": "confirmed_pdf_page_image_and_extracted_arabic",
+      "source": "confirmed_pdf_page_extraction; visual_page_image_review_pending",
       "arabic_transcription": "transcribed_and_compared_to_page_text; independent_collation_pending",
       "french_translation": "translated_directly_from_arabic; editorial_review_pending",
-      "comparison": "page_image_vs_extracted_arabic_checked; independent_witness_not_checked",
+      "comparison": "arabic_extraction_vs_printed_transliteration_checked; facsimile_visual_collation_pending",
       "validation": "pending",
       "integration": "not_integrated_into_original_french_reader",
       "tests": "not_run"
     },
     {
       "page": 306,
-      "source": "confirmed_pdf_page_image_and_extracted_arabic",
+      "source": "confirmed_pdf_page_extraction; visual_page_image_review_pending",
       "arabic_transcription": "transcribed_and_compared_to_page_text; independent_collation_pending",
       "french_translation": "translated_directly_from_arabic; editorial_review_pending",
-      "comparison": "page_image_vs_extracted_arabic_checked; independent_witness_not_checked",
+      "comparison": "arabic_extraction_vs_printed_transliteration_checked; facsimile_visual_collation_pending",
       "validation": "pending",
       "integration": "not_integrated_into_original_french_reader",
       "tests": "not_run"
     },
     {
       "page": 307,
-      "source": "confirmed_pdf_page_image_and_extracted_arabic",
+      "source": "confirmed_pdf_page_extraction; visual_page_image_review_pending",
       "arabic_transcription": "transcribed_and_compared_to_page_text; independent_collation_pending",
       "french_translation": "translated_directly_from_arabic; editorial_review_pending",
-      "comparison": "page_image_vs_extracted_arabic_checked; independent_witness_not_checked",
+      "comparison": "arabic_extraction_vs_printed_transliteration_checked; facsimile_visual_collation_pending",
       "validation": "pending",
       "integration": "not_integrated_into_original_french_reader",
       "tests": "not_run"
     },
     {
       "page": 308,
-      "source": "confirmed_pdf_page_image_and_extracted_arabic",
+      "source": "confirmed_pdf_page_extraction; visual_page_image_review_pending",
       "arabic_transcription": "transcribed_and_compared_to_page_text; independent_collation_pending",
       "french_translation": "translated_directly_from_arabic; editorial_review_pending",
-      "comparison": "page_image_vs_extracted_arabic_checked; independent_witness_not_checked",
+      "comparison": "arabic_extraction_vs_printed_transliteration_checked; facsimile_visual_collation_pending",
       "validation": "pending",
       "integration": "not_integrated_into_original_french_reader",
       "tests": "not_run"
