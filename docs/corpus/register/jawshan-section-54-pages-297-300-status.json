@@ -1,0 +1,75 @@
+{
+  "work": "Poids Mystique v3.0",
+  "work_id": "jawshan",
+  "source": {
+    "title": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+    "library_file_id": "file_00000000a2708210b8bfcbf4b3860df6",
+    "pdf_pages": 566
+  },
+  "segment": {
+    "section": 54,
+    "pdf_pages": [
+      297,
+      298,
+      299,
+      300
+    ]
+  },
+  "statuses": {
+    "source": "identified",
+    "arabic_transcription": "transcribed_from_rendered_page_images",
+    "french_translation": "draft_translated_directly_from_arabic",
+    "comparison": "page_images_compared_with_extracted_text",
+    "validation": "visual_collation_complete_independent_review_pending",
+    "integration": "documentation_only_not_integrated_into_reader",
+    "tests": "not_run"
+  },
+  "uncertainties": [
+    "Section heading 'To Cure Toothache' appears only in English on the scanned pages; no Arabic heading is visible.",
+    "Lexical choices for al-abrar, al-akhyar, and al-hubub await independent philological review."
+  ],
+  "pages": {
+    "297": {
+      "source": "identified",
+      "arabic_transcription": "image_collated",
+      "french_translation": "draft_complete",
+      "comparison": "image_vs_ocr",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "298": {
+      "source": "identified",
+      "arabic_transcription": "image_collated",
+      "french_translation": "draft_complete",
+      "comparison": "image_vs_ocr",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "299": {
+      "source": "identified",
+      "arabic_transcription": "image_collated",
+      "french_translation": "draft_complete",
+      "comparison": "image_vs_ocr",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "300": {
+      "source": "identified",
+      "arabic_transcription": "image_collated",
+      "french_translation": "draft_complete",
+      "comparison": "image_vs_ocr",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  },
+  "production_safety": {
+    "main_modified": false,
+    "release_modified": false,
+    "production_deployed": false,
+    "apk": "unavailable"
+  }
+}
