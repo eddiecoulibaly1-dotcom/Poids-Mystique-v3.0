@@ -1,0 +1,56 @@
+{
+  "work": "Jawshan al-Kabīr — section 57",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "physical_pages": 566,
+  "segments": [
+    {
+      "page": 317,
+      "unit": "invocation",
+      "source": "confirmée — fac-similé consulté",
+      "arabic_transcription": "effectuée — collation visuelle",
+      "french_translation": "effectuée depuis l'arabe",
+      "comparison": "effectuée sur l'image de la page",
+      "validation": "en attente de relecture philologique indépendante",
+      "integration": "non intégrée aux vues Original/Français",
+      "tests": "non exécutés"
+    },
+    {
+      "page": 318,
+      "unit": "invocation",
+      "source": "confirmée — fac-similé consulté",
+      "arabic_transcription": "effectuée — collation visuelle",
+      "french_translation": "effectuée depuis l'arabe",
+      "comparison": "effectuée sur l'image de la page",
+      "validation": "en attente de relecture philologique indépendante",
+      "integration": "non intégrée aux vues Original/Français",
+      "tests": "non exécutés"
+    },
+    {
+      "page": 319,
+      "unit": "invocation",
+      "source": "confirmée — fac-similé consulté",
+      "arabic_transcription": "effectuée — collation visuelle",
+      "french_translation": "effectuée depuis l'arabe",
+      "comparison": "effectuée sur l'image de la page",
+      "validation": "en attente de relecture philologique indépendante",
+      "integration": "non intégrée aux vues Original/Français",
+      "tests": "non exécutés"
+    },
+    {
+      "page": 320,
+      "unit": "formule de clôture",
+      "source": "confirmée — fac-similé consulté",
+      "arabic_transcription": "effectuée — collation visuelle",
+      "french_translation": "effectuée depuis l'arabe",
+      "comparison": "effectuée sur l'image de la page",
+      "validation": "en attente de relecture philologique indépendante",
+      "integration": "non intégrée aux vues Original/Français",
+      "tests": "non exécutés"
+    }
+  ],
+  "notes": [
+    "Pages 317–320 correspondent à la section 57.",
+    "Aucune traduction anglaise ni translittération n'a servi de source.",
+    "Le contrôle applicatif reste à effectuer."
+  ]
+}
