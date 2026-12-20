@@ -1,0 +1,37 @@
+{
+  "ouvrage": "Al-Burda",
+  "commentateur": "Ibrahim al-Bajuri",
+  "commentaire_note": 11,
+  "vers": 10,
+  "source": {
+    "status": "retrouvée",
+    "reference": "Al-Qawl al-Mufid, extraction lignes 818-819",
+    "url": "https://data.nur.nu/Kutub/Arabic/Bajuri_Sharh-alBurda.pdf"
+  },
+  "transcription_arabe": {
+    "status": "effectuée",
+    "incertitude": "variante graphique du vers: لا سرى مستتر / لا سري بمستتر; collation image requise"
+  },
+  "traduction_francaise": {
+    "status": "effectuée",
+    "methode": "traduction directe de l'arabe"
+  },
+  "comparaison": {
+    "status": "partielle",
+    "details": "commentaire arabe comparé à l'extraction; variante du vers à collationner sur fac-similé"
+  },
+  "validation": {
+    "status": "provisoire",
+    "details": "pas de validation visuelle indépendante"
+  },
+  "integration": {
+    "status": "documentation_seulement",
+    "details": "pas encore raccordé au lecteur Original/Français"
+  },
+  "tests": {
+    "status": "non_executes",
+    "details": "aucune modification TypeScript ou UI dans ce lot"
+  },
+  "date": "2026-12-20",
+  "branch": "dev/bajuri-commentary-note-011-ar-fr-source-2026-12-20-0350"
+}
