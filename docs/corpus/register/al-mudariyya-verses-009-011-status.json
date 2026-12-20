@@ -1,0 +1,46 @@
+{
+  "work": "Al-Mudariyya — verses 9–11",
+  "source": {
+    "file": "Al Bourda.docx",
+    "library_ref": "turn3file0",
+    "location": "extracted page 8/10; section القصيدة المضرية",
+    "status": "transcription documentaire accessible; facsimile not yet verified"
+  },
+  "segments": {
+    "9": {
+      "source": "identified_in_library_extraction",
+      "arabic_transcription": "ocr_normalized_draft",
+      "french_translation": "drafted",
+      "comparison": "pending_second_witness_and_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated_into_reader",
+      "tests": "not_run",
+      "uncertainty": "diacritics and syntax require printed-source collation"
+    },
+    "10": {
+      "source": "identified_in_library_extraction",
+      "arabic_transcription": "ocr_normalized_draft",
+      "french_translation": "drafted",
+      "comparison": "pending_second_witness_and_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated_into_reader",
+      "tests": "not_run",
+      "uncertainty": "مع نعم and reading الأَمْلَاك require facsimile verification"
+    },
+    "11": {
+      "source": "identified_in_library_extraction",
+      "arabic_transcription": "ocr_normalized_draft",
+      "french_translation": "drafted",
+      "comparison": "pending_second_witness_and_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated_into_reader",
+      "tests": "not_run",
+      "uncertainty": "lexical scope of الذر and الوبر requires source collation"
+    }
+  },
+  "preview": "not_deployed",
+  "apk": "indisponible",
+  "production_touched": false,
+  "main_touched": false,
+  "release_touched": false
+}
