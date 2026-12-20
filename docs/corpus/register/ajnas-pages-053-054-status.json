@@ -1,0 +1,32 @@
+{
+  "work": "Kitāb al-Ajnās",
+  "source_file": "کتاب_الاجناس__arbic.pdf",
+  "declared_pages": 150,
+  "physical_pdf_pages": 200,
+  "pages": [
+    {
+      "page": 53,
+      "printed_page": 53,
+      "source": "fichier exact retrouvé; image 220 dpi examinée",
+      "arabic_transcription": "titres et paragraphe lisible transcrits; chaînes incantatoires non établies marquées",
+      "french_translation": "traduction partielle de la prose lisible; formules incantatoires en attente",
+      "comparison": "lecture confrontée au fac-similé; graphies incertaines signalées",
+      "validation": "validation indépendante en attente",
+      "integration": "non intégrée au lecteur Original/Français",
+      "tests": "non exécutés"
+    },
+    {
+      "page": 54,
+      "printed_page": 54,
+      "source": "fichier exact retrouvé; image 220 dpi examinée",
+      "arabic_transcription": "prose lisible transcrite; dessins et noms talismaniques incertains marqués",
+      "french_translation": "prose lisible traduite; noms et signes non déchiffrés non complétés",
+      "comparison": "lecture confrontée au fac-similé; éléments graphiques conservés comme images",
+      "validation": "validation indépendante en attente",
+      "integration": "non intégrée au lecteur Original/Français",
+      "tests": "non exécutés"
+    }
+  ],
+  "pagination_discrepancy": "Le cahier des charges annonce 150 pages; pdfinfo indique 200 pages physiques. À résoudre par comparaison du témoin et de sa pagination imprimée, sans tronquer le PDF.",
+  "status": "partial_transcription_and_translation; uncertain_talismanic_strings_pending"
+}
