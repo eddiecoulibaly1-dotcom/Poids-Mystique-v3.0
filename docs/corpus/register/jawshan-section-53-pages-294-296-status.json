@@ -1,0 +1,64 @@
+{
+  "work": "Poids Mystique v3.0",
+  "work_id": "jawshan",
+  "source": {
+    "file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+    "library_file_id": "file_00000000a2708210b8bfcbf4b3860df6",
+    "pdf_pages": [
+      294,
+      295,
+      296
+    ],
+    "total_pdf_pages": 566,
+    "method": "direct visual transcription from rendered page images at 220 dpi; French translated from Arabic"
+  },
+  "section": {
+    "number": 53,
+    "printed_heading": "For Love",
+    "heading_language": "English only in this witness",
+    "french_editorial_gloss": "Pour l’amour",
+    "gloss_status": "not part of Arabic source"
+  },
+  "entries": [
+    {
+      "page": 294,
+      "source": "identified",
+      "arabic_transcription": "completed_from_page_image",
+      "french_translation": "completed_from_arabic",
+      "comparison": "page_image_compared_with_extracted_text",
+      "validation": "visual_collation_done_independent_review_pending",
+      "integration": "documentation_only",
+      "tests": "not_run"
+    },
+    {
+      "page": 295,
+      "source": "identified",
+      "arabic_transcription": "completed_from_page_image",
+      "french_translation": "completed_from_arabic",
+      "comparison": "page_image_compared_with_extracted_text",
+      "validation": "visual_collation_done_independent_review_pending",
+      "integration": "documentation_only",
+      "tests": "not_run"
+    },
+    {
+      "page": 296,
+      "source": "identified",
+      "arabic_transcription": "completed_from_page_image",
+      "french_translation": "completed_from_arabic",
+      "comparison": "page_image_compared_with_extracted_text",
+      "validation": "visual_collation_done_independent_review_pending",
+      "integration": "documentation_only",
+      "tests": "not_run"
+    }
+  ],
+  "uncertainties": [
+    "The thematic heading is English-only in the scanned witness and is not represented as Arabic source text.",
+    "The page 297 closing refrain is outside this lot.",
+    "The French renderings of the vocatives are editorial choices; Arabic words and order were read from the images."
+  ],
+  "protected_branches": [
+    "main",
+    "release",
+    "production"
+  ]
+}
