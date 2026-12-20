@@ -1,0 +1,51 @@
+{
+  "work": "Jawshan al-Kabir",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "physical_pdf_pages": 566,
+  "section": 55,
+  "pages": [
+    {
+      "page": 305,
+      "source": "confirmed_pdf_page_image_and_extracted_arabic",
+      "arabic_transcription": "transcribed_and_compared_to_page_text; independent_collation_pending",
+      "french_translation": "translated_directly_from_arabic; editorial_review_pending",
+      "comparison": "page_image_vs_extracted_arabic_checked; independent_witness_not_checked",
+      "validation": "pending",
+      "integration": "not_integrated_into_original_french_reader",
+      "tests": "not_run"
+    },
+    {
+      "page": 306,
+      "source": "confirmed_pdf_page_image_and_extracted_arabic",
+      "arabic_transcription": "transcribed_and_compared_to_page_text; independent_collation_pending",
+      "french_translation": "translated_directly_from_arabic; editorial_review_pending",
+      "comparison": "page_image_vs_extracted_arabic_checked; independent_witness_not_checked",
+      "validation": "pending",
+      "integration": "not_integrated_into_original_french_reader",
+      "tests": "not_run"
+    },
+    {
+      "page": 307,
+      "source": "confirmed_pdf_page_image_and_extracted_arabic",
+      "arabic_transcription": "transcribed_and_compared_to_page_text; independent_collation_pending",
+      "french_translation": "translated_directly_from_arabic; editorial_review_pending",
+      "comparison": "page_image_vs_extracted_arabic_checked; independent_witness_not_checked",
+      "validation": "pending",
+      "integration": "not_integrated_into_original_french_reader",
+      "tests": "not_run"
+    },
+    {
+      "page": 308,
+      "source": "confirmed_pdf_page_image_and_extracted_arabic",
+      "arabic_transcription": "transcribed_and_compared_to_page_text; independent_collation_pending",
+      "french_translation": "translated_directly_from_arabic; editorial_review_pending",
+      "comparison": "page_image_vs_extracted_arabic_checked; independent_witness_not_checked",
+      "validation": "pending",
+      "integration": "not_integrated_into_original_french_reader",
+      "tests": "not_run"
+    }
+  ],
+  "editorial_note": "Printed heading 'To Cure Pain in Ribs' retained only as source metadata; no medical efficacy claim.",
+  "branch": "dev/jawshan-055-pages-305-308-primary-ar-correction-2026-12-20-1447",
+  "status": "documentary_correction_only"
+}
