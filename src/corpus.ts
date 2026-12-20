@@ -1,5 +1,5 @@
 export type CorpusBook = {
-  id: 'barhout' | 'idrisiyya' | 'burda' | 'ajnas' | 'jawshan' | 'toukhi';
+  id: 'barhout' | 'idrisiyya' | 'burda' | 'ajnas' | 'jawshan' | 'toukhi' | 'solution-18572';
   title: string;
   subtitle: string;
   pages: number | null;
@@ -62,6 +62,15 @@ export const CORPUS: CorpusBook[] = [
     subtitle: 'Document de référence',
     pages: null,
     source: 'Ouvrage répertorié dans le corpus convenu. Le document original reste à intégrer.',
+    available: false
+  },
+  {
+    id: 'solution-18572',
+    title: 'Livre Solution 18572',
+    subtitle: 'Auteur : Inconnu',
+    pages: 150,
+    source: 'PDF arabe scanné de 150 pages signalé dans le corpus. Transcription, traduction, comparaison et intégration des pages restent à effectuer.',
+    file: 'Livre solution 18572.pdf',
     available: false
   }
 ];
