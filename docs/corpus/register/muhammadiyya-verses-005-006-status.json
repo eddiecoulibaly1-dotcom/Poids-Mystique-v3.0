@@ -1,0 +1,40 @@
+{
+  "work": "Al-Muhammadiyya — verses 5–6",
+  "source": {
+    "primary": "Bajuri_Sharh-alBurda_2.pdf, section القصيدة المحمدية, printed page 31",
+    "secondary": [
+      "Mashraba, Muhammadiyya verse 5 variant note",
+      "Wikisource, Arabic poem text"
+    ],
+    "status": "identified_and_compared"
+  },
+  "segments": {
+    "5": {
+      "source": "confirmed_in_primary_print_witness",
+      "arabic_transcription": "transcribed",
+      "french_translation": "drafted",
+      "comparison": "variant_recorded",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated_into_reader",
+      "tests": "not_run",
+      "primary_reading": "رُوِّيتْ بِالنُّورِ طِينَتُهُ",
+      "secondary_variant": "خُبِيَتْ بِالنُّورِ طِينَتُهُ",
+      "note": "Do not normalize the two readings; secondary variant still requires facsimile-level verification."
+    },
+    "6": {
+      "source": "confirmed_in_primary_print_witness",
+      "arabic_transcription": "transcribed",
+      "french_translation": "drafted",
+      "comparison": "concordant_in_consulted_witnesses",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated_into_reader",
+      "tests": "not_run",
+      "primary_reading": "مُحَمَّدٌ حَاكِمٌ بِالعَدْلِ ذُو شَرَفٍ / مُحَمَّدٌ مَعْدِنُ الإِنْعَامِ وَالحِكَمِ"
+    }
+  },
+  "preview": "not_deployed",
+  "apk": "indisponible",
+  "production_touched": false,
+  "main_touched": false,
+  "release_touched": false
+}
