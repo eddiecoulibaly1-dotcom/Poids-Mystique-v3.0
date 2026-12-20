@@ -10,49 +10,69 @@
     "libraryRenderedVerses": 41,
     "status": "ends_at_verse_41"
   },
-  "secondaryWitness": {
-    "url": "https://www.salawat.com/qasida-mudariyya/",
-    "publishedCount": 44,
-    "versesAdded": [
-      42,
-      43,
-      44
-    ],
-    "accessed": "2026-12-17"
-  },
+  "secondaryWitnesses": [
+    {
+      "name": "Salawat.com",
+      "url": "https://www.salawat.com/qasida-mudariyya/",
+      "language": "Arabic",
+      "coverage": "verses 1–44",
+      "accessed": "2026-12-20"
+    },
+    {
+      "name": "Qasida Collection",
+      "url": "https://www.qasidacollection.com/qasida/ed9txcA0XrDVrbXuanGr",
+      "language": "Arabic",
+      "coverage": "verses 42–44",
+      "accessed": "2026-12-20"
+    },
+    {
+      "name": "Qasida Archive",
+      "url": "https://qasidaarchive.org/qasida/al-qasida-al-mudariyya",
+      "language": "Arabic",
+      "coverage": "verses 42–44",
+      "accessed": "2026-12-20"
+    },
+    {
+      "name": "Bibliographic manuscript catalogue, entry 3650",
+      "url": "https://bibliography.mk.iq/files/26c39a2b1502d6e7.pdf#page=231",
+      "language": "Arabic",
+      "coverage": "catalogue description cites the terminal couplet of verse 42",
+      "accessed": "2026-12-20"
+    }
+  ],
   "sourceLanguage": "Arabic",
   "englishUsedAsSource": false,
   "items": [
     {
       "verse": 42,
-      "source": "secondary Arabic witness; absent from 41-verse Library transcription",
-      "arabic_transcription": "transcribed_from_published_arabic_text",
-      "french_translation": "draft_translated_directly_from_arabic",
-      "comparison": "Arabic text collated against the page; no independent second Arabic witness found for this couplet",
-      "validation": "pending; الغِيَر lexically uncertain",
-      "integration": "added to Original/French reader as extended-recension item",
-      "tests": "static key and navigation mapping reviewed; automated/device tests not run"
+      "source": "Arabic text present in Salawat, Qasida Collection and Qasida Archive; terminal couplet independently cited in manuscript catalogue entry 3650",
+      "arabic_transcription": "concordant consonantal text across three digital witnesses; manuscript-catalogue citation corroborates terminal couplet",
+      "french_translation": "revised directly from Arabic: 'Ainsi que Ḥamza, et de même notre maître al-ʿAbbās, et son fils, le savant éminent, par lequel les revers furent écartés.'",
+      "comparison": "three digital Arabic witnesses agree in consonantal skeleton; manuscript catalogue cites same terminal couplet; sites are not assumed to be three independent manuscripts",
+      "validation": "transcription corroborated; French rendering provisional because الغِيَر remains lexically uncertain",
+      "integration": "separate extended-recension entry in prior development branch; not asserted on main",
+      "tests": "static register review only; automated TypeScript/RTL/navigation tests not run"
     },
     {
       "verse": 43,
-      "source": "secondary Arabic witness; absent from 41-verse Library transcription",
-      "arabic_transcription": "transcribed_from_published_arabic_text",
-      "french_translation": "draft_translated_directly_from_arabic",
-      "comparison": "Arabic text retained; Library witness ends at 41",
-      "validation": "pending independent collation",
-      "integration": "added to Original/French reader as extended-recension item",
-      "tests": "static key and navigation mapping reviewed; automated/device tests not run"
+      "source": "Arabic text present in Salawat, Qasida Collection and Qasida Archive",
+      "arabic_transcription": "concordant consonantal text across three digital witnesses",
+      "french_translation": "revised directly from Arabic: 'Et sur toute la Famille, les Compagnons et l'ensemble de ceux qui les suivent, aussi longtemps que s'étend l'obscurité de la nuit ou que paraît l'aube.'",
+      "comparison": "three digital Arabic witnesses agree in consonantal skeleton; vocalization/presentation differences do not change the wording",
+      "validation": "transcription corroborated; French translation awaits independent philological review",
+      "integration": "separate extended-recension entry in prior development branch; not asserted on main",
+      "tests": "static register review only; automated TypeScript/RTL/navigation tests not run"
     },
     {
       "verse": 44,
-      "source": "secondary Arabic witness; absent from 41-verse Library transcription",
-      "arabic_transcription": "transcribed_from_published_arabic_text",
-      "french_translation": "draft_translated_directly_from_arabic",
-      "comparison": "Arabic text retained; English rendering on source page was not used",
-      "validation": "pending independent collation",
-      "integration": "added to Original/French reader as extended-recension item",
-      "tests": "static key and navigation mapping reviewed; automated/device tests not run"
+      "source": "Arabic text present in Salawat, Qasida Collection and Qasida Archive",
+      "arabic_transcription": "concordant consonantal text across three digital witnesses",
+      "french_translation": "revised directly from Arabic: 'Avec Ton agrément, dans le pardon et le bien-être, et avec une heureuse fin lorsque la vie parviendra à son terme.'",
+      "comparison": "three digital Arabic witnesses agree in consonantal skeleton; wording retained without reliance on English renderings",
+      "validation": "transcription corroborated; French translation awaits independent philological review",
+      "integration": "separate extended-recension entry in prior development branch; not asserted on main",
+      "tests": "static register review only; automated TypeScript/RTL/navigation tests not run"
     }
   ],
-  "caution": "Do not replace or renumber the 41-verse Library witness. The 42–44 sequence is a separate extended recension pending source-critical validation."
+  "caution": "The Library witness remains a distinct 41-verse recension. Do not merge verses 42–44 into it or renumber it. Concordant websites are digital witnesses, not proof of three independent manuscript lineages. The translation of الغِيَر remains provisional."
 }
