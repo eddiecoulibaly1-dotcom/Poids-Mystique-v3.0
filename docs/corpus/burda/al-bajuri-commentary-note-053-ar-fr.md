@@ -8,10 +8,10 @@
 - Transcription établie sur l’extraction arabe de la page ; collation visuelle haute résolution encore requise.
 
 ## Vers arabe
-وَكُلُّ أَتَى الرُّسُلَ الْكِرَامَ بِهَا  
-فَإِنَّمَا اتَّصَلَتْ مِنْ نُورِهِمْ
+وَكُلُّ آيٍ أَتَى الرُّسُلَ الْكِرَامَ بِهَا  
+فَإِنَّمَا اتَّصَلَتْ مِنْ نُورِهِ بِهِمْ
 
-**Réserve de lecture :** la source consultée donne le texte dans la forme « وكل أتى الرسل الكرام بها فإنما اتصلت من نوره بهم ». La segmentation métrique et les pronoms de la seconde hémistiche sont à vérifier sur le fac-similé avant validation définitive. La transcription de travail ci-dessous conserve la lecture continue du témoin.
+**Réserve de lecture :** la lecture continue extraite du témoin est « وكل آي أتى الرسل الكرام بها فإنما اتصلت من نوره بهم ». La segmentation métrique ci-dessus suit cette lecture ; la vocalisation et le découpage doivent encore être contrôlés sur le fac-similé avant validation définitive.
 
 ## Transcription arabe du commentaire
 (٥٣) قوله: «وكل أتى الرسل إلخ» جمع آية بمعنى المعجزة، والرسل: جمع رسول، والكرام: جمع كريم، والمراد بنوره معجزاته، ويصح حمله على النور المحمدي الذي هو أصل المخلوقات كلها.
@@ -22,7 +22,7 @@
 Par « sa lumière », le commentateur entend ses miracles. Il est également possible d’interpréter cette expression comme désignant la Lumière muhammadienne, qu’il présente comme l’origine de l’ensemble des créatures.
 
 ## Traduction française du vers — provisoire
-« Tous les signes apportés par les nobles messagers leur sont parvenus à partir de sa lumière. »
+« Tous les miracles que les nobles messagers ont apportés leur sont parvenus à partir de sa lumière. »
 
 La traduction reste provisoire tant que la lecture exacte des pronoms et la segmentation du vers n’ont pas été contrôlées sur l’image de la page.
 
