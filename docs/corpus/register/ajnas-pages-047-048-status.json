@@ -1,0 +1,55 @@
+{
+  "ouvrage": "Kitāb al-Ajnās",
+  "fichier_source": "کتاب_الاجناس__arbic.pdf",
+  "file_id": "file_000000008090824384ce16fdb0227291",
+  "pages": {
+    "traitées": [
+      47,
+      48
+    ],
+    "pagination_imprimee": [
+      47,
+      48
+    ],
+    "pagination_pdf_total": 200
+  },
+  "divergence_pagination": "La consigne indique 150 pages; le fichier Library exact et pdfinfo donnent 200 pages. Ne pas tronquer; clarification éditoriale requise.",
+  "source": {
+    "status": "retrouvée",
+    "mode": "images originales",
+    "resolution_dpi": 300
+  },
+  "transcription_arabe": {
+    "status": "effectuée",
+    "passages_incertaines": [
+      "page 47, suite de chiffres/lettres après الاسم الأعظم",
+      "page 48, المرموس",
+      "page 48, noms rituels de la formule finale"
+    ]
+  },
+  "traduction_francaise": {
+    "status": "effectuée",
+    "methode": "depuis l'arabe lu sur images; aucun recours à l'anglais"
+  },
+  "comparaison": {
+    "status": "effectuée",
+    "details": "transcription relue sur rendus haute résolution des pages 47 et 48"
+  },
+  "validation": {
+    "status": "provisoire",
+    "details": "incertitudes lexicales et séquences de noms conservées; relecture indépendante requise"
+  },
+  "integration": {
+    "status": "documentation_seulement",
+    "details": "pas encore raccordé aux vues Original/Français"
+  },
+  "tests": {
+    "status": "non_executes",
+    "details": "aucune modification TypeScript/UI"
+  },
+  "avertissement": {
+    "status": "documentaire",
+    "details": "les pages contiennent des prescriptions rituelles de violence physique; traduites comme document historique et explicitement signalées comme dangereuses"
+  },
+  "branch": "dev/ajnas-pages-047-048-ar-fr-scan-2026-12-20-0350"
+}
