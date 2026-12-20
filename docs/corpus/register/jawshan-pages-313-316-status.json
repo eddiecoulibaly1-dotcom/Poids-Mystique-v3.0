@@ -1,0 +1,59 @@
+{
+  "work": "Jawshan al-Kabīr",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "physical_page_count": 566,
+  "pages": [
+    {
+      "page": 313,
+      "source": "available; primary PDF; image rendered and inspected",
+      "arabic_transcription": "complete; visually collated",
+      "french_translation": "complete; translated directly from Arabic",
+      "comparison": "visual comparison against page facsimile complete; no independent Arabic witness",
+      "validation": "pending independent philological review",
+      "integration": "not integrated into Original/French reader",
+      "tests": "not run; no application changes in this lot"
+    },
+    {
+      "page": 314,
+      "source": "available; primary PDF; image rendered and inspected",
+      "arabic_transcription": "complete; visually collated",
+      "french_translation": "complete; translated directly from Arabic",
+      "comparison": "visual comparison against page facsimile complete; no independent Arabic witness",
+      "validation": "pending independent philological review",
+      "integration": "not integrated into Original/French reader",
+      "tests": "not run; no application changes in this lot"
+    },
+    {
+      "page": 315,
+      "source": "available; primary PDF; image rendered and inspected",
+      "arabic_transcription": "complete; visually collated",
+      "french_translation": "complete; translated directly from Arabic",
+      "comparison": "visual comparison against page facsimile complete; no independent Arabic witness",
+      "validation": "pending independent philological review",
+      "integration": "not integrated into Original/French reader",
+      "tests": "not run; no application changes in this lot"
+    },
+    {
+      "page": 316,
+      "source": "available; primary PDF; image rendered and inspected",
+      "arabic_transcription": "complete; visually collated",
+      "french_translation": "complete; translated directly from Arabic",
+      "comparison": "visual comparison against page facsimile complete; no independent Arabic witness",
+      "validation": "pending independent philological review",
+      "integration": "not integrated into Original/French reader",
+      "tests": "not run; no application changes in this lot"
+    }
+  ],
+  "release": {
+    "preview": "not deployed",
+    "apk": "indisponible",
+    "production_touched": false,
+    "main_touched": false,
+    "release_touched": false
+  },
+  "notes": [
+    "English translation and transliteration were not used as source text.",
+    "No unreadable Arabic passage was silently completed.",
+    "The French rendering of al-thara (الثَّرَى) is kept as « la terre » with a lexical note."
+  ]
+}
