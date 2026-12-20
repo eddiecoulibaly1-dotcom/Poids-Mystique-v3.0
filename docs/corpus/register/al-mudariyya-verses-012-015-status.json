@@ -1,0 +1,59 @@
+{
+  "work": "Al-Mudariyya",
+  "segment": "verses_012_015",
+  "source": {
+    "file": "Al Bourda.docx",
+    "surface": "Library",
+    "extracted_page": 8,
+    "total_extracted_pages": 10,
+    "kind": "DOCX text extraction",
+    "facsimile_available": false
+  },
+  "items": [
+    {
+      "verse": 12,
+      "source": "identified_text_extraction",
+      "arabic_transcription": "working_normalization_pending_facsimile",
+      "french_translation": "draft_complete",
+      "comparison": "pending_print_witness",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 13,
+      "source": "identified_text_extraction",
+      "arabic_transcription": "working_normalization_pending_facsimile",
+      "french_translation": "draft_complete",
+      "comparison": "pending_print_witness",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 14,
+      "source": "identified_text_extraction",
+      "arabic_transcription": "working_normalization_pending_facsimile",
+      "french_translation": "draft_complete",
+      "comparison": "pending_print_witness",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 15,
+      "source": "identified_text_extraction",
+      "arabic_transcription": "working_normalization_pending_facsimile",
+      "french_translation": "draft_complete",
+      "comparison": "pending_print_witness",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Do not merge this segment with the separate branch for verses 9–11.",
+    "OCR uncertainty explicitly recorded for verses 12–15.",
+    "No claims of independent philological validation."
+  ]
+}
