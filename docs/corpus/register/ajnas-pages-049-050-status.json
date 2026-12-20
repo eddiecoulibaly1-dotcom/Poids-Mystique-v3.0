@@ -1,0 +1,46 @@
+{
+  "work": "Kitāb al-Ajnās",
+  "source_file": "کتاب_الاجناس__arbic(1).pdf",
+  "pdf_physical_pages": 200,
+  "requested_page_count": 150,
+  "pagination_note": "Le fichier Library trouvé comporte 200 pages physiques, confirmé par pdfinfo. Les numéros 49–50 ci-dessous sont les pages imprimées et physiques 49–50.",
+  "pages": {
+    "49": {
+      "source": "retrieved",
+      "source_image": "reviewed_300dpi",
+      "arabic_transcription": "complete_with_unreadable_handwritten_talismanic_glyphs_marked",
+      "french_translation": "complete",
+      "comparison": "image_to_transcription_completed",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "50": {
+      "source": "retrieved",
+      "source_image": "reviewed_300dpi",
+      "arabic_transcription": "complete_with_uncertain_proper_names_marked",
+      "french_translation": "complete",
+      "comparison": "image_to_transcription_completed",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  },
+  "unresolved": {
+    "page49": "Handwritten talismanic characters in the middle of the page are not deciphered.",
+    "page50": [
+      "Name in the call formula read as كثيرة; uncertain.",
+      "Proper name معادريوس transcribed without identification.",
+      "Phrase ثمانية صنف من الملاعب والحقائق translated cautiously."
+    ]
+  },
+  "commits": {
+    "content": "0e0a18ea2cc6edec78cae79557687d6991077669",
+    "register": "pending"
+  },
+  "preview": "not_deployed",
+  "apk": "unavailable",
+  "production_touched": false,
+  "main_touched": false,
+  "release_touched": false
+}
