@@ -1,0 +1,50 @@
+{
+  "work": "Jawshan al-Kabir",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "physical_pages": 566,
+  "batch": [
+    {
+      "page": 301,
+      "source": "identified",
+      "arabic_transcription": "provisional",
+      "french_translation": "provisional",
+      "comparison": "OCR degraded or partial",
+      "validation": "pending visual facsimile and independent review",
+      "integration": "not integrated",
+      "tests": "not run"
+    },
+    {
+      "page": 302,
+      "source": "identified",
+      "arabic_transcription": "provisional",
+      "french_translation": "provisional",
+      "comparison": "OCR degraded or partial",
+      "validation": "pending visual facsimile and independent review",
+      "integration": "not integrated",
+      "tests": "not run"
+    },
+    {
+      "page": 303,
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated",
+      "comparison": "textual extraction only",
+      "validation": "pending visual facsimile and independent review",
+      "integration": "not integrated",
+      "tests": "not run"
+    },
+    {
+      "page": 304,
+      "source": "identified",
+      "arabic_transcription": "provisional",
+      "french_translation": "provisional",
+      "comparison": "OCR degraded or partial",
+      "validation": "pending visual facsimile and independent review",
+      "integration": "not integrated",
+      "tests": "not run"
+    }
+  ],
+  "notes": "Translation made from Arabic extraction, not English. Page images unavailable in Files read; uncertain readings explicitly bracketed.",
+  "preview": "not deployed",
+  "apk": "unavailable"
+}
