@@ -1,0 +1,38 @@
+{
+  "work": "Al-Burda",
+  "segment": "verses-047-048",
+  "source": {
+    "primary": "Al-Qawl al-Mufid, printed page 12",
+    "library": "Al Bourda.docx, extracted page 3/10",
+    "status": "located_and_compared"
+  },
+  "items": [
+    {
+      "verse": 47,
+      "arabic_transcription": "completed",
+      "french_translation": "completed",
+      "comparison": "textual_cross-check_completed",
+      "validation": "pending_visual_facsimile_review",
+      "integration": "documentation_only",
+      "tests": "not_run"
+    },
+    {
+      "verse": 48,
+      "arabic_transcription": "completed",
+      "french_translation": "completed",
+      "comparison": "textual_cross-check_completed",
+      "validation": "pending_visual_facsimile_review",
+      "integration": "documentation_only",
+      "tests": "not_run"
+    }
+  ],
+  "commentary": {
+    "status": "not_present_in_accessible_primary_excerpt",
+    "action": "not_invented"
+  },
+  "notes": [
+    "The translation was made from Arabic, not from the English rendering.",
+    "The exact poetic image in verse 47 is retained without doctrinal expansion.",
+    "The second hemistich of verse 48 admits a semantic range for ولم نهم; 'perplexity' is retained provisionally."
+  ]
+}
