@@ -1,0 +1,87 @@
+{
+  "work": "Al-Burda",
+  "segment": "verses-162-168",
+  "source": {
+    "status": "present",
+    "file": "Al Bourda.docx",
+    "location": "page 7/10 extraction",
+    "label": "الأبيات الملحقة في بعض النسخ"
+  },
+  "items": [
+    {
+      "verse": 162,
+      "source": "present",
+      "arabic_transcription": "transcribed_from_supplied_source",
+      "french_translation": "draft_translated",
+      "comparison": "independent_collation_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 163,
+      "source": "present",
+      "arabic_transcription": "transcribed_from_supplied_source",
+      "french_translation": "draft_translated",
+      "comparison": "independent_collation_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 164,
+      "source": "present",
+      "arabic_transcription": "transcribed_from_supplied_source",
+      "french_translation": "draft_translated",
+      "comparison": "independent_collation_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 165,
+      "source": "present",
+      "arabic_transcription": "transcribed_from_supplied_source",
+      "french_translation": "draft_translated",
+      "comparison": "independent_collation_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 166,
+      "source": "present",
+      "arabic_transcription": "transcribed_from_supplied_source",
+      "french_translation": "draft_translated",
+      "comparison": "independent_collation_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 167,
+      "source": "present",
+      "arabic_transcription": "transcribed_from_supplied_source",
+      "french_translation": "draft_translated",
+      "comparison": "independent_collation_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 168,
+      "source": "present",
+      "arabic_transcription": "transcribed_from_supplied_source",
+      "french_translation": "draft_translated",
+      "comparison": "independent_collation_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Verses kept as recension-specific additions, separate from main 161-verse sequence.",
+    "Verse 168 states 160 in the source; discrepancy intentionally preserved.",
+    "No independent witness collation claimed."
+  ]
+}
