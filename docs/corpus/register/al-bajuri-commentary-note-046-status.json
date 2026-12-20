@@ -1,0 +1,31 @@
+{
+  "work": "Poids Mystique v3.0",
+  "work_id": "al-burda",
+  "witness": "Al-Qawl al-Mufid, abridged commentary attributed to Ibrahim al-Bajuri",
+  "location": {
+    "printed_pages": [
+      43,
+      44
+    ],
+    "pdf_pages": [
+      44,
+      45
+    ],
+    "commentary_note": 46,
+    "verse": 46
+  },
+  "status": {
+    "source": "identified",
+    "arabic_transcription": "done",
+    "french_translation": "done",
+    "comparison": "textual_extraction_compared",
+    "validation": "pending_visual_collation_and_independent_review",
+    "integration": "not_integrated_into_reader",
+    "tests": "not_run"
+  },
+  "uncertainties": [
+    "The reading ينفصح is retained from the accessible Arabic extraction and awaits high-resolution visual collation.",
+    "The hadith wording is recorded as the commentary's footnote; chain authentication and variant study are not claimed."
+  ],
+  "source_url": "https://data.nur.nu/Kutub/Arabic/Bajuri_Sharh-alBurda.pdf#page=44"
+}
