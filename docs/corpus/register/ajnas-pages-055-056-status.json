@@ -1,0 +1,33 @@
+{
+  "work": "Kitāb al-Ajnās",
+  "source_file": "کتاب_الاجناس__arbic.pdf",
+  "declared_pages": 150,
+  "physical_pdf_pages": 200,
+  "branch": "dev/ajnas-pages-055-056-ar-fr-facsimile-2026-12-20-1553",
+  "pages": [
+    {
+      "page": 55,
+      "printed_page": 55,
+      "source": "PDF original; image 220 dpi examinée",
+      "arabic_transcription": "titres et fragments de prose lisibles transcrits; formule talismanique longue en attente",
+      "french_translation": "fragments de prose traduits depuis l’arabe; formule incantatoire non traduite faute de lecture sûre",
+      "comparison": "fac-similé comparé à la transcription; chaînes incertaines signalées",
+      "validation": "indépendante en attente",
+      "integration": "non intégrée aux vues Original/Français",
+      "tests": "non exécutés"
+    },
+    {
+      "page": 56,
+      "printed_page": 56,
+      "source": "PDF original; image 220 dpi examinée",
+      "arabic_transcription": "titres et fragments lisibles transcrits; formules 3 et 4 non établies intégralement",
+      "french_translation": "fragments lisibles traduits depuis l’arabe; noms talismaniques non complétés",
+      "comparison": "fac-similé comparé à la transcription; graphies incertaines signalées",
+      "validation": "indépendante en attente",
+      "integration": "non intégrée aux vues Original/Français",
+      "tests": "non exécutés"
+    }
+  ],
+  "pagination_discrepancy": "Le cahier des charges indique 150 pages ; le PDF exact retrouvé comporte 200 pages physiques. À résoudre par examen de l’édition et de sa pagination, sans supprimer de pages.",
+  "status": "partial_transcription_and_translation; talismanic_sequences_pending"
+}
