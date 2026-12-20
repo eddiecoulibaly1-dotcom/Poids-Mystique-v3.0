@@ -1,0 +1,57 @@
+{
+  "work": "Al-Burda",
+  "verses": {
+    "81": {
+      "source": "library_docx_plus_two_public_witnesses",
+      "arabic_transcription": "collated_text_provisional_pending_print_facsimile",
+      "french_translation": "draft_complete",
+      "comparison": "two_public_witnesses_agree",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "82": {
+      "source": "library_docx_plus_two_public_witnesses",
+      "arabic_transcription": "collated_text_provisional_pending_print_facsimile",
+      "french_translation": "draft_complete",
+      "comparison": "two_public_witnesses_agree",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "83": {
+      "source": "library_docx_plus_two_public_witnesses",
+      "arabic_transcription": "collated_text_provisional_pending_print_facsimile",
+      "french_translation": "draft_complete",
+      "comparison": "two_public_witnesses_agree",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "84": {
+      "source": "library_docx_plus_two_public_witnesses",
+      "arabic_transcription": "collated_text_provisional_pending_print_facsimile",
+      "french_translation": "draft_complete",
+      "comparison": "two_public_witnesses_agree",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "85": {
+      "source": "library_docx_plus_two_public_witnesses",
+      "arabic_transcription": "collated_text_provisional_pending_print_facsimile",
+      "french_translation": "draft_complete",
+      "comparison": "two_public_witnesses_agree",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  },
+  "numbering_note": "Current numbering 81–85 corresponds to DOCX numbering 82–86; source numbering offset is documented, not silently normalized.",
+  "commentary": "No complete Bajuri commentary passage for these five verses was retrieved; no commentary fabricated.",
+  "preview": "not_deployed",
+  "apk": "unavailable",
+  "production_touched": false,
+  "main_touched": false,
+  "release_touched": false
+}
