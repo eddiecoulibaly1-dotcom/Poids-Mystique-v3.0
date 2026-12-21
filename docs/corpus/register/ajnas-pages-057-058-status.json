@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "book": "Kitāb al-Ajnās",
+  "sourceFiles": {
+    "requestedName": "کتاب_الاجناس__arbic.pdf",
+    "requestedPageCount": 150,
+    "exactNameObservedPageCount": 200,
+    "selectedCopy": "کتاب_الاجناس__arbic(1).pdf",
+    "selectedCopyPageCount": 150,
+    "page57_58ImagesIdenticalAcrossCopies": true
+  },
+  "pages": {
+    "57": {
+      "source": "present",
+      "arabicTranscription": "complete_with_uncertain_incantation_sequences",
+      "frenchTranslation": "provisional",
+      "comparison": "300dpi_visual_review_completed",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_french_branch",
+      "tests": "pending",
+      "uncertainties": [
+        "proper names/formula spellings",
+        "part of terrestrial invocation",
+        "engraved ring formula"
+      ]
+    },
+    "58": {
+      "source": "present",
+      "arabicTranscription": "partial_diagram_symbols_marked_unreadable",
+      "frenchTranslation": "provisional",
+      "comparison": "300dpi_visual_review_completed",
+      "validation": "pending_independent_review",
+      "integration": "reader_original_french_branch",
+      "tests": "pending",
+      "uncertainties": [
+        "ring-table glyphs and numbers",
+        "phrase ورحل في شرفه",
+        "third-circle formula spellings"
+      ]
+    }
+  },
+  "policy": "Do not normalize or complete incantatory strings by conjecture; preserve uncertain forms and diagram gaps."
+}
