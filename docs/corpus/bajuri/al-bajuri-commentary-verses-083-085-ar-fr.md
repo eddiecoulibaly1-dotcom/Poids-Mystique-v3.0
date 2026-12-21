@@ -27,7 +27,7 @@ Cela se produisit au commencement de sa prophétie ; il n’y a donc rien d’é
 قوله «وذاك»: اسم الإشارة راجع للوحي من رؤياه في النوم، وقوله «حين يبلغ من نبوته» أي حين وصول إلى نبوته. والمراد بحال المحتلم: الوحي من رؤياه في النوم؛ لأن المحتلم هو النائم، وحاله: ما يراه في نومه، والحاصل أن ذلك إنما كان في ابتداء النبوة، وقد نُبِّئ على رأس أربعين سنة، وذلك حد مبدأ النبوة.
 
 ### Traduction française
-Le démonstratif « cela » renvoie à la révélation reçue à travers une vision pendant le sommeil. L’expression « au moment où il accédait à sa prophétie » signifie : au moment de son entrée dans la mission prophétique. Par « l’état de celui qui fait un rêve », il faut entendre ici la révélation reçue en songe : le *muḥtalim* est celui qui dort, et son état désigne ce qu’il voit pendant son sommeil. En somme, cela ne concerne que le début de la prophétie ; il reçut la mission prophétique à l’approche de sa quarantième année, ce qui marque le commencement de cette mission.
+Le démonstratif « cela » renvoie à la révélation reçue à travers une vision pendant le sommeil. L’expression « au moment où il accédait à sa prophétie » signifie : au moment de son entrée dans la mission prophétique. Par « l’état de celui qui fait un rêve », il faut entendre ici la révélation reçue en songe : le *muḥtalim* est celui qui dort, et son état désigne ce qu’il voit pendant son sommeil. En somme, cela ne concerne que le début de la prophétie ; il reçut la mission prophétique à l’âge de quarante ans, ce qui marque le commencement de cette mission.
 
 ## Vers 85
 **Arabe**
