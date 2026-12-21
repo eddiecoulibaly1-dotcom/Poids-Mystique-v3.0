@@ -76,11 +76,11 @@ L’expression « elles ne sont liées à aucun temps » s’explique ainsi : le
 
 « Et sur ʿĀd » : elles nous renseignent également sur la tribu de ʿĀd, auprès de laquelle fut envoyé le prophète Hūd — que la paix soit sur lui. Cette tribu est aussi appelée Iram, d’après le nom de son ancêtre Iram. Selon une autre explication, Iram serait le nom de leur territoire et de leur cité.
 
-Il est également rapporté qu’Iram était une ville construite par Shaddād, fils de ʿĀd : une rangée de briques d’argent, puis une rangée de briques d’or. Il y aurait aménagé des cours d’eau courants et diverses espèces d’arbres. Il acheva sa construction en huit cents ans. Lorsque la ville fut terminée, il se mit en route vers elle avec les habitants de son royaume. Mais alors qu’il n’en était plus qu’à la distance d’un jour et d’une nuit de marche, Dieu envoya contre eux un vent venu du ciel qui les anéantit.
+Il est également rapporté qu’Iram était une ville construite par Shaddād, fils de ʿĀd : une rangée de briques d’argent, puis une rangée de briques d’or. Le témoin porte ici la séquence « في صحن عدن، في صحون عدن » (littéralement, avec une répétition apparente : « dans la cour d’ʿAdan, dans les cours d’ʿAdan »). La lecture et la ponctuation de ce passage sont incertaines et doivent être vérifiées sur l’image haute résolution ; elles ne sont pas normalisées dans cette traduction. Le texte rapporte ensuite qu’il y aménagea des cours d’eau courants et diverses espèces d’arbres. Il acheva sa construction en huit cents ans. Lorsque la ville fut terminée, il se mit en route vers elle avec les habitants de son royaume. Mais alors qu’il n’en était plus qu’à la distance d’un jour et d’une nuit de marche, Dieu envoya contre eux un vent venu du ciel qui les anéantit.
 
 Enfin, « et sur Iram » : le commentateur précise que le nom Iram se prononce avec une kasra sur la hamza et qu’il désigne aussi ce qu’il appelle la seconde ʿĀd.
 
-**Réserve textuelle :** le témoin consulté présente une répétition apparente dans « في صحن عدن، في صحون عدن ». Elle est signalée ici par la conservation du double rendu « dans la cour d’ʿAdan, dans les cours d’ʿAdan » ? Non : la lecture exacte et la ponctuation de ce segment demandent une vérification sur le fac-similé haute résolution. La traduction ci-dessus ne tranche pas cette répétition ; la séquence est donc à contrôler avant validation définitive.
+**Réserve textuelle :** la séquence répétée « في صحن عدن، في صحون عدن » est conservée et explicitement signalée comme incertaine dans la traduction. Elle ne doit pas être corrigée sans contrôle du fac-similé haute résolution.
 
 ---
 
