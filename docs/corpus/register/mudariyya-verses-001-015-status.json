@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "work": "Al-Mudariyya — al-Qaṣīda al-Muḍariyya fī al-ṣalāt ʿalā khayr al-bariyya",
+  "author": "Imam al-Būṣīrī",
+  "source": {
+    "primaryArabicWitness": "Markaz ul-Fuhum, https://markazulfuhum.app/qasidas/245-moudariya",
+    "libraryWitness": "Al Bourda.docx, Library file_id file_0000000046fc8210abec17c5acd51bc3",
+    "sourcePublished": "20 August 2025",
+    "totalVerses": 41,
+    "metre": "al-Basīt",
+    "rhyme": "rāʾiyya",
+    "translationMethod": "directly from Arabic; no English intermediary"
+  },
+  "segments": {
+    "mudariyya-001": {
+      "source": "located_primary_web_and_library_witness",
+      "arabic": "transcribed_from_vocalized_arabic_witness",
+      "french": "translated_draft_directly_from_arabic",
+      "comparison": "web_witness_and_library_text_cross_checked; facsimile_pending",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "mudariyya-002": {
+      "source": "located_primary_web_and_library_witness",
+      "arabic": "transcribed_from_vocalized_arabic_witness",
+      "french": "translated_draft_directly_from_arabic",
+      "comparison": "web_witness_and_library_text_cross_checked; facsimile_pending",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "mudariyya-003": {
+      "source": "located_primary_web_and_library_witness",
+      "arabic": "transcribed_from_vocalized_arabic_witness",
+      "french": "translated_draft_directly_from_arabic",
+      "comparison": "web_witness_and_library_text_cross_checked; facsimile_pending",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "mudariyya-004": {
+      "source": "located_primary_web_and_library_witness",
+      "arabic": "transcribed_from_vocalized_arabic_witness",
+      "french": "translated_draft_directly_from_arabic",
+      "comparison": "web_witness_and_library_text_cross_checked; facsimile_pending",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "mudariyya-005": {
+      "source": "located_primary_web_and_library_witness",
+      "arabic": "transcribed_from_vocalized_arabic_witness",
+      "french": "translated_draft_directly_from_arabic",
+      "comparison": "web_witness_and_library_text_cross_checked; facsimile_pending",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "mudariyya-006": {
+      "source": "located_primary_web_and_library_witness",
+      "arabic": "transcribed_from_vocalized_arabic_witness",
+      "french": "translated_draft_directly_from_arabic",
+      "comparison": "web_witness_and_library_text_cross_checked; facsimile_pending",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "mudariyya-007": {
+      "source": "located_primary_web_and_library_witness",
+      "arabic": "transcribed_from_vocalized_arabic_witness",
+      "french": "translated_draft_directly_from_arabic",
+      "comparison": "web_witness_and_library_text_cross_checked; facsimile_pending",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "mudariyya-008": {
+      "source": "located_primary_web_and_library_witness",
+      "arabic": "transcribed_from_vocalized_arabic_witness",
+      "french": "translated_draft_directly_from_arabic",
+      "comparison": "web_witness_and_library_text_cross_checked; facsimile_pending",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "mudariyya-009": {
+      "source": "located_primary_web_and_library_witness",
+      "arabic": "transcribed_from_vocalized_arabic_witness",
+      "french": "translated_draft_directly_from_arabic",
+      "comparison": "web_witness_and_library_text_cross_checked; facsimile_pending",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "mudariyya-010": {
+      "source": "located_primary_web_and_library_witness",
+      "arabic": "transcribed_from_vocalized_arabic_witness",
+      "french": "translated_draft_directly_from_arabic",
+      "comparison": "web_witness_and_library_text_cross_checked; facsimile_pending",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "mudariyya-011": {
+      "source": "located_primary_web_and_library_witness",
+      "arabic": "transcribed_from_vocalized_arabic_witness",
+      "french": "translated_draft_directly_from_arabic",
+      "comparison": "web_witness_and_library_text_cross_checked; facsimile_pending",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "mudariyya-012": {
+      "source": "located_primary_web_and_library_witness",
+      "arabic": "transcribed_from_vocalized_arabic_witness",
+      "french": "translated_draft_directly_from_arabic",
+      "comparison": "web_witness_and_library_text_cross_checked; facsimile_pending",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "mudariyya-013": {
+      "source": "located_primary_web_and_library_witness",
+      "arabic": "transcribed_from_vocalized_arabic_witness",
+      "french": "translated_draft_directly_from_arabic",
+      "comparison": "web_witness_and_library_text_cross_checked; facsimile_pending",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "mudariyya-014": {
+      "source": "located_primary_web_and_library_witness",
+      "arabic": "transcribed_from_vocalized_arabic_witness",
+      "french": "translated_draft_directly_from_arabic",
+      "comparison": "web_witness_and_library_text_cross_checked; facsimile_pending",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "mudariyya-015": {
+      "source": "located_primary_web_and_library_witness",
+      "arabic": "transcribed_from_vocalized_arabic_witness",
+      "french": "translated_draft_directly_from_arabic",
+      "comparison": "web_witness_and_library_text_cross_checked; facsimile_pending",
+      "validation": "independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  },
+  "editorialFlags": [
+    "Verse 2 phrase لِطَيِّ الدِّينِ is difficult; French preserves the image of unfolding after folding and requires printed-edition collation.",
+    "Verse 4 reading وَاعْتَصَبُوا retained as in the vocalized Markaz witness; printed-edition collation required.",
+    "Verse 14 pronoun referent in مِقْدَارِهِ interpreted contextually as the praised Prophet; syntax requires editorial confirmation.",
+    "OCR/RTL in Library DOCX is degraded; it is a secondary witness, not the sole basis for Arabic transcription.",
+    "Only verses 1-15 are covered in this record; verses 16-41 remain untreated."
+  ]
+}
