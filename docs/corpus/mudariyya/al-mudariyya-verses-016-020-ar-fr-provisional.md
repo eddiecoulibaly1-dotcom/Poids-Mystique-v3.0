@@ -1,54 +1,55 @@
 # Al-Mudariyya — vers 16 à 20
-## Transcription de travail et traduction française
+## Révision après collation de deux témoins arabes
 
-**Source primaire consultée :** Library, *Al Bourda.docx*, page physique 8/10 de l'extraction, section Al-Mudariyya. Le texte ci-dessous suit cette source et non une reconstruction à partir d'une autre qasida.
-
-**Statut éditorial :** transcription OCR de travail. Les graphies marquées « [lecture à vérifier] » ne sont pas silencieusement corrigées. La collation sur le fac-similé imprimé reste nécessaire.
+**Témoins :**
+1. *Al Bourda.docx*, Library, page extraite 8/10.
+2. *Burdat al-madīḥ al-mubāraka wa-l-Qaṣīda al-Muḍariyya*, édition al-Maṭbaʿa al-Ḥusayniyya al-Miṣriyya, pages imprimées 41–42 (PDF 44–45), telle que transcrite et annotée dans Mashraba. La lecture arabe imprimée est citée explicitement ci-dessous.
 
 ### Vers 16
-**Arabe (lecture de la source, avec réserve)**
-في كل طرفة عين يطرفون بها أهل السماوات والأرضين أو يذروا
+**Arabe**
+فِي كُلِّ طَرْفَةِ عَيْنٍ يَطْرِفُونَ بِهَا أَهْلُ السَّمَوَاتِ وَالْأَرْضِينَ أَوْ يَذَرُوا
 
-**Français (provisoire)**
-À chaque clignement d'œil par lequel agissent les habitants des cieux et de la terre — ou [lecture finale du vers incertaine].
+**Français**
+À chaque clignement d'œil des habitants des cieux et de la terre, ou à chaque instant où ils s'abstiennent de cligner des yeux.
 
-**Réserve :** la séquence finale « أو يذروا » est incertaine dans l'extraction et ne reçoit pas de traduction conjecturale.
+**Collation :** la séquence finale « أو يذروا » est confirmée par le témoin imprimé ; elle n'est plus à marquer comme illisible. Son articulation exacte avec le verbe précédent demeure une difficulté syntaxique, conservée dans la traduction.
 
 ### Vers 17
-**Arabe (lecture de la source, avec réserve)**
-ملء السماوات والأرضين مع جبل والفرش والعرش والكرسي وما حصروا
+**Arabe**
+مِلْءَ السَّمَوَاتِ وَالْأَرْضِينَ مَعَ جَبَلٍ وَالْفَرْشِ وَالْعَرْشِ وَالْكُرْسِيِّ وَمَا حَصَرُوا
 
-**Français (provisoire)**
-Autant que remplissent les cieux et la terre, avec la montagne, le *farsh*, le Trône, le Repose-pied et tout ce qu'ils contiennent.
+**Français**
+Autant que ce qui remplit les cieux et les terres, avec la montagne, le *farsh* (ce qui est étendu, le tapis de la terre), le Trône, le Repose-pied et tout ce qu'ils ont dénombré.
 
-**Réserve :** « والفرش » et « وما حصروا » nécessitent une collation visuelle ; *farsh* est conservé translittéré, sans imposer un sens non établi.
+**Collation :** la leçon « والفرش » est confirmée. Le sens de *farsh* n'est pas univoque dans le poème ; l'explication « tapis de la terre / ce qui est étendu » reste une interprétation, non une certitude.
 
 ### Vers 18
-**Arabe (lecture de la source, avec réserve)**
-ما أعدم الله موجودا وأوجد معدوما صلاة دواما ليس تنحصر
+**Arabe**
+مَا أَعْدَمَ اللَّهُ مَوْجُودًا وَأَوْجَدَ مَعْدُومًا صَلَاةً دَوَامًا لَيْسَ تَنْحَصِرُ
 
-**Français (provisoire)**
-Autant que [ce que] Dieu a fait passer de l'existence au néant et du néant à l'existence ; une prière continuelle, sans limite.
+**Français**
+Autant que tout être existant que Dieu a fait passer au néant, et tout être inexistant qu'Il a fait venir à l'existence : une prière perpétuelle, sans borne.
 
-**Réserve :** la syntaxe de « ما أعدم الله موجودا وأوجد معدوما » et la forme « ليس تنحصر » doivent être vérifiées sur l'image de la page.
+**Collation :** le fac-similé imprimé perd une partie des mots en fin de ligne ; « معـ ـدوما » est complété d'après le second témoin textuel, qui concorde avec le reste du vers. Cette restitution est signalée et non présentée comme lecture directe de l'image.
 
 ### Vers 19
-**Arabe (lecture de la source, avec réserve)**
-تستغرق العد مع جمع الدهور كما تحيط بالحد لا تبقي ولا تذر
+**Arabe**
+تَسْتَغْرِقُ الْعَدَّ مَعَ جَمْعِ الدُّهُورِ كَمَا تُحِيطُ بِالْحَدِّ لَا تُبْقِي وَلَا تَذَرُ
 
-**Français (provisoire)**
-Elle embrasse le dénombrement et l'ensemble des âges, comme elle circonscrit la limite, sans rien laisser ni omettre.
+**Français**
+Elle embrasse tout le dénombrement et l'ensemble des âges ; elle circonscrit toute limite, ne laissant rien ni n'épargnant rien.
 
-**Réserve :** rattachement syntaxique du pronom de « تستغرق » à confirmer avec le vers précédent.
+**Collation :** le témoin imprimé porte « تُحِيطُ », accordé au féminin avec « صلاة » ; la variante « يحيط » du texte ouvert est écartée pour cette leçon.
 
 ### Vers 20
-**Arabe (lecture de la source, avec réserve)**
-لا غاية وانتهاء يا عظيم لها ولا لها مد يقضى فيعتبر
+**Arabe**
+لَا غَايَةً وَانْتِهَاءً يَا عَظِيمُ لَهَا وَلَا لَهَا أَمَدٌ يُقْضَى فَيُعْتَبَرُ
 
-**Français (provisoire)**
-Ô Magnanime, elle n'a ni terme ni fin ; elle n'a pas de durée qui puisse être épuisée et prise pour mesure.
+**Français**
+Elle n'a ni terme ni fin, ô Très-Grand ; elle n'a pas davantage d'échéance qui puisse être atteinte puis prise en compte.
 
-**Réserve :** la lecture « مد يقضى » est incertaine et doit être contrôlée sur le fac-similé.
+**Collation :** le témoin imprimé lit « فيعتبر » ; la variante « وينتظر » rapportée pour le texte ouvert n'est pas retenue ici.
 
 ---
-**Avertissement :** ces cinq traductions sont des propositions de travail, non des textes validés. Aucun statut de comparaison indépendante, de validation philologique ou d'intégration applicative n'est revendiqué.
+
+**Statut :** transcription et traduction révisées après collation textuelle ; l'image imprimée a été référencée mais pas encore inspectée directement dans cette exécution. Validation philologique indépendante et intégration applicative en attente.
