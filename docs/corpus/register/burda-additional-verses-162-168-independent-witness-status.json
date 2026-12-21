@@ -1,0 +1,93 @@
+{
+  "work": "Al-Burda — sept vers additionnels signalés dans certaines copies",
+  "source_primary": {
+    "name": "Al Bourda.docx",
+    "section": "الأبيات الملحقة في بعض النسخ",
+    "paragraphs": "179–185",
+    "status": "read_from_native_docx_xml"
+  },
+  "independent_witness": {
+    "title": "Mukhtasar Sharh al-Burda attributed to Ibrahim al-Bajuri",
+    "url": "https://data.nur.nu/Kutub/Arabic/Bajuri_Sharh-alBurda.pdf#page=71",
+    "printed_pages": "70–71",
+    "status": "textual_witness_compared; page image review pending"
+  },
+  "units": [
+    {
+      "key": 162,
+      "source": "present",
+      "arabic_transcription": "present",
+      "french_translation": "revised",
+      "comparison": "concordant_with_independent_witness",
+      "validation": "pending_independent_editorial_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "key": 163,
+      "source": "present",
+      "arabic_transcription": "present",
+      "french_translation": "revised",
+      "comparison": "concordant_with_independent_witness",
+      "validation": "pending_independent_editorial_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "key": 164,
+      "source": "present",
+      "arabic_transcription": "present",
+      "french_translation": "revised",
+      "comparison": "concordant_with_independent_witness",
+      "validation": "pending_independent_editorial_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "key": 165,
+      "source": "present",
+      "arabic_transcription": "present",
+      "french_translation": "revised",
+      "comparison": "concordant_with_independent_witness",
+      "validation": "pending_independent_editorial_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "key": 166,
+      "source": "present",
+      "arabic_transcription": "present",
+      "french_translation": "revised",
+      "comparison": "concordant_with_independent_witness",
+      "validation": "pending_independent_editorial_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "key": 167,
+      "source": "present",
+      "arabic_transcription": "present",
+      "french_translation": "revised",
+      "comparison": "concordant_with_independent_witness",
+      "validation": "pending_independent_editorial_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "key": 168,
+      "source": "present",
+      "arabic_transcription": "present",
+      "french_translation": "revised",
+      "comparison": "concordant_with_independent_witness",
+      "validation": "pending_independent_editorial_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "editorial_notes": [
+    "The source labels the seven lines as additions found in some copies; they remain separate from the main poem.",
+    "Verse 168 literally states one hundred and sixty; do not normalize to 161 or 168.",
+    "The independent witness says no commentator discussed these lines; do not attribute explanatory commentary to al-Bajuri."
+  ],
+  "updated_at": "2026-12-21"
+}
