@@ -44,8 +44,9 @@ export const CORPUS: CorpusBook[] = [
     id: 'ajnas',
     title: 'Kitāb al-Ajnās',
     subtitle: 'كتاب الأجناس',
-    pages: null,
-    source: 'Ouvrage répertorié dans le corpus convenu. Le document original reste à intégrer.',
+    pages: 150,
+    source: 'Copie Library de 150 pages : کتاب_الاجناس__arbic(1).pdf. Attention : le fichier sans suffixe کتاب_الاجناس__arbic.pdf compte 200 pages ; les pages 57–58 des deux copies ont été comparées et leurs images sont identiques. Les pages 57–58 sont intégrées en transcription arabe et traduction française de travail ; validation philologique indépendante en attente.',
+    file: 'کتاب_الاجناس__arbic(1).pdf',
     available: false
   },
   {
