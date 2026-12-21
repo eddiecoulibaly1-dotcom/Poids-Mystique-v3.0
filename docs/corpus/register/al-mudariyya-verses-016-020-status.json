@@ -1,0 +1,71 @@
+{
+  "work": "Al-Mudariyya",
+  "segment": "verses-016-020",
+  "source": {
+    "file": "Al Bourda.docx",
+    "surface": "Library",
+    "extracted_page": "8/10",
+    "status": "identified_extraction_available",
+    "facsimile_collation": "pending"
+  },
+  "entries": [
+    {
+      "verse": 16,
+      "source": "identified_extraction_available",
+      "arabic_transcription": "provisional_ocr_reading",
+      "french_translation": "provisional_translation",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 17,
+      "source": "identified_extraction_available",
+      "arabic_transcription": "provisional_ocr_reading",
+      "french_translation": "provisional_translation",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 18,
+      "source": "identified_extraction_available",
+      "arabic_transcription": "provisional_ocr_reading",
+      "french_translation": "provisional_translation",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 19,
+      "source": "identified_extraction_available",
+      "arabic_transcription": "provisional_ocr_reading",
+      "french_translation": "provisional_translation",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 20,
+      "source": "identified_extraction_available",
+      "arabic_transcription": "provisional_ocr_reading",
+      "french_translation": "provisional_translation",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Ne pas normaliser silencieusement les lectures incertaines.",
+    "Vers 16 : séquence finale « أو يذروا » incertaine.",
+    "Vers 17 : « والفرش » et « وما حصروا » à collationner.",
+    "Vers 18 : syntaxe et forme finale à vérifier.",
+    "Vers 19 : rattachement syntaxique à confirmer.",
+    "Vers 20 : « مد يقضى » à vérifier."
+  ]
+}
