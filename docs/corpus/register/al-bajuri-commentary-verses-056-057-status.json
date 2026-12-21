@@ -1,0 +1,35 @@
+{
+  "work": "Al-Burda — commentaire d'al-Bājūrī",
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=46",
+    "pdf_page": 46,
+    "kind": "primary printed witness"
+  },
+  "entries": [
+    {
+      "verse": 56,
+      "source": "identified_primary_pdf",
+      "arabic_transcription": "transcribed_from_primary_pdf_text",
+      "french_translation": "translated_from_arabic",
+      "comparison": "same_witness_checked; facsimile_and_independent_edition_pending",
+      "validation": "provisional_independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 57,
+      "source": "identified_primary_pdf",
+      "arabic_transcription": "transcribed_from_primary_pdf_text",
+      "french_translation": "translated_from_arabic",
+      "comparison": "same_witness_checked; facsimile_and_independent_edition_pending",
+      "validation": "provisional_independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Verse 56 lexical reading الزهر is transcribed as in the digital text; visual facsimile review remains pending.",
+    "No secondary-witness wording merged."
+  ]
+}
