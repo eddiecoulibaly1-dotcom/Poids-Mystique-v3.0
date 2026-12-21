@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "work": "Al-Burda",
+  "segment": "vers additionnels signalés dans certaines recensions",
+  "source": {
+    "libraryFile": "Al Bourda.docx",
+    "surface": "Library",
+    "sourceTextAvailable": true,
+    "facsimileCollation": "pending",
+    "sourceLimitation": "Lot établi depuis l'extraction textuelle DOCX ; images de l'édition non confrontées."
+  },
+  "units": {
+    "additional-1": {"source":"present","arabicTranscription":"from_library_docx_not_facsimile_verified","frenchTranslation":"draft_complete","comparison":"pending_second_witness","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "additional-2": {"source":"present","arabicTranscription":"from_library_docx_not_facsimile_verified","frenchTranslation":"draft_complete","comparison":"pending_second_witness","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "additional-3": {"source":"present","arabicTranscription":"from_library_docx_not_facsimile_verified","frenchTranslation":"draft_complete","comparison":"pending_second_witness","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "additional-4": {"source":"present","arabicTranscription":"from_library_docx_not_facsimile_verified","frenchTranslation":"draft_complete_contextual_link_uncertain","comparison":"pending_second_witness","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "additional-5": {"source":"present","arabicTranscription":"from_library_docx_not_facsimile_verified","frenchTranslation":"draft_complete","comparison":"pending_second_witness","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "additional-6": {"source":"present","arabicTranscription":"from_library_docx_not_facsimile_verified","frenchTranslation":"draft_complete","comparison":"pending_second_witness","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "additional-7": {"source":"present","arabicTranscription":"from_library_docx_not_facsimile_verified","frenchTranslation":"draft_complete_count_discrepancy_flagged","comparison":"pending_second_witness","validation":"pending","integration":"not_integrated","tests":"not_run"}
+  },
+  "editorialFlags": [
+    "Le DOCX qualifie explicitement ces lignes de vers ajoutés dans certaines copies.",
+    "Le vers 4 conserve l'ambiguïté syntaxique de بما ; ne pas compléter sans témoin.",
+    "Le vers 7 dit littéralement 160 vers ; une autre indication documentaire annonce 161 vers. Ne pas harmoniser automatiquement.",
+    "La vocalisation arabe dans le lot est éditoriale et reste à vérifier sur fac-similé."
+  ]
+}
