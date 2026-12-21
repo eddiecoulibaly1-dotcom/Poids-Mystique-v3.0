@@ -2,70 +2,68 @@
   "work": "Al-Mudariyya",
   "segment": "verses-016-020",
   "source": {
-    "file": "Al Bourda.docx",
-    "surface": "Library",
-    "extracted_page": "8/10",
-    "status": "identified_extraction_available",
-    "facsimile_collation": "pending"
+    "primary": "Burdat al-madih al-mubaraka wa-l-Qasida al-Mudariyya, al-Matba'a al-Husayniyya al-Misriyya, printed pp. 41-42 (PDF pp. 44-45), as transcribed and annotated by Mashraba",
+    "secondary": "Al Bourda.docx, Library extraction page 8/10",
+    "collation": "two Arabic textual witnesses compared; printed page image not directly inspected in this run",
+    "status": "textual_collation_complete_visual_check_pending"
   },
   "entries": [
     {
       "verse": 16,
-      "source": "identified_extraction_available",
-      "arabic_transcription": "provisional_ocr_reading",
-      "french_translation": "provisional_translation",
-      "comparison": "pending_facsimile",
-      "validation": "pending",
+      "source": "two_arabic_textual_witnesses_identified",
+      "arabic_transcription": "collated_textual_reading",
+      "french_translation": "revised_from_arabic",
+      "comparison": "textual_witnesses_compared; image_check_pending",
+      "validation": "independent_philological_review_pending",
       "integration": "not_integrated",
       "tests": "not_run"
     },
     {
       "verse": 17,
-      "source": "identified_extraction_available",
-      "arabic_transcription": "provisional_ocr_reading",
-      "french_translation": "provisional_translation",
-      "comparison": "pending_facsimile",
-      "validation": "pending",
+      "source": "two_arabic_textual_witnesses_identified",
+      "arabic_transcription": "collated_textual_reading",
+      "french_translation": "revised_from_arabic",
+      "comparison": "textual_witnesses_compared; image_check_pending",
+      "validation": "independent_philological_review_pending",
       "integration": "not_integrated",
       "tests": "not_run"
     },
     {
       "verse": 18,
-      "source": "identified_extraction_available",
-      "arabic_transcription": "provisional_ocr_reading",
-      "french_translation": "provisional_translation",
-      "comparison": "pending_facsimile",
-      "validation": "pending",
+      "source": "two_arabic_textual_witnesses_identified",
+      "arabic_transcription": "printed_line_end_reconstructed_from_second_witness",
+      "french_translation": "revised_from_arabic",
+      "comparison": "line_end_crop_completed_from_second_witness; image_check_pending",
+      "validation": "independent_philological_review_pending",
       "integration": "not_integrated",
       "tests": "not_run"
     },
     {
       "verse": 19,
-      "source": "identified_extraction_available",
-      "arabic_transcription": "provisional_ocr_reading",
-      "french_translation": "provisional_translation",
-      "comparison": "pending_facsimile",
-      "validation": "pending",
+      "source": "two_arabic_textual_witnesses_identified",
+      "arabic_transcription": "collated_textual_reading",
+      "french_translation": "revised_from_arabic",
+      "comparison": "textual_witnesses_compared; image_check_pending",
+      "validation": "independent_philological_review_pending",
       "integration": "not_integrated",
       "tests": "not_run"
     },
     {
       "verse": 20,
-      "source": "identified_extraction_available",
-      "arabic_transcription": "provisional_ocr_reading",
-      "french_translation": "provisional_translation",
-      "comparison": "pending_facsimile",
-      "validation": "pending",
+      "source": "two_arabic_textual_witnesses_identified",
+      "arabic_transcription": "collated_textual_reading",
+      "french_translation": "revised_from_arabic",
+      "comparison": "textual_witnesses_compared; image_check_pending",
+      "validation": "independent_philological_review_pending",
       "integration": "not_integrated",
       "tests": "not_run"
     }
   ],
   "notes": [
-    "Ne pas normaliser silencieusement les lectures incertaines.",
-    "Vers 16 : séquence finale « أو يذروا » incertaine.",
-    "Vers 17 : « والفرش » et « وما حصروا » à collationner.",
-    "Vers 18 : syntaxe et forme finale à vérifier.",
-    "Vers 19 : rattachement syntaxique à confirmer.",
-    "Vers 20 : « مد يقضى » à vérifier."
+    "Verse 16: aw yadharū confirmed by printed witness; syntactic nuance retained.",
+    "Verse 17: al-farsh confirmed; semantic interpretation remains uncertain.",
+    "Verse 18: printed scan loses line-end text; maʿdūman completed from second witness, explicitly marked.",
+    "Verse 19: printed tuḥīṭu retained over open-text yaḥīṭu.",
+    "Verse 20: printed fa-yuʿtabaru retained over open-text wa-yuntaẓaru."
   ]
 }
