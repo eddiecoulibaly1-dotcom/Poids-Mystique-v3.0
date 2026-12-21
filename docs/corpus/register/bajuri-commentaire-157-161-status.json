@@ -9,16 +9,83 @@
     "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf"
   },
   "segments": {
-    "bajuri-157": {"source":"located","arabic":"transcribed_from_web_text","french":"translated_draft","comparison":"facsimile_pending","validation":"pending","integration":"not_integrated","tests":"not_run"},
-    "bajuri-158": {"source":"located","arabic":"transcribed_from_web_text","french":"translated_draft","comparison":"facsimile_pending","validation":"pending","integration":"not_integrated","tests":"not_run"},
-    "bajuri-159": {"source":"located","arabic":"transcribed_from_web_text","french":"translated_draft_lexical_uncertainty","comparison":"facsimile_pending","validation":"pending","integration":"not_integrated","tests":"not_run"},
-    "bajuri-160": {"source":"located","arabic":"transcribed_from_web_text","french":"translated_draft","comparison":"facsimile_pending","validation":"pending","integration":"not_integrated","tests":"not_run"},
-    "bajuri-161": {"source":"located","arabic":"transcribed_from_web_text","french":"translated_draft","comparison":"facsimile_pending","validation":"pending","integration":"not_integrated","tests":"not_run"},
-    "bajuri-additional-verses-intro-note": {"source":"located","arabic":"transcribed_from_web_text","french":"translated_draft","comparison":"facsimile_pending","validation":"pending","integration":"not_integrated","tests":"not_run"}
+    "bajuri-157": {
+      "source": "located",
+      "arabic": "transcribed_from_web_text",
+      "french": "translated_draft",
+      "comparison": "facsimile_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "bajuri-158": {
+      "source": "located",
+      "arabic": "transcribed_from_web_text",
+      "french": "translated_draft",
+      "comparison": "facsimile_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "bajuri-159": {
+      "source": "located",
+      "arabic": "corrected_from_yanharim_to_yanhazim",
+      "french": "corrected_to_succombe",
+      "comparison": "facsimile_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "bajuri-160": {
+      "source": "located",
+      "arabic": "transcribed_from_web_text",
+      "french": "translated_draft",
+      "comparison": "facsimile_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "bajuri-161": {
+      "source": "located",
+      "arabic": "transcribed_from_web_text",
+      "french": "translated_draft",
+      "comparison": "facsimile_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "bajuri-additional-verses-intro-note": {
+      "source": "located",
+      "arabic": "transcribed_from_web_text",
+      "french": "translated_draft",
+      "comparison": "facsimile_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "bajuri-156-tail": {
+      "source": "located_primary_witness_lines_1448-1461",
+      "arabic": "transcribed",
+      "french": "translated_draft",
+      "comparison": "web_text_checked_facsimile_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "bajuri-161-closing-rhetoric": {
+      "source": "located_primary_witness_lines_1485-1488",
+      "arabic": "transcribed",
+      "french": "translated_draft",
+      "comparison": "web_text_checked_facsimile_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
   },
   "editorialFlags": [
     "Al-Bajuri states that no commentator explained the seven additional verses; do not invent commentary for them.",
-    "The word rendered as 's'effondre' in note 159 requires image-level verification.",
-    "The continuation of the commentary on verse 161, including the closing-rhetoric note, is not included in this tranche."
+    "The earlier transcription ينهرم in note 159 was incorrect; the full primary witness reads ينهزم. Translation corrected to 'succombe'.",
+    "Commentary on verse 161 now includes the closing-rhetoric paragraph applying to verses 160 and 161.",
+    "Printed-page images still require final visual collation; no independent editorial validation has been claimed."
   ]
 }
