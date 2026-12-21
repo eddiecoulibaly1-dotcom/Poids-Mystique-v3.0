@@ -6,7 +6,14 @@
     "commentary": "Ibrahim al-Bajuri",
     "witness": "Nur.nu digital edition, Bajuri_Sharh-alBurda_2.pdf",
     "printedPages": "69-70",
-    "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf"
+    "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf",
+    "additionalWitness": {
+      "editionFile": "Bajuri_Sharh-alBurda.pdf",
+      "url": "https://data.nur.nu/Kutub/Arabic/Bajuri_Sharh-alBurda.pdf",
+      "webExtractLines": "1448-1488",
+      "printedPages": "69-70",
+      "role": "independent digital witness for verse 156 continuation, verse 161 closing note, and correction of verse 159 reading"
+    }
   },
   "segments": {
     "bajuri-157": {
