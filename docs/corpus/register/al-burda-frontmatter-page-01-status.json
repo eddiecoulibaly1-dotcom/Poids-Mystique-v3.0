@@ -1,0 +1,28 @@
+{
+  "work": "Al-Burda — page liminaire / présentation",
+  "source": {
+    "file": "Al Bourda.docx",
+    "library_ref": "turn4file0",
+    "page": 1,
+    "source_kind": "transcription documentaire Library",
+    "facsimile_verified": false
+  },
+  "segments": [
+    {
+      "id": "burda-frontmatter-page-01",
+      "location": "page 1/10, titre et présentation",
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_available_extraction",
+      "french_translation": "draft_complete_for_available_text",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "uncertainties": [
+        "Lieu de naissance transcrit بهشيم, graphie à vérifier.",
+        "Date 1198 H normalisée depuis un OCR espacé, à vérifier.",
+        "Dernière phrase du paragraphe sur l'abrègement interrompue dans la source."
+      ]
+    }
+  ]
+}
