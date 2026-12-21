@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "work": "Al-Burda — Mukhtasar Sharh al-Bajuri",
+  "source": {
+    "edition": "Al-Kawakib al-durriyya fi madh khayr al-bariyya",
+    "commentary": "Ibrahim al-Bajuri",
+    "witness": "Nur.nu digital edition, Bajuri_Sharh-alBurda_2.pdf",
+    "printedPages": "69-70",
+    "sourceUrl": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf"
+  },
+  "segments": {
+    "bajuri-157": {"source":"located","arabic":"transcribed_from_web_text","french":"translated_draft","comparison":"facsimile_pending","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "bajuri-158": {"source":"located","arabic":"transcribed_from_web_text","french":"translated_draft","comparison":"facsimile_pending","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "bajuri-159": {"source":"located","arabic":"transcribed_from_web_text","french":"translated_draft_lexical_uncertainty","comparison":"facsimile_pending","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "bajuri-160": {"source":"located","arabic":"transcribed_from_web_text","french":"translated_draft","comparison":"facsimile_pending","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "bajuri-161": {"source":"located","arabic":"transcribed_from_web_text","french":"translated_draft","comparison":"facsimile_pending","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "bajuri-additional-verses-intro-note": {"source":"located","arabic":"transcribed_from_web_text","french":"translated_draft","comparison":"facsimile_pending","validation":"pending","integration":"not_integrated","tests":"not_run"}
+  },
+  "editorialFlags": [
+    "Al-Bajuri states that no commentator explained the seven additional verses; do not invent commentary for them.",
+    "The word rendered as 's'effondre' in note 159 requires image-level verification.",
+    "The continuation of the commentary on verse 161, including the closing-rhetoric note, is not included in this tranche."
+  ]
+}
