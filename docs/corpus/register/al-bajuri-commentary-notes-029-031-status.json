@@ -1,0 +1,89 @@
+{
+  "work": "Al-Burda — commentaire d'al-Bajuri",
+  "notes": [
+    {
+      "note": 29,
+      "source": {
+        "status": "identified",
+        "printed_page": 39
+      },
+      "arabic_transcription": {
+        "status": "transcribed_from_pdf_text",
+        "image_check": "pending"
+      },
+      "french_translation": {
+        "status": "draft_complete",
+        "source_language": "Arabic"
+      },
+      "comparison": {
+        "status": "textual_comparison_done",
+        "facsimile": "pending"
+      },
+      "validation": {
+        "status": "pending_independent_review"
+      },
+      "integration": {
+        "status": "not_integrated"
+      },
+      "tests": {
+        "status": "not_run"
+      }
+    },
+    {
+      "note": 30,
+      "source": {
+        "status": "identified",
+        "printed_page": 39
+      },
+      "arabic_transcription": {
+        "status": "transcribed_from_pdf_text",
+        "image_check": "pending"
+      },
+      "french_translation": {
+        "status": "draft_complete",
+        "source_language": "Arabic"
+      },
+      "comparison": {
+        "status": "textual_comparison_done",
+        "facsimile": "pending"
+      },
+      "validation": {
+        "status": "pending_independent_review"
+      },
+      "integration": {
+        "status": "not_integrated"
+      },
+      "tests": {
+        "status": "not_run"
+      }
+    },
+    {
+      "note": 31,
+      "source": {
+        "status": "identified",
+        "printed_page": 39
+      },
+      "arabic_transcription": {
+        "status": "transcribed_from_pdf_text",
+        "image_check": "pending"
+      },
+      "french_translation": {
+        "status": "draft_complete",
+        "source_language": "Arabic"
+      },
+      "comparison": {
+        "status": "textual_comparison_done",
+        "facsimile": "pending"
+      },
+      "validation": {
+        "status": "pending_independent_review"
+      },
+      "integration": {
+        "status": "not_integrated"
+      },
+      "tests": {
+        "status": "not_run"
+      }
+    }
+  ]
+}
