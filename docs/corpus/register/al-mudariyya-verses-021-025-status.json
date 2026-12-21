@@ -1,0 +1,71 @@
+{
+  "work": "Al-Mudariyya",
+  "segment": "verses-021-025",
+  "source": {
+    "primary": "Burdat al-madih al-mubaraka wa-l-Qasida al-Mudariyya, al-Matba'a al-Husayniyya al-Misriyya; pages printed 42-43; digital witness notes PDF pages 45-46",
+    "secondary": "Al Bourda.docx, Library extraction page 8/10",
+    "collation": "textual agreement observed; printed page image not yet independently checked",
+    "translation_basis": "Arabic text"
+  },
+  "entries": [
+    {
+      "verse": 21,
+      "source": "identified_two_textual_witnesses",
+      "arabic_transcription": "transcribed_from_arabic_witnesses",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "textual_collation_complete_visual_facsimile_pending",
+      "validation": "independent_philological_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 22,
+      "source": "identified_two_textual_witnesses",
+      "arabic_transcription": "transcribed_from_arabic_witnesses",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "textual_collation_complete_visual_facsimile_pending",
+      "validation": "independent_philological_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 23,
+      "source": "identified_two_textual_witnesses",
+      "arabic_transcription": "transcribed_from_arabic_witnesses",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "textual_collation_complete_visual_facsimile_pending",
+      "validation": "independent_philological_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 24,
+      "source": "identified_two_textual_witnesses",
+      "arabic_transcription": "transcribed_from_arabic_witnesses",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "textual_collation_complete_visual_facsimile_pending",
+      "validation": "independent_philological_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 25,
+      "source": "identified_two_textual_witnesses",
+      "arabic_transcription": "transcribed_from_arabic_witnesses",
+      "french_translation": "draft_complete_from_arabic",
+      "comparison": "textual_collation_complete_visual_facsimile_pending",
+      "validation": "independent_philological_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Vers 21: ne pas convertir les formulations de multiples en calcul numérique précis.",
+    "Vers 22: complément de nusalli implicite dans le contexte; non ajouté au texte arabe.",
+    "Vers 23: le pronom dual huma est expliqué en note.",
+    "Vers 24: bi-haqqika conserve une nuance à confirmer par commentaire.",
+    "Vers 25: traduction du relatif aynamā par « où qu'ils se trouvent ».",
+    "Aucune traduction anglaise utilisée comme source.",
+    "La plage 16-20 demeure un lot antérieur provisoire; le témoin imprimé consulté donne les lectures exactes visibles aux vers 16-20 et justifie une révision ultérieure distincte."
+  ]
+}
