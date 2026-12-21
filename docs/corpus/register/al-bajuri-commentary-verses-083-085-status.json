@@ -1,0 +1,45 @@
+{
+  "work": "Al-Burda — commentaire d'al-Bājūrī, vers 83–85",
+  "source": {
+    "status": "identified",
+    "reference": "Kutub Nur, Bajuri_Sharh-alBurda.pdf, printed page 52 / PDF around page 53",
+    "limitation": "Note 85 source extract truncated; continuation not reconstructed"
+  },
+  "entries": [
+    {
+      "verse": 83,
+      "source": "identified",
+      "arabic_transcription": "complete",
+      "french_translation": "complete",
+      "comparison": "textual",
+      "validation": "pending_independent",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 84,
+      "source": "identified",
+      "arabic_transcription": "complete",
+      "french_translation": "complete",
+      "comparison": "textual",
+      "validation": "pending_independent",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 85,
+      "source": "identified_partial",
+      "arabic_transcription": "verse_complete_commentary_partial",
+      "french_translation": "verse_complete_commentary_partial",
+      "comparison": "partial",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "preview": "not_deployed",
+  "apk": "indisponible",
+  "production_touched": false,
+  "main_touched": false,
+  "release_touched": false
+}
