@@ -1,0 +1,60 @@
+{
+  "work": "Al-Burda — commentaire d'al-Bājūrī, vers 91–93",
+  "source": {
+    "status": "identified",
+    "url": "https://kutub.nur.nu/Arabic/Bajuri_Sharh-alBurda.pdf#page=55",
+    "pdf_page": 55,
+    "printed_page": 54
+  },
+  "segments": [
+    {
+      "verse": 91,
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_from_arabic",
+      "comparison": "textual_done_facsimile_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 92,
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_from_arabic",
+      "comparison": "textual_done_facsimile_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 93,
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "translated_from_arabic",
+      "comparison": "textual_done_facsimile_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "uncertainty": [
+    "Vers 93 : répétition « في صحن عدن، في صحون عدن » à vérifier sur fac-similé haute résolution."
+  ],
+  "application": {
+    "original_view": "not_integrated",
+    "french_view": "not_integrated",
+    "typescript": "not_run",
+    "rtl": "not_run",
+    "navigation": "not_run",
+    "selector": "not_run",
+    "regression": "not_run"
+  },
+  "publication": {
+    "preview": "not_deployed",
+    "apk": "unavailable",
+    "production_touched": false,
+    "main_touched": false,
+    "release_touched": false
+  }
+}
