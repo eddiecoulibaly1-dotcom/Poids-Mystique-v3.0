@@ -1,0 +1,170 @@
+{
+  "work": "Duʿāʾ al-Jawshan al-Kabīr",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "source_page_count": 566,
+  "pages": [
+    {
+      "page": 325,
+      "source": {
+        "status": "present",
+        "evidence": "Original PDF page rendered at 180 dpi and inspected"
+      },
+      "arabic_transcription": {
+        "status": "completed",
+        "method": "visual transcription from Arabic page image; OCR corruption not used as final text"
+      },
+      "french_translation": {
+        "status": "completed",
+        "method": "translated directly from Arabic; English column and transliteration not used"
+      },
+      "comparison": {
+        "status": "completed",
+        "scope": "Arabic transcription checked against original page image"
+      },
+      "validation": {
+        "status": "pending_independent_review"
+      },
+      "integration": {
+        "status": "not_integrated",
+        "target_views": [
+          "Original",
+          "Français"
+        ]
+      },
+      "tests": {
+        "status": "not_run",
+        "checks": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "language selector",
+          "regression"
+        ]
+      }
+    },
+    {
+      "page": 326,
+      "source": {
+        "status": "present",
+        "evidence": "Original PDF page rendered at 180 dpi and inspected"
+      },
+      "arabic_transcription": {
+        "status": "completed",
+        "method": "visual transcription from Arabic page image; OCR corruption not used as final text"
+      },
+      "french_translation": {
+        "status": "completed",
+        "method": "translated directly from Arabic; English column and transliteration not used"
+      },
+      "comparison": {
+        "status": "completed",
+        "scope": "Arabic transcription checked against original page image"
+      },
+      "validation": {
+        "status": "pending_independent_review"
+      },
+      "integration": {
+        "status": "not_integrated",
+        "target_views": [
+          "Original",
+          "Français"
+        ]
+      },
+      "tests": {
+        "status": "not_run",
+        "checks": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "language selector",
+          "regression"
+        ]
+      }
+    },
+    {
+      "page": 327,
+      "source": {
+        "status": "present",
+        "evidence": "Original PDF page rendered at 180 dpi and inspected"
+      },
+      "arabic_transcription": {
+        "status": "completed",
+        "method": "visual transcription from Arabic page image; OCR corruption not used as final text"
+      },
+      "french_translation": {
+        "status": "completed",
+        "method": "translated directly from Arabic; English column and transliteration not used"
+      },
+      "comparison": {
+        "status": "completed",
+        "scope": "Arabic transcription checked against original page image"
+      },
+      "validation": {
+        "status": "pending_independent_review"
+      },
+      "integration": {
+        "status": "not_integrated",
+        "target_views": [
+          "Original",
+          "Français"
+        ]
+      },
+      "tests": {
+        "status": "not_run",
+        "checks": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "language selector",
+          "regression"
+        ]
+      }
+    },
+    {
+      "page": 328,
+      "source": {
+        "status": "present",
+        "evidence": "Original PDF page rendered at 180 dpi and inspected"
+      },
+      "arabic_transcription": {
+        "status": "completed",
+        "method": "visual transcription from Arabic page image; OCR corruption not used as final text"
+      },
+      "french_translation": {
+        "status": "completed",
+        "method": "translated directly from Arabic; English column and transliteration not used"
+      },
+      "comparison": {
+        "status": "completed",
+        "scope": "Arabic transcription checked against original page image"
+      },
+      "validation": {
+        "status": "pending_independent_review"
+      },
+      "integration": {
+        "status": "not_integrated",
+        "target_views": [
+          "Original",
+          "Français"
+        ]
+      },
+      "tests": {
+        "status": "not_run",
+        "checks": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "language selector",
+          "regression"
+        ]
+      }
+    }
+  ],
+  "deployment": {
+    "preview": "not_deployed",
+    "production": "untouched"
+  },
+  "apk": {
+    "status": "indisponible"
+  }
+}
