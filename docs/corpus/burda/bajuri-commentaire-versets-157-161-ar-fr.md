@@ -2,7 +2,7 @@
 
 ## Source et méthode
 
-Source primaire de cette tranche : *al-Kawākib al-durriyya fī madḥ khayr al-bariyya*, édition de la collection numérique Nur.nu, commentaire abrégé attribué au cheikh Ibrāhīm al-Bājūrī, deuxième fichier PDF, pages imprimées 69–70 (pagination du PDF à confirmer séparément). Le texte arabe du commentaire est transcrit dans la source en ligne aux lignes correspondant aux notes 157–161.
+Source primaire de travail : *al-Kawākib al-durriyya fī madḥ khayr al-bariyya*, commentaire abrégé attribué au cheikh Ibrāhīm al-Bājūrī, témoin numérique Nur.nu. Pour le présent complément, la suite arabe a été vérifiée dans le PDF public « Bajuri_Sharh-alBurda.pdf », lignes 1448–1488 de l'extraction web, correspondant aux pages imprimées 69–70. Ce PDF constitue un témoin numérique distinct de la copie « Bajuri_Sharh-alBurda_2.pdf » mentionnée dans la première tranche ; l'identité exacte des fichiers et des éditions n'est pas présumée.
 
 La traduction ci-dessous est faite directement depuis l’arabe du commentaire. Elle ne remplace pas la traduction des vers eux-mêmes. Les formulations doctrinales sont restituées comme propos du commentateur, sans les présenter comme une validation indépendante.
 
@@ -73,6 +73,8 @@ Le cheikh al-Bājūrī — que Dieu lui fasse miséricorde — dit :
 « (161) Son expression “tant que les extrémités des branches de ban se balancent”, etc., signifie : aussi longtemps que les extrémités des branches de ban se balancent, etc. Le balancement désigne le fait d’incliner ou de faire osciller. Les extrémités du ban sont ses branches ; le ban est un arbre connu pour son parfum agréable. Son expression “le vent ṣabā” désigne le vent d’est qui souffle en direction de la porte de la Kaʿba. Il porte ce nom parce qu’il tend vers elle, c’est-à-dire qu’il s’incline dans sa direction. Les vents principaux sont au nombre de quatre : le ṣabā ; le dabūr, qui est le vent d’ouest ; le shimāl, le vent du nord ; et le janūb, avec un jīm prononcé, qui est le vent du sud. Son expression “et réjouit les chamelles”, etc., signifie : aussi longtemps que le chant du conducteur réjouit les chamelles. “Réjouir” signifie provoquer l’allégresse, une légèreté qui naît de la joie. Le terme “ʿīs”, avec une ʿayn portant une kasra, désigne des chameaux blancs mêlés de fauve ou d’un roux prononcé ; ils comptent parmi les chameaux de bonne race. Par “conducteur des chamelles”, il faut entendre celui qui les mène. Enfin, “par les mélodies”, avec une nūn portant une fatḥa, signifie : par une belle voix. »
 
 ## Complément du commentaire du vers 156 et fin du commentaire du vers 161
+
+**Témoin de collation complémentaire :** [Bajuri_Sharh-alBurda.pdf — Nur.nu](https://data.nur.nu/Kutub/Arabic/Bajuri_Sharh-alBurda.pdf), extraction consultée aux lignes 1448–1488. Les passages sont transcrits depuis l'arabe de ce témoin.
 
 ### Fin du commentaire du vers 156
 
