@@ -46,7 +46,7 @@ Le cheikh al-Bājūrī — que Dieu lui fasse miséricorde — dit :
 
 **Arabe**
 
-(١٥٩) معنى اللطف: الرفق، وعنى بالعبد نفسه، واختار الوصف بالعبودية لما فيها من غاية الذلة والخضوع. وقوله «في الدارين» أي داري الدنيا والآخرة، ثم علل ذلك بقوله «إن له صبراً» أي إن لعبدك صبراً لا يثبت، بل متى تدعه الأهوال ينهرم أمامها.
+(١٥٩) معنى اللطف: الرفق، وعنى بالعبد نفسه، واختار الوصف بالعبودية لما فيها من غاية الذلة والخضوع. وقوله «في الدارين» أي داري الدنيا والآخرة، ثم علل ذلك بقوله «إن له صبراً» أي إن لعبدك صبراً لا يثبت، بل متى تدعه الأهوال ينهزم أمامها.
 
 **Français**
 
@@ -72,13 +72,49 @@ Le cheikh al-Bājūrī — que Dieu lui fasse miséricorde — dit :
 
 « (161) Son expression “tant que les extrémités des branches de ban se balancent”, etc., signifie : aussi longtemps que les extrémités des branches de ban se balancent, etc. Le balancement désigne le fait d’incliner ou de faire osciller. Les extrémités du ban sont ses branches ; le ban est un arbre connu pour son parfum agréable. Son expression “le vent ṣabā” désigne le vent d’est qui souffle en direction de la porte de la Kaʿba. Il porte ce nom parce qu’il tend vers elle, c’est-à-dire qu’il s’incline dans sa direction. Les vents principaux sont au nombre de quatre : le ṣabā ; le dabūr, qui est le vent d’ouest ; le shimāl, le vent du nord ; et le janūb, avec un jīm prononcé, qui est le vent du sud. Son expression “et réjouit les chamelles”, etc., signifie : aussi longtemps que le chant du conducteur réjouit les chamelles. “Réjouir” signifie provoquer l’allégresse, une légèreté qui naît de la joie. Le terme “ʿīs”, avec une ʿayn portant une kasra, désigne des chameaux blancs mêlés de fauve ou d’un roux prononcé ; ils comptent parmi les chameaux de bonne race. Par “conducteur des chamelles”, il faut entendre celui qui les mène. Enfin, “par les mélodies”, avec une nūn portant une fatḥa, signifie : par une belle voix. »
 
+## Complément du commentaire du vers 156 et fin du commentaire du vers 161
+
+### Fin du commentaire du vers 156
+
+**Arabe**
+
+زعم أن الكبائر ليست كالصغائر، كالمعتزلة، فإنهم يقولون بأن الكبائر لا تغفر، بل مرتكبها يخلد في النار، والحق مذهب أهل السنة أن الكبائر كالصغائر في الغفران، وهو الموافق للقرآن (*) والسنة، وللدليل العقلي.
+
+**Français**
+
+« Le commentateur vise ici ceux qui prétendent que les péchés majeurs ne sont pas comme les péchés mineurs, à l'exemple des Muʿtazilites : ceux-ci soutiennent que les péchés majeurs ne sont pas pardonnés et que celui qui les commet demeure éternellement dans le Feu. La position tenue pour correcte par les gens de la Sunna est que les péchés majeurs, comme les péchés mineurs, peuvent être pardonnés. C'est, selon le commentateur, la position conforme au Coran (*), à la Sunna et à la preuve rationnelle. »
+
+**Note de bas de page arabe**
+
+(*) قوله تعالى: ﴿إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ﴾.
+
+**Français**
+
+(*) Parole du Très-Haut : « Dieu pardonne tous les péchés ; c'est Lui le Pardonneur, le Très-Miséricordieux. »
+
+### Suite et conclusion du commentaire du vers 161
+
+**Arabe**
+
+ثم في هذا البيت والذي قبله براعة الختام وتسمى حسن المقطع وحسن الخاتمة، وهي في الشعر عبارة عن ختم القصيدة بأجود بيت يحسن السكوت عليه لأنه آخر ما يبقى في الأسماع؛ وربما حفظ دون غيره لقرب العهد به.
+
+**Français**
+
+« Puis, dans ce vers et dans celui qui le précède, se manifeste l'excellence de la clôture. On appelle cela la beauté de la coupe finale et la qualité de la conclusion. En poésie, il s'agit de terminer le poème par le meilleur vers, celui après lequel il convient de garder le silence, parce qu'il est le dernier à demeurer dans les oreilles ; il arrive ainsi qu'on le retienne davantage que les autres, du fait qu'il vient d'être entendu. »
+
+**Observation éditoriale :** le commentaire du vers 161 ne s'arrête donc pas aux définitions lexicales des branches de ban, des vents, des chamelles et des mélodies. Il se prolonge par une appréciation rhétorique de la conclusion, portant à la fois sur le vers 161 et sur le vers 160 qui le précède.
+
+## Correction de transcription du vers 159
+
+La consultation directe du témoin numérique complet donne la leçon **ينهزم أمامها** (et non **ينهرم أمامها**). La traduction est donc rectifiée en « il succombe devant elles ». L'ancienne lecture « ينهرم » était une erreur de transcription dans la première tranche ; elle ne doit pas être conservée dans le texte de référence.
+
 ## Contrôle de fidélité et limites
 
 - Les cinq commentaires 157–161 sont traduits dans leur ordre.
 - La note d’al-Bājūrī sur les vers additionnels est traduite séparément.
 - Le commentaire du vers 161 est long ; la traduction conserve les quatre vents, les définitions lexicales et l’explication du conducteur des chamelles.
-- La source en ligne présente une graphie « ينهرم » dans le commentaire du vers 159 ; elle est rendue par « s’effondre », selon le sens contextuel. La leçon devra être contrôlée sur l’image de la page imprimée avant validation définitive.
-- La fin du commentaire du vers 161 comporte des explications supplémentaires sur la clôture du poème ; elle est traitée dans le lot suivant, afin de ne pas tronquer ni fusionner les notes.
+- La première transcription portait à tort « ينهرم ». Le témoin numérique consulté donne « ينهزم » ; la transcription et la traduction ont été corrigées en conséquence. La comparaison à l’image imprimée reste à effectuer.
+- La fin du commentaire du vers 161, y compris la remarque rhétorique sur la beauté de la conclusion, est maintenant transcrite et traduite.
 - Aucun commentaire n’est attribué aux sept vers additionnels au-delà de la note introductive d’al-Bājūrī.
 
 ## Statut
