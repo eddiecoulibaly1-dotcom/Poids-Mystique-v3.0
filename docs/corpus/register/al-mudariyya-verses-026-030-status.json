@@ -1,0 +1,132 @@
+{
+  "work": "Al-Mudariyya",
+  "verses": [
+    {
+      "verse": 26,
+      "source": {
+        "status": "identified_textual_witness",
+        "detail": "Mashraba Arabic annotated text; printed Cairo witness cited by source; facsimile not inspected in this tranche"
+      },
+      "arabic_transcription": {
+        "status": "transcribed_textually_collated"
+      },
+      "french_translation": {
+        "status": "draft_translated_from_arabic"
+      },
+      "comparison": {
+        "status": "textual_internal_check_done_print_facsimile_pending"
+      },
+      "validation": {
+        "status": "pending_independent_review"
+      },
+      "integration": {
+        "status": "not_integrated"
+      },
+      "tests": {
+        "status": "not_run"
+      }
+    },
+    {
+      "verse": 27,
+      "source": {
+        "status": "identified_textual_witness",
+        "detail": "Mashraba Arabic annotated text; printed Cairo witness cited by source; facsimile not inspected in this tranche"
+      },
+      "arabic_transcription": {
+        "status": "transcribed_textually_collated"
+      },
+      "french_translation": {
+        "status": "draft_translated_from_arabic"
+      },
+      "comparison": {
+        "status": "textual_internal_check_done_print_facsimile_pending"
+      },
+      "validation": {
+        "status": "pending_independent_review"
+      },
+      "integration": {
+        "status": "not_integrated"
+      },
+      "tests": {
+        "status": "not_run"
+      }
+    },
+    {
+      "verse": 28,
+      "source": {
+        "status": "identified_textual_witness",
+        "detail": "Mashraba Arabic annotated text; printed Cairo witness cited by source; facsimile not inspected in this tranche"
+      },
+      "arabic_transcription": {
+        "status": "transcribed_textually_collated"
+      },
+      "french_translation": {
+        "status": "draft_translated_from_arabic"
+      },
+      "comparison": {
+        "status": "textual_internal_check_done_print_facsimile_pending"
+      },
+      "validation": {
+        "status": "pending_independent_review"
+      },
+      "integration": {
+        "status": "not_integrated"
+      },
+      "tests": {
+        "status": "not_run"
+      }
+    },
+    {
+      "verse": 29,
+      "source": {
+        "status": "identified_textual_witness",
+        "detail": "Mashraba Arabic annotated text; printed Cairo witness cited by source; facsimile not inspected in this tranche"
+      },
+      "arabic_transcription": {
+        "status": "transcribed_textually_collated"
+      },
+      "french_translation": {
+        "status": "draft_translated_from_arabic"
+      },
+      "comparison": {
+        "status": "textual_internal_check_done_print_facsimile_pending"
+      },
+      "validation": {
+        "status": "pending_independent_review"
+      },
+      "integration": {
+        "status": "not_integrated"
+      },
+      "tests": {
+        "status": "not_run"
+      }
+    },
+    {
+      "verse": 30,
+      "source": {
+        "status": "identified_textual_witness",
+        "detail": "Mashraba Arabic annotated text; printed Cairo witness cited by source; facsimile not inspected in this tranche"
+      },
+      "arabic_transcription": {
+        "status": "transcribed_textually_collated"
+      },
+      "french_translation": {
+        "status": "draft_translated_from_arabic"
+      },
+      "comparison": {
+        "status": "textual_internal_check_done_print_facsimile_pending"
+      },
+      "validation": {
+        "status": "pending_independent_review"
+      },
+      "integration": {
+        "status": "not_integrated"
+      },
+      "tests": {
+        "status": "not_run"
+      }
+    }
+  ],
+  "branch": "dev/mudariyya-verses-026-030-ar-fr-printed-witness-2026-12-21",
+  "created_on": "2026-12-21"
+}
