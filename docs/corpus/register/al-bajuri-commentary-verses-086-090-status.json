@@ -1,0 +1,71 @@
+{
+  "work": "Al-Burda — commentaire d'Ibrāhīm al-Bājūrī, vers 86–90",
+  "source": {
+    "status": "identified",
+    "reference": "Kutub Nur, Bajuri_Sharh-alBurda.pdf, printed pages 52–53; web-extracted Arabic lines 1153–1179",
+    "language": "Arabic",
+    "method": "Arabic source only; English not used",
+    "limitations": [
+      "OCR corruption in commentary 86 phrase من رقية اللهم and adjacent words",
+      "Verse 87 poem reading حكت differs from commentary reading حكمت",
+      "Printed page image comparison pending"
+    ]
+  },
+  "entries": [
+    {
+      "verse": 86,
+      "source": "identified",
+      "arabic_transcription": "provisional_ocr_uncertainty",
+      "french_translation": "draft_complete",
+      "comparison": "textual",
+      "validation": "pending_facsimile_and_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 87,
+      "source": "identified",
+      "arabic_transcription": "complete_textual_witness",
+      "french_translation": "draft_complete",
+      "comparison": "variant_recorded_textual",
+      "validation": "pending_facsimile_and_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 88,
+      "source": "identified",
+      "arabic_transcription": "complete_textual_witness",
+      "french_translation": "draft_complete",
+      "comparison": "textual",
+      "validation": "pending_facsimile_and_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 89,
+      "source": "identified",
+      "arabic_transcription": "complete_textual_witness",
+      "french_translation": "draft_complete",
+      "comparison": "textual",
+      "validation": "pending_facsimile_and_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 90,
+      "source": "identified",
+      "arabic_transcription": "complete_textual_witness",
+      "french_translation": "draft_complete",
+      "comparison": "textual",
+      "validation": "pending_facsimile_and_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "preview": "not_deployed",
+  "apk": "indisponible",
+  "production_touched": false,
+  "main_touched": false,
+  "release_touched": false
+}
