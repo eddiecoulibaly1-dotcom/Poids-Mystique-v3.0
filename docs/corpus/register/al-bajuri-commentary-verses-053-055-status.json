@@ -1,0 +1,46 @@
+{
+  "work": "Al-Burda — commentaire d'al-Bājūrī",
+  "source": {
+    "file": "Bajuri_Sharh-alBurda_2.pdf",
+    "url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=46",
+    "pdf_page": 46,
+    "printed_folio": "44–45",
+    "kind": "primary printed witness"
+  },
+  "entries": [
+    {
+      "verse": 53,
+      "source": "identified_primary_pdf",
+      "arabic_transcription": "transcribed_from_primary_pdf_text",
+      "french_translation": "translated_from_arabic",
+      "comparison": "same_witness_text_checked; independent_edition_pending",
+      "validation": "provisional_independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 54,
+      "source": "identified_primary_pdf",
+      "arabic_transcription": "transcribed_from_primary_pdf_text",
+      "french_translation": "translated_from_arabic",
+      "comparison": "same_witness_text_checked; independent_edition_pending",
+      "validation": "provisional_independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 55,
+      "source": "identified_primary_pdf",
+      "arabic_transcription": "transcribed_from_primary_pdf_text",
+      "french_translation": "translated_from_arabic",
+      "comparison": "same_witness_text_checked; independent_edition_pending",
+      "validation": "provisional_independent_review_pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "No secondary-witness wording silently merged.",
+    "Facsimile visual inspection and independent philological review remain pending."
+  ]
+}
