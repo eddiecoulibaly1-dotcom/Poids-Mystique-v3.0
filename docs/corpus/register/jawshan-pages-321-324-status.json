@@ -1,0 +1,172 @@
+{
+  "work": "Duʿāʾ al-Jawshan al-Kabīr",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "source_page_count": 566,
+  "section": 58,
+  "pages": [
+    {
+      "page": 321,
+      "source": {
+        "status": "present",
+        "evidence": "Original PDF page image inspected"
+      },
+      "arabic_transcription": {
+        "status": "completed",
+        "comparison": "visual comparison with original page image completed"
+      },
+      "french_translation": {
+        "status": "completed",
+        "method": "translated directly from Arabic; English column not used"
+      },
+      "comparison": {
+        "status": "completed",
+        "scope": "Arabic transcription checked against page image"
+      },
+      "validation": {
+        "status": "pending_independent_review"
+      },
+      "integration": {
+        "status": "not_integrated",
+        "target_views": [
+          "Original",
+          "Français"
+        ]
+      },
+      "tests": {
+        "status": "not_run",
+        "checks": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "language selector",
+          "regression"
+        ]
+      }
+    },
+    {
+      "page": 322,
+      "source": {
+        "status": "present",
+        "evidence": "Original PDF page image inspected"
+      },
+      "arabic_transcription": {
+        "status": "completed",
+        "comparison": "visual comparison with original page image completed"
+      },
+      "french_translation": {
+        "status": "completed",
+        "method": "translated directly from Arabic; English column not used"
+      },
+      "comparison": {
+        "status": "completed",
+        "scope": "Arabic transcription checked against page image"
+      },
+      "validation": {
+        "status": "pending_independent_review"
+      },
+      "integration": {
+        "status": "not_integrated",
+        "target_views": [
+          "Original",
+          "Français"
+        ]
+      },
+      "tests": {
+        "status": "not_run",
+        "checks": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "language selector",
+          "regression"
+        ]
+      }
+    },
+    {
+      "page": 323,
+      "source": {
+        "status": "present",
+        "evidence": "Original PDF page image inspected"
+      },
+      "arabic_transcription": {
+        "status": "completed",
+        "comparison": "visual comparison with original page image completed"
+      },
+      "french_translation": {
+        "status": "completed",
+        "method": "translated directly from Arabic; English column not used"
+      },
+      "comparison": {
+        "status": "completed",
+        "scope": "Arabic transcription checked against page image"
+      },
+      "validation": {
+        "status": "pending_independent_review"
+      },
+      "integration": {
+        "status": "not_integrated",
+        "target_views": [
+          "Original",
+          "Français"
+        ]
+      },
+      "tests": {
+        "status": "not_run",
+        "checks": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "language selector",
+          "regression"
+        ]
+      }
+    },
+    {
+      "page": 324,
+      "source": {
+        "status": "present",
+        "evidence": "Original PDF page image inspected"
+      },
+      "arabic_transcription": {
+        "status": "completed",
+        "comparison": "visual comparison with original page image completed"
+      },
+      "french_translation": {
+        "status": "completed",
+        "method": "translated directly from Arabic; English column not used"
+      },
+      "comparison": {
+        "status": "completed",
+        "scope": "Arabic transcription checked against page image"
+      },
+      "validation": {
+        "status": "pending_independent_review"
+      },
+      "integration": {
+        "status": "not_integrated",
+        "target_views": [
+          "Original",
+          "Français"
+        ]
+      },
+      "tests": {
+        "status": "not_run",
+        "checks": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "language selector",
+          "regression"
+        ]
+      }
+    }
+  ],
+  "commit_document": "01ab58c65226c0b548ccaed19b9cd5744b14415e",
+  "deployment": {
+    "preview": "not_deployed",
+    "production": "untouched"
+  },
+  "apk": {
+    "status": "indisponible"
+  }
+}
