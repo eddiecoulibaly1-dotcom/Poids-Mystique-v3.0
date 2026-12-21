@@ -1,0 +1,215 @@
+{
+  "work": "Al-Muhammadiyya d'al-Būṣīrī — 16 distiques",
+  "source": {
+    "primary": "Al Bourda.docx, extraction Library, page 9/10",
+    "secondary": "https://markazulfuhum.app/qasidas/148",
+    "publicationDate": "2025-06-03",
+    "note": "Le témoin Markaz fournit 16 distiques. Traduction faite depuis l'arabe."
+  },
+  "segments": [
+    {
+      "verse": 1,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "textual_compared",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 2,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "variant_or_ocr_issue_recorded",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 3,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "textual_compared",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 4,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "textual_compared",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 5,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "variant_or_ocr_issue_recorded",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 6,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "textual_compared",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 7,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "textual_compared",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 8,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "variant_or_ocr_issue_recorded",
+      "validation": "pending_lexical_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 9,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "textual_compared",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 10,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "textual_compared",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 11,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "textual_compared",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 12,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "textual_compared",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 13,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "variant_or_ocr_issue_recorded",
+      "validation": "pending_lexical_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 14,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "textual_compared",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 15,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "textual_compared",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 16,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "variant_or_ocr_issue_recorded",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "variants": [
+    {
+      "verse": 2,
+      "readings": [
+        "جَامِعَهُ",
+        "جَامِعَةً"
+      ],
+      "status": "pending_printed_witness"
+    },
+    {
+      "verse": 5,
+      "readings": [
+        "خُبِيَتْ",
+        "رُوِيَتْ"
+      ],
+      "status": "meaningful_variant_pending_printed_witness"
+    },
+    {
+      "verse": 8,
+      "reading": "مُجْمَلٌ حَقًّا عَلَى عَلَمِ",
+      "status": "lexically_uncertain"
+    },
+    {
+      "verse": 13,
+      "reading": "جَارُهُ وَاللهِ لَمْ يُضَمِ",
+      "status": "lexical_and_meter_review"
+    }
+  ],
+  "application": {
+    "original_view": "not_integrated",
+    "french_view": "not_integrated",
+    "typescript": "not_run",
+    "rtl": "not_run",
+    "navigation": "not_run",
+    "selector": "not_run",
+    "regression": "not_run"
+  },
+  "publication": {
+    "preview": "not_deployed",
+    "apk": "unavailable",
+    "production_touched": false,
+    "main_touched": false,
+    "release_touched": false
+  }
+}
