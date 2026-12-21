@@ -1,0 +1,75 @@
+{
+  "work": "Jawshan al-Kabir",
+  "pdf": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "pdf_pages": 566,
+  "segment": "329-332",
+  "source": {
+    "status": "present_and_read",
+    "primary": "Library PDF pages 329-332",
+    "secondary": "Arabic Sadaat witness, section 59",
+    "url": "https://sadaat.pk/fa/duas/dua-jawshan-kabir"
+  },
+  "pages": [
+    {
+      "page": 329,
+      "source": "read",
+      "arabic_transcription": "collated_ocr",
+      "french_translation": "draft_complete",
+      "comparison": "arabic_witness_compared",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "page": 330,
+      "source": "read",
+      "arabic_transcription": "collated_ocr",
+      "french_translation": "draft_complete",
+      "comparison": "arabic_witness_compared",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "page": 331,
+      "source": "read",
+      "arabic_transcription": "collated_ocr",
+      "french_translation": "draft_complete",
+      "comparison": "arabic_witness_compared",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "page": 332,
+      "source": "read",
+      "arabic_transcription": "refrain_transcribed",
+      "french_translation": "draft_complete",
+      "comparison": "compared_with_previous_segment",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "caveats": [
+    "OCR arabe fortement dégradé pages 329-331.",
+    "Les pixels haute résolution du fac-similé n'ont pas pu être inspectés dans cette lecture.",
+    "Diacritiques normalisés ; validation indépendante en attente."
+  ],
+  "counts": {
+    "pages": 4,
+    "invocations": 6,
+    "refrains": 1
+  },
+  "application": {
+    "original_view": "not_integrated",
+    "french_view": "not_integrated",
+    "typescript": "not_run",
+    "rtl": "not_run",
+    "navigation": "not_run",
+    "selector": "not_run",
+    "regression": "not_run"
+  },
+  "preview": "not_deployed",
+  "apk": "indisponible"
+}
