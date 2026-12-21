@@ -1,0 +1,48 @@
+{
+  "work": "Al-Mudariyya",
+  "author_attribution": "الإمام البوصيري — al-Busiri",
+  "total_verses_primary_recension": 41,
+  "branch": "dev/mudariyya-verse-016-bridge-and-master-register-2026-12-21",
+  "units": {
+    "1-15": {
+      "source": "Al Bourda.docx + Markaz ul-Fuhum",
+      "source_status": "identified",
+      "arabic_transcription": "draft recorded in dev/mudariyya-verses-001-015-ar-fr-2026-12-21-2246",
+      "french_translation": "first draft recorded",
+      "comparison": "digital witnesses compared; printed facsimile pending",
+      "validation": "pending independent review",
+      "integration": "not integrated into Original/French reader",
+      "tests": "not run"
+    },
+    "16": {
+      "source": "Printed Burdat al-madih al-mubaraka wa-l-Qasida al-Mudariyya, p. 40 (PDF p. 43); Mashraba and Markaz ul-Fuhum",
+      "source_status": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first draft translated directly from Arabic",
+      "comparison": "Mashraba and Markaz digital witnesses concordant; page-image comparison pending",
+      "validation": "pending independent review",
+      "integration": "not integrated into Original/French reader",
+      "tests": "not run"
+    },
+    "17-41": {
+      "source": "Al-Bajuri Arabic commentary edition, printed pages 30-31; Markaz ul-Fuhum; Wikisource",
+      "source_status": "identified",
+      "arabic_transcription": "recorded in dev/mudariyya-verses-017-041-ar-fr-2026-12-17-1650",
+      "french_translation": "first draft for verses 17-41 recorded in that branch",
+      "comparison": "digital witnesses compared; print image review pending for flagged variants",
+      "validation": "pending independent review",
+      "integration": "not integrated into Original/French reader",
+      "tests": "not run"
+    }
+  },
+  "recension_notes": [
+    "Keep the 41-verse primary recension distinct from additional or alternate recitation variants 42-44.",
+    "Do not count a draft as validated or integrated.",
+    "Preserve source variants and uncertainty notes; do not silently normalize."
+  ],
+  "next_actions": [
+    "Collate verses 1-41 into one canonical reader dataset without duplicating existing drafts.",
+    "Resolve flagged readings against printed page images.",
+    "Only then update TypeScript corpus metadata and run RTL, navigation, language-selector, and regression tests."
+  ]
+}
