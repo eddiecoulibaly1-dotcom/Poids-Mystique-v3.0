@@ -1,0 +1,82 @@
+{
+  "book": "Al-Burda",
+  "canonical_verses": {
+    "from": 96,
+    "to": 100
+  },
+  "source": {
+    "file": "Al Bourda.docx",
+    "physical_page": 5,
+    "docx_labels": {
+      "96": 97,
+      "97": 98,
+      "98": 99,
+      "99": 100,
+      "100": 101
+    },
+    "secondary_witness": "Markaz ul-Fuhum — Al-Burda, section 6, displayed verses 96–100",
+    "numbering_note": "DOCX labels 97–101 map to canonical verses 96–100. Markaz interface numbering is one higher than the canonical numbering used by this corpus register.",
+    "facsimile_review": "pending"
+  },
+  "statuses": {
+    "source": "identified",
+    "arabic_transcription": "normalized_from_library_ocr_and_compared_with_vocalized_digital_witness",
+    "french_translation": "first_draft_from_arabic",
+    "comparison": "digital_witness_compared_facsimile_pending",
+    "validation": "pending_independent_review",
+    "integration": "not_integrated",
+    "tests": "not_run"
+  },
+  "verses": [
+    {
+      "verse": 96,
+      "source_status": "identified",
+      "arabic_transcription_status": "normalized_candidate",
+      "french_translation_status": "first_draft",
+      "comparison_status": "digital_witness_compared_facsimile_pending",
+      "validation_status": "pending",
+      "integration_status": "not_integrated",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 97,
+      "source_status": "identified",
+      "arabic_transcription_status": "normalized_candidate",
+      "french_translation_status": "first_draft",
+      "comparison_status": "digital_witness_compared_facsimile_pending",
+      "validation_status": "pending",
+      "integration_status": "not_integrated",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 98,
+      "source_status": "identified",
+      "arabic_transcription_status": "normalized_candidate",
+      "french_translation_status": "first_draft",
+      "comparison_status": "digital_witness_compared_facsimile_pending",
+      "validation_status": "pending",
+      "integration_status": "not_integrated",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 99,
+      "source_status": "identified",
+      "arabic_transcription_status": "normalized_candidate",
+      "french_translation_status": "first_draft",
+      "comparison_status": "digital_witness_compared_facsimile_pending",
+      "validation_status": "pending",
+      "integration_status": "not_integrated",
+      "tests_status": "not_run"
+    },
+    {
+      "verse": 100,
+      "source_status": "identified",
+      "arabic_transcription_status": "normalized_candidate",
+      "french_translation_status": "first_draft",
+      "comparison_status": "digital_witness_compared_facsimile_pending",
+      "validation_status": "pending",
+      "integration_status": "not_integrated",
+      "tests_status": "not_run"
+    }
+  ]
+}
