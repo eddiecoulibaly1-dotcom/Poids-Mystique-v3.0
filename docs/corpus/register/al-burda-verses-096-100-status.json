@@ -1,0 +1,74 @@
+{
+  "book": "Al-Burda",
+  "author": "Imam al-Būṣīrī",
+  "numbering": "poem verses 96-100",
+  "source": {
+    "title": "Mashraba — al-Burda",
+    "url": "https://www.mashraba.org/read/burda",
+    "accessed": "2026-12-22",
+    "basis": "Arabic text; English parallel deliberately not used as translation source"
+  },
+  "units": [
+    {
+      "verse": 96,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "first_draft_from_arabic",
+      "comparison": "digital_witness_compared",
+      "independent_validation": "pending",
+      "facsimile_review": "pending",
+      "reader_integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 97,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "first_draft_from_arabic",
+      "comparison": "digital_witness_compared",
+      "independent_validation": "pending",
+      "facsimile_review": "pending",
+      "reader_integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 98,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "first_draft_from_arabic",
+      "comparison": "digital_witness_compared",
+      "independent_validation": "pending",
+      "facsimile_review": "pending",
+      "reader_integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 99,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "first_draft_from_arabic",
+      "comparison": "digital_witness_compared",
+      "independent_validation": "pending",
+      "facsimile_review": "pending",
+      "reader_integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 100,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "first_draft_from_arabic",
+      "comparison": "digital_witness_compared",
+      "independent_validation": "pending",
+      "facsimile_review": "pending",
+      "reader_integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "caveats": [
+    "No print-facsimile collation was completed in this run.",
+    "No independent linguistic validation was completed.",
+    "The earlier claim that verses 96-100 had been committed was not supported by the queried current main tree or first 100 listed branches; this commit creates the auditable repository record.",
+    "This is a documentary addition, not an application reader integration."
+  ]
+}
