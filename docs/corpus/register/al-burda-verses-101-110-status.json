@@ -1,0 +1,22 @@
+{
+  "work": "Al-Burda",
+  "range": {"from": 101, "to": 110},
+  "source": {"status": "identified", "primary": "Mashraba", "control": "Markaz ul-Fuhum"},
+  "units": [
+    {"verse": 101, "source": "identified", "arabic_transcription": "drafted", "french_translation": "first_draft", "comparison": "variant_found", "validation": "pending", "integration": "not_integrated", "tests": "not_run"},
+    {"verse": 102, "source": "identified", "arabic_transcription": "drafted", "french_translation": "first_draft", "comparison": "pending_deeper_collation", "validation": "pending", "integration": "not_integrated", "tests": "not_run"},
+    {"verse": 103, "source": "identified", "arabic_transcription": "drafted", "french_translation": "first_draft", "comparison": "pending_deeper_collation", "validation": "pending", "integration": "not_integrated", "tests": "not_run"},
+    {"verse": 104, "source": "identified", "arabic_transcription": "drafted", "french_translation": "first_draft", "comparison": "pending_deeper_collation", "validation": "pending", "integration": "not_integrated", "tests": "not_run"},
+    {"verse": 105, "source": "identified", "arabic_transcription": "drafted", "french_translation": "first_draft", "comparison": "pending_deeper_collation", "validation": "pending", "integration": "not_integrated", "tests": "not_run"},
+    {"verse": 106, "source": "identified", "arabic_transcription": "drafted", "french_translation": "first_draft", "comparison": "pending_deeper_collation", "validation": "pending", "integration": "not_integrated", "tests": "not_run"},
+    {"verse": 107, "source": "identified", "arabic_transcription": "drafted", "french_translation": "first_draft", "comparison": "pending_deeper_collation", "validation": "pending", "integration": "not_integrated", "tests": "not_run"},
+    {"verse": 108, "source": "identified", "arabic_transcription": "drafted", "french_translation": "first_draft", "comparison": "pending_deeper_collation", "validation": "pending", "integration": "not_integrated", "tests": "not_run"},
+    {"verse": 109, "source": "identified", "arabic_transcription": "drafted", "french_translation": "first_draft", "comparison": "pending_deeper_collation", "validation": "pending", "integration": "not_integrated", "tests": "not_run"},
+    {"verse": 110, "source": "identified", "arabic_transcription": "drafted", "french_translation": "first_draft", "comparison": "pending_deeper_collation", "validation": "pending", "integration": "not_integrated", "tests": "not_run"}
+  ],
+  "notes": [
+    "Verse 101 has a substantive variant between Mashraba and Markaz; preserve both readings pending printed-source collation.",
+    "Translation was made from Arabic, not from the English rendering.",
+    "Bajuri commentary remains tracked separately; this lot does not claim commentary integration."
+  ]
+}
