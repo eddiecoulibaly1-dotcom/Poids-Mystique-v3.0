@@ -1,0 +1,14 @@
+{
+  "work": "Duʿāʾ al-Jawshan al-Kabīr",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "source_pdf_pages": [337, 338, 339, 340],
+  "sections": [{"section": 60, "pages": [337,338]}, {"section": 61, "pages": [339,340]}],
+  "entries": [
+    {"page":337,"source":"confirmed","arabic_transcription":"facsimile-read","french_translation":"first-pass-complete","comparison":"pending","validation":"pending","integration":"not-integrated","tests":"not-run"},
+    {"page":338,"source":"confirmed","arabic_transcription":"facsimile-read","french_translation":"first-pass-complete","comparison":"pending","validation":"pending","integration":"not-integrated","tests":"not-run"},
+    {"page":339,"source":"confirmed","arabic_transcription":"facsimile-read","french_translation":"first-pass-complete","comparison":"pending","validation":"pending","integration":"not-integrated","tests":"not-run"},
+    {"page":340,"source":"confirmed","arabic_transcription":"facsimile-read","french_translation":"first-pass-complete","comparison":"pending","validation":"pending","integration":"not-integrated","tests":"not-run"}
+  ],
+  "method_note": "Arabic transcribed from rendered PDF page images. Printed English translation and transliteration were not used as the translation source.",
+  "validation_note": "All four entries remain first-pass drafts pending independent collation and validation."
+}
