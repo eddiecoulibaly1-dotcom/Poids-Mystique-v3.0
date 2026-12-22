@@ -1,0 +1,19 @@
+{
+  "work": "Al-Burda",
+  "witness": "Mashraba Qasida al-Burda",
+  "consulted_at": "2026-12-22",
+  "numbering": "121-130 as displayed by witness; site also reports standard count one lower",
+  "verses": {
+    "121": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"digital_witness_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "122": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"digital_witness_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "123": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"lexical_choice_qarm_pending","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "124": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"digital_witness_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "125": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"digital_witness_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "126": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"digital_witness_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "127": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"commentary_check_pending","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "128": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"digital_witness_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "129": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"lexical nuance pending","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "130": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"image and lexicon check pending","validation":"pending","integration":"not_integrated","tests":"not_run"}
+  },
+  "scope_note": "This is a documentary draft from one digital Arabic witness, not a critical edition and not a completed al-Bajuri commentary translation."
+}
