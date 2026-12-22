@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "work": "Al-Burda",
+  "segment": "additional-verses-A1-A7",
+  "source": {
+    "file": "Al Bourda.docx",
+    "library_file_id": "file_0000000046fc8210abec17c5acd51bc3",
+    "extraction_page": 7,
+    "source_label": "الأبيات الملحقة في بعض النسخ",
+    "status": "located_extracted_text"
+  },
+  "verses": {
+    "1": {
+      "source": "readable_extracted_text",
+      "arabicTranscription": "provisional_transcription_facsimile_pending",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "2": {
+      "source": "readable_extracted_text",
+      "arabicTranscription": "provisional_transcription_facsimile_pending",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "3": {
+      "source": "readable_extracted_text",
+      "arabicTranscription": "provisional_transcription_facsimile_pending",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "4": {
+      "source": "readable_extracted_text",
+      "arabicTranscription": "provisional_transcription_facsimile_pending",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "5": {
+      "source": "readable_extracted_text",
+      "arabicTranscription": "provisional_transcription_facsimile_pending",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "6": {
+      "source": "readable_extracted_text",
+      "arabicTranscription": "provisional_transcription_facsimile_pending",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "7": {
+      "source": "readable_extracted_text",
+      "arabicTranscription": "provisional_transcription_facsimile_pending",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  },
+  "totals": {
+    "source": 7,
+    "arabicTranscribedProvisional": 7,
+    "frenchDrafted": 7,
+    "compared": 0,
+    "validated": 0,
+    "integrated": 0,
+    "testsPassed": 0
+  },
+  "notes": [
+    "Vers additionnels annoncés comme présents dans certaines versions; garder séparés du corps principal.",
+    "Le vers A7 indique textuellement 160 vers; ne pas harmoniser silencieusement ce décompte avec les autres traditions."
+  ],
+  "updatedAt": "2026-12-22"
+}
