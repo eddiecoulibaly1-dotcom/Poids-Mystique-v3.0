@@ -1,5 +1,5 @@
 export type CorpusBook = {
-  id: 'barhout' | 'idrisiyya' | 'burda' | 'ajnas' | 'jawshan' | 'toukhi';
+  id: 'barhout' | 'idrisiyya' | 'burda' | 'ajnas' | 'jawshan' | 'toukhi' | 'solution18572';
   title: string;
   subtitle: string;
   pages: number | null;
@@ -34,34 +34,44 @@ export const CORPUS: CorpusBook[] = [
   },
   {
     id: 'burda',
-    title: 'Al-Bourda — Cheikh Samba Diagne',
-    subtitle: 'La Bourdah',
+    title: 'Al-Burda — Imam al-Būṣīrī',
+    subtitle: 'الكواكب الدرية في مدح خير البرية',
     pages: 87,
-    source: '87 images de pages repérées dans le dépôt Miftah-al-huruf. Leur transfert dans Poids Mystique reste à effectuer.',
+    source: 'Le témoin Library Al Bourda.docx attribue le poème à l’imam al-Būṣīrī. Les 87 images repérées dans Miftah-al-huruf restent à transférer ; les 73 pages du témoin éditorial ne sont pas encore embarquées ici.',
     available: false
   },
   {
     id: 'ajnas',
     title: 'Kitāb al-Ajnās',
     subtitle: 'كتاب الأجناس',
-    pages: null,
-    source: 'Ouvrage répertorié dans le corpus convenu. Le document original reste à intégrer.',
+    pages: 150,
+    source: 'Fichier source déclaré : کتاب_الاجناس__arbic.pdf. Original à intégrer ; aucune page n’est encore embarquée.',
+    file: 'کتاب_الاجناس__arbic.pdf',
     available: false
   },
   {
     id: 'jawshan',
     title: 'Duʿāʾ al-Jawshan al-Kabīr',
     subtitle: 'الجوشن الكبير',
-    pages: null,
-    source: 'Ouvrage répertorié dans le corpus convenu. Le document original reste à intégrer.',
+    pages: 566,
+    source: 'Fichier source Library retrouvé : Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf. La transcription et la traduction doivent être établies depuis l’arabe ; aucune page n’est encore embarquée.',
+    file: 'Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf',
     available: false
   },
   {
     id: 'toukhi',
-    title: 'Toukhi — Utilisation des lettres et guérisons',
-    subtitle: 'Document de référence',
-    pages: null,
-    source: 'Ouvrage répertorié dans le corpus convenu. Le document original reste à intégrer.',
+    title: 'Toukhi',
+    subtitle: 'Document arabe scanné',
+    pages: 36,
+    source: 'PDF arabe scanné de 36 pages déclaré dans le corpus ; fichier original à récupérer et à intégrer.',
+    available: false
+  },
+  {
+    id: 'solution18572',
+    title: 'Livre Solution 18572',
+    subtitle: 'Auteur : Inconnu',
+    pages: 150,
+    source: 'PDF arabe scanné de 150 pages déclaré dans le corpus ; auteur conservé comme Inconnu. Fichier original à récupérer et à intégrer.',
     available: false
   }
 ];
