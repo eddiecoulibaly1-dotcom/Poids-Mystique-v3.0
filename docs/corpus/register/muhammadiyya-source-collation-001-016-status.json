@@ -1,0 +1,39 @@
+{
+  "work": "Al-Muhammadiyya",
+  "source": {
+    "file": "Al Bourda.docx",
+    "library_file_id": "file_0000000046fc8210abec17c5acd51bc3",
+    "pages_read": [9, 10],
+    "page_images_available": false,
+    "source_status": "identified_and_text_extraction_read"
+  },
+  "segments": {
+    "1": {"source":"readable_extraction","arabic_transcription":"provisional_readable","french_translation":"revised_first_draft","comparison":"single_extraction_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "2": {"source":"readable_but_corrupt_extraction","arabic_transcription":"uncertain","french_translation":"held_pending_source","comparison":"pending_facsimile_or_independent_witness","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "3": {"source":"readable_extraction","arabic_transcription":"provisional_readable","french_translation":"revised_first_draft","comparison":"single_extraction_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "4": {"source":"readable_extraction","arabic_transcription":"provisional_readable","french_translation":"revised_first_draft","comparison":"single_extraction_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "5": {"source":"readable_extraction","arabic_transcription":"provisional_readable","french_translation":"revised_first_draft","comparison":"single_extraction_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "6": {"source":"readable_extraction","arabic_transcription":"provisional_readable","french_translation":"revised_first_draft","comparison":"single_extraction_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "7": {"source":"readable_extraction","arabic_transcription":"provisional_readable","french_translation":"revised_first_draft","comparison":"single_extraction_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "8": {"source":"partially_corrupt_extraction","arabic_transcription":"uncertain_second_hemistich","french_translation":"first_hemistich_only_pending","comparison":"pending_facsimile_or_independent_witness","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "9": {"source":"readable_extraction","arabic_transcription":"provisional_readable","french_translation":"revised_first_draft","comparison":"single_extraction_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "10": {"source":"readable_extraction","arabic_transcription":"provisional_readable","french_translation":"revised_first_draft","comparison":"single_extraction_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "11": {"source":"readable_extraction","arabic_transcription":"provisional_readable","french_translation":"revised_first_draft","comparison":"single_extraction_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "12": {"source":"readable_extraction","arabic_transcription":"provisional_readable","french_translation":"revised_first_draft","comparison":"single_extraction_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "13": {"source":"corrupt_second_hemistich","arabic_transcription":"uncertain_second_hemistich","french_translation":"first_hemistich_only_pending","comparison":"pending_facsimile_or_independent_witness","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "14": {"source":"corrupt_first_hemistich","arabic_transcription":"uncertain_verb_and_wording","french_translation":"second_hemistich_only_pending","comparison":"pending_facsimile_or_independent_witness","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "15": {"source":"readable_extraction","arabic_transcription":"provisional_readable","french_translation":"revised_first_draft","comparison":"single_extraction_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
+    "16": {"source":"readable_extraction","arabic_transcription":"provisional_readable","french_translation":"revised_first_draft","comparison":"single_extraction_only","validation":"pending","integration":"not_integrated","tests":"not_run"}
+  },
+  "totals": {
+    "source_identified": 16,
+    "arabic_readable_provisional": 12,
+    "arabic_uncertain": 4,
+    "french_revised_or_held": 16,
+    "independently_compared": 0,
+    "validated": 0,
+    "integrated": 0,
+    "tests_passed": 0
+  },
+  "updated_at": "2026-12-22"
+}
