@@ -1,0 +1,60 @@
+{
+  "work": "Al-Mudariyya",
+  "primary_recension_verses": 41,
+  "author_attribution": "الإمام البوصيري — al-Būṣīrī (attribution des témoins consultés)",
+  "canonical_index": "docs/corpus/mudariyya/README.md",
+  "updated_at": "2026-12-22",
+  "segments": {
+    "1-15": {
+      "source": "Al Bourda.docx; Markaz ul-Fuhum",
+      "source_status": "identified",
+      "arabic_transcription_status": "draft_recorded",
+      "french_translation_status": "draft_recorded_directly_from_arabic",
+      "comparison_status": "digital_witnesses_compared; printed_facsimile_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "not_integrated",
+      "tests_status": "not_run",
+      "uncertainties": [2, 4, 14]
+    },
+    "16": {
+      "source": "Printed edition p. 40 / PDF p. 43; Mashraba; Markaz ul-Fuhum",
+      "source_status": "identified",
+      "arabic_transcription_status": "draft_recorded",
+      "french_translation_status": "draft_recorded_directly_from_arabic",
+      "comparison_status": "digital_witnesses_compared; page_image_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "not_integrated",
+      "tests_status": "not_run",
+      "uncertainties": []
+    },
+    "17-41": {
+      "source": "Al-Bājūrī Arabic commentary edition pp. 30–31; Markaz ul-Fuhum; Wikisource",
+      "source_status": "identified",
+      "arabic_transcription_status": "draft_recorded",
+      "french_translation_status": "draft_recorded_directly_from_arabic",
+      "comparison_status": "digital_witnesses_compared; printed_facsimile_pending",
+      "validation_status": "pending_independent_review",
+      "integration_status": "not_integrated",
+      "tests_status": "not_run",
+      "uncertainties": [18, 31, 33, 39, 40]
+    }
+  },
+  "additional_recensions": {
+    "42-44": {
+      "status": "tracked_separately",
+      "must_not_be_counted_as_primary_41_verse_recension": true
+    }
+  },
+  "totals": {
+    "source_identified": 41,
+    "arabic_first_draft": 41,
+    "french_first_draft": 41,
+    "independently_validated": 0,
+    "integrated_into_original_french_reader": 0
+  },
+  "next_actions": [
+    "Collate all flagged readings against the printed page images.",
+    "Obtain independent review of the Arabic transcription and French translation.",
+    "Only after validation, integrate the 41 verses in the Original/French reader and run RTL, navigation, selector, and regression tests."
+  ]
+}
