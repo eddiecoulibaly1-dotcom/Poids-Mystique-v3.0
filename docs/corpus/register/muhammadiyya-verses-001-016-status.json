@@ -1,0 +1,37 @@
+{
+  "work": "Al-Muhammadiyya",
+  "source": {
+    "file": "Al Bourda.docx",
+    "library_ref": "file_0000000046fc8210abec17c5acd51bc3",
+    "extracted_part": 4,
+    "extracted_pages": [9, 10],
+    "source_status": "identified_text_extraction_facsimile_review_pending"
+  },
+  "verse_count": 16,
+  "segments": {
+    "1-16": {
+      "arabic_transcription_status": "first_draft_with_uncertain_ocr_readings",
+      "french_translation_status": "first_draft_translated_from_arabic",
+      "comparison_status": "pending_printed_page_images_and_independent_witness",
+      "validation_status": "pending",
+      "integration_status": "not_integrated",
+      "tests_status": "not_run",
+      "uncertain_verses": [2, 8, 13, 14],
+      "notes": [
+        "Verse 14 Arabic restoration is provisional and must be checked against the page image.",
+        "Do not count any verse as validated or integrated.",
+        "Preserve exact work title Al-Muhammadiyya and 16-verse structure."
+      ]
+    }
+  },
+  "totals": {
+    "source_identified": 16,
+    "arabic_first_draft": 16,
+    "french_first_draft": 16,
+    "compared": 0,
+    "validated": 0,
+    "integrated": 0,
+    "tests_passed": 0
+  },
+  "updated_at": "2026-12-22"
+}
