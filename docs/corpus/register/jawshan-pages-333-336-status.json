@@ -1,0 +1,55 @@
+{
+  "work": "Duʿāʾ al-Jawshan al-Kabīr",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "source_pdf_pages": [
+    333,
+    334,
+    335,
+    336
+  ],
+  "section": 60,
+  "entries": [
+    {
+      "page": 333,
+      "source": "confirmed",
+      "arabic_transcription": "first-pass-complete",
+      "french_translation": "first-pass-complete",
+      "comparison": "pending",
+      "validation": "pending",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "page": 334,
+      "source": "confirmed",
+      "arabic_transcription": "provisional-reading",
+      "french_translation": "provisional",
+      "comparison": "pending",
+      "validation": "pending",
+      "integration": "not-integrated",
+      "tests": "not-run",
+      "uncertainty": "كالئ / construction من استكلاه"
+    },
+    {
+      "page": 335,
+      "source": "confirmed",
+      "arabic_transcription": "first-pass-complete",
+      "french_translation": "first-pass-complete",
+      "comparison": "pending",
+      "validation": "pending",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "page": 336,
+      "source": "confirmed",
+      "arabic_transcription": "first-pass-complete",
+      "french_translation": "first-pass-complete",
+      "comparison": "pending",
+      "validation": "pending",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    }
+  ],
+  "note": "Arabic read from page images; English printed translation was not used as source."
+}
