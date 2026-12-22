@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "work": "Al-Mudariyya",
+  "segment": "verses-001-010",
+  "source": {
+    "file": "Al Bourda.docx",
+    "library_file_id": "file_0000000046fc8210abec17c5acd51bc3",
+    "extraction_page": 8,
+    "status": "located_extracted_text"
+  },
+  "verses": {
+    "1": {
+      "source": "located",
+      "arabicTranscription": "provisional",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "2": {
+      "source": "located",
+      "arabicTranscription": "provisional_ocr_uncertain",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "3": {
+      "source": "located",
+      "arabicTranscription": "provisional",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "4": {
+      "source": "located",
+      "arabicTranscription": "provisional_ocr_uncertain",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "5": {
+      "source": "located",
+      "arabicTranscription": "provisional",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "6": {
+      "source": "located",
+      "arabicTranscription": "provisional_ocr_uncertain",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "7": {
+      "source": "located",
+      "arabicTranscription": "provisional",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "8": {
+      "source": "located",
+      "arabicTranscription": "provisional_ocr_uncertain",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "9": {
+      "source": "located",
+      "arabicTranscription": "provisional",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "10": {
+      "source": "located",
+      "arabicTranscription": "provisional_ocr_uncertain",
+      "frenchTranslation": "first_draft_from_arabic",
+      "comparison": "pending_parallel_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  },
+  "totals": {
+    "source": 10,
+    "arabicTranscribedProvisional": 10,
+    "frenchDrafted": 10,
+    "compared": 0,
+    "validated": 0,
+    "integrated": 0,
+    "testsPassed": 0
+  },
+  "notes": [
+    "Lot limité aux vers 1–10 ; ne pas marquer les vers 11–41 comme traités.",
+    "Les segments OCR incertains restent signalés dans le texte et ne sont pas complétés par conjecture."
+  ],
+  "updatedAt": "2026-12-22"
+}
