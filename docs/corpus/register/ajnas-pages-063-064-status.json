@@ -1,0 +1,46 @@
+{
+  "work": "Kitāb al-Ajnās",
+  "source_file": "کتاب_الاجناس__arbic.pdf",
+  "source_file_id": "file_000000008090824384ce16fdb0227291",
+  "physical_pdf_pages_reported_by_pdfinfo": 200,
+  "user_expected_pages": 150,
+  "pagination_note": "Conflict unresolved; preserve physical PDF page numbers and printed folios.",
+  "batch": "63-64",
+  "source_status": {
+    "pdf_pages_63_64": "identified_and_visually_examined",
+    "page_images": "rendered_at_300_dpi",
+    "text_extraction": "no_usable_text"
+  },
+  "units": {
+    "pdf_page_63": {
+      "printed_folio": 63,
+      "arabic_transcription": "draft_from_facsimile",
+      "french_translation": "draft_from_arabic",
+      "comparison": "pending_second_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "uncertainties": ["proper names in the list of auxiliary beings", "name read as صفة بن داس الهندي", "repeated or corrupted phrase in the inscription instructions", "invocation continues on the next page"]
+    },
+    "pdf_page_64": {
+      "printed_folio": 64,
+      "arabic_transcription": "draft_from_facsimile",
+      "french_translation": "draft_from_arabic",
+      "comparison": "pending_second_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "uncertainties": ["diagram lettering not safely legible", "spiritual arrangement formula abbreviated with ellipsis in source", "name مهمائيل vocalization pending", "invocation continues on PDF page 65"]
+    }
+  },
+  "counts": {
+    "pages_processed_this_batch": 2,
+    "pages_arabic_transcribed_draft": 2,
+    "pages_french_translated_draft": 2,
+    "pages_compared": 0,
+    "pages_validated": 0,
+    "pages_integrated": 0,
+    "tests_passed": 0
+  },
+  "next_action": "Continue with PDF pages 65-66 after checking existing branch/register state; transcribe the continuation of استنزال الخاتم and inspect the diagram continuation from Arabic page images."
+}
