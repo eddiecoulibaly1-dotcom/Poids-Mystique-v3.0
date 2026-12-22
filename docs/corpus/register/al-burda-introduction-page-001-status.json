@@ -1,0 +1,15 @@
+{
+  "work": "Al-Burda — page de présentation et introduction",
+  "source": {"status":"identified","file":"Al Bourda.docx","library_extracted_page":1},
+  "arabic_transcription": {"status":"draft_recorded","facsimile_comparison":"pending"},
+  "french_translation": {"status":"draft_complete","translated_from":"Arabic source text"},
+  "comparison": {"status":"partial","pending":["printed page image","place-name spelling","biographical date of al-Bajuri"]},
+  "validation": {"status":"pending_independent_review"},
+  "integration": {"status":"not_integrated","views":["Original","Français"]},
+  "tests": {"status":"not_run","required":["TypeScript keys/separators","RTL","navigation","language selector","regression"]},
+  "uncertainties": [
+    {"item":"Al-Bajuri birth year","status":"unreadable_or_corrupted_in_extraction","policy":"do not infer"},
+    {"item":"Bahshim place-name","status":"needs_facsimile_confirmation"}
+  ],
+  "next_actions": ["Compare this page with its printed facsimile","Continue the source commentary in page order","Only integrate after independent validation"]
+}
