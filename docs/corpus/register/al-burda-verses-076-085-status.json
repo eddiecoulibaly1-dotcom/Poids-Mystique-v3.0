@@ -1,0 +1,120 @@
+{
+  "work": "Al-Burda",
+  "segment": "verses-076-085",
+  "source": {
+    "file": "Al Bourda.docx",
+    "surface": "Library",
+    "status": "identified_extracted_text_available",
+    "image_collation": "pending"
+  },
+  "items": [
+    {
+      "verse": 76,
+      "source": "identified",
+      "arabic_transcription": "draft_normalized_from_library_extraction",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "pending_printed_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 77,
+      "source": "identified",
+      "arabic_transcription": "draft_normalized_from_library_extraction",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "pending_printed_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 78,
+      "source": "identified",
+      "arabic_transcription": "draft_normalized_from_library_extraction",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "pending_printed_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 79,
+      "source": "identified",
+      "arabic_transcription": "draft_normalized_from_library_extraction",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "pending_printed_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 80,
+      "source": "identified",
+      "arabic_transcription": "draft_normalized_from_library_extraction",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "pending_printed_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 81,
+      "source": "identified",
+      "arabic_transcription": "draft_normalized_from_library_extraction",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "pending_printed_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 82,
+      "source": "identified",
+      "arabic_transcription": "draft_normalized_from_library_extraction",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "pending_printed_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 83,
+      "source": "identified",
+      "arabic_transcription": "draft_normalized_from_library_extraction",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "pending_printed_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 84,
+      "source": "identified",
+      "arabic_transcription": "draft_normalized_from_library_extraction",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "pending_printed_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 85,
+      "source": "identified",
+      "arabic_transcription": "draft_normalized_from_library_extraction",
+      "french_translation": "draft_translated_from_arabic",
+      "comparison": "pending_printed_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "blockers": [
+    "OCR/encoding degradation; printed page images not yet collated",
+    "Verses 76, 78, 79, 81 and 84 contain lexical or syntactic readings requiring printed-witness review"
+  ],
+  "branch": "dev/burda-verses-076-085-ar-fr-library-witness-2026-12-22-2350",
+  "production_touched": false,
+  "main_touched": false,
+  "release_touched": false
+}
