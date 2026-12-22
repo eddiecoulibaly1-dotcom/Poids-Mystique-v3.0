@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-22",
+  "scope": "catalogue-source-audit",
+  "statusLegend": ["not_started", "located", "draft", "needs_comparison", "validated", "integrated", "tested", "blocked"],
+  "books": {
+    "al-burda": {
+      "source": {"status": "located", "reference": "Library: Al Bourda.docx", "extent": "witness states 73 pages; repository also records 87 page images in Miftah-al-huruf"},
+      "arabicTranscription": {"status": "draft", "extent": "poem text and additional verses present in Library transcription; page-image collation outstanding"},
+      "frenchTranslation": {"status": "draft", "extent": "multiple development branches; no complete validation"},
+      "comparison": {"status": "needs_comparison"},
+      "validation": {"status": "not_started"},
+      "integration": {"status": "not_started"},
+      "tests": {"status": "not_started"}
+    },
+    "al-mudariyya": {
+      "source": {"status": "located", "reference": "Library: Al Bourda.docx", "extent": "41 verses"},
+      "arabicTranscription": {"status": "draft", "extent": "41 verses documented; variants still require collation"},
+      "frenchTranslation": {"status": "draft", "extent": "41 verses documented; not independently validated"},
+      "comparison": {"status": "needs_comparison"},
+      "validation": {"status": "not_started"},
+      "integration": {"status": "not_started"},
+      "tests": {"status": "not_started"}
+    },
+    "al-muhammadiyya": {
+      "source": {"status": "located", "reference": "Library: Al Bourda.docx, extracted page 9", "extent": "16 verses; extracted text has RTL/OCR corruption"},
+      "arabicTranscription": {"status": "draft", "extent": "16 verses; readings 2, 8, 13, 14 require facsimile or independent witness"},
+      "frenchTranslation": {"status": "draft", "extent": "16 first-draft translations"},
+      "comparison": {"status": "needs_comparison"},
+      "validation": {"status": "not_started"},
+      "integration": {"status": "not_started"},
+      "tests": {"status": "not_started"}
+    },
+    "kitab-al-ajnas": {
+      "source": {"status": "blocked", "reference": "کتاب_الاجناس__arbic.pdf", "extent": "150 pages declared; exact Library file not returned in this search"},
+      "arabicTranscription": {"status": "not_started"},
+      "frenchTranslation": {"status": "not_started"},
+      "comparison": {"status": "not_started"},
+      "validation": {"status": "not_started"},
+      "integration": {"status": "not_started"},
+      "tests": {"status": "not_started"}
+    },
+    "jawshan-al-kabir": {
+      "source": {"status": "located", "reference": "Library: Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf", "extent": "566 pages declared; PDF found, Arabic OCR has corruption"},
+      "arabicTranscription": {"status": "not_started"},
+      "frenchTranslation": {"status": "not_started"},
+      "comparison": {"status": "not_started"},
+      "validation": {"status": "not_started"},
+      "integration": {"status": "not_started"},
+      "tests": {"status": "not_started"},
+      "translationRule": "Translate from Arabic source, never via the English column."
+    },
+    "toukhi": {
+      "source": {"status": "blocked", "reference": "Arabic scanned PDF, 36 pages declared", "extent": "exact Library file not returned in this search"},
+      "arabicTranscription": {"status": "not_started"},
+      "frenchTranslation": {"status": "not_started"},
+      "comparison": {"status": "not_started"},
+      "validation": {"status": "not_started"},
+      "integration": {"status": "not_started"},
+      "tests": {"status": "not_started"}
+    },
+    "livre-solution-18572": {
+      "title": "Livre Solution 18572",
+      "author": "Inconnu",
+      "source": {"status": "blocked", "reference": "Arabic scanned PDF, 150 pages declared", "extent": "exact Library file not returned in this search"},
+      "arabicTranscription": {"status": "not_started"},
+      "frenchTranslation": {"status": "not_started"},
+      "comparison": {"status": "not_started"},
+      "validation": {"status": "not_started"},
+      "integration": {"status": "not_started"},
+      "tests": {"status": "not_started"}
+    }
+  }
+}
