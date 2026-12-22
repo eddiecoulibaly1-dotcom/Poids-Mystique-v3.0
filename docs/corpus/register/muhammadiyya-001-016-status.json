@@ -1,0 +1,166 @@
+{
+  "work": "Al-Muhammadiyya",
+  "author_attribution": "Tradition et éditions modernes : Imam Sharaf al-Din al-Busiri; réserve bibliographique documentée par Mashraba",
+  "total_verses": 16,
+  "meter": "al-Basit",
+  "rhyme": "mimiyya",
+  "source_status": "identified",
+  "arabic_transcription": "16/16 transcribed from Arabic witness Markaz ul-Fuhum; compared against Library transcription; facsimile check pending",
+  "french_translation": "16/16 first draft translated directly from Arabic",
+  "comparison": "digital witnesses compared; variants/uncertainties flagged at verses 5, 8, 13; printed witness image review pending",
+  "validation": "pending independent review",
+  "integration": "not integrated into Original/French reader",
+  "tests": "not run",
+  "verses": {
+    "1": {
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first_draft",
+      "comparison": "digital_witnesses_compared",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "2": {
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first_draft",
+      "comparison": "digital_witnesses_compared",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "3": {
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first_draft",
+      "comparison": "digital_witnesses_compared",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "4": {
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first_draft",
+      "comparison": "digital_witnesses_compared",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "5": {
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first_draft",
+      "comparison": "variant_or_syntax_review_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "6": {
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first_draft",
+      "comparison": "digital_witnesses_compared",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "7": {
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first_draft",
+      "comparison": "digital_witnesses_compared",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "8": {
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first_draft",
+      "comparison": "variant_or_syntax_review_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "9": {
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first_draft",
+      "comparison": "digital_witnesses_compared",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "10": {
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first_draft",
+      "comparison": "digital_witnesses_compared",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "11": {
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first_draft",
+      "comparison": "digital_witnesses_compared",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "12": {
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first_draft",
+      "comparison": "digital_witnesses_compared",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "13": {
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first_draft",
+      "comparison": "variant_or_syntax_review_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "14": {
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first_draft",
+      "comparison": "digital_witnesses_compared",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "15": {
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first_draft",
+      "comparison": "digital_witnesses_compared",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "16": {
+      "source": "identified",
+      "arabic_transcription": "transcribed",
+      "french_translation": "first_draft",
+      "comparison": "digital_witnesses_compared",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  },
+  "next_actions": [
+    "Check the source document's page image and resolve readings at verses 5, 8, 13",
+    "Obtain/compare a printed Arabic facsimile",
+    "Integrate the bilingual 16-verse dataset into Original/French reader",
+    "Run TypeScript, RTL, navigation, language selector and regression tests"
+  ]
+}
