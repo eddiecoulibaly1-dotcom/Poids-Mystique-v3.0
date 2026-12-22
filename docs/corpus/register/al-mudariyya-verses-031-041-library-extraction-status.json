@@ -1,0 +1,141 @@
+{
+  "work": "Al-Mudariyya",
+  "range": "31-41",
+  "source": {
+    "name": "Al Bourda.docx",
+    "surface": "Library",
+    "extracted_document_page": 9,
+    "total_extracted_pages": 10,
+    "kind": "DOCX text extraction / OCR",
+    "facsimile_compared": false
+  },
+  "status": {
+    "source": "identified",
+    "arabic_transcription": "provisional_extracted_reading_recorded",
+    "french_translation": "first_draft_translated_from_arabic",
+    "comparison": "printed_facsimile_pending",
+    "validation": "pending_independent_review",
+    "integration": "not_integrated",
+    "tests": "not_run"
+  },
+  "verse_status": {
+    "31": {
+      "source": "identified",
+      "arabic": "provisional",
+      "french": "first_draft",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "32": {
+      "source": "identified",
+      "arabic": "provisional",
+      "french": "first_draft",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "33": {
+      "source": "identified",
+      "arabic": "provisional",
+      "french": "first_draft",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "34": {
+      "source": "identified",
+      "arabic": "provisional",
+      "french": "first_draft",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "35": {
+      "source": "identified",
+      "arabic": "provisional",
+      "french": "first_draft",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "36": {
+      "source": "identified",
+      "arabic": "provisional",
+      "french": "first_draft",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "37": {
+      "source": "identified",
+      "arabic": "provisional",
+      "french": "first_draft",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "38": {
+      "source": "identified",
+      "arabic": "provisional",
+      "french": "first_draft",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "39": {
+      "source": "identified",
+      "arabic": "provisional",
+      "french": "first_draft",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "40": {
+      "source": "identified",
+      "arabic": "provisional",
+      "french": "first_draft",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "41": {
+      "source": "identified",
+      "arabic": "provisional",
+      "french": "first_draft",
+      "comparison": "pending_facsimile",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  },
+  "uncertainties": [
+    31,
+    33,
+    37,
+    39,
+    40
+  ],
+  "notes": [
+    "Verse 31 OCR phrase 'لها أخلاق ضائقة' is semantically anomalous; preserve raw reading pending image.",
+    "Verse 33 construction 'ومن جلالة' uncertain.",
+    "Verse 37 first word read 'وجد' uncertain.",
+    "Verse 39 name sequence requires printed witness check.",
+    "Verse 40 closing phrase requires printed witness check."
+  ],
+  "next_actions": [
+    "Inspect original page image for verses 31-41.",
+    "Resolve marked readings without conjectural silent emendation.",
+    "Independent Arabic/French review before reader integration."
+  ]
+}
