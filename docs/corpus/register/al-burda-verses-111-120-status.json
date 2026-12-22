@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "work": "Al-Burda",
+  "witnessNumbering": "Al Bourda.docx Library numbering",
+  "range": {
+    "from": 111,
+    "to": 120
+  },
+  "source": {
+    "primary": "Al Bourda.docx, extracted page 6/10",
+    "controls": [
+      "Markaz ul-Fuhum",
+      "Diwan Library",
+      "Salawat.com"
+    ],
+    "source_image_validation": "unavailable"
+  },
+  "units": [
+    {
+      "verse": 111,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "first_draft_from_arabic",
+      "comparison": "cross_witness_review_started",
+      "validation": "pending_independent_and_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 112,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "first_draft_from_arabic",
+      "comparison": "variant_recorded",
+      "validation": "pending_independent_and_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 113,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "first_draft_from_arabic",
+      "comparison": "grammatical_wordplay_recorded",
+      "validation": "pending_independent_and_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 114,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "first_draft_from_arabic",
+      "comparison": "syntax_pending",
+      "validation": "pending_independent_and_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 115,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "first_draft_from_arabic",
+      "comparison": "cross_witness_review_started",
+      "validation": "pending_independent_and_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 116,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "first_draft_from_arabic",
+      "comparison": "cross_witness_review_started",
+      "validation": "pending_independent_and_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 117,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "first_draft_from_arabic",
+      "comparison": "cross_witness_review_started",
+      "validation": "pending_independent_and_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 118,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "first_draft_from_arabic",
+      "comparison": "cross_witness_review_started",
+      "validation": "pending_independent_and_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 119,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "first_draft_from_arabic",
+      "comparison": "cross_witness_review_started",
+      "validation": "pending_independent_and_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 120,
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_arabic_witness",
+      "french_translation": "first_draft_from_arabic",
+      "comparison": "cross_witness_review_started",
+      "validation": "pending_independent_and_image_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "notes": [
+    "Numbering follows Al Bourda.docx; some public witnesses number the same sequence with an offset.",
+    "Verse 112: Library/Diwan/Salawat read من الدنو; Markaz ul-Fuhum search result reads من الثغور. Both are preserved as a variant.",
+    "Verse 113 preserves the grammatical wordplay خفض/رفع.",
+    "No English translation was used as an intermediary.",
+    "Bajuri commentary is tracked separately and is not claimed as integrated."
+  ],
+  "application": {
+    "typecheck": "not_run",
+    "rtl_navigation": "not_run",
+    "language_selector": "not_run",
+    "regression": "not_run",
+    "preview": "not_deployed",
+    "apk": "unavailable"
+  }
+}
