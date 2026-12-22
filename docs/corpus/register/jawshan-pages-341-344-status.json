@@ -1,0 +1,70 @@
+{
+  "work": "Duʿāʾ al-Jawshan al-Kabīr",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "source_pdf_pages": [
+    341,
+    342,
+    343,
+    344
+  ],
+  "sections": [
+    {
+      "section": 61,
+      "pages": [
+        341,
+        342
+      ]
+    },
+    {
+      "section": 62,
+      "pages": [
+        343,
+        344
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "page": 341,
+      "source": "confirmed",
+      "arabic_transcription": "facsimile-read",
+      "french_translation": "first-pass-complete",
+      "comparison": "lexical-collation-pending",
+      "validation": "pending",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "page": 342,
+      "source": "confirmed",
+      "arabic_transcription": "facsimile-read",
+      "french_translation": "first-pass-complete",
+      "comparison": "pending",
+      "validation": "pending",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "page": 343,
+      "source": "confirmed",
+      "arabic_transcription": "facsimile-read",
+      "french_translation": "first-pass-complete",
+      "comparison": "pending",
+      "validation": "pending",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    },
+    {
+      "page": 344,
+      "source": "confirmed",
+      "arabic_transcription": "facsimile-read",
+      "french_translation": "first-pass-complete",
+      "comparison": "pending",
+      "validation": "pending",
+      "integration": "not-integrated",
+      "tests": "not-run"
+    }
+  ],
+  "method_note": "Arabic transcribed from rendered PDF page images. Printed English translation and transliteration were not used as translation sources.",
+  "validation_note": "All four entries remain first-pass drafts. Page 341 has an additional lexical uncertainty for فاتق/راتق."
+}
