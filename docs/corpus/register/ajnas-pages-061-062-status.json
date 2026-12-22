@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "work": "Kitāb al-Ajnās",
+  "sourceFile": "کتاب_الاجناس__arbic(1).pdf",
+  "requestedSourceFile": "کتاب_الاجناس__arbic.pdf",
+  "sourcePageCount": {
+    "filesReaderReported": 150,
+    "pdfMetadataReported": 200,
+    "status": "conflict_unresolved"
+  },
+  "segment": "pages-061-062",
+  "pages": {
+    "61": {
+      "source": "Library facsimile, PDF page 61; printed page number 61 visible",
+      "sourceStatus": "image_located",
+      "arabicTranscription": "partial_uncertain_segments_marked",
+      "frenchTranslation": "readable_sections_first_draft_from_arabic",
+      "comparison": "pending_independent_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "uncertainties": [
+        "opening continuation",
+        "red-seal diagram and formula",
+        "fire-regions invocation"
+      ]
+    },
+    "62": {
+      "source": "Library facsimile, PDF page 62; printed page number 62 visible",
+      "sourceStatus": "image_located",
+      "arabicTranscription": "readable_prose_transcribed; invocation_top_unreadable",
+      "frenchTranslation": "readable_prose_first_draft_from_arabic",
+      "comparison": "pending_independent_witness",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "uncertainties": [
+        "continuation of invocation at page top",
+        "proper names Mādāriyūs and Ṭabarīn"
+      ]
+    }
+  },
+  "totals": {
+    "pagesLocated": 2,
+    "arabicTranscribedPartially": 2,
+    "frenchDraftedPartially": 2,
+    "compared": 0,
+    "validated": 0,
+    "integrated": 0,
+    "testsPassed": 0
+  },
+  "notes": [
+    "The matching Library copy includes a (1) suffix; exact unsuffixed filename was not found in the current listing.",
+    "Files page index reports 150 pages, but PDF metadata reports 200; reconcile before asserting total extent.",
+    "Illegible talismanic and incantatory strings are not reconstructed.",
+    "Translation is from Arabic facsimile, not from any English column."
+  ],
+  "updatedAt": "2026-12-22"
+}
