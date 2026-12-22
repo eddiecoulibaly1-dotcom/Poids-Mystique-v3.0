@@ -2,18 +2,108 @@
   "work": "Al-Burda",
   "witness": "Mashraba Qasida al-Burda",
   "consulted_at": "2026-12-22",
-  "numbering": "121-130 as displayed by witness; site also reports standard count one lower",
+  "numbering": "Canonical poem numbering 120-129; prior branch label 121-130 corrected on 2026-12-22 after comparison with Quraani and Diwan witnesses.",
   "verses": {
-    "121": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"digital_witness_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
-    "122": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"digital_witness_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
-    "123": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"lexical_choice_qarm_pending","validation":"pending","integration":"not_integrated","tests":"not_run"},
-    "124": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"digital_witness_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
-    "125": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"digital_witness_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
-    "126": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"digital_witness_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
-    "127": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"commentary_check_pending","validation":"pending","integration":"not_integrated","tests":"not_run"},
-    "128": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"digital_witness_only","validation":"pending","integration":"not_integrated","tests":"not_run"},
-    "129": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"lexical nuance pending","validation":"pending","integration":"not_integrated","tests":"not_run"},
-    "130": {"source":"identified","arabic_transcription":"transcribed_unvowelled","french_translation":"draft_complete","comparison":"image and lexicon check pending","validation":"pending","integration":"not_integrated","tests":"not_run"}
+    "120": {
+      "source": "identified",
+      "arabic_transcription": "transcribed_unvowelled",
+      "french_translation": "draft_complete",
+      "comparison": "digital_witness_only",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "121": {
+      "source": "identified",
+      "arabic_transcription": "transcribed_unvowelled",
+      "french_translation": "draft_complete",
+      "comparison": "digital_witness_only",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "122": {
+      "source": "identified",
+      "arabic_transcription": "transcribed_unvowelled",
+      "french_translation": "draft_complete",
+      "comparison": "lexical_choice_qarm_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "123": {
+      "source": "identified",
+      "arabic_transcription": "transcribed_unvowelled",
+      "french_translation": "draft_complete",
+      "comparison": "digital_witness_only",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "124": {
+      "source": "identified",
+      "arabic_transcription": "transcribed_unvowelled",
+      "french_translation": "draft_complete",
+      "comparison": "digital_witness_only",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "125": {
+      "source": "identified",
+      "arabic_transcription": "transcribed_unvowelled",
+      "french_translation": "draft_complete",
+      "comparison": "digital_witness_only",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "126": {
+      "source": "identified",
+      "arabic_transcription": "transcribed_unvowelled",
+      "french_translation": "draft_complete",
+      "comparison": "commentary_check_pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "127": {
+      "source": "identified",
+      "arabic_transcription": "transcribed_unvowelled",
+      "french_translation": "draft_complete",
+      "comparison": "digital_witness_only",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "128": {
+      "source": "identified",
+      "arabic_transcription": "transcribed_unvowelled",
+      "french_translation": "draft_complete",
+      "comparison": "lexical nuance pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "129": {
+      "source": "identified",
+      "arabic_transcription": "transcribed_unvowelled",
+      "french_translation": "draft_complete",
+      "comparison": "image and lexicon check pending",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
   },
-  "scope_note": "This is a documentary draft from one digital Arabic witness, not a critical edition and not a completed al-Bajuri commentary translation."
+  "scope_note": "This is a documentary draft from one digital Arabic witness, not a critical edition and not a completed al-Bajuri commentary translation.",
+  "correction": {
+    "date": "2026-12-22",
+    "previous_label": "121-130",
+    "correct_label": "120-129",
+    "reason": "The Arabic incipits match canonical verses 120-129 in Quraani; the earlier document used an offset index. Do not count these as new verses 121-130.",
+    "source_comparison": [
+      "Quraani complete text, verses 120-129",
+      "Diwan Library canonical sequence"
+    ]
+  }
 }
