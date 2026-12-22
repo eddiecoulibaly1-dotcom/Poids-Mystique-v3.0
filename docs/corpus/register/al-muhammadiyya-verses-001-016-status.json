@@ -1,0 +1,45 @@
+{
+  "work": "Al-Muhammadiyya",
+  "verses": 16,
+  "source": {
+    "status": "identified",
+    "primary": "Al Bourda.docx, pages 9–10 (extraction Library); Arabic Bajuri witness; Mashraba"
+  },
+  "arabic_transcription": {
+    "status": "draft_recorded",
+    "method": "Arabic witnesses; not translated back from English"
+  },
+  "french_translation": {
+    "status": "draft_recorded_directly_from_arabic"
+  },
+  "comparison": {
+    "status": "partial_witness_collation",
+    "pending_printed_facsimile": true
+  },
+  "validation": {
+    "status": "pending_independent_review",
+    "uncertain_verses": [
+      5,
+      8,
+      11,
+      13
+    ]
+  },
+  "integration": {
+    "status": "not_integrated"
+  },
+  "tests": {
+    "status": "not_run"
+  },
+  "notes": [
+    "Verse 5: verify رويت against printed page image.",
+    "Verse 8: second hemistich has divergent readings; verify مُجْمِلًا.",
+    "Verse 11: صاغه الرحمن / صانعه الرحمن variant requires printed witness.",
+    "Verse 13: first hemistich OCR and second hemistich semantics require printed witness."
+  ],
+  "next_actions": [
+    "Collate verses 5, 8, 11, 13 against the printed facsimile.",
+    "Independent Arabic and French review.",
+    "Only then integrate into Original/French reader and run RTL/navigation/selector/regression tests."
+  ]
+}
