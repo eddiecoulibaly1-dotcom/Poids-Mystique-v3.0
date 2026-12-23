@@ -59,3 +59,50 @@ La note conditionnelle de l’éditeur précise que le blé, l’orge et les aut
 
 **Intégration applicative :** non effectuée dans ce lot documentaire.  
 **Tests TypeScript / RTL / navigation / sélecteur :** non exécutés ; aucun fichier applicatif n’a été modifié.
+
+
+## Note 130 — « المصدري البيض حمراً بعد ما وردت من العدا كل مسود من اللحم »
+
+**Transcription arabe**
+
+المصدري البيض حمراً بعد ما وردت من العدا كل مسود من اللحم
+
+قوله «المصدري البيض» إلخ أي أمدح المصدري البيض، إلخ فهو مفعول لفعل محذوف وأصله: المصدرين، لكن حذفت نونه للإضافة إن جعلنا المصدرى مضافاً للبيض، أو للتخفيف إن جعلناه غيره مضاف، والمصدرين جمع مصدر بضم الميم، من أصدر عن الماء: رجع، ويقال: أصدره غيره أي أرجعه، والمراد من البيض السيوف المصقولة، فشبه السيوف المذكورة بإبل بيض، أوردت ينبوعاً أسود يجري بها أحمر، ثم أصدرت عنه حمراء، من تلبسها بالدم الذي وردته، تشبيهها مضمراً في النفس، وطوى لفظ التشبيه به، رمز إليه بشيء من لوازمه وهو الإصدار، ففيه استعارة بالكناية وتخييل، وقوله «حمراً» أي من الدماء التي خالطتها، وهو حال من البيض، وقوله «بعد ما وردت» أي بعد ورودها، فما مصدرية، وقوله «من العدا» حال من قوله «كل مسود» الواقع مفعولاً لقول وردت، وقوله «كل مسود» من اللحم، أي الشعر المجاور شحمة الأذن، فاللحم بكسر اللام، وجمع لمة، وهي الشعر المذكور، و«من» زائدة، لأن المعنى على الإضافة، والتقدير كل مسود اللحم، فتحصل المعنى أمدح الصحابة الذين أصدروا أي أرجعوا السيوف المذكورة بإبل بيض حال كونها حمراء من الدماء، بعد ورودها كل شخص مسود اللحم، حال كونه من العدا، وفي ذلك دليل على شجاعة الصحابة رضي الله تعالى عنهم حيث لا يرضون إلا بقتل سود اللحم من العدا، وهم الشجعان في الغالب.
+
+**Traduction française**
+
+Le commentateur comprend le passage comme un éloge des « épées blanches revenues rouges ». Il précise que la formulation arabe commence par un terme dont la construction est elliptique : le nom attendu est au pluriel, mais sa forme est abrégée par l’annexion ou par allègement. Le mot *maṣdar* renvoie ici au fait de revenir d’un point d’eau ; le verbe *aṣdara* peut signifier faire revenir quelqu’un ou quelque chose.
+
+Les « blanches » sont les épées polies. Le poète les compare implicitement à des chamelles blanches qui seraient entrées à un point d’eau noir et en seraient ressorties rouges, parce qu’elles auraient été couvertes du sang rencontré sur place. La comparaison n’est pas formulée explicitement : elle est suggérée par le verbe « faire revenir », qui en constitue un indice. Le commentateur y voit une métaphore implicite accompagnée de son procédé d’évocation.
+
+« Rouges » décrit donc les épées, teintes par le sang. « Après qu’elles furent venues à l’eau » est analysé comme une expression temporelle. Dans « tout individu à la chevelure noire parmi les ennemis », le mot rendu ici par « chevelure » désigne les cheveux qui avoisinent le lobe de l’oreille. Le commentateur explique que la préposition « de » est redondante du point de vue de la construction, le sens étant celui d’une annexion : « tout homme à la chevelure noire ».
+
+Le sens d’ensemble est ainsi : le poète loue les Compagnons qui firent revenir ces épées, d’abord blanches, rouges du sang des adversaires qu’elles avaient frappés. Le commentateur y voit une image de leur courage et de leur détermination au combat. Le premier mot de l’hémistiche est conservé selon la lecture de l’édition ; sa forme exacte devra être collationnée avec un second exemplaire.
+
+## Note 131 — « والكاتبين بسمر الخط ما تركت أقلامهم حرف جسم غير منجم »
+
+**Transcription arabe**
+
+والكاتبين بسمر الخط ما تركت أقلامهم حرف جسم غير منجم
+
+قوله «والكاتبين بسمر الخط» إلخ عطف على قوله «المصدري البيض»، وأراد من الكاتبين الطاعنين، فيكون قد شبه الطعن بالكتابة، بجامع التأثير في كل، واستعار الكتابة للطعن، واشتق من الكتابة يعني الطعن الكاتبين يعني الطاعنين، على طريق الاستعارة التصريحية التبعية، والمراد باسم الخط: الرماح الخطية فالسم جمع أسم، وهو الرمح، والخط شجرة تتخذ منه تلك الرماح. وقيل: موضع باليمامة تجلب إليه تلك الرماح من الهند، وقوله «ما تركت أقلامهم حرف جسم غير منجم» أي لم تترك أسنة رماحهم طرف جسم من أجسام الكفار غير مزال عجمته، بل أزالت عجمته، أي خفاءه بالطعن، بأن طعنته لتميز الكفار من المؤمنين، فإن الأمر مختلط في الحروب، فيتميز الكافر بطعنه، والمؤمن بسلامته، كما يتميز الحرف المعجم بنقطه، والمهمل بخلوه عن النقط.
+
+فالمراد بأقلامهم: أسنة رماحهم، فيكون قد شبه أسنة رماحهم بالأقلام، واستعار اسم الشبه به للمشبه، على طريق الاستعارة التصريحية الأصلية، والحرف يعني الطرف، ومنه قوله تعالى: «ومن الناس من يعبد الله على حرف» أي على طرف وجانب من الدين، وفي هذا البيت لطائف: منها تشبيه الصحابة بالكتبة، وأسنة رماحهم بالأقلام، وذلك دليل على غاية إحكامهم للطعن بها، حتى أنها في أيديهم كالأقلام في أيدي الكتبة، وليس عليهم كبير مشقة في التصرف بها، ومنها الإشارة إلى أنهم لا يطعنون طعنة إلا في محلها، كما لا تنقط الكتبة نقطة إلا في محلها، ومنها الإشارة إلى أنهم أعجموا حروف أجسام الكفار، ليميزوا من المسلمين، ويوجد في بعض النسخ بيت وهو:
+
+إن قام في جامع الهيجاء، خاطبهم ** تصافحت عنده أذنا صمة الصمم
+
+أي إن قام في مجتمع الحرب خاطب الصحابة تنافلت عنده أذنا صمة الصمم، أي أشدهم شجاعة، قال العلامة ابن مرزوق: وهذا البيت لم يثبت في روايتي، وإنما هو في بعض النسخ، والظاهر أنه ليس من كلام الناظم، ولذلك وقع الاضطراب في تفسيره، وهذا شأن كثير مما أدخل فيه.
+
+**Traduction française**
+
+La note est rattachée à la précédente. Par « ceux qui écrivent avec les lances brunes », le commentateur entend les combattants qui frappent de leurs lances. Le poète assimile ainsi la blessure à l’écriture, parce que toutes deux laissent une marque. Il emploie le vocabulaire de l’écriture pour désigner l’action de transpercer : les « écrivains » sont donc les lanciers, selon une métaphore explicite dérivée.
+
+L’expression « les lances de al-Khaṭṭ » désigne les lances dites *khaṭṭiyya*. Le commentateur explique que *sam* est le pluriel de *asamm*, « lance », et que *al-Khaṭṭ* est le nom d’un arbre dont on fabriquait ces armes. Il rapporte aussi une autre explication : al-Khaṭṭ serait un lieu du Yamāma où ces lances étaient acheminées depuis l’Inde.
+
+Dans « leurs plumes n’ont laissé aucune partie du corps sans la marquer », les « plumes » sont les pointes des lances. Le commentateur explique l’image par le système de distinction des lettres arabes : une lettre est rendue identifiable par ses points diacritiques, tandis qu’une lettre dépourvue de points reste non distinguée. De même, les pointes des lances marquent les corps des adversaires et les distinguent des croyants dans la confusion du combat. Il rapproche ensuite le mot « lettre » de son sens de bord ou d’extrémité, en citant l’expression coranique « parmi les gens, certains adorent Dieu sur un bord » (Coran 22:11).
+
+Le vers contient, selon lui, plusieurs subtilités : les Compagnons sont comparés à des scribes, leurs pointes de lance à des plumes ; cette image suggère leur maîtrise du maniement des armes, comme des scribes manient leurs calames. Elle indique aussi qu’ils frappent avec précision, comme le scribe place chaque point à l’endroit voulu. Enfin, elle évoque la manière dont les corps des adversaires sont « ponctués », afin de les distinguer des musulmans.
+
+Le commentateur signale ensuite un vers présent dans certains exemplaires : « Lorsqu’il se dressait dans l’assemblée du tumulte, il s’adressait à eux ; auprès de lui, les deux oreilles du sourd se touchaient. » Il explique que l’image renvoie à l’assemblée du combat et aux plus braves des Compagnons. Toutefois, il rapporte que le savant Ibn Marzūq ne trouvait pas ce vers dans ses deux transmissions ; il ne figurait que dans certains exemplaires. Le commentateur estime qu’il ne s’agit probablement pas d’un vers du poète, et que son insertion explique les difficultés rencontrées par les commentateurs pour l’interpréter. Cette variante est donc conservée comme lecture secondaire, non comme texte canonique établi.
+
+**Note de bas de page sur al-Khaṭṭ :** l’édition précise que les lances *khaṭṭiyya* sont ainsi nommées en référence à un lieu du Bahreïn où elles étaient vendues ; elle cite le *Qāmūs* pour préciser que ce lieu n’était pas nécessairement leur lieu de fabrication.
