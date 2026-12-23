@@ -1,96 +1,123 @@
 # Al-Mudariyya — vers 22 à 30
-## Transcription arabe et traduction française de travail
+## Collation de deux témoins arabes et traduction française révisée
 
-**Source primaire :** Library, *Al Bourda.docx*, section « القصيدة المضرية في الصلاة على خير البرية », pages physiques 8–9 (pagination du document fourni).
-**Méthode :** transcription depuis l'arabe de la source, puis traduction française. La translittération/OCR du document comporte des défauts typographiques ; les mots signalés doivent être collationnés avec l'image du document avant validation.
+**Témoin A :** Library, *Al Bourda.docx*, rendu PDF, page 8/10, section « القصيدة المضرية في الصلاة على خير البرية ».
+**Témoin B :** Markaz ul-Fuhum, « القصيدة المضرية », vers 22–30, https://markazulfuhum.app/qasidas/245-moudariya (consulté le 23 décembre 2026), lignes 176–243 de la page.
+**Témoin de contrôle :** transcription de travail déjà conservée dans la branche documentaire 017–041. Elle n'est pas traitée comme un troisième témoin indépendant.
+**Méthode :** le texte arabe est établi à partir des témoins arabes A et B. Aucune traduction anglaise n'a servi de source.
 
-### Vers 22
-**Arabe (lecture de travail)**
-كَما تُحِبُّ وَتَرْضى سَيِّدي وَكَما أَمَرْتَنا أَنْ نُصَلِّي أَنْتَ مُقْتَدِرُ
+### 22
+**Arabe établi (A/B concordants)**
+كَما تُحِبُّ وَتَرْضَى سَيِّدِي وَكَما  
+أَمَرْتَنا أَنْ نُصَلِّي أَنْتَ مُقْتَدِرُ
 
-**Français**
-Selon ce que Tu aimes et agréés, ô mon Seigneur, et conformément à l'ordre que Tu nous as donné de prier, tandis que Tu es Tout-Puissant.
+**Français révisé**
+« Selon ce que Tu aimes et agrées, ô mon Seigneur, et comme Tu nous as ordonné de prier [sur le Prophète] : Tu es parfaitement puissant. »
 
-**Note :** la lecture de la séquence finale « أَنْتَ مُقْتَدِرُ » doit être contrôlée sur le fac-similé ; la syntaxe transmise par l'OCR est incertaine.
+**Note :** le complément « sur le Prophète » est explicité entre crochets en français ; il n'est pas écrit dans ce vers.
 
-### Vers 23
-**Arabe (lecture de travail)**
-مَعَ السَّلامِ كَما قَدْ مَرَّ مِنْ عَدَدٍ رَبِّي وَضاعِفْهُما وَالْفَضْلُ مُنْتَشِرُ
+### 23
+**Arabe établi (A/B concordants)**
+مَعَ السَّلامِ كَما قَدْ مَرَّ مِنْ عَدَدٍ  
+رَبِّ وَضاعِفْهُما وَالْفَضْلُ مُنْتَشِرُ
 
-**Français**
-Avec le salut, selon le nombre déjà mentionné, ô mon Seigneur ; multiplie-les tous deux, et Ta grâce est largement répandue.
+**Français révisé**
+« Avec les salutations, selon le nombre déjà mentionné. Seigneur, multiplie-les toutes deux ; Ta grâce se répand largement. »
 
-**Note :** le rattachement de « عَدَدٍ » et le référent de « هُما » demandent comparaison avec un second témoin.
+**Note :** le pronom duel de « ضاعفهما » renvoie vraisemblablement aux deux éléments mentionnés dans le contexte (prière et salutation) ; ce référent reste à confirmer par le commentaire.
 
-### Vers 24
-**Arabe (lecture de travail)**
-وَكُلُّ ذَلِكَ مَضْرُوبٌ بِحَقِّكَ فِي أَنْفُسِ خَلْقِكَ إِنْ قَلُّوا وَإِنْ كَثُرُوا
+### 24
+**Arabe établi (A/B concordants)**
+وَكُلُّ ذَلِكَ مَضْرُوبٌ بِحَقِّكَ في  
+أَنْفاسِ خَلْقِكَ إِنْ قَلُّوا وَإِنْ كَثُرُوا
 
-**Français**
-Et tout cela est multiplié, par le droit qui T'appartient, selon le nombre des êtres parmi Tes créatures, qu'ils soient peu nombreux ou nombreux.
+**Français révisé**
+« Et que tout cela soit multiplié, par le droit qui T'appartient, au nombre des souffles de Tes créatures, qu'elles soient peu nombreuses ou nombreuses. »
 
-**Note :** « مَضْرُوبٌ » est conservé au sens littéral de « multiplié » ; l'image exacte de la formule reste à confirmer.
+**Note :** « في أنفاس خلقك » est conservé dans son image littérale ; aucune unité de calcul absente du texte n'est ajoutée.
 
-### Vers 25
-**Arabe (lecture de travail)**
-يا رَبِّ وَاغْفِرْ لِقارِئِها وَسامِعِها وَالْمُسْلِمينَ جَميعًا أَيْنَما حَضَرُوا
+### 25
+**Arabe établi (A/B concordants)**
+يا رَبِّ وَاغْفِرْ لِقارِئِها وَسامِعِها  
+وَالْمُسْلِمينَ جَميعًا أَيْنَما حَضَرُوا
 
-**Français**
-Ô Seigneur, pardonne à celui qui la récite, à celui qui l'écoute, ainsi qu'à tous les musulmans, où qu'ils se trouvent.
+**Français révisé**
+« Seigneur, pardonne à celui qui la récite, à celui qui l'écoute, ainsi qu'à tous les musulmans, où qu'ils se trouvent. »
 
-### Vers 26
-**Arabe (lecture de travail)**
-وَوالِدينا وَأَهْلينا وَجيرَتَنا وَكُلَّنا سَيِّدي لِلْعَفْوِ مُفْتَقِرُ
+**Note :** A porte une graphie OCR moins nette pour « لقارئها » ; B confirme la lecture.
 
-**Français**
-Ainsi qu'à nos parents, à nos familles, à nos voisins et à nous tous : ô mon Seigneur, nous avons tous besoin de Ton pardon.
+### 26
+**Arabe établi (A/B concordants)**
+وَوالِدينا وَأَهْلينا وَجيرَتَنا  
+وَكُلُّنا سَيِّدي لِلْعَفْوِ مُفْتَقِرُ
 
-### Vers 27
-**Arabe (lecture de travail)**
-وَقَدْ أَتَيْتُ ذُنُوبًا لا عِدادَ لَها لَكِنَّ عَفْوَكَ لا يُبْقي وَلا يَذَرُ
+**Français révisé**
+« [Pardonne aussi] à nos parents, à nos proches et à nos voisins ; nous tous, ô mon Seigneur, avons besoin de Ton pardon. »
 
-**Français**
-J'ai commis des péchés innombrables ; pourtant, Ton pardon ne laisse rien sans l'englober et ne laisse rien subsister [des fautes].
+**Note :** le verbe « pardonne » est sous-entendu depuis le vers 25 ; les crochets indiquent cette ellipse grammaticale.
 
-**Note :** la formule « لا يبقي ولا يذر » est rendue en conservant son caractère idiomatique ; la nuance exacte est à collationner.
+### 27
+**Arabe établi (A/B concordants)**
+وَقَدْ أَتَيْتُ ذُنوبًا لا عِدادَ لَها  
+لَكِنَّ عَفْوَكَ لا يُبْقي وَلا يَذَرُ
 
-### Vers 28
-**Arabe (lecture de travail)**
-وَالْهَمُّ عَنْ كُلِّ ما أَبْغيهِ أَشْغَلَني وَقَدْ أَتَيْتُ خاضِعًا وَالْقَلْبُ مُنْكَسِرُ
+**Français révisé**
+« J'ai commis des péchés qu'on ne saurait dénombrer ; pourtant, Ton pardon n'en laisse rien subsister et n'en omet aucun. »
 
-**Français**
-Les préoccupations m'ont détourné de tout ce que je recherche ; pourtant, je viens humblement, le cœur brisé.
+**Note :** la formule « لا يبقي ولا يذر » est rendue comme une expression d'exhaustivité ; elle n'est pas développée en commentaire doctrinal.
 
-**Note :** le premier hémistiche est difficile dans l'OCR fourni ; transcription et traduction restent provisoires.
+### 28
+**Arabe établi (A/B concordants)**
+وَالْهَمُّ عَنْ كُلِّ ما أَبْغيهِ أَشْغَلَني  
+وَقَدْ أَتى خاضِعًا وَالْقَلْبُ مُنْكَسِرُ
 
-### Vers 29
-**Arabe (lecture de travail)**
-أَرْجُوكَ يا رَبِّ فِي الدَّارَيْنِ تَرْحَمُنا بِجاهِ مَنْ فِي يَدَيْهِ سَبَّحَ الْحَجَرُ
+**Français révisé**
+« Le souci m'a détourné de tout ce que je recherche ; et me voici venu en humble suppliant, le cœur brisé. »
 
-**Français**
-Je T'en prie, ô Seigneur : dans les deux demeures, accorde-nous Ta miséricorde, par la considération de celui entre les mains duquel la pierre a célébré Ta gloire.
+**Note :** le sujet de « أتى » est compris comme le locuteur, conformément au contexte de la supplication.
 
-### Vers 30
-**Arabe (lecture de travail)**
-يا رَبِّ أَعْظِمْ لَنا أَجْرًا وَمَغْفِرَةً فَإِنَّ جُودَكَ بَحْرٌ لَيْسَ يَنْحَصِرُ
+### 29
+**Arabe établi (A/B concordants)**
+أَرْجوكَ يا رَبِّ في الدّارَيْنِ تَرْحَمُنا  
+بِجاهِ مَنْ في يَدَيْهِ سَبَّحَ الْحَجَرُ
 
-**Français**
-Ô Seigneur, accorde-nous une immense récompense et Ton pardon, car Ta générosité est un océan sans limites.
+**Français révisé**
+« Je T'en prie, ô Seigneur : fais-nous miséricorde dans les deux demeures, par le rang de celui entre les mains duquel la pierre a glorifié Dieu. »
+
+**Note :** le texte dit « la pierre » au singulier ; la traduction conserve ce nombre.
+
+### 30
+**Arabe établi (A/B concordants)**
+يا رَبِّ أَعْظِمْ لَنا أَجْرًا وَمَغْفِرَةً  
+فَإِنَّ جُودَكَ بَحْرٌ لَيْسَ يَنْحَصِرُ
+
+**Français révisé**
+« Seigneur, accorde-nous une immense récompense et Ton pardon, car Ta générosité est un océan sans limites. »
 
 ---
 
-## Registre de ce lot
+## Tableau de collation
 
-| Vers | Source | Transcription arabe | Traduction française | Comparaison | Validation | Intégration | Tests |
-|---|---|---|---|---|---|---|---|
-| 22 | repérée | provisoire | provisoire | en attente | non | non | non |
-| 23 | repérée | provisoire | provisoire | en attente | non | non | non |
-| 24 | repérée | provisoire | provisoire | en attente | non | non | non |
-| 25 | repérée | provisoire | provisoire | en attente | non | non | non |
-| 26 | repérée | provisoire | provisoire | en attente | non | non | non |
-| 27 | repérée | provisoire | provisoire | en attente | non | non | non |
-| 28 | repérée | provisoire | provisoire | en attente | non | non | non |
-| 29 | repérée | provisoire | provisoire | en attente | non | non | non |
-| 30 | repérée | provisoire | provisoire | en attente | non | non | non |
+| Vers | Témoin A (Library) | Témoin B (Markaz) | Résultat |
+|---|---|---|---|
+| 22 | OCR bruité, séquence lisible | Texte vocalisé | Concordance lexicale ; diacritiques normalisés |
+| 23 | OCR bruité | Texte vocalisé | Concordance ; référent du duel à commenter |
+| 24 | OCR bruité | Texte vocalisé | Concordance ; image « souffles » conservée |
+| 25 | Graphie OCR incertaine de قارئها | قارئها | B confirme la lecture |
+| 26 | OCR bruité | Texte vocalisé | Concordance ; ellipse conservée |
+| 27 | OCR bruité | Texte vocalisé | Concordance |
+| 28 | OCR bruité | Texte vocalisé | Concordance ; sujet implicite signalé |
+| 29 | OCR bruité | Texte vocalisé | Concordance ; singulier الحجر conservé |
+| 30 | OCR bruité | Texte vocalisé | Concordance |
 
-Aucun de ces neuf vers n'est déclaré validé ni intégré aux vues Original/Français. Les lectures marquées « de travail » doivent être collationnées sur les images de la source avant toute promotion de statut.
+## Statut éditorial
+
+- Source : deux témoins arabes identifiés.
+- Transcription arabe : collation textuelle A/B effectuée ; l'image imprimée reste à contrôler.
+- Traduction française : révisée directement depuis l'arabe.
+- Comparaison : effectuée pour les neuf vers.
+- Validation indépendante : en attente d'une relecture philologique humaine.
+- Intégration Original/Français : non effectuée.
+- Tests : non exécutés.
+
+Aucune des neuf unités n'est déclarée définitivement validée.
