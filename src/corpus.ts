@@ -1,5 +1,5 @@
 export type CorpusBook = {
-  id: 'barhout' | 'idrisiyya' | 'burda' | 'ajnas' | 'jawshan' | 'toukhi';
+  id: 'barhout' | 'idrisiyya' | 'burda' | 'mudariyya' | 'muhammadiyya' | 'ajnas' | 'jawshan' | 'toukhi' | 'solution18572';
   title: string;
   subtitle: string;
   pages: number | null;
@@ -34,34 +34,60 @@ export const CORPUS: CorpusBook[] = [
   },
   {
     id: 'burda',
-    title: 'Al-Bourda — Cheikh Samba Diagne',
-    subtitle: 'La Bourdah',
+    title: 'Al-Burda — Muḥammad ibn Saʿīd al-Būṣīrī',
+    subtitle: 'الكواكب الدرية في مدح خير البرية',
     pages: 87,
-    source: '87 images de pages repérées dans le dépôt Miftah-al-huruf. Leur transfert dans Poids Mystique reste à effectuer.',
+    source: 'Référence documentaire : 161 vers principaux et 7 vers additionnels. Témoins, commentaires et validations suivis séparément ; intégration applicative complète non acquise.',
+    available: false
+  },
+  {
+    id: 'mudariyya',
+    title: 'Al-Mudariyya',
+    subtitle: 'قصيدة المضرية',
+    pages: 41,
+    source: 'Recension de référence à 41 vers ; recension à 44 vers conservée séparément pour collation. Validation et intégration applicative non acquises.',
+    available: false
+  },
+  {
+    id: 'muhammadiyya',
+    title: 'Al-Muhammadiyya',
+    subtitle: 'القصيدة المحمدية',
+    pages: 16,
+    source: 'Référence documentaire : 16 vers. Validation et intégration applicative non acquises.',
     available: false
   },
   {
     id: 'ajnas',
     title: 'Kitāb al-Ajnās',
     subtitle: 'كتاب الأجناس',
-    pages: null,
-    source: 'Ouvrage répertorié dans le corpus convenu. Le document original reste à intégrer.',
+    pages: 150,
+    source: 'PDF arabe annoncé de 150 pages. Lots de transcription présents sur branches ; consolidation et intégration complète non acquises.',
+    file: 'کتاب_الاجناس__arbic.pdf',
     available: false
   },
   {
     id: 'jawshan',
-    title: 'Duʿāʾ al-Jawshan al-Kabīr',
-    subtitle: 'الجوشن الكبير',
-    pages: null,
-    source: 'Ouvrage répertorié dans le corpus convenu. Le document original reste à intégrer.',
+    title: 'Jawshan al-Kabīr',
+    subtitle: 'دعاء الجوشن الكبير',
+    pages: 566,
+    source: 'PDF de 566 pages. La traduction française doit être établie depuis l’arabe, sans utiliser la colonne anglaise comme texte source.',
+    file: 'Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf',
     available: false
   },
   {
     id: 'toukhi',
-    title: 'Toukhi — Utilisation des lettres et guérisons',
-    subtitle: 'Document de référence',
-    pages: null,
-    source: 'Ouvrage répertorié dans le corpus convenu. Le document original reste à intégrer.',
+    title: 'Toukhi',
+    subtitle: 'Document arabe scanné',
+    pages: 36,
+    source: 'PDF arabe scanné de 36 pages annoncé ; fac-similé original à rattacher et transcription à établir.',
+    available: false
+  },
+  {
+    id: 'solution18572',
+    title: 'Livre Solution 18572',
+    subtitle: 'Document arabe scanné',
+    pages: 150,
+    source: 'Titre exact : Livre Solution 18572. Auteur : Inconnu. PDF arabe scanné de 150 pages annoncé ; fac-similé original à rattacher et transcription à établir.',
     available: false
   }
 ];
