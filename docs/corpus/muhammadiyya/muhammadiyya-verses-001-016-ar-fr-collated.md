@@ -45,13 +45,13 @@ Muḥammad est ferme dans l'engagement et le respecte ; Muḥammad possède une 
 
 ### 5
 **Arabe**
-مُحَمَّدٌ خُبِيَتْ بِالنُّورِ طِينَتُهُ  
+مُحَمَّدٌ رُوِيَتْ بِالنُّورِ طِينَتُهُ  
 مُحَمَّدٌ لَمْ يَزَلْ نُورًا مِنَ الْقِدَمِ
 
 **Français**  
-La substance originelle de Muḥammad fut préservée dans la lumière ; Muḥammad demeure une lumière depuis les temps primordiaux.
+La substance originelle de Muḥammad fut abreuvée de lumière ; Muḥammad demeure une lumière depuis les temps primordiaux.
 
-**Variante :** le témoin A semble porter « رويت » dans l'extraction OCR, tandis que B et Mashraba donnent « خُبِيَتْ ». La lecture B est retenue provisoirement ; image de la page imprimée requise.
+**Variante de source :** le témoin A (Al Bourda.docx, page rendue 9/10) porte « رُوِيَتْ » dans l'extraction arabe ; les témoins B et C donnent « خُبِيَتْ ». Le présent texte principal suit désormais le témoin A, sans effacer la variante B/C. Sens retenu pour رُوِيَتْ : « fut abreuvée / imprégnée ». La vérification sur image imprimée reste nécessaire.
 
 ### 6
 **Arabe**
@@ -152,6 +152,7 @@ Muḥammad se tient au service de Dieu, animé des plus hautes résolutions ; Mu
 - 16 traductions françaises produites directement depuis l'arabe.
 - Comparaison avec deux témoins arabes en ligne effectuée pour la séquence ; les variantes des vers 2, 5, 8 et 12 sont signalées.
 - Le témoin Library est une extraction OCR : les images imprimées de la page correspondante n'ont pas été disponibles dans cette lecture.
+- Correction de cette révision : au vers 5, le texte principal suit la lecture du témoin A « رُوِيَتْ » ; « خُبِيَتْ » est conservé comme variante des témoins B/C.
 - Validation philologique indépendante : en attente.
 - Intégration dans les vues Original / Français : non effectuée.
 - Tests applicatifs : non exécutés.
