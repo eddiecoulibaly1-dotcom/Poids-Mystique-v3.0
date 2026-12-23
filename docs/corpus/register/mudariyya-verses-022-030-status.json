@@ -1,0 +1,91 @@
+{
+  "work": "Al-Mudariyya",
+  "verses": {
+    "22": {
+      "source": "located_library_Al_Bourda_docx_pages_8_9",
+      "arabic_transcription": "provisional",
+      "french_translation": "provisional",
+      "comparison": "pending",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "23": {
+      "source": "located_library_Al_Bourda_docx_pages_8_9",
+      "arabic_transcription": "provisional",
+      "french_translation": "provisional",
+      "comparison": "pending",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "24": {
+      "source": "located_library_Al_Bourda_docx_pages_8_9",
+      "arabic_transcription": "provisional",
+      "french_translation": "provisional",
+      "comparison": "pending",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "25": {
+      "source": "located_library_Al_Bourda_docx_pages_8_9",
+      "arabic_transcription": "provisional",
+      "french_translation": "provisional",
+      "comparison": "pending",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "26": {
+      "source": "located_library_Al_Bourda_docx_pages_8_9",
+      "arabic_transcription": "provisional",
+      "french_translation": "provisional",
+      "comparison": "pending",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "27": {
+      "source": "located_library_Al_Bourda_docx_pages_8_9",
+      "arabic_transcription": "provisional",
+      "french_translation": "provisional",
+      "comparison": "pending",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "28": {
+      "source": "located_library_Al_Bourda_docx_pages_8_9",
+      "arabic_transcription": "provisional",
+      "french_translation": "provisional",
+      "comparison": "pending",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "29": {
+      "source": "located_library_Al_Bourda_docx_pages_8_9",
+      "arabic_transcription": "provisional",
+      "french_translation": "provisional",
+      "comparison": "pending",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "30": {
+      "source": "located_library_Al_Bourda_docx_pages_8_9",
+      "arabic_transcription": "provisional",
+      "french_translation": "provisional",
+      "comparison": "pending",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  },
+  "notes": [
+    "Source OCR/texte imparfait ; vérifier les images des pages physiques 8–9.",
+    "Ne pas fusionner avec les lots provisoires 15–21 sans collation.",
+    "Les statuts de validation et d'intégration restent négatifs."
+  ]
+}
