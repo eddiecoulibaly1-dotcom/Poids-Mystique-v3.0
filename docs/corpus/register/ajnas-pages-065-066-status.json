@@ -1,0 +1,50 @@
+{
+  "work": "Kitāb al-Ajnās",
+  "source_file": "کتاب_الاجناس__arbic.pdf",
+  "source_file_id": "file_000000008090824384ce16fdb0227291",
+  "physical_pdf_pages_reported": 200,
+  "expected_pages_from_user": 150,
+  "pagination_conflict": "unresolved; physical page numbering preserved",
+  "batch": "PDF pages 65-66",
+  "items": {
+    "pdf_page_65": {
+      "source": "facsimile visually inspected",
+      "arabic_transcription": "heading_only; body illegible_at_available_render_resolution",
+      "french_translation": "heading_only",
+      "comparison": "pending",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "heading": "العزيمة الثانية"
+    },
+    "pdf_page_66": {
+      "source": "facsimile visually inspected",
+      "arabic_transcription": "two_headings_only; body_and_diagram_not_safely_legible",
+      "french_translation": "headings_provisional",
+      "comparison": "pending",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "headings": [
+        "الكلام على العقاقير الأربعة",
+        "صفة خاتم مهاكيل وصخر"
+      ],
+      "uncertainties": [
+        "العقاقير requires contextual lexical choice",
+        "proper-name vocalization and identification",
+        "diagram lettering"
+      ]
+    }
+  },
+  "counts": {
+    "pages_visually_examined": 2,
+    "pages_fully_transcribed": 0,
+    "pages_fully_translated": 0,
+    "headings_transcribed": 3,
+    "headings_translated": 3,
+    "compared": 0,
+    "validated": 0,
+    "integrated": 0
+  },
+  "next_action": "Obtain higher-resolution page images or inspect the source PDF at full resolution, then transcribe and translate the complete page 65 continuation before proceeding to page 66."
+}
