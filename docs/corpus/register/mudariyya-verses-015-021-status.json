@@ -1,0 +1,26 @@
+{
+  "work": "Al-Mudariyya",
+  "segment": {"verses": [15, 16, 17, 18, 19, 20, 21]},
+  "source": {
+    "file": "Al Bourda.docx",
+    "section": "القصيدة المضرية في الصلاة على خير البرية",
+    "physical_page": 9,
+    "status": "identified_text_extraction_available_facsimile_collation_pending"
+  },
+  "arabic_transcription": {"status": "provisional", "items": 7, "vocalization": "editorial_and_unverified"},
+  "french_translation": {"status": "provisional", "items": 7},
+  "comparison": {"status": "pending", "independent_witnesses": 0},
+  "validation": {"status": "not_validated", "validated_items": 0},
+  "integration": {"original_view": "not_integrated", "french_view": "not_integrated"},
+  "tests": {"typescript": "not_run", "rtl": "not_run", "navigation": "not_run", "language_selector": "not_run", "regression": "not_run"},
+  "uncertainties": [
+    "Verse 15: eschatological reading and vocalization of الصور",
+    "Verse 16: extracted ending أو يذروا and syntactic relation",
+    "Verse 17: reading and meaning of الفرش; scope of وما حصروا",
+    "Verse 18: syntax and vocalization of ليس تنحصر",
+    "Verse 19: segmentation and feminine pronoun antecedent",
+    "Verse 20: syntax of لا غاية وانتهاء",
+    "Verse 21: semantic range of القدر"
+  ],
+  "release": {"preview": "not_deployed", "test_apk": "unavailable", "production_touched": false, "main_touched": false, "release_touched": false}
+}
