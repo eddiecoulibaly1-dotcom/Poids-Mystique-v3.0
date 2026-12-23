@@ -1,0 +1,65 @@
+{
+  "work": "Jawshan al-Kabīr",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "pdf_total_pages": 566,
+  "physical_pages": [
+    25,
+    26,
+    27,
+    28
+  ],
+  "pages": {
+    "25": {
+      "source": "facsimile_examined",
+      "arabic_transcription": "transcribed_from_arabic_image",
+      "french_translation": "first_draft_translated_from_arabic",
+      "comparison": "pending_second_arabic_witness",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "26": {
+      "source": "facsimile_examined",
+      "arabic_transcription": "transcribed_from_arabic_image",
+      "french_translation": "first_draft_translated_from_arabic",
+      "comparison": "pending_second_arabic_witness",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "27": {
+      "source": "facsimile_examined",
+      "arabic_transcription": "transcribed_from_arabic_image",
+      "french_translation": "first_draft_translated_from_arabic",
+      "comparison": "pending_second_arabic_witness",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "28": {
+      "source": "facsimile_examined",
+      "arabic_transcription": "transcribed_from_arabic_image",
+      "french_translation": "first_draft_translated_from_arabic",
+      "comparison": "pending_second_arabic_witness",
+      "validation": "pending_independent_review",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  },
+  "uncertainties": [
+    {
+      "page": 26,
+      "term": "أُمُّ الْكِتَابِ",
+      "note": "Traduction littérale « Mère du Livre » ; référent doctrinal à éclaircir par commentaire arabe."
+    },
+    {
+      "page": 28,
+      "terms": [
+        "حَنَّان",
+        "مَنَّان"
+      ],
+      "note": "Rendus français provisoires, à harmoniser avec le glossaire du corpus."
+    }
+  ],
+  "updated_at": "2026-12-23T20:50:00Z"
+}
