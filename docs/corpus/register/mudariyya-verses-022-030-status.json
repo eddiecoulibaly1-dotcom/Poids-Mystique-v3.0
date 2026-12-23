@@ -1,91 +1,137 @@
 {
   "work": "Al-Mudariyya",
+  "witness_count": 2,
+  "source_witnesses": [
+    {
+      "id": "A",
+      "name": "Al Bourda.docx",
+      "location": "Library rendered page 8/10",
+      "status": "identified_and_read"
+    },
+    {
+      "id": "B",
+      "name": "Markaz ul-Fuhum — al-Qasida al-Mudariyya",
+      "url": "https://markazulfuhum.app/qasidas/245-moudariya",
+      "accessed": "2026-12-23",
+      "status": "independent_arabic_text_compared"
+    }
+  ],
   "verses": {
     "22": {
-      "source": "located_library_Al_Bourda_docx_pages_8_9",
-      "arabic_transcription": "provisional",
-      "french_translation": "provisional",
-      "comparison": "pending",
-      "validation": "not_validated",
+      "source": "two_arabic_witnesses_identified",
+      "arabic_transcription": "collated_textual_reading; printed_page_image_pending",
+      "french_translation": "revised_directly_from_arabic",
+      "comparison": "two_witness_comparison_complete",
+      "validation": "pending_independent_philological_review",
       "integration": "not_integrated",
-      "tests": "not_run"
+      "tests": "not_run",
+      "notes": []
     },
     "23": {
-      "source": "located_library_Al_Bourda_docx_pages_8_9",
-      "arabic_transcription": "provisional",
-      "french_translation": "provisional",
-      "comparison": "pending",
-      "validation": "not_validated",
+      "source": "two_arabic_witnesses_identified",
+      "arabic_transcription": "collated_textual_reading; printed_page_image_pending",
+      "french_translation": "revised_directly_from_arabic",
+      "comparison": "two_witness_comparison_complete",
+      "validation": "pending_independent_philological_review",
       "integration": "not_integrated",
-      "tests": "not_run"
+      "tests": "not_run",
+      "notes": [
+        "Dual pronoun in ضاعفهما requires commentary-level referent confirmation."
+      ]
     },
     "24": {
-      "source": "located_library_Al_Bourda_docx_pages_8_9",
-      "arabic_transcription": "provisional",
-      "french_translation": "provisional",
-      "comparison": "pending",
-      "validation": "not_validated",
+      "source": "two_arabic_witnesses_identified",
+      "arabic_transcription": "collated_textual_reading; printed_page_image_pending",
+      "french_translation": "revised_directly_from_arabic",
+      "comparison": "two_witness_comparison_complete",
+      "validation": "pending_independent_philological_review",
       "integration": "not_integrated",
-      "tests": "not_run"
+      "tests": "not_run",
+      "notes": []
     },
     "25": {
-      "source": "located_library_Al_Bourda_docx_pages_8_9",
-      "arabic_transcription": "provisional",
-      "french_translation": "provisional",
-      "comparison": "pending",
-      "validation": "not_validated",
+      "source": "two_arabic_witnesses_identified",
+      "arabic_transcription": "collated_textual_reading; printed_page_image_pending",
+      "french_translation": "revised_directly_from_arabic",
+      "comparison": "two_witness_comparison_complete",
+      "validation": "pending_independent_philological_review",
       "integration": "not_integrated",
-      "tests": "not_run"
+      "tests": "not_run",
+      "notes": [
+        "Library OCR unclear at قارئها; Markaz witness confirms reading."
+      ]
     },
     "26": {
-      "source": "located_library_Al_Bourda_docx_pages_8_9",
-      "arabic_transcription": "provisional",
-      "french_translation": "provisional",
-      "comparison": "pending",
-      "validation": "not_validated",
+      "source": "two_arabic_witnesses_identified",
+      "arabic_transcription": "collated_textual_reading; printed_page_image_pending",
+      "french_translation": "revised_directly_from_arabic",
+      "comparison": "two_witness_comparison_complete",
+      "validation": "pending_independent_philological_review",
       "integration": "not_integrated",
-      "tests": "not_run"
+      "tests": "not_run",
+      "notes": []
     },
     "27": {
-      "source": "located_library_Al_Bourda_docx_pages_8_9",
-      "arabic_transcription": "provisional",
-      "french_translation": "provisional",
-      "comparison": "pending",
-      "validation": "not_validated",
+      "source": "two_arabic_witnesses_identified",
+      "arabic_transcription": "collated_textual_reading; printed_page_image_pending",
+      "french_translation": "revised_directly_from_arabic",
+      "comparison": "two_witness_comparison_complete",
+      "validation": "pending_independent_philological_review",
       "integration": "not_integrated",
-      "tests": "not_run"
+      "tests": "not_run",
+      "notes": [
+        "Elliptical verb governed by verse 25; supplied in French in brackets."
+      ]
     },
     "28": {
-      "source": "located_library_Al_Bourda_docx_pages_8_9",
-      "arabic_transcription": "provisional",
-      "french_translation": "provisional",
-      "comparison": "pending",
-      "validation": "not_validated",
+      "source": "two_arabic_witnesses_identified",
+      "arabic_transcription": "collated_textual_reading; printed_page_image_pending",
+      "french_translation": "revised_directly_from_arabic",
+      "comparison": "two_witness_comparison_complete",
+      "validation": "pending_independent_philological_review",
       "integration": "not_integrated",
-      "tests": "not_run"
+      "tests": "not_run",
+      "notes": [
+        "Implicit subject of أتى understood as speaker; confirm with commentary."
+      ]
     },
     "29": {
-      "source": "located_library_Al_Bourda_docx_pages_8_9",
-      "arabic_transcription": "provisional",
-      "french_translation": "provisional",
-      "comparison": "pending",
-      "validation": "not_validated",
+      "source": "two_arabic_witnesses_identified",
+      "arabic_transcription": "collated_textual_reading; printed_page_image_pending",
+      "french_translation": "revised_directly_from_arabic",
+      "comparison": "two_witness_comparison_complete",
+      "validation": "pending_independent_philological_review",
       "integration": "not_integrated",
-      "tests": "not_run"
+      "tests": "not_run",
+      "notes": [
+        "Singular الحجر preserved."
+      ]
     },
     "30": {
-      "source": "located_library_Al_Bourda_docx_pages_8_9",
-      "arabic_transcription": "provisional",
-      "french_translation": "provisional",
-      "comparison": "pending",
-      "validation": "not_validated",
+      "source": "two_arabic_witnesses_identified",
+      "arabic_transcription": "collated_textual_reading; printed_page_image_pending",
+      "french_translation": "revised_directly_from_arabic",
+      "comparison": "two_witness_comparison_complete",
+      "validation": "pending_independent_philological_review",
       "integration": "not_integrated",
-      "tests": "not_run"
+      "tests": "not_run",
+      "notes": []
     }
   },
-  "notes": [
-    "Source OCR/texte imparfait ; vérifier les images des pages physiques 8–9.",
-    "Ne pas fusionner avec les lots provisoires 15–21 sans collation.",
-    "Les statuts de validation et d'intégration restent négatifs."
+  "totals": {
+    "verses_in_lot": 9,
+    "source_identified": 9,
+    "arabic_collated": 9,
+    "french_revised": 9,
+    "comparison_complete": 9,
+    "independently_validated": 0,
+    "integrated": 0,
+    "tested": 0
+  },
+  "next_actions": [
+    "Check the printed page image for the Library witness.",
+    "Consult al-Bajuri commentary for the dual pronoun in verse 23 and ellipses in verses 26 and 28.",
+    "Obtain independent philological review before validation.",
+    "Integrate only after review, then run RTL, navigation, selector and regression tests."
   ]
 }
