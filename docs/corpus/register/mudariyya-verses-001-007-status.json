@@ -1,0 +1,81 @@
+{
+  "work": "Al-Mudariyya",
+  "source_file": "Al Bourda.docx",
+  "source_location": "Library; section القصيدة المضرية في الصلاة على خير البرية",
+  "range": {
+    "verses": "1-7"
+  },
+  "items": [
+    {
+      "verse": 1,
+      "source": "identified_in_library_extraction",
+      "arabic_transcription": "draft",
+      "french_translation": "draft",
+      "comparison": "pending_facsimile_and_second_witness",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 2,
+      "source": "identified_in_library_extraction",
+      "arabic_transcription": "draft_with_uncertain_ocr",
+      "french_translation": "draft",
+      "comparison": "pending_facsimile_and_second_witness",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 3,
+      "source": "identified_in_library_extraction",
+      "arabic_transcription": "draft",
+      "french_translation": "draft",
+      "comparison": "pending_facsimile_and_second_witness",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 4,
+      "source": "identified_in_library_extraction",
+      "arabic_transcription": "draft_with_uncertain_ocr",
+      "french_translation": "draft",
+      "comparison": "pending_facsimile_and_second_witness",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 5,
+      "source": "identified_in_library_extraction",
+      "arabic_transcription": "draft",
+      "french_translation": "draft",
+      "comparison": "pending_facsimile_and_second_witness",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 6,
+      "source": "identified_in_library_extraction",
+      "arabic_transcription": "draft_with_uncertain_ocr",
+      "french_translation": "draft",
+      "comparison": "pending_facsimile_and_second_witness",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    {
+      "verse": 7,
+      "source": "identified_in_library_extraction",
+      "arabic_transcription": "draft",
+      "french_translation": "draft",
+      "comparison": "pending_facsimile_and_second_witness",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  ],
+  "note": "No verse is marked validated or integrated. Uncertain OCR readings are explicitly preserved in the document."
+}
