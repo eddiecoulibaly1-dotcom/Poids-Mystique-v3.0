@@ -1,0 +1,32 @@
+{
+  "work": "Al-Burda",
+  "segment": "Vers 150 — insertion entre les vers 149 et 151",
+  "source": {
+    "name": "Al Bourda.docx",
+    "surface": "Library",
+    "file_ref": "turn2file0",
+    "extracted_page": 7,
+    "kind": "DOCX text extraction/OCR",
+    "facsimile_compared": false
+  },
+  "status": {
+    "source": "identified",
+    "arabic_transcription": "provisional_ocr_normalized",
+    "french_translation": "first_draft_translated_from_arabic",
+    "comparison": "pending_independent_arabic_witness_and_facsimile",
+    "validation": "pending",
+    "integration": "not_integrated",
+    "tests": "not_run"
+  },
+  "uncertainties": [
+    "OCR source reads a degraded form close to « ومنذ زمت أفكاري مدائحه وجدته لخلقي خير ملتزم »; ألزمت is a provisional normalization.",
+    "The phrase لخلقي is retained from OCR and requires facsimile/independent-witness verification.",
+    "No claims of final validation or application integration."
+  ],
+  "next_actions": [
+    "Inspect the printed facsimile for verse 150.",
+    "Collate the reading ألزمت / زمت and especially لخلقي with an independent Arabic witness.",
+    "Review the French rendering after lexical resolution.",
+    "Only then update the application Original/French data and run relevant tests."
+  ]
+}
