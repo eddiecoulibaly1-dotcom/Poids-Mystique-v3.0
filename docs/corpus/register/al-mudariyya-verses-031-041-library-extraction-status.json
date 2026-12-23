@@ -2,118 +2,137 @@
   "work": "Al-Mudariyya",
   "range": "31-41",
   "source": {
-    "name": "Al Bourda.docx",
-    "surface": "Library",
-    "extracted_document_page": 9,
-    "total_extracted_pages": 10,
-    "kind": "DOCX text extraction / OCR",
-    "facsimile_compared": false
+    "primary": {
+      "name": "Al Bourda.docx",
+      "surface": "Library",
+      "extracted_document_page": 9,
+      "total_extracted_pages": 10,
+      "kind": "DOCX OCR extraction",
+      "facsimile_compared": false
+    },
+    "secondary": [
+      {
+        "name": "Markaz ul-Fuhum",
+        "url": "https://markazulfuhum.app/ar/qasidas/245-moudariya",
+        "kind": "Arabic vocalized digital text"
+      },
+      {
+        "name": "Mashraba",
+        "url": "https://www.mashraba.org/read/mudariyya",
+        "kind": "Arabic vocalized digital text"
+      },
+      {
+        "name": "Salawat.com",
+        "url": "https://salawat.com/qasida-mudariyya/",
+        "kind": "Arabic text and transliteration cross-check"
+      }
+    ]
   },
   "status": {
-    "source": "identified",
-    "arabic_transcription": "provisional_extracted_reading_recorded",
-    "french_translation": "first_draft_translated_from_arabic",
-    "comparison": "printed_facsimile_pending",
-    "validation": "pending_independent_review",
+    "source": "primary_library_source_identified; two_independent_arabic_digital_witnesses_checked",
+    "arabic_transcription": "verses_31_41_collated; readings_corrected_and_variants_recorded",
+    "french_translation": "revised_directly_from_arabic_for_11_verses",
+    "comparison": "three_digital_witnesses_compared; printed_facsimile_pending",
+    "validation": "pending_independent_philological_review",
     "integration": "not_integrated",
     "tests": "not_run"
   },
   "verse_status": {
     "31": {
-      "source": "identified",
-      "arabic": "provisional",
-      "french": "first_draft",
-      "comparison": "pending_facsimile",
+      "source": "identified_primary_plus_two_digital_witnesses",
+      "arabic": "collated_corrected_provisional",
+      "french": "revised_first_draft_from_arabic",
+      "comparison": "digital_witnesses_compared_facsimile_pending",
       "validation": "pending",
       "integration": "not_integrated",
       "tests": "not_run"
     },
     "32": {
-      "source": "identified",
-      "arabic": "provisional",
-      "french": "first_draft",
-      "comparison": "pending_facsimile",
+      "source": "identified_primary_plus_two_digital_witnesses",
+      "arabic": "collated_provisional",
+      "french": "revised_first_draft_from_arabic",
+      "comparison": "digital_witnesses_compared_facsimile_pending",
       "validation": "pending",
       "integration": "not_integrated",
       "tests": "not_run"
     },
     "33": {
-      "source": "identified",
-      "arabic": "provisional",
-      "french": "first_draft",
-      "comparison": "pending_facsimile",
+      "source": "identified_primary_plus_two_digital_witnesses",
+      "arabic": "collated_provisional",
+      "french": "revised_first_draft_from_arabic",
+      "comparison": "digital_witnesses_compared_facsimile_pending",
       "validation": "pending",
       "integration": "not_integrated",
       "tests": "not_run"
     },
     "34": {
-      "source": "identified",
-      "arabic": "provisional",
-      "french": "first_draft",
-      "comparison": "pending_facsimile",
+      "source": "identified_primary_plus_two_digital_witnesses",
+      "arabic": "collated_provisional",
+      "french": "revised_first_draft_from_arabic",
+      "comparison": "digital_witnesses_compared_facsimile_pending",
       "validation": "pending",
       "integration": "not_integrated",
       "tests": "not_run"
     },
     "35": {
-      "source": "identified",
-      "arabic": "provisional",
-      "french": "first_draft",
-      "comparison": "pending_facsimile",
+      "source": "identified_primary_plus_two_digital_witnesses",
+      "arabic": "collated_provisional",
+      "french": "revised_first_draft_from_arabic",
+      "comparison": "digital_witnesses_compared_facsimile_pending",
       "validation": "pending",
       "integration": "not_integrated",
       "tests": "not_run"
     },
     "36": {
-      "source": "identified",
-      "arabic": "provisional",
-      "french": "first_draft",
-      "comparison": "pending_facsimile",
+      "source": "identified_primary_plus_two_digital_witnesses",
+      "arabic": "collated_provisional",
+      "french": "revised_first_draft_from_arabic",
+      "comparison": "digital_witnesses_compared_facsimile_pending",
       "validation": "pending",
       "integration": "not_integrated",
       "tests": "not_run"
     },
     "37": {
-      "source": "identified",
-      "arabic": "provisional",
-      "french": "first_draft",
-      "comparison": "pending_facsimile",
+      "source": "identified_primary_plus_two_digital_witnesses",
+      "arabic": "collated_corrected_provisional",
+      "french": "revised_first_draft_from_arabic",
+      "comparison": "digital_witnesses_compared_facsimile_pending",
       "validation": "pending",
       "integration": "not_integrated",
       "tests": "not_run"
     },
     "38": {
-      "source": "identified",
-      "arabic": "provisional",
-      "french": "first_draft",
-      "comparison": "pending_facsimile",
+      "source": "identified_primary_plus_two_digital_witnesses",
+      "arabic": "collated_provisional",
+      "french": "revised_first_draft_from_arabic",
+      "comparison": "digital_witnesses_compared_facsimile_pending",
       "validation": "pending",
       "integration": "not_integrated",
       "tests": "not_run"
     },
     "39": {
-      "source": "identified",
-      "arabic": "provisional",
-      "french": "first_draft",
-      "comparison": "pending_facsimile",
+      "source": "identified_primary_plus_two_digital_witnesses",
+      "arabic": "collated_provisional",
+      "french": "revised_first_draft_from_arabic",
+      "comparison": "digital_witnesses_compared_facsimile_pending",
       "validation": "pending",
       "integration": "not_integrated",
       "tests": "not_run"
     },
     "40": {
-      "source": "identified",
-      "arabic": "provisional",
-      "french": "first_draft",
-      "comparison": "pending_facsimile",
+      "source": "identified_primary_plus_two_digital_witnesses",
+      "arabic": "collated_provisional",
+      "french": "revised_first_draft_from_arabic",
+      "comparison": "digital_witnesses_compared_facsimile_pending",
       "validation": "pending",
       "integration": "not_integrated",
       "tests": "not_run"
     },
     "41": {
-      "source": "identified",
-      "arabic": "provisional",
-      "french": "first_draft",
-      "comparison": "pending_facsimile",
+      "source": "identified_primary_plus_two_digital_witnesses",
+      "arabic": "collated_corrected_provisional",
+      "french": "revised_first_draft_from_arabic",
+      "comparison": "digital_witnesses_compared_facsimile_pending",
       "validation": "pending",
       "integration": "not_integrated",
       "tests": "not_run"
@@ -122,20 +141,20 @@
   "uncertainties": [
     31,
     33,
-    37,
     39,
     40
   ],
   "notes": [
-    "Verse 31 OCR phrase 'لها أخلاق ضائقة' is semantically anomalous; preserve raw reading pending image.",
-    "Verse 33 construction 'ومن جلالة' uncertain.",
-    "Verse 37 first word read 'وجد' uncertain.",
-    "Verse 39 name sequence requires printed witness check.",
-    "Verse 40 closing phrase requires printed witness check."
+    "Verse 31: Library OCR omitted definite article in الأخلاق; Markaz and Mashraba agree on الأخلاق. Syntactic image remains unusual; translation preserves it.",
+    "Verse 33: وَمَنْ جَلَالَةً construction retained as witnessed; syntax unresolved.",
+    "Verse 37: OCR وجد vocalized وَجُدْ by independent witnesses; printed page check pending.",
+    "Verse 39: proper-name segmentation of سعيد ابن عوف requires prosopographical check; order preserved.",
+    "Verse 40: الْغِيَرُ retained; lexical nuance provisional.",
+    "Verse 41: Library OCR وأتباع vs Markaz/Mashraba والأتباع; definite article adopted provisionally."
   ],
   "next_actions": [
-    "Inspect original page image for verses 31-41.",
-    "Resolve marked readings without conjectural silent emendation.",
-    "Independent Arabic/French review before reader integration."
+    "Inspect printed facsimile for verses 31-41 when the original page image is available.",
+    "Obtain independent Arabic/French philological review.",
+    "Only after validation, integrate into Original/French reader and run RTL, navigation, selector, and regression tests."
   ]
 }
