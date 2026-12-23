@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-23T05:48:00Z",
+  "scope": "catalogue_metadata_only",
+  "rule": "available=true uniquement si les pages sont réellement embarquées dans l'application.",
+  "books": [
+    {
+      "id": "barhout",
+      "title": "Livre Barhout",
+      "source": "34 pages intégrées selon le catalogue de main",
+      "source_status": "catalogued",
+      "arabic_transcription_status": "not_audited_in_this_run",
+      "french_translation_status": "not_audited_in_this_run",
+      "comparison_status": "not_audited_in_this_run",
+      "validation_status": "not_audited_in_this_run",
+      "integration_status": "existing_catalogue_entry",
+      "tests_status": "not_run"
+    },
+    {
+      "id": "idrisiyya",
+      "title": "Sirr Idrissiya",
+      "source": "66 pages intégrées selon le catalogue de main",
+      "source_status": "catalogued",
+      "arabic_transcription_status": "not_audited_in_this_run",
+      "french_translation_status": "not_audited_in_this_run",
+      "comparison_status": "not_audited_in_this_run",
+      "validation_status": "not_audited_in_this_run",
+      "integration_status": "existing_catalogue_entry",
+      "tests_status": "not_run"
+    },
+    {
+      "id": "burda",
+      "title": "Al-Burda — Muḥammad ibn Saʿīd al-Būṣīrī",
+      "source": "Al Bourda.docx et témoins arabes du commentaire",
+      "source_status": "identified_partial",
+      "arabic_transcription_status": "drafts_exist_on_development_branches",
+      "french_translation_status": "drafts_exist_on_development_branches",
+      "comparison_status": "pending",
+      "validation_status": "pending",
+      "integration_status": "not_integrated_in_this_branch",
+      "tests_status": "not_run"
+    },
+    {
+      "id": "mudariyya",
+      "title": "Al-Mudariyya",
+      "source": "Al Bourda.docx ; 41 vers annoncés, recensions à vérifier",
+      "source_status": "identified_partial",
+      "arabic_transcription_status": "drafts_exist_on_development_branches",
+      "french_translation_status": "drafts_exist_on_development_branches",
+      "comparison_status": "pending",
+      "validation_status": "pending",
+      "integration_status": "not_integrated_in_this_branch",
+      "tests_status": "not_run"
+    },
+    {
+      "id": "muhammadiyya",
+      "title": "Al-Muhammadiyya",
+      "source": "Al Bourda.docx ; 16 vers annoncés",
+      "source_status": "identified_partial",
+      "arabic_transcription_status": "drafts_exist_on_development_branches",
+      "french_translation_status": "drafts_exist_on_development_branches",
+      "comparison_status": "pending",
+      "validation_status": "pending",
+      "integration_status": "not_integrated_in_this_branch",
+      "tests_status": "not_run"
+    },
+    {
+      "id": "ajnas",
+      "title": "Kitāb al-Ajnās",
+      "source_file": "کتاب_الاجناس__arbic.pdf",
+      "expected_pages": 150,
+      "source_status": "exact_file_not_retrieved_this_run",
+      "arabic_transcription_status": "existing_development_work_requires_audit",
+      "french_translation_status": "existing_development_work_requires_audit",
+      "comparison_status": "pending",
+      "validation_status": "pending",
+      "integration_status": "not_integrated_in_this_branch",
+      "tests_status": "not_run"
+    },
+    {
+      "id": "jawshan",
+      "title": "Jawshan al-Kabīr",
+      "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+      "expected_pages": 566,
+      "source_status": "library_file_identified",
+      "arabic_transcription_status": "existing_development_work_requires_audit",
+      "french_translation_status": "existing_development_work_requires_audit",
+      "comparison_status": "pending",
+      "validation_status": "pending",
+      "integration_status": "not_integrated_in_this_branch",
+      "tests_status": "not_run"
+    },
+    {
+      "id": "toukhi",
+      "title": "Toukhi",
+      "expected_pages": 36,
+      "source_status": "exact_scanned_pdf_not_retrieved_this_run",
+      "arabic_transcription_status": "not_started_from_verified_source",
+      "french_translation_status": "not_started_from_verified_source",
+      "comparison_status": "pending",
+      "validation_status": "pending",
+      "integration_status": "not_integrated",
+      "tests_status": "not_run"
+    },
+    {
+      "id": "solution18572",
+      "title": "Livre Solution 18572",
+      "author": "Inconnu",
+      "expected_pages": 150,
+      "source_status": "exact_scanned_pdf_not_retrieved_this_run",
+      "arabic_transcription_status": "not_started_from_verified_source",
+      "french_translation_status": "not_started_from_verified_source",
+      "comparison_status": "pending",
+      "validation_status": "pending",
+      "integration_status": "not_integrated",
+      "tests_status": "not_run"
+    }
+  ],
+  "current_run": {
+    "newly_transcribed_pages_or_verses": 0,
+    "newly_translated_pages_or_verses": 0,
+    "newly_validated_pages_or_verses": 0,
+    "note": "Aucun nouveau segment textuel n’a été ajouté ; ce commit corrige les métadonnées du catalogue et crée un registre explicite sans surévaluer l’avancement."
+  }
+}
