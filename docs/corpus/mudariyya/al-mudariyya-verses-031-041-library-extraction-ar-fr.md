@@ -1,103 +1,143 @@
-# Al-Mudariyya — vers 31 à 41 : transcription du témoin Library et traduction française
+# Al-Mudariyya — vers 31 à 41 : collation de trois témoins numériques
 
-- Source : `Al Bourda.docx`, extrait Library, page 9/10 du document numérisé par Files.
-- Emplacement du texte : fin de la Qasida al-Mudariyya, avant le titre de la Muhammadiyya.
-- Méthode : traduction réalisée depuis l'arabe affiché dans le témoin, jamais depuis une traduction anglaise.
-- Limite : le contenu extrait est un OCR de DOCX ; aucune image de la page imprimée n'a été comparée dans cette tranche. Les lectures douteuses restent explicitement signalées.
+- Témoin principal : *Al Bourda.docx*, Library, page extraite 9/10.
+- Témoin secondaire A : Markaz ul-Fuhum, texte arabe vocalisé, 41 vers : https://markazulfuhum.app/ar/qasidas/245-moudariya
+- Témoin secondaire B : Mashraba, texte arabe vocalisé, 41 vers : https://www.mashraba.org/read/mudariyya
+- Contrôle supplémentaire : Salawat.com, texte arabe et translittération : https://salawat.com/qasida-mudariyya/
+- Méthode : traduction française faite depuis l'arabe. Les traductions anglaises publiées sur certains sites n'ont pas servi de texte-source.
+- Limite : le témoin Library disponible est une extraction OCR DOCX, non une photographie de la page imprimée. La comparaison est donc une collation entre témoins numériques ; validation sur fac-similé imprimé toujours en attente.
 
 ## 31
-**Arabe (lecture extraite)**  
-وَاقْضِ دُيُونًا لَهَا أَخْلَاقُ ضَائِقَةٌ وَفَرِّجِ الْكَرْبَ عَنَّا أَنْتَ مُقْتَدِرُ
+**Arabe retenu après collation**
 
-**Français — premier jet**  
-Acquitte les dettes dont les échéances nous accablent, et dissipe notre détresse : Tu es Celui qui a tout pouvoir.
+وَاقْضِ دُيُونًا لَهَا الْأَخْلَاقُ ضَائِقَةٌ  
+وَفَرِّجِ الْكَرْبَ عَنَّا أَنْتَ مُقْتَدِرُ
 
-**Note** : la séquence OCR « لها أخلاق ضائقة » est sémantiquement anormale dans ce contexte. Elle est conservée comme lecture brute à vérifier sur l'image ; aucune correction conjecturale n'est introduite dans le texte source.
+**Français — traduction révisée**
+
+Acquitte les dettes sous le poids desquelles nos dispositions se trouvent à l'étroit, et dissipe notre détresse : Tu es Tout-Puissant.
+
+**Appareil critique** : l'OCR Library donnait « لها أخلاق ضائقة » sans l'article défini. Markaz et Mashraba donnent « لها الأخلاق ضائقة ». La leçon avec article est retenue dans le texte de travail. Le lien syntaxique entre « dettes » et « dispositions » demeure inhabituel ; la traduction conserve cette image sans la réécrire en une formule plus libre.
 
 ## 32
-**Arabe (lecture extraite)**  
-وَكُنْ لَطِيفًا بِنَا فِي كُلِّ نَازِلَةٍ لُطْفًا جَمِيلًا بِهِ الْأَهْوَالُ تَنْحَسِرُ
+**Arabe**
 
-**Français — premier jet**  
-Sois bienveillant envers nous dans chaque épreuve, d'une bienveillance généreuse par laquelle les frayeurs se dissipent.
+وَكُنْ لَطِيفًا بِنَا فِي كُلِّ نَازِلَةٍ  
+لُطْفًا جَمِيلًا بِهِ الْأَهْوَالُ تَنْحَسِرُ
+
+**Français**
+
+Sois plein de douceur envers nous dans chaque épreuve, d'une douceur bienfaisante par laquelle les frayeurs se dissipent.
+
+**Collation** : lecture concordante entre Library, Markaz et Mashraba.
 
 ## 33
-**Arabe (lecture extraite)**  
-بِالْمُصْطَفَى الْمُجْتَبَى خَيْرِ الْأَنَامِ وَمَنْ جَلَالَةٍ نَزَلَتْ فِي مَدْحِهِ السُّوَرُ
+**Arabe**
 
-**Français — premier jet**  
-Par l'Élu, le Choisi, le meilleur des êtres, et par la majesté à la louange de qui furent révélées les sourates.
+بِالْمُصْطَفَى الْمُجْتَبَى خَيْرِ الْأَنَامِ وَمَنْ  
+جَلَالَةً نَزَلَتْ فِي مَدْحِهِ السُّوَرُ
 
-**Note** : la construction « ومن جلالة » est douteuse dans l'extraction. Lecture à confronter au fac-similé ; traduction littérale provisoire.
+**Français — traduction de travail**
+
+Par l'Élu, le Choisi, le meilleur des créatures, et par la majesté de celui dont les sourates célèbrent la louange.
+
+**Réserve** : la construction « وَمَنْ جَلَالَةً » est difficile à rattacher syntaxiquement. Les témoins Markaz et Mashraba conservent cette même séquence ; elle n'est pas corrigée par conjecture. La traduction rend le sens général sans prétendre résoudre la construction.
 
 ## 34
-**Arabe (lecture extraite)**  
-ثُمَّ الصَّلَاةُ عَلَى الْمُخْتَارِ مَا طَلَعَتْ شَمْسُ النَّهَارِ وَمَا قَدْ شَعْشَعَ الْقَمَرُ
+**Arabe**
 
-**Français — premier jet**  
-Puis, que les bénédictions soient sur l'Élu tant que le soleil du jour se lève et que la lune répand sa clarté.
+ثُمَّ الصَّلَاةُ عَلَى الْمُخْتَارِ مَا طَلَعَتْ  
+شَمْسُ النَّهَارِ وَمَا قَدْ شَعْشَعَ الْقَمَرُ
+
+**Français**
+
+Puis, que les bénédictions soient sur l'Élu aussi longtemps que se lève le soleil du jour et que la lune répand sa clarté.
 
 ## 35
-**Arabe (lecture extraite)**  
-ثُمَّ الرِّضَا عَنْ أَبِي بَكْرٍ خَلِيفَتِهِ مَنْ قَامَ مِنْ بَعْدِهِ لِلدِّينِ يَنْتَصِرُ
+**Arabe**
 
-**Français — premier jet**  
-Puis, que l'agrément soit accordé à Abū Bakr, son successeur, qui se leva après lui pour défendre la religion.
+ثُمَّ الرِّضَا عَنْ أَبِي بَكْرٍ خَلِيفَتِهِ  
+مَنْ قَامَ مِنْ بَعْدِهِ لِلدِّينِ يَنْتَصِرُ
+
+**Français**
+
+Puis, que l'agrément divin soit accordé à Abū Bakr, son successeur, qui se leva après lui pour défendre la religion.
 
 ## 36
-**Arabe (lecture extraite)**  
-وَعَنْ أَبِي حَفْصٍ الْفَارُوقِ صَاحِبِهِ مَنْ قَوْلُهُ الْفَصْلُ فِي أَحْكَامِهِ عُمَرُ
+**Arabe**
 
-**Français — premier jet**  
-Et à Abū Ḥafṣ, al-Fārūq, son compagnon : ʿUmar, dont la parole tranche dans ses jugements.
+وَعَنْ أَبِي حَفْصٍ الْفَارُوقِ صَاحِبِهِ  
+مَنْ قَوْلُهُ الْفَصْلُ فِي أَحْكَامِهِ عُمَرُ
+
+**Français**
+
+Et à Abū Ḥafṣ al-Fārūq, son compagnon — ʿUmar, dont la parole est décisive dans ses jugements.
 
 ## 37
-**Arabe (lecture extraite)**  
-وَجُدْ لِعُثْمَانَ ذِي النُّورَيْنِ مَنْ كَمُلَتْ لَهُ الْمَحَاسِنُ فِي الدَّارَيْنِ وَالظَّفَرُ
+**Arabe**
 
-**Français — premier jet**  
-Et accorde Ta faveur à ʿUthmān, détenteur des deux lumières, à qui furent réunies les belles qualités dans les deux demeures et la victoire.
+وَجُدْ لِعُثْمَانَ ذِي النُّورَيْنِ مَنْ كَمُلَتْ  
+لَهُ الْمَحَاسِنُ فِي الدَّارَيْنِ وَالظَّفَرُ
 
-**Note** : le premier mot extrait est lu « وجد » ; la vocalisation et le sens exacts sont incertains. Traduction conditionnelle, à ne pas considérer comme validée.
+**Français**
+
+Et comble de Ta faveur ʿUthmān, détenteur des deux lumières, auquel furent réunies les belles qualités dans les deux demeures ainsi que la victoire.
+
+**Collation** : le début OCR « وجد » est vocalisé par les témoins secondaires comme « وَجُدْ ». La lecture est retenue avec cette vocalisation, à confirmer sur l'imprimé.
 
 ## 38
-**Arabe (lecture extraite)**  
-كَذَا عَلِيٌّ مَعَ ابْنَيْهِ وَأُمِّهِمَا أَهْلُ الْعَبَاءِ كَمَا قَدْ جَاءَنَا الْخَبَرُ
+**Arabe**
 
-**Français — premier jet**  
-De même, ʿAlī, avec ses deux fils et leur mère : les Gens du Manteau, comme le récit nous l'a rapporté.
+كَذَا عَلِيٌّ مَعَ ابْنَيْهِ وَأُمِّهِمَا  
+أَهْلُ الْعَبَاءِ كَمَا قَدْ جَاءَنَا الْخَبَرُ
+
+**Français**
+
+De même, ʿAlī avec ses deux fils et leur mère : les Gens du Manteau, comme le rapporte la tradition qui nous est parvenue.
 
 ## 39
-**Arabe (lecture extraite)**  
-سَعْدٌ سَعِيدُ ابْنُ عَوْفٍ طَلْحَةٌ وَأَبُو عُبَيْدَةَ وَزُبَيْرٌ سَادَةٌ غُرَرُ
+**Arabe**
 
-**Français — premier jet**  
-Saʿd, Saʿīd ibn ʿAwf, Ṭalḥa, Abū ʿUbayda et al-Zubayr : des maîtres éminents.
+سَعْدٌ سَعِيدُ ابْنُ عَوْفٍ طَلْحَةٌ وَأَبُو  
+عُبَيْدَةٍ وَزُبَيْرٌ سَادَةٌ غُرَرُ
 
-**Note** : la succession des noms et la forme « سعيد ابن عوف » doivent être vérifiées sur le témoin imprimé ; elles sont reproduites sans réordonnancement.
+**Français**
+
+Saʿd, Saʿīd ibn ʿAwf, Ṭalḥa, Abū ʿUbayda et al-Zubayr : des maîtres éminents et illustres.
+
+**Réserve** : la succession des noms est conservée telle qu'elle apparaît dans les témoins. L'identification et la segmentation de « سعيد ابن عوف » demandent un contrôle prosopographique ; aucun nom n'est supprimé ni réordonné.
 
 ## 40
-**Arabe (lecture extraite)**  
-وَحَمْزَةُ وَكَذَا الْعَبَّاسُ سَيِّدُنَا وَنَجْلُهُ الْحَبْرُ مَنْ زَالَتْ بِهِ الْغِيَرُ
+**Arabe**
 
-**Français — premier jet**  
-Et Ḥamza, ainsi que notre maître al-ʿAbbās, et son fils, le savant éminent, par qui les adversités furent dissipées.
+وَحَمْزَةٌ وَكَذَا الْعَبَّاسُ سَيِّدُنَا  
+وَنَجْلُهُ الْحَبْرُ مَنْ زَالَتْ بِهِ الْغِيَرُ
 
-**Note** : la clausule « من زالت به الغير » est incertaine dans l'OCR ; traduction littérale provisoire.
+**Français — traduction de travail**
+
+Ainsi que Ḥamza et notre maître al-ʿAbbās, et son fils, le savant éminent, par qui les vicissitudes se sont dissipées.
+
+**Réserve** : « الْغِيَرُ » est maintenu. Le sens précis de cette clausule reste à confirmer par commentaire lexical et par l'édition imprimée ; « vicissitudes » est provisoire.
 
 ## 41
-**Arabe (lecture extraite)**  
-وَالْآلِ وَالصَّحْبِ وَأَتْبَاعٍ قَاطِبَةً مَا جَنَّ لَيْلُ الدَّيَاجِي أَوْ بَدَا السَّحَرُ
+**Arabe**
 
-**Français — premier jet**  
-Ainsi que la Famille, les Compagnons et l'ensemble de leurs successeurs, tant que dure la nuit profonde ou que paraît l'aube.
+وَالْآلُ وَالصَّحْبُ وَالْأَتْبَاعُ قَاطِبَةً  
+مَا جَنَّ لَيْلُ الدَّيَاجِي أَوْ بَدَا السَّحَرُ
+
+**Français**
+
+Ainsi que la Famille, les Compagnons et tous ceux qui les suivent, aussi longtemps que s'étend la nuit profonde ou que paraît l'aube.
+
+**Variante** : l'OCR Library lit « وأتباع » ; Markaz et Mashraba donnent « والأتباع ». La forme définie « والأتباع » est retenue dans le texte de travail.
 
 ---
 
-## Statuts de cette tranche
+## Bilan de collation
 
-| Segment | Source | Arabe | Français | Comparaison imprimée | Validation | Intégration |
-|---|---|---|---|---|---|---|
-| 31–41 | retrouvée | OCR relu | premier jet | en attente | en attente | non intégrée |
-
-Les vers 31, 33, 37, 39 et 40 sont signalés comme lectures incertaines. Les autres restent provisoires tant que le fac-similé n'a pas été collationné.
+- 11 vers (31–41) confrontés à deux témoins arabes numériques indépendants.
+- Corrections de lecture documentées : vers 31 (article défini), 37 (vocalisation du verbe), 41 (article défini).
+- Lectures difficiles conservées et signalées : vers 31 (syntaxe), 33, 39 et 40.
+- Traductions françaises révisées directement depuis l'arabe.
+- Aucune validation sur fac-similé imprimé ; aucune validation indépendante finale.
+- Aucune intégration dans les vues applicatives Original/Français dans cette tranche.
