@@ -1,0 +1,213 @@
+{
+  "work": "Al-Muhammadiyya",
+  "source_witnesses": [
+    {
+      "id": "A",
+      "name": "Al Bourda.docx",
+      "location": "Library, rendered page 9/10",
+      "status": "OCR_transcription_read; printed_page_image_not_examined"
+    },
+    {
+      "id": "B",
+      "name": "Markaz ul-Fuhum — Muhammadiya",
+      "url": "https://markazulfuhum.app/qasidas/148-muhammadiya",
+      "accessed": "2026-12-23",
+      "status": "independent_arabic_text_compared"
+    },
+    {
+      "id": "C",
+      "name": "Mashraba — The Muḥammadiyya",
+      "url": "https://www.mashraba.org/read/muhammadiyya",
+      "accessed": "2026-12-23",
+      "status": "independent_arabic_text_compared"
+    }
+  ],
+  "verses": {
+    "1": {
+      "source": "identified_library_witness_and_independent_online_witnesses",
+      "arabic_transcription": "transcribed; variants noted where applicable",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "two_independent_arabic_witnesses_consulted",
+      "validation": "pending_printed_facsimile_and_philological_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": []
+    },
+    "2": {
+      "source": "identified_library_witness_and_independent_online_witnesses",
+      "arabic_transcription": "transcribed; variants noted where applicable",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "two_independent_arabic_witnesses_consulted",
+      "validation": "pending_printed_facsimile_and_philological_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": [
+        "Variant between جامعها and جامعةً; retained Markaz reading pending facsimile."
+      ]
+    },
+    "3": {
+      "source": "identified_library_witness_and_independent_online_witnesses",
+      "arabic_transcription": "transcribed; variants noted where applicable",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "two_independent_arabic_witnesses_consulted",
+      "validation": "pending_printed_facsimile_and_philological_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": []
+    },
+    "4": {
+      "source": "identified_library_witness_and_independent_online_witnesses",
+      "arabic_transcription": "transcribed; variants noted where applicable",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "two_independent_arabic_witnesses_consulted",
+      "validation": "pending_printed_facsimile_and_philological_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": []
+    },
+    "5": {
+      "source": "identified_library_witness_and_independent_online_witnesses",
+      "arabic_transcription": "transcribed; variants noted where applicable",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "two_independent_arabic_witnesses_consulted",
+      "validation": "pending_printed_facsimile_and_philological_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": [
+        "Library OCR suggests رويت; Markaz and Mashraba give خبيت."
+      ]
+    },
+    "6": {
+      "source": "identified_library_witness_and_independent_online_witnesses",
+      "arabic_transcription": "transcribed; variants noted where applicable",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "two_independent_arabic_witnesses_consulted",
+      "validation": "pending_printed_facsimile_and_philological_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": []
+    },
+    "7": {
+      "source": "identified_library_witness_and_independent_online_witnesses",
+      "arabic_transcription": "transcribed; variants noted where applicable",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "two_independent_arabic_witnesses_consulted",
+      "validation": "pending_printed_facsimile_and_philological_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": []
+    },
+    "8": {
+      "source": "identified_library_witness_and_independent_online_witnesses",
+      "arabic_transcription": "transcribed; variants noted where applicable",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "two_independent_arabic_witnesses_consulted",
+      "validation": "pending_printed_facsimile_and_philological_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": [
+        "OCR degraded; textual variant and syntax need commentary review."
+      ]
+    },
+    "9": {
+      "source": "identified_library_witness_and_independent_online_witnesses",
+      "arabic_transcription": "transcribed; variants noted where applicable",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "two_independent_arabic_witnesses_consulted",
+      "validation": "pending_printed_facsimile_and_philological_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": []
+    },
+    "10": {
+      "source": "identified_library_witness_and_independent_online_witnesses",
+      "arabic_transcription": "transcribed; variants noted where applicable",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "two_independent_arabic_witnesses_consulted",
+      "validation": "pending_printed_facsimile_and_philological_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": []
+    },
+    "11": {
+      "source": "identified_library_witness_and_independent_online_witnesses",
+      "arabic_transcription": "transcribed; variants noted where applicable",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "two_independent_arabic_witnesses_consulted",
+      "validation": "pending_printed_facsimile_and_philological_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": []
+    },
+    "12": {
+      "source": "identified_library_witness_and_independent_online_witnesses",
+      "arabic_transcription": "transcribed; variants noted where applicable",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "two_independent_arabic_witnesses_consulted",
+      "validation": "pending_printed_facsimile_and_philological_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": [
+        "Library OCR ambiguous طاهر/ظاهر; independent witnesses give طاهر."
+      ]
+    },
+    "13": {
+      "source": "identified_library_witness_and_independent_online_witnesses",
+      "arabic_transcription": "transcribed; variants noted where applicable",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "two_independent_arabic_witnesses_consulted",
+      "validation": "pending_printed_facsimile_and_philological_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": [
+        "Final expression لم يضم requires commentary-level lexical confirmation."
+      ]
+    },
+    "14": {
+      "source": "identified_library_witness_and_independent_online_witnesses",
+      "arabic_transcription": "transcribed; variants noted where applicable",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "two_independent_arabic_witnesses_consulted",
+      "validation": "pending_printed_facsimile_and_philological_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": []
+    },
+    "15": {
+      "source": "identified_library_witness_and_independent_online_witnesses",
+      "arabic_transcription": "transcribed; variants noted where applicable",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "two_independent_arabic_witnesses_consulted",
+      "validation": "pending_printed_facsimile_and_philological_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": []
+    },
+    "16": {
+      "source": "identified_library_witness_and_independent_online_witnesses",
+      "arabic_transcription": "transcribed; variants noted where applicable",
+      "french_translation": "draft_translated_directly_from_arabic",
+      "comparison": "two_independent_arabic_witnesses_consulted",
+      "validation": "pending_printed_facsimile_and_philological_review",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": []
+    }
+  },
+  "totals": {
+    "verses_in_lot": 16,
+    "source_identified": 16,
+    "arabic_transcribed": 16,
+    "french_drafted": 16,
+    "comparison_consulted": 16,
+    "independently_validated": 0,
+    "integrated": 0,
+    "tested": 0
+  },
+  "next_actions": [
+    "Inspect printed page image and al-Bajuri commentary for variants in verses 2, 5, 8, 12 and 13.",
+    "Obtain philological review before final validation.",
+    "Integrate the 16 verses into Original/French reader only after validation.",
+    "Run TypeScript, RTL, navigation, selector and regression tests after integration."
+  ]
+}
