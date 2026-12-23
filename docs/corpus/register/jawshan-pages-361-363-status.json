@@ -1,0 +1,56 @@
+{
+  "work": "Jawshan al-Kabīr",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "source_pages_total": 566,
+  "batch": "361-363",
+  "method": "Arabic page facsimiles rendered at 200 dpi; English and transliteration columns excluded as translation source.",
+  "pages": {
+    "361": {
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_facsimile",
+      "french_translation": "first_draft",
+      "comparison": "pending_second_witness",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "uncertainty": []
+    },
+    "362": {
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_facsimile",
+      "french_translation": "first_draft",
+      "comparison": "pending_second_witness",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "uncertainty": [
+        "Final form بَارُّ: shadda not explicit in print; lexical reading needs second witness."
+      ]
+    },
+    "363": {
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_facsimile",
+      "french_translation": "provisional_first_draft",
+      "comparison": "pending_second_witness",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "uncertainty": [
+        "نَفَّاح and مُرْتَاح readable but semantic values in this series not established; retained in transliteration.",
+        "مُخْتَار literal rendering requires collation."
+      ]
+    }
+  },
+  "totals": {
+    "pages_transcribed": 3,
+    "pages_french_draft": 3,
+    "pages_compared": 0,
+    "pages_validated": 0,
+    "pages_integrated": 0
+  },
+  "preview": "not_deployed",
+  "apk": "unavailable",
+  "production_touched": false,
+  "main_touched": false,
+  "release_touched": false
+}
