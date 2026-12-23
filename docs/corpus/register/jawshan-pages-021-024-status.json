@@ -1,0 +1,53 @@
+{
+  "work": "Jawshan al-Kabīr",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "pdf_total_pages": 566,
+  "physical_pages": [
+    21,
+    22,
+    23,
+    24
+  ],
+  "source": {
+    "status": "examined",
+    "basis": "facsimile page images"
+  },
+  "arabic_transcription": {
+    "status": "transcribed_from_arabic_facsimiles",
+    "pages": [
+      21,
+      22,
+      23,
+      24
+    ]
+  },
+  "french_translation": {
+    "status": "first_draft_translated_from_arabic",
+    "pages": [
+      21,
+      22,
+      23,
+      24
+    ]
+  },
+  "comparison": {
+    "status": "pending_second_arabic_witness"
+  },
+  "validation": {
+    "status": "pending_independent_review"
+  },
+  "integration": {
+    "status": "not_integrated_into_original_french_reader"
+  },
+  "tests": {
+    "status": "not_run"
+  },
+  "uncertainties": [
+    {
+      "page": 24,
+      "arabic": "شَدِيدُ الْمِحَالِ",
+      "note": "French rendering provisional; consult Arabic commentary."
+    }
+  ],
+  "updated_at": "2026-12-23T19:46:42Z"
+}
