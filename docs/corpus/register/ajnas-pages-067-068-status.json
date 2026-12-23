@@ -1,0 +1,54 @@
+{
+  "work": "Kitāb al-Ajnās",
+  "source_file": "کتاب_الاجناس__arbic.pdf",
+  "reference_pages": 150,
+  "physical_pdf_pages_reported": 200,
+  "pagination_discrepancy": "unresolved",
+  "pages": {
+    "67": {
+      "source": "library_pdf_page_image_examined",
+      "arabic_transcription": "partial; uncertain spans explicitly omitted",
+      "french_translation": "partial_from_arabic_image",
+      "comparison": "not_done",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": [
+        "Invocation continuation unreadable.",
+        "Paragraph on descendants of Ṣakhr only partly legible.",
+        "Conflicting day references in ring-making passage retained.",
+        "Engraved inscription not legible."
+      ]
+    },
+    "68": {
+      "source": "library_pdf_page_image_examined",
+      "arabic_transcription": "partial; diagram not transcribed",
+      "french_translation": "partial_from_arabic_image",
+      "comparison": "not_done",
+      "validation": "pending",
+      "integration": "not_integrated",
+      "tests": "not_run",
+      "notes": [
+        "Word after بعود uncertain.",
+        "Diagram requires higher-resolution cell-by-cell reading.",
+        "Opening of first conjuration contains unreadable word and continuation."
+      ]
+    }
+  },
+  "totals": {
+    "pages_examined": 2,
+    "segments_transcribed_partially": 5,
+    "segments_translated_partially": 5,
+    "fully_transcribed_pages": 0,
+    "fully_translated_pages": 0,
+    "compared": 0,
+    "validated": 0,
+    "integrated": 0,
+    "tested": 0
+  },
+  "next_actions": [
+    "Obtain higher-resolution rendering of pages 67–68, especially the diagram and first conjuration.",
+    "Resolve the 150-reference-page versus 200-physical-page discrepancy.",
+    "Continue with physical PDF pages 69–70 only after these page images are readable."
+  ]
+}
