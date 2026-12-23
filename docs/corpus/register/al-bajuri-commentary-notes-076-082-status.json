@@ -1,0 +1,311 @@
+{
+  "corpus": "Al-Burda",
+  "commentary": "Ibrahim al-Bajuri",
+  "segment": "commentary-notes-076-082",
+  "source_url": "https://kutub.nur.nu/Arabic/Busiri_Burda_text-collection/Bajuri_Sharh-alBurda_2.pdf#page=51",
+  "source_pdf_page": 51,
+  "source_printed_page": 50,
+  "method": "Arabic PDF text layer; French translated from Arabic, not English",
+  "overall_status": "draft_not_validated",
+  "notes": [
+    {
+      "note": 76,
+      "burda_verse": 76,
+      "source": {
+        "status": "identified",
+        "file": "Bajuri_Sharh-alBurda_2.pdf",
+        "pdf_page": 51,
+        "printed_page": 50
+      },
+      "arabic_transcription": {
+        "status": "draft_from_pdf_text_layer",
+        "facsimile_checked": false
+      },
+      "french_translation": {
+        "status": "draft_translated_from_arabic",
+        "english_used": false
+      },
+      "comparison": {
+        "status": "pending",
+        "second_witness": false
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "integration": {
+        "status": "not_integrated",
+        "views": [
+          "Original",
+          "Français"
+        ]
+      },
+      "tests": {
+        "status": "not_run",
+        "checks": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "language-selector",
+          "regression"
+        ]
+      }
+    },
+    {
+      "note": 77,
+      "burda_verse": 77,
+      "source": {
+        "status": "identified",
+        "file": "Bajuri_Sharh-alBurda_2.pdf",
+        "pdf_page": 51,
+        "printed_page": 50
+      },
+      "arabic_transcription": {
+        "status": "draft_from_pdf_text_layer",
+        "facsimile_checked": false
+      },
+      "french_translation": {
+        "status": "draft_translated_from_arabic",
+        "english_used": false
+      },
+      "comparison": {
+        "status": "pending",
+        "second_witness": false
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "integration": {
+        "status": "not_integrated",
+        "views": [
+          "Original",
+          "Français"
+        ]
+      },
+      "tests": {
+        "status": "not_run",
+        "checks": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "language-selector",
+          "regression"
+        ]
+      }
+    },
+    {
+      "note": 78,
+      "burda_verse": 78,
+      "source": {
+        "status": "identified",
+        "file": "Bajuri_Sharh-alBurda_2.pdf",
+        "pdf_page": 51,
+        "printed_page": 50
+      },
+      "arabic_transcription": {
+        "status": "draft_from_pdf_text_layer",
+        "facsimile_checked": false
+      },
+      "french_translation": {
+        "status": "draft_translated_from_arabic",
+        "english_used": false
+      },
+      "comparison": {
+        "status": "pending",
+        "second_witness": false
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "integration": {
+        "status": "not_integrated",
+        "views": [
+          "Original",
+          "Français"
+        ]
+      },
+      "tests": {
+        "status": "not_run",
+        "checks": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "language-selector",
+          "regression"
+        ]
+      }
+    },
+    {
+      "note": 79,
+      "burda_verse": 79,
+      "source": {
+        "status": "identified",
+        "file": "Bajuri_Sharh-alBurda_2.pdf",
+        "pdf_page": 51,
+        "printed_page": 50
+      },
+      "arabic_transcription": {
+        "status": "draft_from_pdf_text_layer",
+        "facsimile_checked": false
+      },
+      "french_translation": {
+        "status": "draft_translated_from_arabic",
+        "english_used": false
+      },
+      "comparison": {
+        "status": "pending",
+        "second_witness": false
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "integration": {
+        "status": "not_integrated",
+        "views": [
+          "Original",
+          "Français"
+        ]
+      },
+      "tests": {
+        "status": "not_run",
+        "checks": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "language-selector",
+          "regression"
+        ]
+      }
+    },
+    {
+      "note": 80,
+      "burda_verse": 80,
+      "source": {
+        "status": "identified",
+        "file": "Bajuri_Sharh-alBurda_2.pdf",
+        "pdf_page": 51,
+        "printed_page": 50
+      },
+      "arabic_transcription": {
+        "status": "draft_from_pdf_text_layer",
+        "facsimile_checked": false
+      },
+      "french_translation": {
+        "status": "draft_translated_from_arabic",
+        "english_used": false
+      },
+      "comparison": {
+        "status": "pending",
+        "second_witness": false
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "integration": {
+        "status": "not_integrated",
+        "views": [
+          "Original",
+          "Français"
+        ]
+      },
+      "tests": {
+        "status": "not_run",
+        "checks": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "language-selector",
+          "regression"
+        ]
+      }
+    },
+    {
+      "note": 81,
+      "burda_verse": 81,
+      "source": {
+        "status": "identified",
+        "file": "Bajuri_Sharh-alBurda_2.pdf",
+        "pdf_page": 51,
+        "printed_page": 50
+      },
+      "arabic_transcription": {
+        "status": "draft_from_pdf_text_layer",
+        "facsimile_checked": false
+      },
+      "french_translation": {
+        "status": "draft_translated_from_arabic",
+        "english_used": false
+      },
+      "comparison": {
+        "status": "pending",
+        "second_witness": false
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "integration": {
+        "status": "not_integrated",
+        "views": [
+          "Original",
+          "Français"
+        ]
+      },
+      "tests": {
+        "status": "not_run",
+        "checks": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "language-selector",
+          "regression"
+        ]
+      }
+    },
+    {
+      "note": 82,
+      "burda_verse": 82,
+      "source": {
+        "status": "identified",
+        "file": "Bajuri_Sharh-alBurda_2.pdf",
+        "pdf_page": 51,
+        "printed_page": 50
+      },
+      "arabic_transcription": {
+        "status": "draft_from_pdf_text_layer",
+        "facsimile_checked": false
+      },
+      "french_translation": {
+        "status": "draft_translated_from_arabic",
+        "english_used": false
+      },
+      "comparison": {
+        "status": "pending",
+        "second_witness": false
+      },
+      "validation": {
+        "status": "pending"
+      },
+      "integration": {
+        "status": "not_integrated",
+        "views": [
+          "Original",
+          "Français"
+        ]
+      },
+      "tests": {
+        "status": "not_run",
+        "checks": [
+          "TypeScript",
+          "RTL",
+          "navigation",
+          "language-selector",
+          "regression"
+        ]
+      }
+    }
+  ],
+  "caveats": [
+    "Visual facsimile collation is pending.",
+    "Independent second-witness comparison is pending.",
+    "No application integration or tests were performed in this lot."
+  ]
+}
