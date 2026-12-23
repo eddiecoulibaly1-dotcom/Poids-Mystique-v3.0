@@ -1,0 +1,32 @@
+{
+  "work": "Al-Burda",
+  "segment": "Introduction éditoriale — page extraite 1/10, section تقديم",
+  "source": {
+    "name": "Al Bourda.docx",
+    "surface": "Library",
+    "file_ref": "turn2file0",
+    "extracted_page": 1,
+    "kind": "DOCX text extraction/OCR",
+    "facsimile_compared": false
+  },
+  "status": {
+    "source": "identified",
+    "arabic_transcription": "ocr_transcribed_normalized_provisional",
+    "french_translation": "first_draft_translated_from_arabic",
+    "comparison": "facsimile_pending",
+    "validation": "pending_independent_review",
+    "integration": "not_integrated",
+    "tests": "not_run"
+  },
+  "uncertainties": [
+    "dates 609 H, 696 H, 1198 H, 1277 H not checked against printed page",
+    "toponym بهشيم transliterated provisionally as Bahshīm",
+    "narrative of healing is reported by the source, not independently verified",
+    "full al-Bajuri commentary pages 34-71 not present in this segment"
+  ],
+  "next_actions": [
+    "collate page 1 against a rendered page image",
+    "retrieve and translate the actual al-Bajuri commentary pages 34-71 in order",
+    "keep the source narrator's claims distinct from independently established historical facts"
+  ]
+}
