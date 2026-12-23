@@ -1,0 +1,48 @@
+{
+  "work": "Jawshan al-Kabīr",
+  "source_file": "Dua_Jawshan_Kabeer_Ara_Eng_Transliteration.pdf",
+  "source_pages_total": 566,
+  "batch": "345-347",
+  "pages": {
+    "345": {
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_facsimile",
+      "french_translation": "first_draft",
+      "comparison": "pending",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "346": {
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_facsimile",
+      "french_translation": "first_draft",
+      "comparison": "pending",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    },
+    "347": {
+      "source": "identified",
+      "arabic_transcription": "transcribed_from_facsimile",
+      "french_translation": "first_draft",
+      "comparison": "pending",
+      "validation": "not_validated",
+      "integration": "not_integrated",
+      "tests": "not_run"
+    }
+  },
+  "totals": {
+    "pages_transcribed": 3,
+    "pages_french_draft": 3,
+    "pages_compared": 0,
+    "pages_validated": 0,
+    "pages_integrated": 0
+  },
+  "note": "Page 348 was not included: rendered image could not be inspected reliably.",
+  "preview": "not_deployed",
+  "apk": "unavailable",
+  "production_touched": false,
+  "main_touched": false,
+  "release_touched": false
+}
