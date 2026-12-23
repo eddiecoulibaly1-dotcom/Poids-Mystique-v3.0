@@ -67,14 +67,16 @@
     },
     "5": {
       "source": "identified_library_witness_and_independent_online_witnesses",
-      "arabic_transcription": "transcribed; variants noted where applicable",
-      "french_translation": "draft_translated_directly_from_arabic",
-      "comparison": "two_independent_arabic_witnesses_consulted",
+      "arabic_transcription": "primary_library_reading_rُويت_retained; variant خبيت preserved",
+      "french_translation": "revised_from_primary_arabic_reading: fut abreuvée de lumière",
+      "comparison": "primary_library_witness A contrasted with independent witnesses B/C; variant explicitly recorded",
       "validation": "pending_printed_facsimile_and_philological_review",
       "integration": "not_integrated",
       "tests": "not_run",
       "notes": [
-        "Library OCR suggests رويت; Markaz and Mashraba give خبيت."
+        "Primary Library OCR reads رويت; independent witnesses B/C read خبيت.",
+        "Main text follows primary Library reading رُوِيَتْ; variant is preserved, not silently harmonized.",
+        "French revised to « fut abreuvée de lumière »; printed facsimile still required."
       ]
     },
     "6": {
