@@ -79,9 +79,11 @@ jobs:
           "$TOOLS/apksigner" verify --verbose --print-certs "$APK"
           "$TOOLS/aapt" dump badging "$APK" | tee /tmp/poids-apk-badging.txt
           grep -F "package: name='com.poidsmystique.preview'" /tmp/poids-apk-badging.txt
+          echo "Verified test APK for $GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
           mkdir -p artifacts
           cp "$APK" artifacts/poids-mystique-test.apk
           ( cd artifacts && sha256sum poids-mystique-test.apk > SHA256SUMS.txt )
+          cat artifacts/SHA256SUMS.txt >> "$GITHUB_STEP_SUMMARY"
       - name: Upload verified test APK
         uses: actions/upload-artifact@v4
         with:
