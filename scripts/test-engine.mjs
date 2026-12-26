@@ -1,58 +1,36 @@
 import assert from 'node:assert/strict';
-
-const ABJAD = {ا:1,ب:2,ج:3,د:4,ه:5,و:6,ز:7,ح:8,ط:9,ي:10,ك:20,ل:30,م:40,ن:50,ص:60,ع:70,ف:80,ض:90,ق:100,ر:200,س:300,ت:400,ث:500,خ:600,ذ:700,ظ:800,غ:900,ش:1000};
-const ELEMENT = {ا:'Feu',ه:'Feu',ط:'Feu',م:'Feu',ف:'Feu',س:'Feu',ذ:'Feu',ب:'Terre',و:'Terre',ي:'Terre',ن:'Terre',ض:'Terre',ت:'Terre',ظ:'Terre',ج:'Air',ز:'Air',ك:'Air',ص:'Air',ق:'Air',ث:'Air',غ:'Air',د:'Eau',ح:'Eau',ل:'Eau',ع:'Eau',ر:'Eau',خ:'Eau',ش:'Eau'};
-const HARAKAT = /[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED]/g;
-function normalize(text, {removeHarakat=true, alifVariantsToAlif=true, taMarbutaToHa=false, alifMaqsuraToYa=false}={}) {
- let out=text.normalize('NFC');
- if(removeHarakat) out=out.replace(HARAKAT,'');
- if(alifVariantsToAlif) out=out.replace(/[إأآٱ]/g,'ا');
- if(taMarbutaToHa) out=out.replace(/ة/g,'ه');
- if(alifMaqsuraToYa) out=out.replace(/ى/g,'ي');
- return out;
-}
-function calc(text,{countShaddaAsDouble=false,...opts}={}) {
- const marker='\uE000';
- const marked=normalize(text.normalize('NFC').replace(/\u0651/g,countShaddaAsDouble?marker:''),opts);
- const letters=[]; let total=0; const by={Feu:0,Terre:0,Air:0,Eau:0}; let previous;
- for(const ch of marked) {
-  if(ch===marker) { if(countShaddaAsDouble&&previous){total+=ABJAD[previous];by[ELEMENT[previous]]+=ABJAD[previous];letters.push(previous);} continue; }
-  if(ABJAD[ch]!==undefined){letters.push(ch);total+=ABJAD[ch];by[ELEMENT[ch]]+=ABJAD[ch];previous=ch;}
-  else if(!/\s/.test(ch)&&!HARAKAT.test(ch)){HARAKAT.lastIndex=0;previous=undefined;} else HARAKAT.lastIndex=0;
- }
- let n=total; while(n>=10)n=String(n).split('').reduce((s,d)=>s+Number(d),0);
- return {total,by,normalized:marked.replaceAll(marker,''),reduction:n,letters};
-}
-
-// Valeur de référence convenue : محمد = 92, Feu = 80, Eau = 12.
-const reference=calc('محمد');
-assert.equal(reference.total,92);
-assert.equal(reference.by.Feu,80);
-assert.equal(reference.by.Eau,12);
-assert.equal(reference.by.Terre,0);
-assert.equal(reference.by.Air,0);
-assert.equal(reference.reduction,2);
-
-// Shadda : option désactivée par défaut, puis doublement explicite de la lettre précédente.
-assert.equal(calc('بّ').total,2);
-assert.equal(calc('بّ',{countShaddaAsDouble:true}).total,4);
-assert.equal(calc('بَّ',{countShaddaAsDouble:true}).total,4);
-
-// Normalisation : alif variantes normalisées; ة et ى restent distinctes par défaut.
-assert.equal(calc('أ').normalized,'ا');
-assert.equal(calc('ة').total,0);
-assert.equal(calc('ى').total,0);
-assert.equal(calc('ة',{taMarbutaToHa:true}).total,5);
-assert.equal(calc('ى',{alifMaqsuraToYa:true}).total,10);
-assert.equal(calc('مُحَمَّد').total,92);
-
-// Les signes non comptabilisés ne doivent pas créer de valeur.
-assert.equal(calc('محمد!').total,92);
-
-const expectedValues = {ا:1,ب:2,ج:3,د:4,ه:5,و:6,ز:7,ح:8,ط:9,ي:10,ك:20,ل:30,م:40,ن:50,ص:60,ع:70,ف:80,ض:90,ق:100,ر:200,س:300,ت:400,ث:500,خ:600,ذ:700,ظ:800,غ:900,ش:1000};
-assert.deepEqual(ABJAD, expectedValues);
-const allLetters = calc(Object.keys(ABJAD).join(''));
-assert.equal(allLetters.total, Object.values(ABJAD).reduce((a,b)=>a+b,0));
-assert.equal(Object.values(allLetters.by).reduce((a,b)=>a+b,0), allLetters.total);
-
-console.log('OK — contrôles Abjad : 28 valeurs, répartition élémentaire, shadda, normalisation et réduction.');
+import {test} from 'node:test';
+import {calculateAbjad, calculateExpert, classifySolarLunar, DEFAULT_NORMALIZATION, ABJAD_MAGHREBI, ABJAD_ORIENTAL, reduceNumber} from '../src/abjad.ts';
+const opts={...DEFAULT_NORMALIZATION,countShaddaAsDouble:true};
+const words=['محمد','الله','نور','شمس','صبر'];
+const vectors={
+  maghrebi:{kabir:[92,66,256,1340,262],wusta:[38,30,40,62,37],saghir:[20,12,13,8,10],lafzi:[224,259,320,1510,269]},
+  oriental:{kabir:[92,66,256,400,292],wusta:[38,30,40,49,40],saghir:[20,12,13,13,13],lafzi:[224,259,320,570,299]}
+};
+for(const [tradition,methods] of Object.entries(vectors))
+  for(const [method,expected] of Object.entries(methods))
+    for(let i=0;i<words.length;i++)
+      test(tradition+' '+method+' '+words[i],()=>assert.equal(calculateExpert(words[i],tradition,method).total,expected[i]));
+const letters='ابجدهوزحطيكلمنصعفضقرستثخذظغش';
+const values=[1,2,3,4,5,6,7,8,9,10,20,30,40,50,60,70,80,90,100,200,300,400,500,600,700,800,900,1000];
+for(let i=0;i<letters.length;i++)test('maghrébin '+letters[i],()=>assert.equal(ABJAD_MAGHREBI[letters[i]],values[i]));
+test('oriental permutation',()=>assert.deepEqual(Object.values(ABJAD_ORIENTAL).sort((a,b)=>a-b),values));
+test('shadda simple',()=>assert.equal(calculateAbjad('بّ',opts).total,4));
+test('shadda voyelle',()=>assert.equal(calculateAbjad('بَّ',opts).total,4));
+test('shadda inactive',()=>assert.equal(calculateAbjad('بّ').total,2));
+test('shadda répétée',()=>assert.equal(calculateAbjad('بّّ',opts).total,4));
+test('pas de doublement à distance',()=>assert.equal(calculateAbjad('ب ّ',opts).total,2));
+test('marqueur privé ignoré',()=>assert.equal(calculateAbjad('ب\uE000',opts).total,2));
+test('espaces non ignorés',()=>assert.deepEqual(calculateAbjad('ب ب\nب').ignored,[]));
+test('ponctuation explicite',()=>assert.deepEqual(calculateAbjad('ب!').ignored,['!']));
+test('ta marbuta configurable',()=>assert.equal(calculateAbjad('ة',{...opts,taMarbutaToHa:true}).total,5));
+test('alif maqsura configurable',()=>assert.equal(calculateAbjad('ى',{...opts,alifMaqsuraToYa:true}).total,10));
+test('alif canonique',()=>assert.equal(calculateAbjad('ا\u0654').total,1));
+test('normalisation et éléments',()=>{const x=calculateAbjad('مُحَمَّد');assert.equal(x.total,92);assert.deepEqual(x.byElement,{Feu:80,Terre:0,Air:0,Eau:12});});
+test('unknowns',()=>assert.deepEqual(calculateExpert('ةةx').unmapped,['ة','x']));
+test('somme éléments par méthode',()=>{for(const t of Object.keys(vectors))for(const m of Object.keys(vectors[t])){const r=calculateExpert(letters,t,m);assert.equal(Object.values(r.byElement).reduce((a,b)=>a+b,0),r.total);assert.equal(r.letters.reduce((a,b)=>a+b.value,0),r.total);}});
+test('solaire lunaire partition 28',()=>{const r=classifySolarLunar(letters);assert.equal(r.solar.length,14);assert.equal(r.lunar.length,14);});
+test('méthode inconnue',()=>assert.throws(()=>calculateExpert('ب','maghrebi','x'),RangeError));
+test('tradition inconnue',()=>assert.throws(()=>calculateExpert('ب','x','kabir'),RangeError));
+test('entier non sûr',()=>assert.throws(()=>reduceNumber(Number.MAX_SAFE_INTEGER+1),RangeError));
+test('vide',()=>assert.equal(calculateAbjad('').total,0));
